@@ -27,6 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CHECKED = "2026-12-13"  # date the entries were last verified by hand; update after a review pass
+REPO = "https://github.com/mattheliu/a11y-landscape"  # where feedback goes (its issues page)
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
 from merge_fragments import GAPS_CATEGORY, read_taxonomy  # noqa: E402
@@ -540,6 +541,7 @@ def main():
         region_opts=region_opts, who_opts=who_opts, layer_opts="".join(layer_opts),
         rules=md_block(intro_subs.get("收录规则 Inclusion rules", "")),
         contrib=md_block(intro_subs.get("参与贡献 Contributing", "")),
+        issues=esc(REPO + "/issues"),
     )
 
     # ---- write output ----------------------------------------------------------------------
@@ -717,7 +719,7 @@ TEMPLATE = """<!doctype html>
 <h3 id="about-a11y">无障碍说明 <span lang="en">Accessibility</span></h3>
 <p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面支持深色模式、Windows 高对比度和减少动态效果。关闭 JavaScript 时，图谱和列表照样可读。</p>
 <p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page supports dark mode, Windows high contrast and reduced motion. Without JavaScript the map and the list are still readable.</p>
-<p>如果哪里用起来有障碍，请告诉我们。<span lang="en">If anything here is hard to use, please tell us.</span></p>
+<p>如果哪里用起来有障碍，请<a href="{issues}">在 GitHub 上提 issue</a> 告诉我们。<span lang="en">If anything here is hard to use, please <a href="{issues}">open an issue on GitHub</a>.</span></p>
 </div>
 </div>
 </section>

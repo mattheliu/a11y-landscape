@@ -14,9 +14,9 @@ categories:
           - 收录不代表背书。/ Listing is not endorsement.
       - subcategory: "参与贡献 Contributing"
         content: |
-          数据在 `data.yml`，以 CC BY 4.0 发布。新增或纠错：改 `data.yml`，运行 `./build.sh` 重新生成页面。描述先写中文，再写英文，保持中立。详见仓库 README。
+          数据在 `data.yml`，以 CC BY 4.0 发布。新增或纠错：改 `data.yml`，运行 `./build.sh` 重新生成页面。描述先写中文，再写英文，保持中立。详见[仓库的 README](https://github.com/mattheliu/a11y-landscape)；发现错误或想补充条目，可以[提 issue](https://github.com/mattheliu/a11y-landscape/issues)。
 
-          Data lives in `data.yml` under CC BY 4.0. To add or fix an entry, edit `data.yml` and run `./build.sh`. Write the Chinese description first, then the English one, and keep it neutral. See the README.
+          Data lives in `data.yml` under CC BY 4.0. To add or fix an entry, edit `data.yml` and run `./build.sh`. Write the Chinese description first, then the English one, and keep it neutral. See the [repository's README](https://github.com/mattheliu/a11y-landscape); to report an error or suggest an entry, [open an issue](https://github.com/mattheliu/a11y-landscape/issues).
 
   - category: "标准与法规 Standards & Law"
     content: |
