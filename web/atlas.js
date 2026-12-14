@@ -21,6 +21,21 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const motion = () => (reduce.matches ? 'auto' : 'smooth');
 
+  // Entries without an icon show an acronym. System fonts differ in width, so measure each one in the
+  // font in use and let atlas.css draw it as big as its box allows (--fit: the size, as a share of the box,
+  // at which its widest line still fits, with a little room on each side).
+  const marks = $$('.ic-mono');
+  if (marks.length) {
+    const pen = document.createElement('canvas').getContext('2d');
+    const cs = getComputedStyle(marks[0]);
+    pen.font = `${cs.fontWeight} 100px ${cs.fontFamily}`;
+    marks.forEach((m) => {
+      const lines = m.children.length ? [...m.children].map((s) => s.textContent) : [m.textContent];
+      const em = Math.max(...lines.map((t) => pen.measureText(t).width)) / 100;
+      if (em > 0) m.style.setProperty('--fit', (0.82 / em).toFixed(3));
+    });
+  }
+
   // a second, quiet live region for zoom and panel changes (the status line keeps the filter count)
   const say = document.createElement('p');
   say.className = 'vh';
@@ -44,23 +59,33 @@
   }
   radios.forEach((r) => r.addEventListener('change', () => { if (drilled && view() !== 'map') undrill(false, true); onView(); }));
 
-  // ---- zoom: the map is drawn in tile units, so zooming only changes the unit ----------
-  // Level 0 is the whole map: the bands are repacked to the width of the window and the tile
-  // is the largest at which everything fits in it. The steps above scale that same layout.
-  const Z = [24, 30, 40, 56, 76, 96]; // px per tile for the steps above the whole map
+  // ---- icon size: the map is drawn in tile units, so a size step only changes the unit ------
+  // Every step is packed to the width of the window, so the map never scrolls sideways: it is as
+  // tall as it needs to be and the page scrolls. The default tile is picked for the width of the
+  // window; "fit" is the largest tile at which the whole map fits one window (wide screens only).
+  const BIG = [56, 76, 96]; // the steps above the default
   const zClass = (u) => (u >= 76 ? 'l' : u >= 40 ? 'm' : 's'); // l: every name drawn; m: big tiles named
-  const FIT_MIN = 16; // smallest tile for the whole map; below it the map scrolls instead
-  let levels = [24, ...Z.slice(1)];
-  let zi = 0;
+  const FIT_MIN = 16; // smallest tile for the one-window overview
+  const clamp = (lo, x, hi) => Math.min(hi, Math.max(lo, x));
+  // the default follows the window, not the map, so opening the side panel repacks without resizing
+  const baseU = () => {
+    const w = root.clientWidth;
+    return wide.matches ? clamp(32, Math.round(w / 34), 48) : clamp(32, Math.round(w / 10.5), 40);
+  };
+  let modes = ['base']; // the steps on offer, smallest first: 'fit', 'base', then sizes from BIG
+  let mode = 'base';
+  let u = baseU(); // the tile size drawn now
   let drilled = null;
   let stale = true; // the packing was made for another window size
-  let wantZ = 0; // a zoom step asked for in the address, applied after the first fit
   function applyZoom() {
-    const u = drilled ? 96 : levels[zi];
-    canvas.style.setProperty('--u', `${u}px`);
-    canvas.dataset.z = view() === 'list' ? 'l' : zClass(u);
-    $('#z-out').disabled = zi <= 0;
-    $('#z-in').disabled = zi >= levels.length - 1;
+    const size = drilled ? 96 : u;
+    canvas.style.setProperty('--u', `${size}px`);
+    canvas.dataset.z = view() === 'list' ? 'l' : zClass(size);
+    const i = modes.indexOf(mode);
+    $('#z-out').disabled = i <= 0;
+    $('#z-in').disabled = i >= modes.length - 1;
+    $('#z-fit').hidden = !modes.includes('fit');
+    arrange();
   }
 
   // The map is a stack of zones; each zone is rows of categories, each category a row of
@@ -72,6 +97,7 @@
     cs.forEach((c) => {
       c.subs = $$('.sub', c.el).map((el) => ({
         el, cat: c, h5: el.querySelector('h5'), w0: el.style.getPropertyValue('--w'), rows: new Map(),
+        ul: el.querySelector('.tiles'), lis0: $$('li.t', el), // the order the page was built in: big first, gaps last
         spans: $$('li.t', el).map((li) => (li.classList.contains('t-l') ? 2 : 1)),
       }));
       c.subs.forEach((x) => { x.min = x.spans.includes(2) ? 2 : 1; });
@@ -80,12 +106,14 @@
   });
   const allCats = zones.flatMap((z) => z.cats);
   const allSubs = allCats.flatMap((c) => c.subs);
-  function rowsUsed(x, cols) { // rows the browser's grid needs for these tiles, placed in order (2 = a 2 x 2 tile)
-    cols = Math.max(cols, x.min);
-    if (x.rows.has(cols)) return x.rows.get(cols);
+  // Big tiles come first, and a 2 x 2 tile that does not fit at the end of a row would leave a hole
+  // there. Each tile goes to the first free place from the top instead, so small tiles fill the holes.
+  function dense(spans, cols) { // where each tile goes (row * 1024 + column), and the rows used
     const taken = new Set();
-    let r = 0; let c = 0; let rows = 0;
-    for (const n of x.spans) {
+    const at = [];
+    let rows = 0;
+    for (const n of spans) {
+      let r = 0; let c = 0;
       for (;;) {
         if (c + n > cols) { r += 1; c = 0; continue; }
         let free = true;
@@ -94,14 +122,36 @@
         c += 1;
       }
       for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) taken.add((r + i) * 1024 + c + j);
+      at.push(r * 1024 + c);
       rows = Math.max(rows, r + n);
-      c += n;
     }
-    x.rows.set(cols, rows);
-    return rows;
+    return { at, rows };
+  }
+  function rowsUsed(x, cols) { // rows a column's tiles need, cols tiles across (2 = a 2 x 2 tile)
+    cols = Math.max(cols, x.min);
+    if (!x.rows.has(cols)) x.rows.set(cols, dense(x.spans, cols).rows);
+    return x.rows.get(cols);
+  }
+  // The grid itself places tiles in page order, so put them in the page in the order they are seen,
+  // read along each row. The grid then lays them out as planned, and reading and Tab order follow the eye.
+  // (CSS "dense" packing would fill the holes too, but leave the order behind.) The list keeps the built order.
+  function arrange() {
+    const list = view() === 'list';
+    const want = allSubs.map((x) => {
+      if (list) return x.lis0;
+      const t = getComputedStyle(x.ul).gridTemplateColumns;
+      if (!t || t === 'none') return null; // not drawn now
+      const { at } = dense(x.spans, t.trim().split(/\s+/).length);
+      return x.lis0.map((li, k) => [li, at[k]]).sort((p, q) => p[1] - q[1]).map((e) => e[0]);
+    });
+    const was = document.activeElement; // moving an element drops focus from inside it; give it back
+    allSubs.forEach((x, k) => {
+      const w = want[k];
+      if (w && w.some((li, i) => x.ul.children[i] !== li)) x.ul.append(...w);
+    });
+    if (was && was !== document.activeElement && canvas.contains(was)) was.focus({ preventScroll: true });
   }
   let labelCache = new Map(); // label sizes by type size and zoom class; counts change them, so filters clear it
-  const clamp = (lo, x, hi) => Math.min(hi, Math.max(lo, x));
   function measure(u) { // how wide each label is on one line, and how tall one line is
     const key = `${clamp(13, u * 0.4, 18)}|${clamp(11, u * 0.3, 14)}|${zClass(u)}`; // the label sizes in atlas.css
     const hit = labelCache.get(key);
@@ -141,7 +191,8 @@
   };
   // Pack the map for tile size u in a window W px wide. Returns the height it expects the map to
   // have, or false if some category cannot fit the width at all.
-  function pack(u, W) {
+  // lines: how many lines a column's label may take before the column is widened for it
+  function pack(u, W, lines = 2) {
     canvas.style.setProperty('--u', `${u}px`);
     canvas.dataset.z = zClass(u);
     measure(u);
@@ -156,7 +207,8 @@
     const own = (x) => subPad + (x === x.cat.subs[0] ? 0 : 1); // padding, and the rule between columns
     // a column's height with `cols` tiles across: its label (wrapped if wider) and its tiles;
     // Chinese breaks between any two characters, so most of one character's width is slack
-    const tall = (x, cols) => (x.lw <= cols * u ? 1 : Math.ceil(x.lw / Math.max(1, cols * u - 8))) * x.lh + rowsUsed(x, cols) * u;
+    const rh = zClass(u) === 'l' ? u * 1.12 : u; // close up, rows are taller to fit names (atlas.css)
+    const tall = (x, cols) => (x.lw <= cols * u ? 1 : Math.ceil(x.lw / Math.max(1, cols * u - 8))) * x.lh + rowsUsed(x, cols) * rh;
     // One row of categories: the lowest height at which every column fits the width,
     // with each category's heading on one line if there is room for that.
     const line = (cats, room0) => {
@@ -165,7 +217,18 @@
       const room = Math.floor((room0 - fixed) / u);
       if (subs.reduce((a, x) => a + x.min, 0) > room) return null;
       const cap = (x) => Math.max(x.min, Math.min(room, x.spans.length * 2));
-      const fewest = (x, h) => { for (let c = x.min; c <= cap(x); c++) if (tall(x, c) <= h) return c; return Infinity; };
+      // wide enough for the label to take two lines at most; if the row is short of room for all of
+      // that, each column gets the same share of what it asks for beyond its tiles
+      const two = (x) => Math.min(cap(x), Math.max(x.min, Math.ceil((x.lw / lines + 8) / u)));
+      const ask = subs.reduce((a, x) => a + two(x) - x.min, 0);
+      const spare = room - subs.reduce((a, x) => a + x.min, 0);
+      const share = ask <= spare ? 1 : spare / ask;
+      const lows = new Map();
+      let left = spare;
+      const asks = subs.map((x) => { const w = (two(x) - x.min) * share; lows.set(x, x.min + Math.floor(w)); left -= Math.floor(w); return [x, w % 1]; });
+      asks.filter((e) => e[1] > 0).sort((p, q) => q[1] - p[1]).forEach(([x]) => { if (left > 0) { lows.set(x, lows.get(x) + 1); left -= 1; } });
+      const low = (x) => lows.get(x);
+      const fewest = (x, h) => { for (let c = low(x); c <= cap(x); c++) if (tall(x, c) <= h) return c; return Infinity; };
       const headCols = (c) => Math.ceil((c.hw - c.subs.reduce((a, y) => a + own(y), 0)) / u);
       const plan = (h, heads) => {
         const cols = new Map(subs.map((x) => [x, fewest(x, h)]));
@@ -229,123 +292,145 @@
     allCats.forEach((c) => c.el.style.setProperty('--w', c.subs.reduce((a, x) => a + x.c, 0)));
     return total;
   }
-  let fitCache = new Map(); // window size -> the tile size that fits it
-  function fitU() { // the largest tile at which the whole map fits the window
-    const W = viewport.clientWidth; // the gutter for the side scroll bar is always kept, so this is stable
-    const H = viewport.offsetHeight - 2; // inside the border, with no scroll bar along the bottom
-    const key = `${W}x${H}`;
+  let fitCache = new Map(); // window size -> the tile size at which the whole map fits it
+  const stage = $('#map');
+  const foot = $('#map-end');
+  // the height the map gets when the stage is scrolled to the top of the window (less its scroll margin)
+  const availH = () => innerHeight - (parseFloat(getComputedStyle(stage).scrollMarginTop) || 0)
+    - (viewport.getBoundingClientRect().top - stage.getBoundingClientRect().top) - foot.offsetHeight - 12;
+  function fitU() { // the largest tile at which the whole map fits one window (never above the default)
+    const W = viewport.clientWidth;
+    const H = availH();
+    const cap = baseU();
+    const key = `${W}x${H}x${cap}`;
     const hit = fitCache.get(key);
     if (hit) {
-      if (hit.packed) pack(hit.u, W); else restore();
+      if (!pack(hit.u, W, hit.lines)) flow(hit.u);
       return hit.u;
     }
-    let u = 24;
-    let packed = false;
-    if (wide.matches && pack(FIT_MIN, W)) {
+    // labels may take three lines in the overview, or as many as it takes if that is what makes it fit
+    let best = FIT_MIN;
+    let lines = 3;
+    if (pack(FIT_MIN, W, lines) && canvas.offsetHeight > H) lines = 99;
+    if (pack(FIT_MIN, W, lines)) {
       // no tile can be bigger than the one at which the tiles alone would fill the window
       const area = allSubs.reduce((a, x) => a + x.spans.reduce((b, n) => b + n * n, 0), 0);
-      let lo = FIT_MIN; let hi = clamp(FIT_MIN, Math.floor(Math.sqrt((W * H) / area)), 96); let best = FIT_MIN;
+      let lo = FIT_MIN; let hi = clamp(FIT_MIN, Math.floor(Math.sqrt((W * H) / area)), cap);
       while (lo <= hi) { // by the expected height, which needs no layout
         const m = (lo + hi) >> 1;
-        const h = pack(m, W);
+        const h = pack(m, W, lines);
         if (h && h <= H) { best = m; lo = m + 1; } else hi = m - 1;
       }
       // then check the real height once, and step down if the estimate was short
-      packed = !!pack(best, W);
-      while (packed && best > FIT_MIN && canvas.offsetHeight > H) { best -= 1; packed = !!pack(best, W); }
-      u = best;
-    } else restore(); // too narrow: keep the built-in layout and scroll
-    fitCache.set(key, { u, packed });
-    return u;
+      let packed = !!pack(best, W, lines);
+      while (packed && best > FIT_MIN && canvas.offsetHeight > H) { best -= 1; packed = !!pack(best, W, lines); }
+      if (!packed) flow(best);
+      if (best === FIT_MIN && canvas.offsetHeight > H) fitOK.set(`${W}x${H}`, false);
+    } else flow(best);
+    fitCache.set(key, { u: best, lines });
+    return best;
+  }
+  // when the map can't be packed (phones, or tiles too big for a category to fit across),
+  // categories stack and their subcategories wrap
+  function flow(size) {
+    restore();
+    canvas.style.setProperty('--u', `${size}px`);
+    canvas.dataset.z = zClass(size);
+    canvas.classList.add('is-flow');
+  }
+  function layout(size) {
+    canvas.classList.remove('is-flow');
+    if (!wide.matches || !pack(size, viewport.clientWidth)) flow(size);
+  }
+  // The overview is offered only where the whole map can fit the window at the smallest tile
+  // (a short window or a phone cannot: the button would promise what it cannot do).
+  let fitOK = new Map(); // window size -> whether it can
+  function canFit() {
+    if (!wide.matches) return false;
+    const W = viewport.clientWidth;
+    const H = availH();
+    const key = `${W}x${H}`;
+    if (!fitOK.has(key)) { const h = pack(FIT_MIN, W, 99); fitOK.set(key, !!h && h <= H); } // the estimate: no layout needed
+    return fitOK.get(key);
   }
   function refit() {
     if (view() !== 'map' || drilled) { stale = true; return; }
     stale = false;
-    const keep = levels[zi];
-    const f = fitU();
-    levels = [f, ...Z.filter((z) => z > f * 1.15)];
-    if (wantZ) { const k = levels.indexOf(wantZ); if (k > 0) zi = k; wantZ = 0; } else if (zi > 0) {
-      const k = levels.findIndex((z) => z >= keep);
-      zi = k > 0 ? k : levels.length - 1;
-    }
+    const b = baseU();
+    modes = [...(canFit() ? ['fit'] : []), 'base', ...BIG.filter((z) => z > b * 1.15)];
+    if (!modes.includes(mode)) mode = 'base';
+    if (mode === 'fit') { canvas.classList.remove('is-flow'); u = fitU(); } else { u = mode === 'base' ? b : mode; layout(u); }
     applyZoom();
   }
+  // the tile nearest the top of the window, so a new size can keep the reader's place
+  function anchor() {
+    const a = document.activeElement;
+    if (a && canvas.contains(a) && a !== canvas) return a.closest('li.t, section.cat') || a;
+    const r = viewport.getBoundingClientRect();
+    if (r.top >= 0) return null; // the map starts in the window: nothing to keep
+    const el = document.elementFromPoint(r.left + Math.min(r.width / 2, 200), 8);
+    return el && canvas.contains(el) ? el.closest('li.t, section.sub, section.cat') : null;
+  }
   function setZoom(i, opts = {}) {
-    i = Math.max(0, Math.min(levels.length - 1, i));
-    if (i === zi && !opts.force) return;
-    const was = levels[zi];
-    const cx = (viewport.scrollLeft + viewport.clientWidth / 2) / was;
-    const cy = (viewport.scrollTop + viewport.clientHeight / 2) / was;
-    zi = i;
-    if (i === 0) { refit(); viewport.scrollTo(0, 0); } else {
-      applyZoom();
-      viewport.scrollTo(cx * levels[i] - viewport.clientWidth / 2, cy * levels[i] - viewport.clientHeight / 2);
-    }
+    i = clamp(0, i, modes.length - 1);
+    if (modes[i] === mode && !opts.force) return;
+    const a = opts.top ? null : anchor();
+    const y0 = a && a.getBoundingClientRect().top;
+    mode = modes[i];
+    refit();
+    if (opts.top) stage.scrollIntoView({ block: 'start' });
+    else if (a) scrollBy(0, a.getBoundingClientRect().top - y0);
     if (opts.say !== false) {
-      const z = zClass(levels[i]);
+      const z = zClass(u);
       const what = { s: '只画图标', m: '大图标带名称', l: '全部带名称' }[z];
       const whatEn = { s: 'icons only', m: 'big icons named', l: 'all names shown' }[z];
-      if (i === 0) announce(`全图：整张图谱放进窗口，${what}。`, `Whole map in the window, ${whatEn}.`);
-      else announce(`放大第 ${i} 级，共 ${levels.length - 1} 级，${what}。`, `Zoom step ${i} of ${levels.length - 1}, ${whatEn}.`);
+      const n = modes.length;
+      if (mode === 'fit') announce(`一屏总览：整张图谱放进一个窗口，${what}。`, `Whole map in one window, ${whatEn}.`);
+      else if (mode === 'base') announce(`默认大小，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Default size, step ${i + 1} of ${n}, ${whatEn}.`);
+      else announce(`图标放大，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Bigger icons, step ${i + 1} of ${n}, ${whatEn}.`);
     }
     sync();
   }
-  const fit = () => setZoom(0, { force: true });
-  // the panel opening, a resize or a rotated phone change the window: at the whole-map level, fit again
+  const step = (d) => setZoom(modes.indexOf(mode) + d);
+  // a resize, a rotated phone or the side panel docking change the width: pack the map again.
+  // Only the width matters, and on wide screens the height (whether the overview fits);
+  // the map's own height changes with every packing. (A phone's height changes as its address bar hides.)
   let seen = '';
   let raf = 0;
-  new ResizeObserver(() => {
-    const size = `${viewport.offsetWidth}x${viewport.offsetHeight}`;
+  const resized = () => {
+    const size = `${viewport.clientWidth}x${root.clientWidth}x${wide.matches}x${wide.matches ? innerHeight : ''}`;
     if (size === seen) return;
     seen = size;
     stale = true;
-    if (zi !== 0 || view() !== 'map' || drilled) return;
+    if (view() !== 'map' || drilled) return;
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
       refit();
-      if (selected && selected.matches('li.t')) selected.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      if (selected && selected.matches('li.t')) selected.scrollIntoView({ block: 'nearest' });
     });
-  }).observe(viewport);
-  $('#z-in').addEventListener('click', () => setZoom(zi + 1));
-  $('#z-out').addEventListener('click', () => setZoom(zi - 1));
-  $('#z-fit').addEventListener('click', fit);
+  };
+  new ResizeObserver(resized).observe(viewport);
+  addEventListener('resize', resized);
+  $('#z-in').addEventListener('click', () => step(1));
+  $('#z-out').addEventListener('click', () => step(-1));
+  $('#z-fit').addEventListener('click', () => setZoom(modes.indexOf('fit'), { force: true, top: true }));
   viewport.addEventListener('keydown', (e) => {
     if (view() !== 'map' || drilled || e.target.matches('input, select, textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.key === '+' || e.key === '=') setZoom(zi + 1);
-    else if (e.key === '-' || e.key === '_') setZoom(zi - 1);
-    else if (e.key === '0') fit();
+    if (e.key === '+' || e.key === '=') step(1);
+    else if (e.key === '-' || e.key === '_') step(-1);
+    else if (e.key === '0') setZoom(modes.indexOf('base'));
     else return;
     e.preventDefault();
   });
-
-  // ---- drag the map to pan (mouse only; touch scrolls natively) -----------------------
-  let pan = null;
-  viewport.addEventListener('pointerdown', (e) => {
-    if (e.pointerType !== 'mouse' || e.button !== 0 || view() === 'list') return;
-    if (e.target.closest('button, a, input, select, label, summary, details, .more')) return;
-    pan = { x: e.clientX, y: e.clientY, l: viewport.scrollLeft, t: viewport.scrollTop, moved: false };
-    e.preventDefault();
-  });
-  window.addEventListener('pointermove', (e) => {
-    if (!pan) return;
-    const dx = e.clientX - pan.x;
-    const dy = e.clientY - pan.y;
-    if (!pan.moved && Math.abs(dx) + Math.abs(dy) < 4) return;
-    pan.moved = true;
-    viewport.classList.add('is-panning');
-    viewport.scrollLeft = pan.l - dx;
-    viewport.scrollTop = pan.t - dy;
-  });
-  const endPan = () => { pan = null; viewport.classList.remove('is-panning'); };
-  window.addEventListener('pointerup', endPan);
-  window.addEventListener('pointercancel', endPan);
+  // the map no longer scrolls inside its frame, so the frame needs no place in the tab order
+  viewport.removeAttribute('tabindex');
 
   // ---- zoom into one category -----------------------------------------------------------
-  let mapScroll = [0, 0];
+  let mapScroll = 0;
   const catName = (cat) => cat.querySelector('h4').innerHTML;
   function drill(cat, focus = true) {
     if (!cat || cat === drilled) return;
-    if (!drilled) mapScroll = [viewport.scrollLeft, viewport.scrollTop];
+    if (!drilled) mapScroll = scrollY;
     else { drilled.classList.remove('is-zoomed'); drilled.closest('.zone').classList.remove('is-zoomed'); }
     drilled = cat;
     canvas.classList.add('is-drill');
@@ -356,7 +441,7 @@
     $('#drill-prev').disabled = i === 0;
     $('#drill-next').disabled = i === cats.length - 1;
     if (view() !== 'map') setView('map'); else onView();
-    viewport.scrollTo(0, 0);
+    if (viewport.getBoundingClientRect().top < 0) stage.scrollIntoView({ block: 'start' });
     if (focus) cat.querySelector('h4').focus({ preventScroll: true });
     const n = cat.querySelector('.cat-count').dataset.n;
     announce(`已放大：${cat.querySelector('h4 .n1').textContent}，${n} 个条目。`, `Zoomed into this category, ${n} entries.`);
@@ -371,7 +456,8 @@
     drilled = null;
     if (quiet) return;
     onView();
-    viewport.scrollTo(mapScroll[0], mapScroll[1]);
+    scrollTo(0, mapScroll);
+    cat.scrollIntoView({ block: 'nearest' });
     if (focus) cat.querySelector('.zoom').focus({ preventScroll: true });
     announce('已回到全图。', 'Back to the whole map.');
     sync();
@@ -583,7 +669,7 @@
   const later = () => { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 150); };
   canvas.addEventListener('pointerover', (e) => {
     const b = e.target.closest('button.tile');
-    if (b && b !== tipFor && !pan) showTip(b); else if (b) clearTimeout(tipTimer);
+    if (b && b !== tipFor) showTip(b); else if (b) clearTimeout(tipTimer);
   });
   canvas.addEventListener('pointerout', (e) => {
     const b = e.target.closest('button.tile');
@@ -596,7 +682,7 @@
     if (b && b.matches(':focus-visible')) showTip(b); else hideTip();
   });
   canvas.addEventListener('focusout', hideTip);
-  viewport.addEventListener('scroll', () => { if (tipFor) hideTip(); }, { passive: true });
+  addEventListener('scroll', () => { if (tipFor) hideTip(); }, { passive: true });
 
   // ---- filters: dim what does not match, so the map keeps its shape ---------------------
   const PARAMS = ['q', 'region', 'layer', 'who', 'oss', 'live', 'gaps'];
@@ -645,10 +731,12 @@
     $$('.canvas .sub').forEach((s) => counted(s, '.sub-count'));
     cats.forEach((s) => counted(s, '.cat-count'));
     $$('.canvas .zone').forEach((z) => z.classList.toggle('is-empty', !z.querySelector('li.t:not(.is-out)')));
-    // the counts in the labels changed width: forget what was measured, and fit again only if the map now overflows
+    // the counts in the labels changed width: forget what was measured, and pack again only if the map now
+    // overflows (moving tiles while someone types would lose their place)
     labelCache = new Map();
     fitCache = new Map();
-    if (ready && zi === 0 && view() === 'map' && !drilled && canvas.offsetHeight > viewport.offsetHeight - 2) refit();
+    fitOK = new Map();
+    if (ready && view() === 'map' && !drilled && (canvas.scrollWidth > viewport.clientWidth + 1 || (mode === 'fit' && canvas.offsetHeight > availH()))) refit();
     if (say) {
       const where = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean).join('／');
       const scope = where ? `${where}：` : '';
@@ -676,7 +764,7 @@
     Object.entries(read()).forEach(([k, v]) => { if (v) p.set(k, v === true ? '1' : v); });
     if (view() !== 'map') p.set('view', view());
     if (drilled) p.set('zoom', drilled.dataset.cat);
-    else if (zi > 0) p.set('z', String(levels[zi]));
+    else if (mode !== 'base') p.set('z', String(mode));
     const qs = p.toString();
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
   }
@@ -689,8 +777,9 @@
     if (el.type === 'checkbox') el.checked = params.get(k) === '1'; else el.value = params.get(k);
     filtered = true;
   });
-  // the map opens whole, fitted to the window, unless the address asks for a zoom step
-  if (Z.includes(Number(params.get('z')))) wantZ = Number(params.get('z'));
+  // the map opens at the default size unless the address asks for another step (old numeric steps fall back to it)
+  const zq = params.get('z');
+  if (zq === 'fit') mode = 'fit'; else if (BIG.includes(Number(zq))) mode = Number(zq);
   let v0 = params.get('view');
   if (!v0) { try { v0 = localStorage.getItem(VIEW_KEY); } catch (e) { /* storage blocked */ } }
   if (radios.some((r) => r.value === v0)) radios.forEach((r) => { r.checked = r.value === v0; });

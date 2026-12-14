@@ -219,6 +219,14 @@ def mark_text(name):
     return m.group(1) if m else monogram(name)
 
 
+def mark_lines(mt):
+    """A long mark goes on two lines where it breaks naturally: WAI- / ARIA, ISO/ / IEC, WCAG / 2ICT."""
+    if len(mt) < 6:
+        return [mt]
+    m = re.match(r"^(.{2,}?[-/.])(.{2,})$", mt) or re.match(r"^([A-Z]{2,})(\d.+)$", mt)
+    return [m.group(1), m.group(2)] if m else [mt]
+
+
 def tile_name(name, gap):
     if gap:
         m = re.match(r"^空位[:：]\s*(.+?)\s+Gap:\s*(.+)$", name)
@@ -309,8 +317,10 @@ def main():
                     elif gap_cat:
                         ic = '<span class="ic ic-gap" aria-hidden="true"></span>'
                     else:
-                        mt = mark_text(it["name"])
-                        ic = f'<span class="ic ic-mono m{min(len(mt), 5)}" aria-hidden="true">{esc(mt)}</span>'
+                        ml = mark_lines(mark_text(it["name"]))
+                        cls = f"m{min(max(map(len, ml)), 5)}" + (" two" if len(ml) > 1 else "")
+                        inner = "".join(f"<span>{esc(x)}</span>" for x in ml) if len(ml) > 1 else esc(ml[0])
+                        ic = f'<span class="ic ic-mono {cls}" aria-hidden="true">{inner}</span>'
 
                     zh, en = split_bilingual(it.get("description") or "")
                     text = " ".join([it["name"], it.get("description") or "", extra.get("summary_tags") or "",
@@ -619,10 +629,10 @@ TEMPLATE = """<!doctype html>
 <div><input id="v-list" name="view" type="radio" value="list"><label for="v-list">列表 <span lang="en">List</span></label></div>
 </fieldset>
 <p id="status" class="status" role="status" aria-live="polite">共 {total} 个条目。<span lang="en">{total} entries.</span></p>
-<div class="zoomer" role="group" aria-label="缩放全景图 Zoom the map" hidden>
-<button type="button" class="zbtn" id="z-out" aria-label="缩小 Zoom out"><span aria-hidden="true">−</span></button>
-<button type="button" class="zbtn zfit" id="z-fit">全图 <span lang="en">Overview</span></button>
-<button type="button" class="zbtn" id="z-in" aria-label="放大 Zoom in"><span aria-hidden="true">+</span></button>
+<div class="zoomer" role="group" aria-label="图标大小 Icon size" hidden>
+<button type="button" class="zbtn" id="z-out" aria-label="图标变小 Smaller icons"><span aria-hidden="true">−</span></button>
+<button type="button" class="zbtn zfit" id="z-fit">一屏总览 <span lang="en">Fit to screen</span></button>
+<button type="button" class="zbtn" id="z-in" aria-label="图标变大 Bigger icons"><span aria-hidden="true">+</span></button>
 </div>
 </div>
 <p class="nojs-note">筛选、缩放和详情需要 JavaScript。现在每个图标链接到条目的官网；选“列表”可以看到每个条目的说明，也可以下载 <a href="data/entries.csv" download>CSV</a>。<span lang="en">Filtering, zoom and details need JavaScript. Each icon links to the entry's website; choose List to read every description, or download the CSV.</span></p>
@@ -677,7 +687,7 @@ TEMPLATE = """<!doctype html>
 <span><span class="k k-m" aria-hidden="true"></span> 其他条目 <span lang="en">other entries</span></span>
 <span><span class="k k-g" aria-hidden="true"></span> 缺口 <span lang="en">gap</span></span>
 <span><span class="k k-o" aria-hidden="true"></span> 已停止 <span lang="en">ended</span></span></p>
-<p class="howto" id="howto"><span class="vh">点图标看详情。</span>拖动或方向键平移，<kbd>+</kbd> <kbd>−</kbd> 缩放，<kbd>0</kbd> 全图 <span lang="en"><span class="vh">Choose an icon for details. </span>Drag or arrow keys to pan, + − to zoom, 0 for the whole map</span></p>
+<p class="howto" id="howto"><span class="vh">点图标看详情。</span><kbd>+</kbd> <kbd>−</kbd> 调整图标大小，<kbd>0</kbd> 恢复默认 <span lang="en"><span class="vh">Choose an icon for details. </span>+ − change the icon size, 0 resets it</span></p>
 </div>
 </section>
 <p class="asof">数据核对至 {checked}，GitHub 数据读取于 {stats_date}；共 {n_cats} 个大类、{n_subs} 个子类。<a href="data/entries.csv" download>下载 CSV</a> <a href="data/entries.json" download>下载 JSON</a> <span lang="en">Data checked up to {checked}; GitHub figures read on {stats_date}. Download as CSV or JSON.</span></p>
@@ -687,8 +697,8 @@ TEMPLATE = """<!doctype html>
 <div class="about-grid">
 <div>
 <h3>怎么读 <span lang="en">How to read it</span></h3>
-<p>图谱按板块、大类和子类铺开，一个图标是一个条目。可以整体缩放和平移，也可以只放大一个大类看名称；选中图标，右侧会显示它的说明、地区、服务人群和链接。覆盖图是同一批条目的另一种排法：横排是生态的层，竖排是服务人群，每个点是一个条目，空心点表示已停止或即将停止，品红虚线圈是缺口；选一个格子，右侧列出这一格的条目。列表把所有条目连同说明按顺序排开。</p>
-<p lang="en">The map lays entries out by zone, category and subcategory, one icon each. Zoom and pan the whole map, or zoom into one category to read the names; choose an icon and the side panel shows its description, region, who it serves and its links. The coverage grid lays out the same entries another way: rows are layers of the ecosystem, columns are who it serves, each dot is an entry, hollow dots have ended or are ending and dashed magenta rings are gaps; choose a cell to list its entries in the side panel. The list shows every entry with its description, in order.</p>
+<p>图谱按板块、大类和子类铺开，一个图标是一个条目。图谱随窗口宽度排开，不用左右滑动；可以调大或调小图标，窗口够大时也可以一屏看完整张图，或只放大一个大类看名称；选中图标，右侧会显示它的说明、地区、服务人群和链接。覆盖图是同一批条目的另一种排法：横排是生态的层，竖排是服务人群，每个点是一个条目，空心点表示已停止或即将停止，品红虚线圈是缺口；选一个格子，右侧列出这一格的条目。列表把所有条目连同说明按顺序排开。</p>
+<p lang="en">The map lays entries out by zone, category and subcategory, one icon each. It is laid out to the width of the window, so it never scrolls sideways; make the icons bigger or smaller, fit the whole map in one screen when the window is big enough, or zoom into one category to read the names; choose an icon and the side panel shows its description, region, who it serves and its links. The coverage grid lays out the same entries another way: rows are layers of the ecosystem, columns are who it serves, each dot is an entry, hollow dots have ended or are ending and dashed magenta rings are gaps; choose a cell to list its entries in the side panel. The list shows every entry with its description, in order.</p>
 <h3 id="about-size">图标大小怎么定 <span lang="en">How tile size is decided</span></h3>
 <p>大图标有两个来源，其余条目一律同样大小，已停止的变灰、不放大。大小只说明它在这个领域里的分量，不评价好坏，也不是推荐。</p>
 <p lang="en">Big tiles come from two sources; every other entry is the same size, and ended entries are grey and never enlarged. Size says how much weight an entry carries in the field. It is not a rating or a recommendation.</p>
@@ -705,8 +715,8 @@ TEMPLATE = """<!doctype html>
 <h3>参与 <span lang="en">Contribute</span></h3>
 {contrib}
 <h3 id="about-a11y">无障碍说明 <span lang="en">Accessibility</span></h3>
-<p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。画布可以用方向键平移、<kbd>+</kbd> <kbd>−</kbd> 缩放。图谱是二维的地图，放大后需要平移；同样的内容在“列表”里按顺序排开，能随页面重排。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面支持深色模式、Windows 高对比度和减少动态效果。关闭 JavaScript 时，图谱和列表照样可读。</p>
-<p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. Pan the canvas with the arrow keys and zoom with + and −. The map is two-dimensional, so it needs panning when zoomed in; the List view has the same content in reading order and reflows with the page. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page supports dark mode, Windows high contrast and reduced motion. Without JavaScript the map and the list are still readable.</p>
+<p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面支持深色模式、Windows 高对比度和减少动态效果。关闭 JavaScript 时，图谱和列表照样可读。</p>
+<p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page supports dark mode, Windows high contrast and reduced motion. Without JavaScript the map and the list are still readable.</p>
 <p>如果哪里用起来有障碍，请告诉我们。<span lang="en">If anything here is hard to use, please tell us.</span></p>
 </div>
 </div>

@@ -40,7 +40,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scrollbar-gutter: stable; } /* the map is packed to the width; a scroll bar coming and going would repack it */
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.6 var(--sans); }
 a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: .07em; }
 a:hover { text-decoration-thickness: .15em; }
@@ -186,23 +186,17 @@ kbd { font: inherit; font-weight: 600; color: var(--ink); padding: 0 .3em; borde
 .drill-where span[lang] { font-weight: 400; color: var(--muted); }
 .drill-step { display: flex; gap: .4rem; margin-left: auto; }
 
-/* the window onto the map: it scrolls both ways and can be dragged */
+/* without the script: a window onto the map at reading size, scrolling both ways */
 .viewport {
   position: relative; height: max(24rem, calc(100svh - 12rem)); overflow: auto; overscroll-behavior: contain;
   scrollbar-gutter: stable; background: var(--paper); border: 1px solid var(--ink); border-radius: 4px;
 }
-/* on wide screens the stage is one window tall and the map takes what the controls leave;
-   the script then picks the tile size at which the whole map fits that window */
-@media (min-width: 48em) {
-  .js .stage { min-height: 100svh; display: flex; flex-direction: column; }
-  .js .viewport { flex: 1 1 0; height: auto; min-height: 22rem; }
-}
+/* with it, the map is packed to the width at every icon size and is as tall as it needs to be: the page scrolls */
+.js .viewport { height: auto; overflow: visible; overscroll-behavior: auto; scrollbar-gutter: auto; }
 /* used for a moment while the script measures how wide each label is on one line */
 .canvas.is-measure h5, .canvas.is-measure .cat-head { width: max-content; flex-wrap: nowrap; white-space: nowrap; }
 .canvas.is-measure .zone-h { align-self: flex-start; }
 .viewport:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.viewport.is-panning, .viewport.is-panning * { cursor: grabbing !important; user-select: none; }
-.js .canvas { cursor: grab; }
 .stage-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1.25rem; margin-top: .35rem; font-size: .8125rem; }
 .stage-foot:focus { outline: none; }
 .sizekey { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.1rem; margin: 0; }
@@ -294,7 +288,8 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
 .ic-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
 /* entries without an icon show their initial or acronym in the title face (no grey box: that reads as a missing image) */
 .ic-mono { --mf: .52; border: 1px solid var(--rule); background: var(--board); color: var(--muted);
-  font: 400 calc(var(--ics) * var(--mf))/1 var(--display); white-space: nowrap; overflow: hidden; }
+  font: 400 calc(var(--ics) * min(var(--mf), var(--fit, 1)))/1 var(--display); white-space: nowrap; overflow: hidden; }
+.ic-mono.two { align-content: center; } /* a long acronym with a natural break: WAI- over ARIA */
 .ic-mono.m2 { --mf: .4; }
 .ic-mono.m3 { --mf: .3; }
 .ic-mono.m4 { --mf: .25; }
@@ -304,6 +299,11 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
 .t-l .ic-mono.m3 { --mf: .36; }
 .t-l .ic-mono.m4 { --mf: .29; }
 .t-l .ic-mono.m5 { --mf: .21; }
+/* the script measures how wide each mark is in the font in use (--fit), so the classes above, safe for
+   any font, give way to a cap on the height only */
+.js .ic-mono:is(.m2, .m3, .m4, .m5) { --mf: .52; }
+.js .t-l .ic-mono:is(.m2, .m3, .m4, .m5) { --mf: .6; }
+.js .ic-mono.two, .js .t-l .ic-mono.two { --mf: .4; }
 .ic-gap::before { content: ""; width: 62%; height: 62%; border-radius: 50%; border: 2px dashed var(--gap); }
 .is-gap .tile { border: 2px dashed var(--gap); }
 .is-off .ic-img img { filter: grayscale(1); opacity: .55; }
@@ -325,22 +325,39 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
 .canvas[data-z=m] .t-l .tile { --ics: calc(var(--u) * 1.18); }
 .canvas[data-z=m] .t-l .nm { font-size: max(11px, calc(var(--u) * .2)); -webkit-line-clamp: 1; line-clamp: 1; font-weight: 700; }
 .canvas[data-z=m] .t-l .nm .n2 { display: none; }
-/* close up: every tile gets its name */
+/* close up: every tile gets its name, and rows are a little taller than wide so two lines of it fit
+   under the icon (atlas.js packs with the same 1.12) */
+.canvas[data-z=l] .tiles { grid-auto-rows: calc(var(--u) * 1.12); }
 .canvas[data-z=l] .tile { --ics: calc(var(--u) * .44); justify-content: flex-start; padding-top: calc(var(--u) * .08); }
 .canvas[data-z=l] .t-l .tile { --ics: calc(var(--u) * .92); padding-top: calc(var(--u) * .12); }
 .canvas[data-z=l] .t-l .nm { font-size: max(13px, calc(var(--u) * .155)); -webkit-line-clamp: 3; line-clamp: 3; }
 .canvas[data-z=l] .t-l .nm .n1 { font-weight: 700; }
 .canvas[data-z=l] .t-l .nm .n2 { display: block; font-size: .8em; }
 .canvas[data-z=l] .t-l .why { margin-top: auto; }
-.canvas[data-z=l] .is-off .nm, .canvas[data-z=l] .is-gap .nm { -webkit-line-clamp: 1; line-clamp: 1; }
-.canvas[data-z=l] .is-gap .tile { --ics: calc(var(--u) * .22); }
+/* a small tile that also shows a state ("ended", "ending") draws a smaller icon, so a whole line of name fits */
+.canvas[data-z=l] .t:not(.t-l):is(.is-off, [data-status~=ending]) .tile { --ics: calc(var(--u) * .3); }
+.canvas[data-z=l] .t:not(.t-l):is(.is-off, [data-status~=ending]) .nm { -webkit-line-clamp: 1; line-clamp: 1; }
+/* a gap's dashed border already marks it, so it drops the dashed ring: the "gap" label on top, then three lines of name */
+.canvas[data-z=l] .is-gap .ic { display: none; }
+.canvas[data-z=l] .is-gap .state { order: -1; }
 .canvas[data-z=l] .is-gap .nm { -webkit-line-clamp: 3; line-clamp: 3; }
 /* filtered out: faded and skipped by the keyboard and screen readers (inert) */
 .t.is-out .tile { opacity: .13; }
 @media (prefers-reduced-motion: no-preference) { .tile { transition: opacity .15s; } }
 
+/* flow: phones, and tiles too big for a category to fit across. Categories stack, the zone name
+   sits above them, and subcategories wrap */
+.canvas.is-flow { width: auto; min-width: 0; }
+.canvas.is-flow .zone { display: block; }
+.canvas.is-flow .zone-h { writing-mode: horizontal-tb; border-right: 0; border-bottom: 2px solid var(--ink); padding: .15rem 0 .25rem; margin-bottom: .45rem; }
+.canvas.is-flow .zone-h span { margin: 0 0 0 .5em; }
+.canvas.is-flow .mrow { flex-direction: column; }
+.canvas.is-flow .subs { flex-wrap: wrap; gap: .3rem; padding: 0 .3rem .3rem; }
+.canvas.is-flow .sub { width: auto; box-sizing: border-box; flex: 1 1 calc(var(--c) * var(--u) + var(--sp)); max-width: 100%;
+  border: 1px solid var(--rule); border-radius: 3px; }
+
 /* one category, zoomed in to reading size; the rest of the map is set aside */
-.canvas.is-drill { width: auto; min-width: 0; cursor: auto; }
+.canvas.is-drill { width: auto; min-width: 0; }
 .canvas.is-drill .zone:not(.is-zoomed), .canvas.is-drill .cat:not(.is-zoomed) { display: none; }
 .canvas.is-drill .mrow { display: block; }
 .canvas.is-drill .cat-head { padding: .5rem .75rem .25rem; }
