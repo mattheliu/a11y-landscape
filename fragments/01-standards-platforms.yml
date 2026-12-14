@@ -1,0 +1,1058 @@
+- name: "标准与法规 Standards & Law"
+  subcategories:
+    - name: "数字标准 Digital Standards"
+      items:
+        - name: "WCAG 2.2 (ISO/IEC 40500:2025)"
+          homepage_url: "https://www.w3.org/TR/WCAG22/"
+          repo_url: "https://github.com/w3c/wcag"
+          description: "W3C 网页内容无障碍指南 2.2，2023 年成为推荐标准（2024-12 更新），2025-10 获批为 ISO/IEC 40500:2025。/ W3C Web Content Accessibility Guidelines 2.2; Recommendation since 2023 (updated Dec 2024), approved as ISO/IEC 40500:2025 in Oct 2025."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, W3C, ISO"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/news/2025-10-21/wcag22-iso"
+        - name: "WCAG 3.0"
+          homepage_url: "https://www.w3.org/TR/wcag-3.0/"
+          repo_url: "https://github.com/w3c/wcag3"
+          description: "W3C 下一代无障碍指南，草案 draft（工作草案 2026-09-10），结构与符合性模型不同于 WCAG 2。/ Next-generation W3C accessibility guidelines; draft (Working Draft, 10 Sep 2026) with a structure and conformance model different from WCAG 2."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, W3C, draft"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/wcag-3.0/"
+        - name: "WAI-ARIA"
+          homepage_url: "https://www.w3.org/TR/wai-aria/"
+          repo_url: "https://github.com/w3c/aria"
+          description: "为网页界面组件定义角色、状态与属性语义的 W3C 规范；1.2 为推荐标准（2023-06），1.3 为草案 draft（工作草案 2026-06-04）。/ W3C spec of roles, states and properties for web UI; 1.2 is a Recommendation (Jun 2023), 1.3 is a draft (Working Draft, 4 Jun 2026)."
+          extra:
+            specification: true
+            summary_tags: "视障 blind, 通用 cross-disability, Web, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/wai-aria-1.3/"
+        - name: "Core Accessibility API Mappings (Core-AAM)"
+          homepage_url: "https://www.w3.org/TR/core-aam-1.2/"
+          description: "规定 ARIA 角色与状态如何映射到 UIA、IA2、AX API、AT-SPI 等平台接口的 W3C 规范；1.2 为候选推荐草案（2026-12-03）。/ W3C spec mapping ARIA roles and states to platform APIs such as UIA, IA2, AX API and AT-SPI; 1.2 is a Candidate Recommendation Draft (3 Dec 2026)."
+          second_path: ["平台与框架 Platforms & Frameworks / 系统无障碍接口 OS Accessibility APIs"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, Web, W3C, 浏览器 browsers"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/core-aam-1.2/"
+        - name: "ACT Rules"
+          homepage_url: "https://www.w3.org/WAI/standards-guidelines/act/rules/"
+          repo_url: "https://github.com/act-rules/act-rules.github.io"
+          description: "无障碍符合性测试规则：由 ACT Rules 社区组提出、W3C 工作组批准的 WCAG/ARIA 测试规则（非规范性），用于统一各检测工具的判定。/ Accessibility Conformance Testing rules for WCAG and ARIA, proposed by the ACT Rules Community Group and approved by W3C groups (informative), to harmonise tools."
+          second_path: ["测试与评估 Testing & Evaluation / 评估方法 Evaluation Methods"]
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, W3C, testing"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/rules/"
+        - name: "WCAG2ICT"
+          homepage_url: "https://www.w3.org/TR/wcag2ict-22/"
+          description: "W3C 工作组说明，阐述如何将 WCAG 2.2 应用于非 Web 文档、软件等 ICT；最新版 2025-12-11。/ W3C Group Note on applying WCAG 2.2 to non-web documents, software and other ICT; latest version 11 Dec 2025."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 软件 software, 文档 documents, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/wcag2ict-22/"
+        - name: "ATAG 2.0 (Authoring Tool Accessibility Guidelines)"
+          homepage_url: "https://www.w3.org/WAI/standards-guidelines/atag/"
+          description: "创作工具无障碍指南，要求 CMS 等工具本身可访问并协助作者产出符合 WCAG 的内容；2026-11 W3C 提议与加拿大无障碍标准局联合修订。/ Guidelines for accessible authoring tools such as CMSs; in Nov 2026 W3C proposed a charter to revise ATAG jointly with Accessibility Standards Canada."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, CMS, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/atag/"
+        - name: "UAAG 2.0 (User Agent Accessibility Guidelines)"
+          homepage_url: "https://www.w3.org/WAI/standards-guidelines/uaag/"
+          description: "面向浏览器、媒体播放器等用户代理的无障碍指南；2.0 以工作组说明（Note）发布，W3C 不计划推进为推荐标准。/ Accessibility guidelines for browsers, media players and other user agents; UAAG 2.0 is a W3C Working Group Note with no plan to advance to Recommendation."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 浏览器 browsers, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/uaag/"
+        - name: "Making Content Usable for People with Cognitive and Learning Disabilities"
+          homepage_url: "https://www.w3.org/TR/coga-usable/"
+          description: "W3C 认知与学习障碍无障碍任务组（COGA）的补充指南（工作组说明，2021-04），提供超出 WCAG 的设计模式。/ Supplemental guidance from the W3C COGA Task Force (Working Group Note, Apr 2021) with design patterns beyond WCAG for cognitive and learning disabilities."
+          extra:
+            specification: true
+            summary_tags: "认知 cognitive, Web, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/coga-usable/"
+        - name: "EPUB Accessibility 1.1"
+          homepage_url: "https://www.w3.org/TR/epub-a11y-11/"
+          repo_url: "https://github.com/w3c/epub-specs"
+          description: "EPUB 出版物的无障碍符合性与可发现性要求，W3C 推荐标准（2024-10-17 版）。/ Conformance and discoverability requirements for accessible EPUB publications; W3C Recommendation (17 Oct 2024 edition)."
+          second_path: ["内容与出版 Content & Publishing / 无障碍出版 Accessible Publishing"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, 阅读障碍 print-disabled, EPUB, W3C"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/epub-a11y-11/"
+        - name: "MathML 4"
+          homepage_url: "https://www.w3.org/TR/mathml4/"
+          repo_url: "https://github.com/w3c/mathml"
+          description: "数学标记语言 4.0，为网页数学公式提供可被读屏等辅助技术理解的结构与语义；草案 draft（工作草案 2026-12-10）。/ Mathematical Markup Language 4.0, giving web math structure and semantics usable by screen readers and other AT; draft (Working Draft, 10 Dec 2026)."
+          second_path: ["内容与出版 Content & Publishing / 数学图表与科学 Math, Charts & STEM"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, STEM, Web, W3C, draft"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/TR/mathml4/"
+        - name: "PDF/UA (ISO 14289)"
+          homepage_url: "https://pdfa.org/resource/iso-14289-pdfua/"
+          description: "无障碍 PDF 的 ISO 标准：PDF/UA-1（ISO 14289-1，PDF 1.7）与 PDF/UA-2（ISO 14289-2:2024，PDF 2.0），可经 PDF 协会免费获取。/ ISO standard for accessible PDF: PDF/UA-1 (ISO 14289-1, PDF 1.7) and PDF/UA-2 (ISO 14289-2:2024, PDF 2.0); free via the PDF Association."
+          second_path: ["内容与出版 Content & Publishing / 文档无障碍 Documents"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, 通用 cross-disability, PDF, ISO"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/PDF/UA"
+        - name: "EN 301 549"
+          homepage_url: "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf"
+          description: "欧洲 ICT 无障碍协调标准；V4.1.1 于 2026-09 发布，Web、文档、软件条款对齐 WCAG 2.2，并新增对应《欧洲无障碍法案》的附录。/ European harmonised standard for ICT accessibility; V4.1.1 (Sep 2026) aligns web, document and software clauses with WCAG 2.2 and adds an EAA annex."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, ICT, 采购 procurement, EU"
+            annotations:
+              kind: "standard"
+              region: "EU"
+              status: "active"
+              source: "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/"
+        - name: "Revised Section 508 Standards and Section 255 Guidelines"
+          homepage_url: "https://www.access-board.gov/ict/"
+          description: "美国无障碍委员会的 ICT 无障碍要求（36 CFR 1194），2017 年修订并引用 WCAG 2.0 AA，适用于联邦机构及电信设备制造商。/ U.S. Access Board ICT accessibility requirements (36 CFR Part 1194), refreshed in 2017 to incorporate WCAG 2.0 AA, for federal agencies and telecom equipment makers."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, ICT, 采购 procurement, US"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.access-board.gov/ict/"
+        - name: "ISO/IEC 30071-1:2019"
+          homepage_url: "https://www.iso.org/standard/70913.html"
+          description: "ICT 无障碍产品与服务开发实践规范，2019 年取代英国 BS 8878，指导组织在产品生命周期中纳入无障碍。/ Code of practice for creating accessible ICT products and services; superseded the UK's BS 8878 in 2019, embedding accessibility across the product lifecycle."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, ICT, 流程 process, ISO"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/BS_8878"
+        - name: "JIS X 8341-3"
+          homepage_url: "https://waic.jp/guideline/"
+          description: "日本 Web 内容无障碍国家标准（2016 版对应 WCAG 2.0）；WAIC 已启动修订，拟与 ISO/IEC 40500:2025 一致，新版尚未发布。/ Japan's web content accessibility standard (2016 edition, equivalent to WCAG 2.0); WAIC is drafting a revision identical to ISO/IEC 40500:2025, not yet published."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, 日本 Japan"
+            annotations:
+              kind: "standard"
+              region: "JP"
+              status: "active"
+              source: "https://waic.jp/news/20251113/"
+        - name: "KWCAG 2.2 한국형 웹 콘텐츠 접근성 지침"
+          homepage_url: "https://www.rra.go.kr/ko/reference/kcsList_view.do?nb_seq=5247&nb_type=6"
+          description: "韩国 Web 内容无障碍国家标准 KS X OT0003:2022，4 原则 33 检查项，用于韩国信息通信无障碍认证。/ Korea's national web content accessibility standard KS X OT0003:2022 (4 principles, 33 checkpoints), used for Korean accessibility certification."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, 韩国 Korea"
+            annotations:
+              kind: "standard"
+              region: "KR"
+              status: "active"
+              source: "https://www.rra.go.kr/ko/reference/kcsList_view.do?nb_seq=5247&nb_type=6"
+        - name: "RGAA (Référentiel général d'amélioration de l'accessibilité)"
+          homepage_url: "https://accessibilite.numerique.gouv.fr/"
+          repo_url: "https://github.com/DISIC/accessibilite.numerique.gouv.fr"
+          description: "法国数字无障碍通用改进参考框架，由 DINUM 维护；现行 4.1.2 版，RGAA 5 正在编写，预计 2026 年底发布。/ France's general accessibility improvement framework maintained by DINUM; version 4.1.2 in force, RGAA 5 in preparation (expected late 2026)."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, 法国 France"
+            annotations:
+              kind: "standard"
+              region: "FR"
+              status: "active"
+              source: "https://accessibilite.numerique.gouv.fr/"
+        - name: "GIGW 3.0 (Guidelines for Indian Government Websites and Apps)"
+          homepage_url: "https://guidelines.india.gov.in/"
+          description: "印度政府网站与应用指南第 3 版，由国家信息中心（NIC）托管，包含无障碍要求，STQC 提供合规认证。/ Guidelines for Indian Government Websites and Apps v3.0, hosted by NIC under MeitY, including accessibility requirements, with STQC compliance certification."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, 政府 government, 印度 India"
+            annotations:
+              kind: "standard"
+              region: "IN"
+              status: "active"
+              source: "https://guidelines.india.gov.in/"
+        - name: "eMAG (Modelo de Acessibilidade em Governo Eletrônico)"
+          homepage_url: "https://emag.governoeletronico.gov.br/"
+          description: "巴西联邦政府电子政务无障碍模型，是 WCAG 的本地化版本，现行 3.1 版（2014-04）。/ Brazil's federal e-government accessibility model, a localised version of WCAG; current version 3.1 (Apr 2014)."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, Web, 政府 government, 巴西 Brazil"
+            annotations:
+              kind: "standard"
+              region: "BR"
+              status: "active"
+              source: "https://emag.governoeletronico.gov.br/"
+        - name: "GB/T 37668—2026 信息技术 互联网内容无障碍可访问性技术要求与测试方法"
+          homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=39A3CD79F531D324E06397BE0A0AF648"
+          description: "互联网内容无障碍国家标准修订版，2026-10-30 发布、2027-02-01 实施，参照 WCAG 2.2，覆盖网页与移动应用，分基础、强化、拓展三级。/ Revised Chinese standard for web and app content accessibility; issued 30 Oct 2026, effective 1 Feb 2027, based on WCAG 2.2 with three conformance levels."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 老年 aging, Web, App, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://www.aar.org.cn/news_content?id=1060"
+        - name: "GB/T 36353—2026 读屏软件技术要求"
+          homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=39A3CD79F532D324E06397BE0A0AF648"
+          description: "读屏软件技术要求国家标准，2026-10-30 发布、2027-02-01 实施，代替 2018 版，规定读屏基本功能、快捷键与兼容性。/ Chinese national standard for screen reader software; issued 30 Oct 2026, effective 1 Feb 2027, replacing the 2018 edition; covers core functions, shortcuts and compatibility."
+          second_path: ["辅助技术软件 Assistive Software / 读屏 Screen Readers"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, 读屏 screen reader, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://www.aar.org.cn/news_content?id=1060"
+        - name: "GB/T 46070-2025 移动智能终端信息无障碍通用规范"
+          homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=02DDB38F5864AFABE06397BE0A0A503D"
+          description: "移动智能终端信息无障碍国家标准，2025-08-29 发布、2026-03-01 实施，覆盖读屏、文本编辑、语音助手等 15 方面要求。/ Chinese national standard for accessible mobile smart terminals; issued 29 Aug 2025, effective 1 Mar 2026, covering screen readers, text editing, voice assistants and more."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 老年 aging, 手机 mobile, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://std.samr.gov.cn/gb/search/gbDetailed?id=02DDB38F5864AFABE06397BE0A0A503D"
+        - name: "GB/T 48554—2026 无障碍出版 声频视频通用技术规范"
+          homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=28F53BF2941CA8D3E06397BE0A0AF10B"
+          description: "面向视听障碍者的无障碍音视频出版物国家标准，规定解说脚本、解说录制、字幕制作与音画合成要求，2027-02-01 实施。/ Chinese national standard for accessible audio/video publications (description scripts, narration, captions, mixing) for blind and deaf audiences; effective 1 Feb 2027."
+          second_path: ["内容与出版 Content & Publishing / 音视频无障碍 Audio & Video"]
+          extra:
+            specification: true
+            summary_tags: "视障 blind, 听障 deaf/HoH, 口述影像 audio description, 字幕 captions, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://www.chinanews.com.cn/sh/2026/11-24/10736977.shtml"
+        - name: "互联网网站/移动互联网应用（APP）适老化通用设计规范"
+          homepage_url: "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html"
+          description: "工信部 2021-04 随通知发布的网站与 APP 适老化通用设计规范及适老化无障碍水平评测体系，用于专项行动的改造与评测。/ MIIT's April 2021 age-friendly design specifications for websites and mobile apps, issued with an assessment framework used to retrofit and evaluate apps in its campaign."
+          extra:
+            specification: true
+            summary_tags: "老年 aging, 通用 cross-disability, Web, App, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html"
+    - name: "法律与政策 Laws & Policies"
+      items:
+        - name: "UN Convention on the Rights of Persons with Disabilities (CRPD)"
+          homepage_url: "https://social.desa.un.org/issues/disability/crpd/convention-on-the-rights-of-persons-with-disabilities-crpd"
+          description: "联合国《残疾人权利公约》，2006 年通过，第 9 条规定无障碍义务；2026 年为通过 20 周年，缔约方达 194 个。/ UN treaty adopted in 2006 whose Article 9 sets accessibility obligations; 2026 marks its 20th anniversary, with 194 parties."
+          extra:
+            summary_tags: "通用 cross-disability, 人权 human rights, UN"
+            annotations:
+              kind: "law"
+              region: "global"
+              status: "active"
+              source: "https://www.ohchr.org/en/treaty-bodies/crpd/20th-anniversary-crpd"
+        - name: "Marrakesh Treaty (WIPO)"
+          homepage_url: "https://www.wipo.int/treaties/en/ip/marrakesh/"
+          description: "世界知识产权组织《马拉喀什条约》，2013-06-27 通过，允许为盲人、视障者及其他印刷品阅读障碍者制作并跨境交换无障碍格式版本。/ WIPO treaty adopted 27 Jun 2013 allowing accessible-format copies to be made and shared across borders for blind, visually impaired and print-disabled people."
+          second_path: ["内容与出版 Content & Publishing / 无障碍出版 Accessible Publishing"]
+          extra:
+            summary_tags: "视障 blind, 阅读障碍 print-disabled, 版权 copyright, WIPO"
+            annotations:
+              kind: "law"
+              region: "global"
+              status: "active"
+              source: "https://www.wipo.int/treaties/en/ip/marrakesh/"
+        - name: "Americans with Disabilities Act (ADA)"
+          homepage_url: "https://www.ada.gov/"
+          description: "美国 1990 年《美国残疾人法》，禁止就业、州及地方政府服务、公共场所等领域的残障歧视；第三章常被用于网站无障碍诉讼。/ 1990 U.S. civil rights law banning disability discrimination in employment, state and local government and public accommodations; Title III is widely invoked in website lawsuits."
+          extra:
+            summary_tags: "通用 cross-disability, 民权 civil rights, US"
+            annotations:
+              kind: "law"
+              region: "US"
+              status: "active"
+              source: "https://www.ada.gov/resources/disability-rights-guide/"
+        - name: "ADA Title II Web and Mobile Accessibility Rule"
+          homepage_url: "https://www.ada.gov/resources/2024-03-08-web-rule/"
+          description: "美国司法部 2024 年规则，要求州及地方政府网站与移动应用达到 WCAG 2.1 AA；2026-04 的临时最终规则将合规期限推迟至 2027、2028 年 4 月。/ 2024 DOJ rule requiring state and local government web content and apps to meet WCAG 2.1 AA; an April 2026 interim final rule pushed deadlines to April 2027/2028."
+          extra:
+            summary_tags: "通用 cross-disability, Web, App, 政府 government, US"
+            annotations:
+              kind: "law"
+              region: "US"
+              status: "active"
+              source: "https://www.ada.gov/resources/2024-03-08-web-rule/"
+        - name: "Section 508 of the Rehabilitation Act"
+          homepage_url: "https://www.section508.gov/"
+          description: "美国《康复法》第 508 条，要求联邦机构开发、采购和使用的 ICT 对残障者可用；GSA 运营 Section508.gov 并发布年度政府评估。/ Section 508 of the U.S. Rehabilitation Act requires federal agencies' ICT to be accessible; GSA runs Section508.gov and publishes an annual governmentwide assessment."
+          extra:
+            summary_tags: "通用 cross-disability, 采购 procurement, 政府 government, US"
+            annotations:
+              kind: "law"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/"
+        - name: "Section 504 of the Rehabilitation Act"
+          homepage_url: "https://www.ada.gov/resources/disability-rights-guide/"
+          description: "禁止受联邦资助的项目歧视残障者；2026-09 Texas v. Kennedy 案合意判决删除了 HHS 2024 年 504 条例的社区融合条款。/ Bars disability discrimination in federally funded programs; a Sep 2026 agreed judgment in Texas v. Kennedy struck the integration provisions of HHS's 2024 504 rule."
+          extra:
+            summary_tags: "通用 cross-disability, 民权 civil rights, US"
+            annotations:
+              kind: "law"
+              region: "US"
+              status: "active"
+              source: "https://www.disabilitybelongs.org/2026/09/texas-v-kennedy-action-update/"
+        - name: "21st Century Communications and Video Accessibility Act (CVAA)"
+          homepage_url: "https://www.fcc.gov/consumers/guides/21st-century-communications-and-video-accessibility-act-cvaa"
+          description: "美国 2010-10-08 签署的通信与视频无障碍法，要求先进通信服务、网络视频字幕及视频节目界面对残障者可用。/ U.S. law signed 8 Oct 2010 requiring accessible advanced communications services, captioning of online video, and accessible video programming interfaces."
+          extra:
+            summary_tags: "听障 deaf/HoH, 视障 blind, 通信 telecom, 字幕 captions, US"
+            annotations:
+              kind: "law"
+              region: "US"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/Twenty-First_Century_Communications_and_Video_Accessibility_Act_of_2010"
+        - name: "European Accessibility Act (Directive (EU) 2019/882)"
+          homepage_url: "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+          description: "欧盟产品与服务无障碍指令，2019-04-17 通过，自 2025-06-28 起适用于电子商务、银行、电子书、交通票务、智能手机等。/ EU directive of 17 Apr 2019 on accessibility of products and services, applying since 28 Jun 2025 to e-commerce, banking, e-books, transport ticketing, smartphones and more."
+          extra:
+            summary_tags: "通用 cross-disability, 产品 products, 服务 services, EU"
+            annotations:
+              kind: "law"
+              region: "EU"
+              status: "active"
+              source: "https://www.europarl.europa.eu/legislative-train/theme-deeper-and-fairer-internal-market-with-a-strengthened-industrial-base-labour/file-jd-european-accessibility-act"
+        - name: "EU Web Accessibility Directive (Directive (EU) 2016/2102)"
+          homepage_url: "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility"
+          description: "要求欧盟成员国公共部门网站与移动应用无障碍，并发布无障碍声明、提供反馈机制；2016 年生效，以 EN 301 549 为协调标准。/ Requires EU public-sector websites and apps to be accessible, with accessibility statements and feedback mechanisms; in force since 2016, with EN 301 549 as harmonised standard."
+          extra:
+            summary_tags: "通用 cross-disability, Web, App, 政府 government, EU"
+            annotations:
+              kind: "law"
+              region: "EU"
+              status: "active"
+              source: "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility"
+        - name: "Barrierefreiheitsstärkungsgesetz (BFSG)"
+          homepage_url: "https://www.gesetze-im-internet.de/bfsg/"
+          description: "德国转化《欧洲无障碍法案》的国内法，规定私营部门产品与服务的无障碍要求。/ Germany's transposition of the European Accessibility Act, setting accessibility requirements for private-sector products and services."
+          extra:
+            summary_tags: "通用 cross-disability, 产品 products, 服务 services, 德国 Germany"
+            annotations:
+              kind: "law"
+              region: "DE"
+              status: "active"
+              source: "https://www.gesetze-im-internet.de/bfsg/"
+        - name: "BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung)"
+          homepage_url: "https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html"
+          description: "德国联邦公共机构信息技术无障碍条例，引用 EN 301 549；2011 年版，最近修订于 2023-10。/ German ordinance on barrier-free IT for federal public bodies, referencing EN 301 549; 2011 version, last amended Oct 2023."
+          extra:
+            summary_tags: "通用 cross-disability, Web, 政府 government, 德国 Germany"
+            annotations:
+              kind: "law"
+              region: "DE"
+              status: "active"
+              source: "https://www.bundesfachstelle-barrierefreiheit.de/SharedDocs/Rechtssammlung/BITV2.0"
+        - name: "Equality Act 2010 (UK)"
+          homepage_url: "https://www.legislation.gov.uk/ukpga/2010/15/contents"
+          description: "英国平等法，将残障列为受保护特征，并要求服务提供者（含线上服务）与雇主作出合理调整。/ UK law listing disability as a protected characteristic and requiring service providers (including online) and employers to make reasonable adjustments."
+          extra:
+            summary_tags: "通用 cross-disability, 民权 civil rights, UK"
+            annotations:
+              kind: "law"
+              region: "UK"
+              status: "active"
+              source: "https://www.legislation.gov.uk/ukpga/2010/15/contents"
+        - name: "Public Sector Bodies Accessibility Regulations 2018 (UK)"
+          homepage_url: "https://www.legislation.gov.uk/uksi/2018/952/contents"
+          description: "英国公共部门网站与移动应用无障碍条例（SI 2018/952），要求满足无障碍要求并发布无障碍声明。/ UK regulations (SI 2018/952) requiring public sector websites and mobile apps to meet accessibility requirements and publish accessibility statements."
+          extra:
+            summary_tags: "通用 cross-disability, Web, App, 政府 government, UK"
+            annotations:
+              kind: "law"
+              region: "UK"
+              status: "active"
+              source: "https://www.legislation.gov.uk/uksi/2018/952/contents"
+        - name: "Accessible Canada Act"
+          homepage_url: "https://laws-lois.justice.gc.ca/eng/acts/a-0.6/page-1.html"
+          description: "加拿大联邦无障碍法，2019-06-21 获御准，目标 2040 年前实现无障碍加拿大，设立无障碍标准机构与无障碍专员。/ Canadian federal law (Royal Assent 21 Jun 2019) aiming for a barrier-free Canada by 2040; created a standards body (Accessibility Standards Canada) and an Accessibility Commissioner."
+          extra:
+            summary_tags: "通用 cross-disability, 加拿大 Canada"
+            annotations:
+              kind: "law"
+              region: "CA"
+              status: "active"
+              source: "https://laws-lois.justice.gc.ca/eng/acts/a-0.6/page-1.html"
+        - name: "Accessibility for Ontarians with Disabilities Act (AODA)"
+          homepage_url: "https://www.ontario.ca/laws/statute/05a11"
+          description: "加拿大安大略省无障碍法，2005 年通过，目标 2025-01-01 前实现全省无障碍；多方评估与倡导者认为目标未达成。/ Ontario law passed in 2005 targeting an accessible province by 1 Jan 2025; reviews and advocates say the goal was not met."
+          extra:
+            summary_tags: "通用 cross-disability, 加拿大 Canada, Ontario"
+            annotations:
+              kind: "law"
+              region: "CA"
+              status: "active"
+              source: "https://www.cbc.ca/news/canada/toronto/aoda-ontario-accessibility-2025-1.7053136"
+        - name: "障害者差別解消法 Act for Eliminating Discrimination against Persons with Disabilities (Japan)"
+          homepage_url: "https://www8.cao.go.jp/shougai/suishin/sabekai.html"
+          description: "日本消除残障歧视法，2016 年施行；2024-04-01 起修正案要求民营事业者也须提供合理便利。/ Japan's disability anti-discrimination law, in force since 2016; an amendment effective 1 Apr 2024 made reasonable accommodation mandatory for private businesses."
+          extra:
+            summary_tags: "通用 cross-disability, 合理便利 reasonable accommodation, 日本 Japan"
+            annotations:
+              kind: "law"
+              region: "JP"
+              status: "active"
+              source: "https://www8.cao.go.jp/shougai/suishin/sabekai.html"
+        - name: "バリアフリー法 Barrier-Free Act (Japan)"
+          homepage_url: "https://www.mlit.go.jp/sogoseisaku/barrierfree/"
+          description: "日本《高龄者、残障者等移动便利化促进法》，规定公共交通、建筑、道路、公园等无障碍标准，2018 与 2020 年修订。/ Japan's Act on Promotion of Smooth Mobility for the Elderly and Disabled, setting accessibility standards for transit, buildings, roads and parks; amended 2018 and 2020."
+          second_path: ["环境与出行 Built Environment & Travel / 交通出行 Transport"]
+          extra:
+            summary_tags: "肢体 mobility, 老年 aging, 交通 transport, 建筑 buildings, 日本 Japan"
+            annotations:
+              kind: "law"
+              region: "JP"
+              status: "active"
+              source: "https://www.mlit.go.jp/sogoseisaku/barrierfree/"
+        - name: "장애인차별금지법 Disability Discrimination Act (Korea)"
+          homepage_url: "https://www.law.go.kr/법령/장애인차별금지및권리구제등에관한법률"
+          description: "韩国《禁止歧视残疾人及权利救济法》，2008 年施行，含信息通信无障碍义务；最新修订 2025-11-11 施行。/ Korea's anti-discrimination and remedies act for persons with disabilities, in force since 2008, with information access duties; latest amendment effective 11 Nov 2025."
+          extra:
+            summary_tags: "通用 cross-disability, 民权 civil rights, 韩国 Korea"
+            annotations:
+              kind: "law"
+              region: "KR"
+              status: "active"
+              source: "https://www.law.go.kr/법령/장애인차별금지및권리구제등에관한법률"
+        - name: "디지털포용법 Digital Inclusion Act (Korea)"
+          homepage_url: "https://www.law.go.kr/법령/디지털포용법"
+          description: "韩国《数字包容法》，2026-01-22 施行，要求公共机构保障数字服务与自助终端无障碍，设无障碍质量认证及自助终端制造、租赁义务。/ Korea's Digital Inclusion Act, effective 22 Jan 2026: accessible public digital services and kiosks, quality certification, and kiosk maker/lessor duties."
+          extra:
+            summary_tags: "通用 cross-disability, 老年 aging, 自助终端 kiosks, 韩国 Korea"
+            annotations:
+              kind: "law"
+              region: "KR"
+              status: "active"
+              source: "https://www.law.go.kr/법령/디지털포용법"
+        - name: "Rights of Persons with Disabilities Act, 2016 (India)"
+          homepage_url: "https://depwd.gov.in/acts/"
+          description: "印度残障者权利法，2016-12-28 颁布、2017 年起施行；依据 2017 年细则已发布 ICT、银行、交通等领域无障碍标准。/ India's disability rights law of 28 Dec 2016, in force from 2017; its 2017 Rules underpin sectoral accessibility standards (ICT, banking, transport)."
+          extra:
+            summary_tags: "通用 cross-disability, 印度 India"
+            annotations:
+              kind: "law"
+              region: "IN"
+              status: "active"
+              source: "https://depwd.gov.in/acts/"
+        - name: "Lei Brasileira de Inclusão (Lei nº 13.146/2015)"
+          homepage_url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+          description: "巴西残障者融合法（残障者章程），2015-07-06 颁布，规定网站无障碍、交通与通信无障碍等义务。/ Brazilian Inclusion Law (Statute of Persons with Disabilities) of 6 Jul 2015, including duties on website, transport and communication accessibility."
+          extra:
+            summary_tags: "通用 cross-disability, 巴西 Brazil"
+            annotations:
+              kind: "law"
+              region: "BR"
+              status: "active"
+              source: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+        - name: "Disability Discrimination Act 1992 (Australia)"
+          homepage_url: "https://www.legislation.gov.au/C2004A04426/latest/text"
+          description: "澳大利亚联邦反残障歧视法，涵盖商品、服务与信息获取等领域，最新汇编版本 2026-10-08。/ Australian federal anti-discrimination law covering access to goods, services and information; latest compilation dated 8 Oct 2026."
+          extra:
+            summary_tags: "通用 cross-disability, 民权 civil rights, 澳大利亚 Australia"
+            annotations:
+              kind: "law"
+              region: "AU"
+              status: "active"
+              source: "https://www.legislation.gov.au/C2004A04426/latest/text"
+        - name: "中华人民共和国无障碍环境建设法 Barrier-Free Environment Construction Law of the PRC"
+          homepage_url: "http://www.npc.gov.cn/c2/c30834/202306/t20230628_430340.html"
+          description: "中国首部无障碍环境建设专门法律，2023-06-28 通过、2023-09-01 施行，涵盖无障碍设施建设、信息交流与社会服务。/ China's first dedicated accessibility law, adopted 28 Jun 2023 and effective 1 Sep 2023, covering accessible facilities, information and communication, and public services."
+          extra:
+            summary_tags: "通用 cross-disability, 老年 aging, 中国 China"
+            annotations:
+              kind: "law"
+              region: "CN"
+              status: "active"
+              source: "http://www.npc.gov.cn/c2/c30834/202306/t20230628_430340.html"
+        - name: "互联网应用适老化及无障碍改造专项行动 MIIT Age-Friendly and Accessibility Retrofit Campaign"
+          homepage_url: "https://www.gov.cn/zhengce/zhengceku/2020-12/26/content_5573472.htm"
+          description: "工信部 2020-12 印发的专项行动，自 2021 年起推动网站与 APP 适老化及无障碍改造（首批 43 个 APP），评测结果纳入企业信用评价。/ MIIT campaign (Dec 2020) driving age-friendly and accessibility retrofits of websites and apps from 2021 (43 apps first), with results tied to corporate credit ratings."
+          extra:
+            summary_tags: "老年 aging, 通用 cross-disability, Web, App, 中国 China"
+            annotations:
+              kind: "program"
+              region: "CN"
+              status: "active"
+              source: "https://www.miit.gov.cn/zwgk/zcwj/wjfb/txy/art/2020/art_3e1c2bf3f1d6410fab42728a33ec7c3b.html"
+        - name: "身心障礙者權益保障法 People with Disabilities Rights Protection Act (Taiwan)"
+          homepage_url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046"
+          description: "台湾地区身心障碍者权益保障法，涵盖无障碍环境、信息通信与支持服务等，最近修正于 2025-08-01。/ Taiwan's People with Disabilities Rights Protection Act covering accessible environments, information access and support services; last amended 1 Aug 2025."
+          extra:
+            summary_tags: "通用 cross-disability, 台湾 Taiwan"
+            annotations:
+              kind: "law"
+              region: "TW"
+              status: "active"
+              source: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046"
+    - name: "建筑与产品标准 Built & Product Standards"
+      items:
+        - name: "ISO 21542:2021"
+          homepage_url: "https://www.iso.org/standard/71860.html"
+          description: "建筑环境无障碍与可用性国际标准，规定建筑及其出入、设施与标识等方面的要求。/ International standard on accessibility and usability of the built environment, covering access to and use of buildings, facilities and signage."
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 视障 blind, 通用 cross-disability, 建筑 buildings, ISO"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/ISO_21542"
+        - name: "ISO 9999:2022"
+          homepage_url: "https://www.iso.org/standard/72464.html"
+          description: "辅助产品分类与术语国际标准（ISO/TC 173），按功能对辅助器具进行三级六位编码，被 REHADAT 等数据库采用。/ International classification and terminology of assistive products (ISO/TC 173), using a three-level, six-digit functional code; used by databases such as REHADAT."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 辅具 assistive products, ISO"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://de.wikipedia.org/wiki/ISO_9999"
+        - name: "ISO/IEC Guide 71 / CEN-CENELEC Guide 6"
+          homepage_url: "https://www.cencenelec.eu/media/Guides/CEN-CLC/cenclcguide6.pdf"
+          description: "指导标准制定者在各类产品与服务标准中考虑无障碍需求的指南，欧洲采用为 CEN-CENELEC Guide 6。/ Guide for addressing accessibility in standards for products and services, adopted in Europe as CEN-CENELEC Guide 6."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 标准化 standardization, ISO, EU"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.cencenelec.eu/areas-of-work/cen-cenelec-topics/accessibility/"
+        - name: "2010 ADA Standards for Accessible Design"
+          homepage_url: "https://www.ada.gov/law-and-regs/design-standards/2010-stds/"
+          description: "美国司法部 2010-09-15 发布的无障碍设计标准，适用于州及地方政府设施、公共场所和商业设施的新建与改建。/ U.S. DOJ accessible design standards published 15 Sep 2010 for new construction and alterations of state/local government facilities, public accommodations and commercial facilities."
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 通用 cross-disability, 建筑 buildings, US"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.ada.gov/law-and-regs/design-standards/2010-stds/"
+        - name: "Public Right-of-Way Accessibility Guidelines (PROWAG)"
+          homepage_url: "https://www.access-board.gov/prowag/"
+          description: "美国无障碍委员会公共道路无障碍指南，2023-08-08 发布最终规则，涵盖人行道、过街设施与公交站点等。/ U.S. Access Board guidelines for pedestrian facilities in the public right-of-way (sidewalks, crossings, transit stops); final rule published 8 Aug 2023."
+          second_path: ["环境与出行 Built Environment & Travel / 交通出行 Transport"]
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 视障 blind, 道路 streets, US"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.access-board.gov/prowag/"
+        - name: "ICC A117.1"
+          homepage_url: "https://www.iccsafe.org/products-and-services/standards/a117-1/"
+          description: "国际规范委员会的无障碍建筑与设施标准，被美国建筑规范引用并与 ADA 标准协调；2026 版计划于 2026 年秋发布。/ ICC standard for accessible and usable buildings and facilities, referenced by U.S. building codes and aligned with the ADA Standards; 2026 edition scheduled for fall 2026."
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 通用 cross-disability, 建筑 buildings, US"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.iccsafe.org/products-and-services/standards/a117-1/"
+        - name: "GB 55019-2021 建筑与市政工程无障碍通用规范"
+          homepage_url: "https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID=149433"
+          description: "中国强制性工程建设规范，2021-09-08 发布、2022-04-01 实施，全文强制，并废止 GB 50763-2012《无障碍设计规范》部分强制条文。/ Mandatory Chinese code for accessible buildings and municipal works; issued 8 Sep 2021, effective 1 Apr 2022, replacing some mandatory clauses of GB 50763-2012."
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 视障 blind, 老年 aging, 建筑 buildings, 中国 China"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "active"
+              source: "https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID=149433"
+        - name: "GTFS Accessibility Fields"
+          homepage_url: "https://gtfs.org/documentation/schedule/reference/"
+          description: "通用公交数据规范 GTFS 的无障碍字段（wheelchair_boarding、wheelchair_accessible、tts_stop_name、pathways 等），供出行应用展示无障碍信息。/ GTFS accessibility fields such as wheelchair_boarding, wheelchair_accessible, tts_stop_name and pathways, used by trip planners."
+          second_path: ["环境与出行 Built Environment & Travel / 交通出行 Transport"]
+          extra:
+            specification: true
+            summary_tags: "肢体 mobility, 视障 blind, 公交 transit, 开放数据 open data"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://gtfs.org/documentation/schedule/reference/"
+- name: "平台与框架 Platforms & Frameworks"
+  subcategories:
+    - name: "系统无障碍接口 OS Accessibility APIs"
+      items:
+        - name: "Microsoft UI Automation"
+          homepage_url: "https://learn.microsoft.com/en-us/windows/win32/winauto/entry-uiauto-win32"
+          description: "Windows 的无障碍框架，向读屏等辅助技术及自动化测试暴露界面元素的属性与控件模式。/ Windows accessibility framework exposing UI element properties and control patterns to screen readers, other assistive technology and automated tests."
+          extra:
+            summary_tags: "通用 cross-disability, Windows, API"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/windows/win32/winauto/entry-uiauto-win32"
+        - name: "Microsoft Active Accessibility (MSAA)"
+          homepage_url: "https://learn.microsoft.com/en-us/windows/win32/winauto/microsoft-active-accessibility"
+          description: "Windows 早期基于 COM 的无障碍接口（IAccessible），自 Windows 98 起提供，后由 UI Automation 接替但仍被广泛兼容。/ Early COM-based Windows accessibility API (IAccessible), available since Windows 98; succeeded by UI Automation but still widely supported."
+          extra:
+            summary_tags: "通用 cross-disability, Windows, API, legacy"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/windows/win32/winauto/microsoft-active-accessibility"
+        - name: "IAccessible2"
+          homepage_url: "https://github.com/LinuxA11y/IAccessible2"
+          repo_url: "https://github.com/LinuxA11y/IAccessible2"
+          project: "open-source"
+          description: "扩展 MSAA 的开放 Windows 无障碍接口，补足富文本、表格、网页应用等支持；最初为 ODF 办公套件无障碍而创建，被浏览器与读屏广泛使用。/ Open Windows accessibility API extending MSAA for rich text, tables and web apps; created for an accessible ODF office suite and widely used by browsers and screen readers."
+          extra:
+            summary_tags: "视障 blind, Windows, API, 浏览器 browsers"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/LinuxA11y/IAccessible2"
+        - name: "Apple Accessibility APIs (NSAccessibility / UIAccessibility)"
+          homepage_url: "https://developer.apple.com/accessibility/"
+          description: "Apple 平台无障碍接口：macOS 的 NSAccessibility 与 iOS/iPadOS 的 UIAccessibility，供 VoiceOver、切换控制等使用。/ Apple platform accessibility APIs, NSAccessibility (macOS) and UIAccessibility (iOS/iPadOS), used by VoiceOver, Switch Control and more."
+          extra:
+            summary_tags: "通用 cross-disability, macOS, iOS, API"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://developer.apple.com/documentation/accessibility"
+        - name: "Android Accessibility Framework"
+          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility"
+          project: "open-source"
+          description: "Android 无障碍框架（AccessibilityService、AccessibilityNodeInfo 等），TalkBack、Switch Access 借此读取和操作界面。/ Android's accessibility framework (AccessibilityService, AccessibilityNodeInfo) through which TalkBack, Switch Access and others read and act on the UI."
+          extra:
+            summary_tags: "通用 cross-disability, Android, API"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://developer.android.com/guide/topics/ui/accessibility"
+        - name: "AT-SPI2 (at-spi2-core, incl. ATK)"
+          homepage_url: "https://gitlab.gnome.org/GNOME/at-spi2-core"
+          repo_url: "https://github.com/GNOME/at-spi2-core"
+          project: "open-source"
+          description: "Linux 自由桌面的 D-Bus 无障碍接口，含注册守护进程、libatspi 与已并入的 ATK，供 Orca 等使用（GitHub 为官方只读镜像）。/ D-Bus accessibility interface for free desktops with the registry daemon, libatspi and merged-in ATK, used by Orca (GitHub is the official read-only mirror)."
+          extra:
+            summary_tags: "视障 blind, Linux, GNOME, API"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/GNOME/at-spi2-core"
+        - name: "Newton (Wayland accessibility prototype)"
+          homepage_url: "https://blogs.gnome.org/a11y/2024/06/18/update-on-newton-the-wayland-native-accessibility-project/"
+          project: "open-source"
+          description: "面向 Wayland 的无障碍架构原型，经合成器转发 AccessKit 树更新以支持沙箱应用，由主权技术基金资助；实验版 Orca 分支 2026-08 仍有提交，但需 GTK、Mutter 等多个 fork 才能运行。/ Wayland-native accessibility prototype routing AccessKit tree updates via the compositor; STF-funded. The experimental Orca branch saw commits in Aug 2026 but still needs forks of GTK, Mutter and more."
+          extra:
+            summary_tags: "视障 blind, Linux, Wayland, GNOME"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://blogs.gnome.org/a11y/"
+        - name: "OpenHarmony 无障碍子系统 OpenHarmony Accessibility"
+          homepage_url: "https://gitcode.com/openharmony/accessibility"
+          repo_url: "https://gitcode.com/openharmony/accessibility"
+          project: "open-source"
+          description: "OpenHarmony 的无障碍子系统，为应用与辅助应用提供标准信息交换机制，支撑读屏与 UI 自动化测试，Apache-2.0 许可。/ Accessibility subsystem of OpenHarmony providing a standard information exchange between apps and assistive apps, for screen readers and UI test automation; Apache-2.0."
+          extra:
+            summary_tags: "视障 blind, 通用 cross-disability, OpenHarmony, 鸿蒙 HarmonyOS, 中国 China"
+            annotations:
+              kind: "project"
+              region: "CN"
+              status: "active"
+              source: "https://gitcode.com/openharmony/accessibility"
+        - name: "Chromium Accessibility"
+          homepage_url: "https://chromium.googlesource.com/chromium/src/+/main/docs/accessibility/overview.md"
+          project: "open-source"
+          description: "Chromium 的无障碍实现，在浏览器进程缓存网页无障碍树，并映射到 Windows、macOS、Linux、Android、ChromeOS 的平台接口。/ Chromium's accessibility implementation, caching the web accessibility tree in the browser process and mapping it to Windows, macOS, Linux, Android and ChromeOS APIs."
+          extra:
+            summary_tags: "通用 cross-disability, 浏览器 browsers, Chrome, Web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://chromium.googlesource.com/chromium/src/+/main/docs/accessibility/overview.md"
+        - name: "Firefox (Gecko) Accessibility"
+          homepage_url: "https://source.firefox.dev/docs/accessible/index.html"
+          project: "open-source"
+          description: "Firefox 渲染引擎 Gecko 的无障碍实现与设计文档，涵盖架构、高对比度模式与带标签 PDF 输出等。/ Accessibility implementation and design docs for Firefox's Gecko engine, covering architecture, high contrast mode and tagged PDF output."
+          extra:
+            summary_tags: "通用 cross-disability, 浏览器 browsers, Firefox, Web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://source.firefox.dev/docs/accessible/index.html"
+        - name: "WebKit Accessibility"
+          homepage_url: "https://webkit.org/blog/category/accessibility/"
+          project: "open-source"
+          description: "Safari 所用 WebKit 引擎的无障碍工作，包括 ARIA 支持、prefers-reduced-motion 与参与 Interop 无障碍测试。/ Accessibility work in the WebKit engine behind Safari, including ARIA support, prefers-reduced-motion and participation in Interop accessibility testing."
+          extra:
+            summary_tags: "通用 cross-disability, 浏览器 browsers, Safari, Web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://webkit.org/blog/category/accessibility/"
+        - name: "Accessibility Object Model (AOM)"
+          homepage_url: "https://github.com/WICG/aom"
+          repo_url: "https://github.com/WICG/aom"
+          description: "WICG 孵化提案，旨在提供修改（及日后探索）网页无障碍树的 JavaScript API，并衍生 ARIA 通知提案；部分文档已过时。/ WICG incubation for a JavaScript API to modify (and later explore) a page's accessibility tree; spawned the ARIA Notification proposal. Some docs are outdated."
+          extra:
+            specification: true
+            summary_tags: "视障 blind, Web, JavaScript, draft"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://github.com/WICG/aom"
+    - name: "跨平台界面框架 Cross-platform UI"
+      items:
+        - name: "AccessKit"
+          homepage_url: "https://accesskit.dev/"
+          repo_url: "https://github.com/AccessKit/accesskit"
+          project: "open-source"
+          description: "为自绘界面工具包提供跨平台无障碍抽象的 Rust 库，适配 UIA、macOS、iOS、Android 与 AT-SPI，被 egui、Bevy、Slint、Godot 等采用。/ Rust accessibility layer for self-drawn UI toolkits, adapting to UIA, macOS, iOS, Android and AT-SPI; used by egui, Bevy, Slint, Godot and others."
+          extra:
+            summary_tags: "通用 cross-disability, Rust, Windows, macOS, Linux, Android, iOS"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://accesskit.dev/"
+        - name: "Flutter Accessibility (Semantics)"
+          homepage_url: "https://docs.flutter.dev/ui/accessibility"
+          repo_url: "https://github.com/flutter/flutter"
+          project: "open-source"
+          description: "Flutter 通过 Semantics 树把自绘控件映射到 TalkBack、VoiceOver 与 Web 无障碍，并提供发布前无障碍检查清单。/ Flutter maps its self-drawn widgets through a Semantics tree to TalkBack, VoiceOver and web accessibility, and provides an accessibility release checklist."
+          extra:
+            summary_tags: "通用 cross-disability, Android, iOS, Web, Dart"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://docs.flutter.dev/ui/accessibility"
+        - name: "React Native Accessibility"
+          homepage_url: "https://reactnative.dev/docs/accessibility"
+          repo_url: "https://github.com/facebook/react-native"
+          project: "open-source"
+          description: "React Native 的无障碍属性（accessibilityLabel、role、aria-* 等）与无障碍操作 API，对接 iOS VoiceOver 与 Android TalkBack。/ React Native accessibility props (accessibilityLabel, role, aria-*) and accessibility actions, bridging to VoiceOver on iOS and TalkBack on Android."
+          extra:
+            summary_tags: "通用 cross-disability, Android, iOS, JavaScript"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://reactnative.dev/docs/accessibility"
+        - name: "Jetpack Compose Accessibility"
+          homepage_url: "https://developer.android.com/develop/ui/compose/accessibility"
+          project: "open-source"
+          description: "Android Jetpack Compose 的语义（semantics）系统，用于描述元素角色、状态与遍历顺序，并支持自动化无障碍检查。/ Jetpack Compose's semantics system for describing element roles, states and traversal order, with automated accessibility checks."
+          extra:
+            summary_tags: "通用 cross-disability, Android, Kotlin"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://developer.android.com/develop/ui/compose/accessibility"
+        - name: "Compose Multiplatform Accessibility"
+          homepage_url: "https://kotlinlang.org/docs/multiplatform/compose-accessibility.html"
+          repo_url: "https://github.com/JetBrains/compose-multiplatform"
+          project: "open-source"
+          description: "JetBrains Compose Multiplatform 的无障碍支持，基于语义树对接 iOS VoiceOver 及 Windows、macOS 桌面辅助技术。/ Accessibility support in JetBrains Compose Multiplatform, using the semantic tree to reach VoiceOver on iOS and assistive technology on Windows and macOS desktops."
+          extra:
+            summary_tags: "通用 cross-disability, iOS, desktop, Kotlin"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://kotlinlang.org/docs/multiplatform/compose-accessibility.html"
+        - name: "SwiftUI Accessibility"
+          homepage_url: "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals"
+          description: "SwiftUI 的声明式无障碍修饰符（标签、提示、特征、元素组合等），直接对接 Apple 平台辅助技术。/ SwiftUI's declarative accessibility modifiers (labels, hints, traits, element grouping) that map directly to Apple platform assistive technologies."
+          extra:
+            summary_tags: "通用 cross-disability, iOS, macOS, Swift"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals"
+        - name: "Qt Accessibility"
+          homepage_url: "https://doc.qt.io/qt-6/accessible.html"
+          project: "open-source"
+          description: "Qt Widgets 与 Qt Quick 的无障碍支持，经平台接口暴露界面语义，支持读屏、盲文显示器、键盘导航与系统配色。/ Accessibility in Qt Widgets and Qt Quick, exposing UI semantics through platform APIs for screen readers, braille displays, keyboard navigation and system colours."
+          extra:
+            summary_tags: "通用 cross-disability, C++, desktop, embedded"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://doc.qt.io/qt-6/accessible.html"
+        - name: "GTK 4 Accessibility"
+          homepage_url: "https://docs.gtk.org/gtk4/section-accessibility.html"
+          repo_url: "https://github.com/GNOME/gtk"
+          project: "open-source"
+          description: "GTK 4 基于 ARIA 模型的 GtkAccessible 接口，后端对接 Linux AT-SPI、macOS NSAccessibility 与 Windows Active Accessibility。/ GTK 4's ARIA-modelled GtkAccessible interface, with backends for AT-SPI (Linux), NSAccessibility (macOS) and Active Accessibility (Windows)."
+          extra:
+            summary_tags: "通用 cross-disability, Linux, GNOME, C"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://docs.gtk.org/gtk4/section-accessibility.html"
+        - name: ".NET MAUI Semantic Properties"
+          homepage_url: "https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/accessibility"
+          repo_url: "https://github.com/dotnet/maui"
+          project: "open-source"
+          description: ".NET MAUI 的语义属性（Description、Hint、HeadingLevel）与 SemanticScreenReader，映射到各平台无障碍接口。/ .NET MAUI semantic properties (Description, Hint, HeadingLevel) and SemanticScreenReader, mapped to accessibility APIs on Android, iOS, macOS and Windows."
+          extra:
+            summary_tags: "通用 cross-disability, C#, Android, iOS, Windows"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/accessibility"
+        - name: "Electron Accessibility"
+          homepage_url: "https://www.electronjs.org/docs/latest/tutorial/accessibility"
+          repo_url: "https://github.com/electron/electron"
+          project: "open-source"
+          description: "Electron 应用沿用 Chromium 网页无障碍，检测到辅助技术时自动启用，也可用 app.setAccessibilitySupportEnabled 开启。/ Electron apps inherit Chromium web accessibility, enabled when assistive technology is detected or via app.setAccessibilitySupportEnabled."
+          extra:
+            summary_tags: "通用 cross-disability, desktop, JavaScript, Web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.electronjs.org/docs/latest/tutorial/accessibility"
+        - name: "egui"
+          homepage_url: "https://github.com/emilk/egui"
+          repo_url: "https://github.com/emilk/egui"
+          project: "open-source"
+          description: "Rust 即时模式 GUI 库，通过 AccessKit 提供原生平台无障碍支持（eframe 默认开启），Web 端另有实验性内置朗读。/ Rust immediate-mode GUI library with native platform accessibility via AccessKit (on by default in eframe), plus an experimental built-in screen reader on the web."
+          extra:
+            summary_tags: "视障 blind, Rust, desktop, Web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/emilk/egui"
+    - name: "游戏无障碍 Game Accessibility"
+      items:
+        - name: "Xbox Accessibility Guidelines (XAG)"
+          homepage_url: "https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines"
+          description: "微软与残障玩家社区共同制定的游戏无障碍最佳实践，供设计、开发与测试使用；现行 3.2 版（2023-06-08），文档已迁至 docs.xbox.com。/ Game accessibility best practices developed by Microsoft with the gaming and disability community; v3.2 (8 Jun 2023), now hosted on docs.xbox.com."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 游戏 games, Xbox"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/gaming/accessibility/guidelines"
+        - name: "Game Accessibility Guidelines"
+          homepage_url: "https://gameaccessibilityguidelines.com/"
+          description: "由工作室、专家与学者自 2012 年合作编写的游戏无障碍参考，按基础、中级、高级三级组织。/ Developer reference for inclusive game design written since 2012 by studios, specialists and academics, organised into basic, intermediate and advanced tiers."
+          extra:
+            specification: true
+            summary_tags: "通用 cross-disability, 游戏 games, 设计 design"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://gameaccessibilityguidelines.com/"
+        - name: "AbleGamers Charity"
+          homepage_url: "https://ablegamers.org/"
+          description: "美国残障玩家慈善机构，资助适配设备、组织玩家测试面板，并为开发者提供 APX（无障碍玩家体验）设计框架与培训。/ U.S. charity for gamers with disabilities offering adaptive tech grants and player panels, plus the APX (Accessible Player Experiences) design framework and training for studios."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "通用 cross-disability, 肢体 mobility, 游戏 games, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://accessible.games/"
+        - name: "Can I Play That?"
+          homepage_url: "https://caniplaythat.com/"
+          description: "由残障玩家撰写的游戏无障碍评测、新闻与指南网站，由非营利组织 AbilityPoints 运营。/ Games accessibility reviews, news and guides written by disabled gamers, operated by the non-profit AbilityPoints."
+          extra:
+            summary_tags: "通用 cross-disability, 游戏 games, 评测 reviews"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://caniplaythat.com/"
+        - name: "AudioGames.net"
+          homepage_url: "https://audiogames.net/"
+          description: "面向盲人与视障玩家的音频游戏门户与论坛，收录可仅凭声音游玩的游戏。/ Portal and forum for audio games that can be played by sound alone, serving blind and visually impaired players."
+          extra:
+            summary_tags: "视障 blind, 游戏 games, 音频游戏 audio games"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "unknown"
+              source: "https://audiogames.net/"
+        - name: "Godot Engine Accessibility (AccessKit)"
+          homepage_url: "https://godotengine.org/releases/4.5/"
+          repo_url: "https://github.com/godotengine/godot"
+          project: "open-source"
+          description: "开源游戏引擎 Godot 自 4.5 起通过 AccessKit 为 Control 节点提供读屏支持，并开放读屏绑定以自定义节点（实验性）。/ Since 4.5 the open-source Godot engine provides screen reader support for Control nodes via AccessKit, with screen reader bindings for custom nodes (experimental)."
+          extra:
+            summary_tags: "视障 blind, 游戏引擎 game engine, 开源 open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://godotengine.org/releases/4.5/"
+        - name: "Unity Accessibility Module"
+          homepage_url: "https://docs.unity.com/en-us/engine/current/script-reference/unityengine/accessibility/accessibilitynode"
+          description: "Unity 6 的 UnityEngine.Accessibility 模块，以 AccessibilityHierarchy 节点向 Android、iOS、macOS、Windows 读屏暴露游戏界面。/ Unity 6's UnityEngine.Accessibility module, exposing game UI to screen readers on Android, iOS, macOS and Windows via an AccessibilityHierarchy."
+          extra:
+            summary_tags: "视障 blind, 游戏引擎 game engine, Android, iOS, Windows, macOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://docs.unity.com/en-us/engine/current/script-reference/unityengine/accessibility/accessibilitynode"
+        - name: "Unreal Engine Screen Reader Support"
+          homepage_url: "https://dev.epicgames.com/documentation/en-us/unreal-engine/supporting-screen-readers-in-unreal-engine"
+          description: "虚幻引擎内置的实验性读屏 API，可让 Windows 上的 NVDA、JAWS 与 iOS 上的 VoiceOver 朗读 UMG 界面控件。/ Unreal Engine's experimental built-in screen reader APIs, letting NVDA and JAWS on Windows and VoiceOver on iOS narrate UMG widgets."
+          extra:
+            summary_tags: "视障 blind, 游戏引擎 game engine, Windows, iOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://dev.epicgames.com/documentation/en-us/unreal-engine/supporting-screen-readers-in-unreal-engine"
+        - name: "Accessible Games Initiative"
+          homepage_url: "https://accessiblegames.com/"
+          description: "美国娱乐软件协会（ESA）支持的游戏无障碍功能标签体系，帮助玩家在购买前了解游戏的无障碍功能，向所有厂商与商店开放。/ Tagging system backed by the Entertainment Software Association (ESA) that tells players which accessibility features a game has before purchase; open to all publishers and storefronts."
+          extra:
+            summary_tags: "通用 cross-disability, 游戏 games, 标签 tags, US"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://accessiblegames.com/"
+        - name: "SpecialEffect"
+          homepage_url: "https://www.specialeffect.org.uk/"
+          description: "英国慈善机构，借助改装手柄、眼控等技术帮助肢体障碍者玩电子游戏，并开发 EyeMine 等免费工具。/ UK charity using adapted controllers, eye-gaze and other technology to help physically disabled people play video games; creator of free tools such as EyeMine."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "肢体 mobility, 游戏 games, 眼控 eye gaze, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.specialeffect.org.uk/"
+        - name: "IGDA Game Accessibility SIG"
+          homepage_url: "https://igda-gasig.org/"
+          description: "国际游戏开发者协会游戏无障碍兴趣小组，2003 年起由志愿者运营，组织 GDC 无障碍圆桌等交流活动。/ Volunteer-run IGDA Game Accessibility Special Interest Group, active since 2003, running outreach such as GDC accessibility roundtables."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "通用 cross-disability, 游戏 games, 社区 community"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://igda-gasig.org/"
+        - name: "GAconf (Game Accessibility Conference)"
+          homepage_url: "https://gaconf.com/"
+          description: "聚焦残障玩家无障碍的游戏无障碍大会，并设 GAConf Awards；2026 届颁奖将于 2027-01 线上举行。/ Game Accessibility Conference focused on advancing accessibility for disabled players, also running the GAConf Awards; the 2026 awards are held online in January 2027."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "通用 cross-disability, 游戏 games, 会议 conference"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://gaconf.com/"
+        - name: "PlayStation Accessibility"
+          homepage_url: "https://www.playstation.com/en-us/accessibility/"
+          description: "索尼 PS5/PS4 的系统无障碍功能，包括读屏、字幕、手柄自定义、Access 控制器及游戏无障碍标签等。/ Sony's PS5/PS4 system accessibility features, including screen reader, captions, controller customisation, the Access controller and accessibility tags."
+          extra:
+            summary_tags: "通用 cross-disability, 游戏主机 console, PlayStation"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.playstation.com/en-us/accessibility/"
+        - name: "Ren'Py Self-Voicing"
+          homepage_url: "https://www.renpy.org/doc/html/self_voicing.html"
+          repo_url: "https://github.com/renpy/renpy"
+          project: "open-source"
+          description: "开源视觉小说引擎 Ren'Py 内置的自朗读功能，用语音合成朗读对话、菜单与界面，按 V 键开关。/ Built-in self-voicing in the open-source Ren'Py visual novel engine, reading dialogue, menus and UI aloud via text-to-speech; toggled with the V key."
+          extra:
+            summary_tags: "视障 blind, 游戏引擎 game engine, TTS"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.renpy.org/doc/html/self_voicing.html"

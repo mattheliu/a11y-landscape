@@ -1,0 +1,96 @@
+checked 910 urls: ok 824, blocked 26, broken 60
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	#a11yTO	https://a11yto.com/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	A11yTalks	https://www.a11ytalks.com/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	ACCESS@KIT	https://www.access.kit.edu/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	ACM SIGACCESS & ASSETS Conference	https://www.sigaccess.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Accessibility Club	https://accessibility.club/
+BROKEN	ERR RemoteDisconnected: Remote end closed connection without response	repo_url	AccessibilitySnapshot	https://github.com/cashapp/AccessibilitySnapshot
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	CSUN Assistive Technology Conference	https://www.csun.edu/cod/conference
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Center for Inclusive Design and Innovation (CIDI), Georgia Tech	https://cidi.gatech.edu/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Deque University	https://dequeuniversity.com/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Disability Data Initiative	https://disabilitydatainitiative.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	repo_url	EgoBlind	https://github.com/doc-doc/EgoBlind
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Enabling Accessibility Fund (Canada)	https://www.canada.ca/en/employment-social-development/programs/enabling-accessibility-fund.html
+BROKEN	525	homepage_url	GAATES (Global Alliance on Accessible Technologies and Environments)	https://gaates.org/
+BROKEN	ERR URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>	homepage_url	Gallaudet University	https://gallaudet.edu/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Global Accessibility Awareness Day (GAAD)	https://accessibility.day/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Global Report on Assistive Technology (WHO/UNICEF)	https://www.who.int/publications/i/item/9789240049451
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	HTTP Archive Web Almanac: Accessibility	https://almanac.httparchive.org/en/2025/accessibility
+BROKEN	ERR URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>	homepage_url	HumanWare	https://www.humanware.com/
+BROKEN	ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version 	homepage_url	Humanity & Inclusion (HI)	https://www.hi.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	IAAP Certifications (CPACC, WAS, CPWA, ADS)	https://www.accessibilityassociation.org/certification
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	ICCHP (International Conference on Computers Helping People with Special Needs)	https://www.icchp.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	ITU Digital Inclusion Accessibility Trainings	https://www.itu.int/itu-d/sites/digital-inclusion-accessibility-for-all/resources/trainings/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Learn Accessibility (web.dev)	https://web.dev/learn/accessibility
+BROKEN	402	homepage_url	Liftware	https://store.liftware.com/
+BROKEN	ERR URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version 	homepage_url	Living Made Easy	https://livingmadeeasy.org.uk/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	M-Enabling Summit	https://g3ict.org/what-we-do/m-enabling-summit
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	MDN Web Docs: Accessibility	https://developer.mozilla.org/en-US/docs/Web/Accessibility
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Microsoft Learn: Accessibility fundamentals	https://learn.microsoft.com/en-us/training/paths/accessibility-fundamental/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	National Association of the Deaf (NAD)	https://www.nad.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	National Federation of the Blind (NFB)	https://nfb.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	National Technical Institute for the Deaf (NTID), RIT	https://www.rit.edu/ntid/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	ORBIT Dataset	https://github.com/microsoft/ORBIT-Dataset
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Project Euphonia	https://sites.research.google/euphonia/about/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	repo_url	Project Euphonia	https://github.com/google/project-euphonia-app
+BROKEN	502	homepage_url	Rico	http://www.interactionmining.org/rico
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Section 508 Governmentwide Assessment	https://www.section508.gov/manage/section-508-assessment/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Section508.gov Training	https://www.section508.gov/training/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Smith-Kettlewell Eye Research Institute	https://www.ski.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Trace Research & Development Center (University of Maryland)	https://trace.umd.edu/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	UW CREATE (Center for Research and Education on Accessible Technology and Experiences)	https://create.uw.edu/
+BROKEN	406	homepage_url	Uber WAV / Assist	https://www.uber.com/us/en/ride/uberwav/
+BROKEN	ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi	homepage_url	VizWiz	https://vizwiz.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	W3C WAI Introduction to Web Accessibility (edX)	https://www.w3.org/WAI/courses/foundations-course/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	WHO Priority Assistive Products List (APL)	https://www.who.int/publications/i/item/priority-assistive-products-list
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	World Association of Sign Language Interpreters (WASLI)	https://wasli.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	World Blind Union (WBU)	https://wbu.ngo/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	World Federation of the DeafBlind (WFDB)	https://www.wfdb.eu/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	YouTube-SL-25	https://github.com/google-research/google-research/tree/master/youtube_sl_25
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	Zero Project	https://zeroproject.org/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	axe-con	https://www.deque.com/axe-con/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	中国智力残疾人及亲友协会	https://www.capidr.org.cn/
+BROKEN	ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi	homepage_url	中国残疾人福利基金会 China Foundation for Disabled Persons (CFDP)	https://www.cfdp.org.cn/
+BROKEN	ERR RemoteDisconnected: Remote end closed connection without response	homepage_url	中国聋人协会	https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/0f90c754f81c48d4a272f124a2e4d4f3.htm
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	中国肢残人协会	https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/38fa46573d774b0c9597c3d65e10ccbe.htm
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	中華民國身心障礙聯盟 The League For Persons With Disabilities, R.O.C. (Taiwan)	https://www.enable.org.tw/
+BROKEN	412	homepage_url	互联网应用适老化及无障碍水平评测 MIIT Age-friendly & Accessibility Evaluation	http://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	全日本ろうあ連盟 Japanese Federation of the Deaf	https://www.jfd.or.jp/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	北京联合大学特殊教育学院	https://sec.buu.edu.cn/
+BROKEN	ERR URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>	homepage_url	清华大学无障碍发展研究院	https://www.adi.tsinghua.edu.cn/
+BROKEN	502	homepage_url	阳光读屏 Sunshine Screen Reader	http://www.mwyg123.com/
+BLOCKED	403	homepage_url	21st Century Communications and Video Accessibility Act (CVAA)	https://www.fcc.gov/consumers/guides/21st-century-communications-and-video-accessibility-act-cvaa
+BLOCKED	403	homepage_url	ANDI (Accessible Name & Description Inspector)	https://www.ssa.gov/accessibility/andi/help/install.html
+BLOCKED	429	homepage_url	AccessiWay	https://www.accessiway.com/
+BLOCKED	403	homepage_url	Accessible Canada Act	https://laws-lois.justice.gc.ca/eng/acts/a-0.6/page-1.html
+BLOCKED	403	homepage_url	Adobe Acrobat Pro 无障碍工具 Adobe Acrobat Pro accessibility tools	https://www.adobe.com/accessibility/pdf/pdf-accessibility-overview.html
+BLOCKED	429	homepage_url	AudioEye	https://www.audioeye.com/
+BLOCKED	403	homepage_url	AudioGames.net	https://audiogames.net/
+BLOCKED	403	homepage_url	Disability Rights UK	https://www.disabilityrightsuk.org/
+BLOCKED	403	homepage_url	EASTIN (European Assistive Technology Information Network)	https://www.eastin.eu/
+BLOCKED	403	homepage_url	EqualWeb	https://www.equalweb.com/
+BLOCKED	429	homepage_url	Equally AI	https://equally.ai/
+BLOCKED	403	homepage_url	Fusion	https://www.freedomscientific.com/
+BLOCKED	403	homepage_url	Global Symbols	https://globalsymbols.com/
+BLOCKED	403	homepage_url	ISO 21542:2021	https://www.iso.org/standard/71860.html
+BLOCKED	403	homepage_url	ISO 9999:2022	https://www.iso.org/standard/72464.html
+BLOCKED	403	homepage_url	ISO/IEC 30071-1:2019	https://www.iso.org/standard/70913.html
+BLOCKED	403	homepage_url	ISO/IEC JTC 1/SC 35 User interfaces	https://www.iso.org/committee/45382.html
+BLOCKED	403	homepage_url	JAWS	https://support.freedomscientific.com/Downloads/JAWS/JAWSWhatsNew?version=2026
+BLOCKED	403	homepage_url	PDF 协会 PDF Association	https://pdfa.org/
+BLOCKED	403	homepage_url	PDF/UA (ISO 14289)	https://pdfa.org/resource/iso-14289-pdfua/
+BLOCKED	403	homepage_url	Perkins 创新中心 Perkins Innovation Center	https://www.perkins.org/innovation/
+BLOCKED	403	homepage_url	Système de design de l'État (DSFR)	https://www.systeme-de-design.gouv.fr/
+BLOCKED	403	homepage_url	TfL Turn up and go	https://tfl.gov.uk/help-with-travel/accessible-and-step-free-travel/turn-up-and-go
+BLOCKED	403	homepage_url	Wheelmap	https://wheelmap.org/
+BLOCKED	403	homepage_url	ZoomText	https://support.freedomscientific.com/Downloads/ZoomText/ZoomTextWhatsNew?version=2026
+BLOCKED	403	homepage_url	天坦读屏 TBack	https://www.tatans.cn/
+
+# Recheck 2026-12-13, sequential curl (the parallel run above hit transient TLS "EOF" errors):
+# 50 of the 60 BROKEN entries returned 200 (incl. retries with a 40 s timeout).
+# Still failing, kept on purpose:
+#   bot protection / region block: nfb.org 403, gallaudet.edu 403, uber.com 406, caict.ac.cn 412,
+#                                  canada.ca Enabling Accessibility Fund (times out for scripted clients)
+#   certificate problem:           vizwiz.org, cfdp.org.cn
+#   server error:                  gaates.org 525; store.liftware.com 402 (store unavailable)
+#   unreachable from this network: mwyg123.com (阳光读屏, empty reply), capidr.org.cn, adi.tsinghua.edu.cn

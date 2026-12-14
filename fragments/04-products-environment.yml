@@ -1,0 +1,1520 @@
+- name: "辅助器具 Assistive Products"
+  subcategories:
+    - name: "移动辅具 Mobility"
+      items:
+        - name: "Permobil"
+          homepage_url: "https://www.permobil.com/"
+          description: "瑞典电动/手动轮椅、坐姿与体位产品（ROHO 坐垫）及 SmartDrive 助力装置制造商。/ Swedish maker of power and manual wheelchairs, seating and positioning (ROHO) and SmartDrive power assist."
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, Sweden"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.permobil.com/"
+        - name: "Sunrise Medical"
+          homepage_url: "https://www.sunrisemedical.com/"
+          description: "手动与电动轮椅、坐姿系统及儿童辅具制造商，旗下品牌含 QUICKIE、ZIPPIE、JAY、Magic Mobility、LECKEY 等。/ Manual and power wheelchair, seating and pediatric equipment maker; brands include QUICKIE, ZIPPIE, JAY, Magic Mobility and LECKEY."
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, seating"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.sunrisemedical.com/"
+        - name: "Invacare"
+          homepage_url: "https://www.invacare.com/"
+          description: "轮椅、坐姿、护理床与移位设备老牌制造商；2023 年走出美国破产重组，2025 年北美业务出售给 MIGA Holdings。/ Long-standing maker of wheelchairs, seating, beds and lifts; exited Chapter 11 in 2023 and sold its North American business to MIGA Holdings in 2025."
+          extra:
+            summary_tags: "肢体, 老年, mobility, wheelchair"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.invacare.com/news/invacare-holdings-corporation-and-miga-holdings-llc-announce-migas-acquisition-of-invacares-north-american-business/"
+        - name: "WHILL"
+          homepage_url: "https://whill.inc/"
+          description: "日本个人电动代步车与电动轮椅公司（Model C2、Model F 等），并在机场提供自动驾驶代步服务。/ Japanese personal EV / power chair company (Model C2, Model F, scooters) that also runs autonomous airport mobility services."
+          extra:
+            summary_tags: "肢体, 老年, mobility, power chair, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://whill.inc/"
+        - name: "Scewo"
+          homepage_url: "https://www.scewo.com/"
+          description: "瑞士公司，产品 BRO 为可自平衡、可爬楼梯的电动轮椅，另推出 Scewo GO。/ Swiss company making BRO, a self-balancing stair-climbing power wheelchair, and the newer Scewo GO."
+          extra:
+            summary_tags: "肢体, mobility, stair-climbing, Switzerland"
+            annotations:
+              kind: "product"
+              region: "CH"
+              status: "active"
+              source: "https://www.scewo.com/en/milestones/"
+        - name: "LUCI"
+          homepage_url: "https://luci.com/"
+          description: "加装于 Permobil、Sunrise 等电动轮椅的智能防撞防跌系统（传感器+软件）。/ Smart add-on for power wheelchairs (Permobil, Sunrise and others) that uses sensors to help prevent collisions and drop-offs."
+          extra:
+            summary_tags: "肢体, mobility, power wheelchair, sensors"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://luci.com/"
+        - name: "Free Wheelchair Mission"
+          homepage_url: "https://www.freewheelchairmission.org/"
+          description: "美国非营利组织，向发展中国家残障人士免费提供低成本轮椅，累计已超过 150 万辆、覆盖 95 个国家。/ US non-profit providing free low-cost wheelchairs in developing nations; over 1.5 million distributed across 95 countries."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, low-resource, charity"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.freewheelchairmission.org/"
+        - name: "Motivation"
+          homepage_url: "https://motivationafrica.org/"
+          description: "面向低资源地区的轮椅慈善组织；英国总部 2025 年 12 月因资金压力关闭，非洲与印度机构继续运作，2026 年 3 月由 Merits 恢复轮椅生产。/ Wheelchair charity for low-resource settings; UK office closed Dec 2025, Africa and India entities continue; Merits restarted production Mar 2026."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, low-resource, Africa, India"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.meritshealth.uk/2026/03/blog-a-new-chapter-for-a-trusted-wheelchair-brand/"
+        - name: "互邦 Hubang"
+          homepage_url: "https://www.hubang.net.cn/"
+          description: "上海互邦智能康复设备股份有限公司，1990 年成立，生产电动与手动轮椅及助行器，参与轮椅国家标准起草。/ Shanghai-based maker of power and manual wheelchairs and walking aids since 1990; a drafter of China's national wheelchair standards."
+          extra:
+            summary_tags: "肢体, 老年, mobility, wheelchair, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.hubang.net.cn/"
+        - name: "鱼跃医疗 Yuwell"
+          homepage_url: "https://www.yuwell.com/"
+          description: "江苏鱼跃医疗设备股份有限公司，家用医疗器械厂商，康复护理线包括手动/电动轮椅与助行产品。/ Chinese home medical device maker whose rehab and nursing line includes manual and power wheelchairs and walking aids."
+          extra:
+            summary_tags: "肢体, 老年, mobility, wheelchair, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://zhuanlan.zhihu.com/p/158800172"
+        - name: "Pride Mobility"
+          homepage_url: "https://www.pridemobility.com/"
+          description: "美国电动代步车与电动轮椅厂商，产品含 Jazzy 电动轮椅、Go Go 代步车与升降座椅，复杂康复轮椅品牌为 Quantum Rehab。/ US maker of Jazzy power chairs, Go Go scooters and lift recliners; complex-rehab chairs under the Quantum Rehab brand."
+          extra:
+            summary_tags: "肢体, 老年, mobility, power chair, scooter, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.pridemobility.com/"
+        - name: "康扬 Karma Medical"
+          homepage_url: "https://www.karmamedical.com/"
+          description: "台湾康扬实业，手动与电动轮椅及助行产品制造商，销售至全球多国。/ Taiwanese manufacturer of manual and power wheelchairs and mobility aids, exporting worldwide."
+          extra:
+            summary_tags: "肢体, 老年, mobility, wheelchair, Taiwan"
+            annotations:
+              kind: "org"
+              region: "TW"
+              status: "active"
+              source: "https://www.karmamedical.com/"
+    - name: "假肢矫形与外骨骼 Prosthetics, Orthotics & Exoskeletons"
+      items:
+        - name: "Ottobock"
+          homepage_url: "https://www.ottobock.com/"
+          description: "德国假肢矫形巨头，产品含 Genium 智能膝关节、michelangelo 假手、C-Brace 矫形器及各类轮椅。/ German prosthetics and orthotics leader: Genium knees, michelangelo hand, C-Brace orthosis, plus manual and power wheelchairs."
+          second_path: ["辅助器具 Assistive Products / 移动辅具 Mobility"]
+          extra:
+            summary_tags: "肢体, prosthetics, orthotics, wheelchair, Germany"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.ottobock.com/"
+        - name: "Embla Medical (Össur)"
+          homepage_url: "https://www.emblamedical.com/"
+          description: "冰岛假肢矫形集团，前身为 Össur（2024 年母公司更名为 Embla Medical），Össur 仍为其假肢品牌。/ Icelandic prosthetics and orthotics group; parent of the Össur brand (renamed Embla Medical in 2024)."
+          extra:
+            summary_tags: "肢体, prosthetics, bracing, Iceland"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.emblamedical.com/"
+        - name: "Fillauer"
+          homepage_url: "https://fillauer.com/"
+          description: "美国上下肢假肢、矫形器及制作设备厂商，产品含 TASKA 假手、Zeus 假手等。/ US maker of upper- and lower-limb prosthetics, orthoses and fabrication supplies, including TASKA and Zeus hands."
+          extra:
+            summary_tags: "肢体, prosthetics, orthotics, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://fillauer.com/"
+        - name: "Open Bionics"
+          homepage_url: "https://openbionics.com/"
+          description: "英国公司，生产 3D 打印、按人定制的多握式肌电假臂 Hero Arm；名称含 Open，但当前产品未开源。/ UK company making the Hero Arm, a custom 3D-printed multi-grip myoelectric arm; despite the name, current products are not open source."
+          extra:
+            summary_tags: "肢体, prosthetics, bionic arm, 3D printing, UK"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://openbionics.com/"
+        - name: "e-NABLE"
+          homepage_url: "https://enablingthefuture.org/"
+          description: "全球志愿者网络，用 3D 打印为儿童和成人免费或低价制作开放设计的假手与假臂。/ Global volunteer network using 3D printers to make free or low-cost open-design prosthetic hands and arms."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "肢体, prosthetics, 3D printing, open design, volunteers"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://enablingthefuture.org/"
+        - name: "OpenHandAid 开源手展辅助手套"
+          homepage_url: "https://amasun93.github.io/open-hand-aid/"
+          repo_url: "https://github.com/Amasun93/open-hand-aid"
+          description: "Khub 罕见病开源社区发起的 3D 打印手部辅具，以弹性助力帮助 FSHD、CMT 等手部无力者张开手指；MakerWorld 发布（CC BY-NC），非医疗器械。/ 3D-printed hand-extension aid from a rare-disease open community for FSHD, CMT etc.; on MakerWorld (CC BY-NC); not a medical device."
+          extra:
+            summary_tags: "肢体, hand, orthosis, 3D printing, rare disease, China"
+            annotations:
+              kind: "project"
+              region: "CN"
+              status: "active"
+              source: "https://github.com/Amasun93/open-hand-aid"
+        - name: "Victoria Hand Project"
+          homepage_url: "https://www.victoriahandproject.com/"
+          description: "加拿大非营利组织，与各国临床伙伴合作，为低资源地区截肢者提供 3D 打印假手。/ Canadian non-profit providing 3D-printed prosthetic hands to amputees in low-resource regions through clinical partners."
+          extra:
+            summary_tags: "肢体, prosthetics, 3D printing, low-resource, Canada"
+            annotations:
+              kind: "org"
+              region: "CA"
+              status: "active"
+              source: "https://www.victoriahandproject.com/"
+        - name: "Limbitless Solutions"
+          homepage_url: "https://limbitless-solutions.org/"
+          description: "美国中佛罗里达大学（UCF）团队，设计并捐赠个性化 3D 打印肌电假臂，目前通过医院临床试验发放。/ University of Central Florida group designing and donating personalized 3D-printed EMG bionic arms, distributed via hospital trials."
+          extra:
+            summary_tags: "肢体, prosthetics, children, 3D printing, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://limbitless-solutions.org/"
+        - name: "PSYONIC Ability Hand"
+          homepage_url: "https://www.psyonic.io/"
+          description: "美国 PSYONIC 公司的触觉反馈仿生假手 Ability Hand，设计上可申请美国 Medicare 报销。/ Touch-sensing bionic hand from US company PSYONIC, designed to qualify for Medicare coverage."
+          extra:
+            summary_tags: "肢体, prosthetics, bionic hand, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.psyonic.io/"
+        - name: "Blatchford"
+          homepage_url: "https://www.blatchfordmobility.com/"
+          description: "英国假肢厂商，产品含微处理器膝关节、假脚、Linx 下肢系统与 Tectus 矫形器。/ UK prosthetics maker: microprocessor knees, feet, the Linx limb system and Tectus orthotics."
+          extra:
+            summary_tags: "肢体, prosthetics, lower limb, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.blatchfordmobility.com/"
+        - name: "斋浦尔假肢 Jaipur Foot (BMVSS)"
+          homepage_url: "https://www.jaipurfoot.org/"
+          description: "印度 BMVSS 协会（1975 年成立）推广的低成本 Jaipur Foot 假肢，免费为患者装配，累计超过 72 万具假肢。/ Indian society BMVSS (1975) behind the low-cost Jaipur Foot; fits limbs and other aids free of charge, 720,000+ limbs so far."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "肢体, prosthetics, low-cost, India"
+            annotations:
+              kind: "org"
+              region: "IN"
+              status: "active"
+              source: "https://www.jaipurfoot.org/"
+        - name: "强脑科技 BrainCo"
+          homepage_url: "https://www.brainco.cn/"
+          description: "杭州非侵入式脑机接口公司，产品含脑电/肌电控制的智能仿生手与仿生腿。/ Hangzhou non-invasive BCI company making EEG/EMG-controlled bionic hands and legs."
+          extra:
+            summary_tags: "肢体, prosthetics, bionic hand, BCI, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.brainco.cn/zh-TW/products/bionic-hand"
+        - name: "Lifeward (ReWalk)"
+          homepage_url: "https://golifeward.com/"
+          description: "原 ReWalk Robotics，2024 年更名为 Lifeward；产品含 ReWalk 个人外骨骼、ReStore 软体外骨骼与 AlterG 减重跑台。/ Formerly ReWalk Robotics (renamed 2024): ReWalk personal exoskeleton, ReStore exo-suit and AlterG anti-gravity systems."
+          extra:
+            summary_tags: "肢体, exoskeleton, spinal cord injury, stroke"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://golifeward.com/"
+        - name: "Ekso Bionics"
+          homepage_url: "https://eksobionics.com/"
+          description: "美国外骨骼公司，产品含康复用 EksoNR 与个人用 Indego；2026 年 10 月宣布被 Wandercraft 收购。/ US exoskeleton company (EksoNR clinical, Indego personal); acquisition by Wandercraft announced Oct 2026."
+          extra:
+            summary_tags: "肢体, exoskeleton, rehab, spinal cord injury, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.wandercraft.eu/"
+        - name: "Wandercraft"
+          homepage_url: "https://www.wandercraft.eu/"
+          description: "法国自平衡外骨骼公司，产品含康复用 Atalante X 与 2026 年推出的个人用 Eve；2026 年收购 Ekso Bionics。/ French self-balancing exoskeleton maker (Atalante X; personal Eve launched 2026); acquired Ekso Bionics in 2026."
+          extra:
+            summary_tags: "肢体, exoskeleton, self-balancing, France"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.wandercraft.eu/"
+        - name: "CYBERDYNE HAL"
+          homepage_url: "https://www.cyberdyne.jp/english/"
+          description: "日本筑波 CYBERDYNE 公司的可穿戴机器人 HAL，读取生物电信号辅助下肢运动，用于医疗康复。/ HAL wearable robot from Japan's CYBERDYNE, which reads bioelectric signals to assist movement in medical rehab."
+          second_path: ["辅助器具 Assistive Products / 生活与康复 Daily Living & Rehab"]
+          extra:
+            summary_tags: "肢体, exoskeleton, rehab, Japan"
+            annotations:
+              kind: "product"
+              region: "JP"
+              status: "active"
+              source: "https://www.cyberdyne.jp/english/"
+        - name: "Myomo MyoPro"
+          homepage_url: "https://myomo.com/"
+          description: "美国 Myomo 公司的肌电驱动上肢矫形器 MyoPro，帮助卒中、臂丛损伤等人群恢复手臂功能。/ Myoelectric powered arm orthosis from US company Myomo for people with stroke, brachial plexus injury and similar conditions."
+          extra:
+            summary_tags: "肢体, orthotics, upper limb, stroke, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://myomo.com/"
+        - name: "程天科技 RoboCT"
+          homepage_url: "https://www.roboct.com/"
+          description: "杭州外骨骼公司，悠行 UGO 下肢康复外骨骼获国家二类医疗器械注册与美国 FDA 认证。/ Hangzhou exoskeleton company; its UGO lower-limb rehab exoskeleton holds China NMPA Class II registration and US FDA clearance."
+          extra:
+            summary_tags: "肢体, exoskeleton, rehab, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.roboct.com/yiliaokangfuchanpin/6"
+        - name: "大艾机器人 AI-Robotics"
+          homepage_url: "https://www.ai-robotics.cn/"
+          description: "北京大艾机器人，源自北航研究，AiWalker 系列康复外骨骼 2018 年获国内首张外骨骼医疗器械注册证。/ Beijing exoskeleton maker from Beihang research; its AiWalker line received China's first exoskeleton medical device registration in 2018."
+          extra:
+            summary_tags: "肢体, exoskeleton, rehab, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.ai-robotics.cn/h-col-104.html"
+        - name: "迈步机器人 MileBot"
+          homepage_url: "https://www.milebot.com.cn/"
+          description: "深圳迈步机器人，生产基于柔性驱动器的下肢康复外骨骼（BEAR 系列、儿童 C 系列）与助行设备。/ Shenzhen maker of compliant-actuator lower-limb rehab exoskeletons (BEAR series, pediatric C series) and walking assistance."
+          extra:
+            summary_tags: "肢体, exoskeleton, rehab, children, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.milebot.com.cn/en/products/"
+    - name: "听力辅具 Hearing"
+      items:
+        - name: "Sonova"
+          homepage_url: "https://www.sonova.com/"
+          description: "瑞士听力集团，旗下有 Phonak、Unitron、Hansaton 助听器、Advanced Bionics 人工耳蜗及 AudioNova 零售。/ Swiss hearing group: Phonak, Unitron and Hansaton hearing aids, Advanced Bionics cochlear implants and AudioNova retail."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, cochlear implants, Switzerland"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.sonova.com/"
+        - name: "Demant"
+          homepage_url: "https://www.demant.com/"
+          description: "丹麦听力集团，旗下 Oticon 等助听器品牌；2024 年将 Oticon Medical 人工耳蜗业务转让给 Cochlear。/ Danish hearing group behind Oticon and other brands; transferred its Oticon Medical cochlear implant business to Cochlear in 2024."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, Denmark"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.hearingtracker.com/news/cochlear-ltd-acquires-oticon-medical-s-neuro-cochlear-implant-business"
+        - name: "WS Audiology"
+          homepage_url: "https://www.wsa.com/"
+          description: "总部位于丹麦的助听器集团，由 Sivantos 与 Widex 合并而成，品牌含 Signia、Widex、Rexton。/ Denmark-headquartered hearing aid group formed by Sivantos and Widex; brands include Signia, Widex and Rexton."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, Denmark"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.wsa.com/"
+        - name: "GN Hearing (ReSound, Beltone)"
+          homepage_url: "https://www.resound.com/"
+          description: "丹麦助听器业务，品牌含 ReSound、Beltone；GN Store Nord 于 2026 年 11 月完成将听力业务出售给 Amplifon。/ Danish hearing aid business (ReSound, Beltone); GN Store Nord completed the sale of it to Amplifon in Nov 2026."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, Denmark"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.gn.com/"
+        - name: "Starkey"
+          homepage_url: "https://www.starkey.com/"
+          description: "美国私营助听器厂商，产品含 Omega AI、Edge AI 等可充电蓝牙助听器。/ US privately held hearing aid maker (Omega AI, Edge AI and other rechargeable Bluetooth aids)."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, US"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.starkey.com/"
+        - name: "Cochlear"
+          homepage_url: "https://www.cochlear.com/"
+          description: "澳大利亚植入式听力公司，产品含 Nucleus 人工耳蜗、Baha 与 Osia 骨导系统。/ Australian implantable hearing company: Nucleus cochlear implants, Baha and Osia bone conduction systems."
+          extra:
+            summary_tags: "听障, deaf/HoH, cochlear implants, Australia"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.cochlear.com/"
+        - name: "MED-EL"
+          homepage_url: "https://www.medel.com/"
+          description: "奥地利植入式听力公司，产品含人工耳蜗、BONEBRIDGE 骨导植入体与 VIBRANT SOUNDBRIDGE 中耳植入体。/ Austrian hearing implant company: cochlear implants, BONEBRIDGE bone conduction and VIBRANT SOUNDBRIDGE middle ear implants."
+          extra:
+            summary_tags: "听障, deaf/HoH, cochlear implants, Austria"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.medel.com/"
+        - name: "Advanced Bionics"
+          homepage_url: "https://www.advancedbionics.com/"
+          description: "人工耳蜗厂商，Sonova 集团成员、Phonak 的姊妹品牌。/ Cochlear implant maker; a Sonova company and sister brand of Phonak."
+          extra:
+            summary_tags: "听障, deaf/HoH, cochlear implants"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.advancedbionics.com/"
+        - name: "诺尔康 Nurotron"
+          homepage_url: "https://www.nurotron.com/"
+          description: "浙江诺尔康神经电子科技，国产人工耳蜗厂商，产品获国家药监局批准，另有尿控等神经调控产品。/ Zhejiang Nurotron, a Chinese cochlear implant maker with NMPA-approved systems plus other neuromodulation products."
+          extra:
+            summary_tags: "听障, deaf/HoH, cochlear implants, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.nurotron.com/aboutus.html"
+        - name: "力声特 Listent"
+          homepage_url: "http://www.shlst.com.cn/"
+          description: "上海力声特医学科技，2004 年成立，2011 年获国内首个人工耳蜗产品注册证。/ Shanghai Listent Medical, founded 2004; received China's first domestic cochlear implant registration in 2011."
+          extra:
+            summary_tags: "听障, deaf/HoH, cochlear implants, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "http://en.shlst.com.cn/about.shtml"
+        - name: "欧仕达 Austar Hearing"
+          homepage_url: "https://www.austar-hearing.com/"
+          description: "欧仕达听力科技（厦门），2003 年成立的国产助听器厂商，2018 年加入美律实业，自主研发助听算法。/ Xiamen-based Chinese hearing aid maker founded 2003 (part of Merry Electronics since 2018) with in-house hearing algorithms."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aids, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.austar-hearing.com/"
+        - name: "AirPods Pro 助听功能 Hearing Aid feature"
+          homepage_url: "https://support.apple.com/en-us/120992"
+          description: "Apple 在 AirPods Pro 2/3 上提供的临床级助听功能，面向 18 岁以上轻中度听损者，已获 FDA 授权，可用地区视各国法规而定。/ Clinical-grade hearing aid feature on AirPods Pro 2 and 3 for adults with mild to moderate loss; FDA-authorized; availability varies by country."
+          extra:
+            summary_tags: "听障, deaf/HoH, OTC hearing aid, Apple, iOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/airpods-pro/feature-availability/"
+        - name: "Envoy Medical"
+          homepage_url: "https://www.envoymedical.com/"
+          description: "美国公司，销售全植入式中耳植入体 Esteem，并在临床试验全植入式人工耳蜗 Acclaim（研究用器械）。/ US company selling the fully implanted Esteem middle ear implant and trialing Acclaim, an investigational fully implanted cochlear implant."
+          extra:
+            summary_tags: "听障, deaf/HoH, implants, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.envoymedical.com/"
+        - name: "Ampetronic"
+          homepage_url: "https://www.ampetronic.com/"
+          description: "英国助听感应环路（hearing loop）系统厂商，并推出 Auracast 广播音频产品线 Auri。/ UK maker of hearing loop (induction loop) systems and the Auri Auracast broadcast audio line."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing loop, assistive listening, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.ampetronic.com/"
+        - name: "Bellman & Symfon"
+          homepage_url: "https://www.bellman.com/"
+          description: "瑞典公司，为聋人和听障者提供振动/闪光提醒系统与个人听音放大器。/ Swedish maker of vibrating and flashing alerting systems and personal listening amplifiers for deaf and hard-of-hearing people."
+          extra:
+            summary_tags: "听障, deaf/HoH, alerting devices, Sweden"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.bellman.com/"
+        - name: "Tympan"
+          homepage_url: "https://tympan.org/"
+          repo_url: "https://github.com/tympan/Tympan_Library"
+          project: "open-source"
+          description: "开源助听器开发平台，硬件获 OSHWA 认证，Arduino/Teensy 软件库采用 MIT 许可。/ Open-source hearing aid development platform with OSHWA-certified hardware and an MIT-licensed Arduino/Teensy library."
+          extra:
+            summary_tags: "听障, deaf/HoH, open hardware, hearing aid research"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/tympan"
+        - name: "openMHA"
+          homepage_url: "https://www.openmha.org/"
+          repo_url: "https://github.com/HoerTech-gGmbH/openMHA"
+          project: "open-source"
+          description: "开放式“主助听器”实时音频处理平台，由 HörTech 与奥尔登堡大学开发，AGPL-3.0 许可，用于助听算法研究。/ Open Master Hearing Aid: real-time audio processing platform for hearing aid research from HörTech and Uni Oldenburg, AGPL-3.0."
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aid research, Germany"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://github.com/HoerTech-gGmbH/openMHA"
+        - name: "Open Speech Platform (UCSD)"
+          homepage_url: "https://github.com/nihospr01/OpenSpeechPlatform-UCSD"
+          repo_url: "https://github.com/nihospr01/OpenSpeechPlatform-UCSD"
+          description: "加州大学圣迭戈分校的开放软硬件助听研究平台，含可穿戴助听器与实时 RT-MHA 处理，回应 NIH 2014 年开放平台倡议。/ UC San Diego open hardware/software hearing aid research platform (wearable aid + real-time RT-MHA), built after a 2014 NIH workshop."
+          second_path: ["研究数据与教育 Research, Data & Education / 研究机构 Research Labs"]
+          extra:
+            summary_tags: "听障, deaf/HoH, hearing aid research, US"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "unknown"
+              source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297218/"
+    - name: "视觉辅具 Vision Devices"
+      items:
+        - name: "HumanWare"
+          homepage_url: "https://www.humanware.com/"
+          description: "加拿大视障辅具厂商（现为 EssilorLuxottica 旗下公司），产品含 BrailleNote 盲文笔记本、Victor Reader 听书机、电子助视器与 Monarch。/ Canadian blindness and low-vision company, now part of EssilorLuxottica: BrailleNote, Victor Reader, magnifiers and Monarch."
+          extra:
+            summary_tags: "视障, 低视力, blind, low vision, braille, Canada"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.humanware.com/"
+        - name: "Monarch"
+          homepage_url: "https://www.humanware.com/microsite/monarch/index.php"
+          description: "APH 与 HumanWare 合作、采用 Dot 盲文单元的多行盲文与触觉图形平板（10 行×32 方），2024 年开始交付学生。/ Multiline braille and tactile graphics tablet (10 lines × 32 cells) by APH and HumanWare using Dot cells; shipping to students since 2024."
+          second_path: ["内容与出版 Content & Publishing / 数学图表与科学 Math, Charts & STEM"]
+          extra:
+            summary_tags: "视障, blind, braille, tactile graphics, education"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.aph.org/blog/making-the-monarch-a-revolutionary-device-for-all/"
+        - name: "APH 美国盲人印刷所 American Printing House for the Blind"
+          homepage_url: "https://www.aph.org/"
+          description: "美国非营利机构，为视障学生开发和分发盲文、触觉与电子辅具（如 Monarch、Orbit Reader 20 发行）。/ US non-profit developing and distributing braille, tactile and electronic products for blind students (e.g., Monarch, Orbit Reader 20)."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "视障, blind, braille, education, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.aph.org/blog/making-the-monarch-a-revolutionary-device-for-all/"
+        - name: "Bristol Braille Canute"
+          homepage_url: "https://bristolbraille.org/"
+          repo_url: "https://github.com/Bristol-Braille/canute-ui"
+          description: "英国社会企业 Bristol Braille 的多行盲文电子阅读器 Canute 360；阅读软件以 GPL-3.0 开源，新款 Canute Scientific 承诺开放硬件。/ Multi-line braille e-reader from UK social enterprise Bristol Braille; GPL-3.0 reader software; open hardware promised for Canute Scientific."
+          extra:
+            summary_tags: "视障, blind, braille, multi-line, UK"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://github.com/Bristol-Braille"
+        - name: "Orbit Reader 20"
+          homepage_url: "https://www.orbitresearch.com/products/blindness-products/braille-devices/orbit-reader-20/"
+          description: "Orbit Research 按 Transforming Braille Group 规格开发的低价 20 方点显器，兼作阅读器与笔记本，2016 年发布。/ Low-cost 20-cell braille display, reader and note-taker by Orbit Research to Transforming Braille Group specs, announced 2016."
+          extra:
+            summary_tags: "视障, blind, braille display, low-cost"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.orbitresearch.com/orbit-research-and-the-transforming-braille-group-introduce-the-worlds-most-affordable-refreshable-braille-display/"
+        - name: "Dot Pad"
+          homepage_url: "https://www.dotincorp.com/"
+          description: "韩国 Dot Inc. 的触觉图形显示器（2400 针），可与 VoiceOver、NVDA 配合显示盲文与图像；其盲文单元也用于 Monarch。/ Tactile graphics display (2,400 pins) from Korea's Dot Inc., works with VoiceOver and NVDA; its cells also power Monarch."
+          extra:
+            summary_tags: "视障, blind, tactile graphics, braille, Korea"
+            annotations:
+              kind: "product"
+              region: "KR"
+              status: "active"
+              source: "https://www.dotincorp.com/en/product/pad"
+        - name: "BrailleRAP"
+          homepage_url: "https://www.braillerap.org/en/"
+          repo_url: "https://github.com/braillerap"
+          project: "open-source"
+          description: "源自法国 My Human Kit 创客空间的 DIY 开源盲文压印机，约 250 美元即可自制；OSHWA 认证（CERN-OHL-P-2.0 / GPL-3.0）。/ DIY open-source braille embosser from French fablab My Human Kit, ~US$250 to build; OSHWA-certified (CERN-OHL-P-2.0 / GPL-3.0)."
+          extra:
+            summary_tags: "视障, blind, braille embosser, open hardware, France"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://certification.oshwa.org/fr000027.html"
+        - name: "WeWALK Smart Cane"
+          homepage_url: "https://wewalk.io/en/"
+          description: "土耳其/英国 WeWALK 的智能盲杖，集超声障碍提示、语音导航与 AI 助手于一体。/ Smart white cane from WeWALK combining obstacle detection, voice navigation and an AI assistant."
+          second_path: ["环境与出行 Built Environment & Travel / 导航与寻路 Navigation & Wayfinding"]
+          extra:
+            summary_tags: "视障, blind, smart cane, navigation"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://wewalk.io/en/product/"
+        - name: "Glide (Glidance)"
+          homepage_url: "https://glidance.io/"
+          description: "美国 Glidance 的 AI 自主引导助行器，2026 年 7 月开始预生产机试点，量产交付尚未开始；暂不进入欧洲。/ AI self-guided mobility aid from US startup Glidance; pre-production pilot began Jul 2026, full shipping not yet started; not coming to Europe for now."
+          second_path: ["环境与出行 Built Environment & Travel / 导航与寻路 Navigation & Wayfinding"]
+          extra:
+            summary_tags: "视障, blind, mobility aid, robotics, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://glidance.io/glide-july-2026-updates/"
+        - name: ".lumen Glasses for the Blind"
+          homepage_url: "https://www.dotlumen.com/"
+          description: "罗马尼亚 .lumen 的头戴式 AI 导盲设备，以六摄像头和头部触觉反馈模拟导盲犬功能，无需联网；已获 CE 医疗器械标志。/ Romanian AI headset that mimics guide-dog functions using six cameras and haptic head guidance, works offline; CE-marked medical device."
+          second_path: ["环境与出行 Built Environment & Travel / 导航与寻路 Navigation & Wayfinding"]
+          extra:
+            summary_tags: "视障, blind, wearable, haptics, Romania"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "active"
+              source: "https://www.dotlumen.com/post/lumen-wins-the-ces-2026-accessibility-award-on-the-global-technology-stage"
+        - name: "OrCam MyEye"
+          homepage_url: "https://www.orcam.com/"
+          description: "以色列 OrCam 的眼镜夹式 AI 阅读设备；据报道公司 2024 年关闭低视力研发并大幅裁员，官网称支持与软件更新继续、经美国经销商供货。/ Clip-on AI reader from Israel's OrCam; reports say low-vision R&D closed in 2024, while its site says support and updates continue via US distributors."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "视障, 低视力, blind, low vision, wearable, OCR"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "unknown"
+              source: "https://www.onedayadvisor.com/2026/08/best-smart-glasses-for-visually.html"
+        - name: "eSight Go"
+          homepage_url: "https://www.esighteyewear.com/"
+          description: "头戴式电子助视眼镜，以摄像头实时影像放大增强残余视力；eSight 于 2024 年被 Gentex 收购。/ Head-worn electronic low-vision glasses that enhance residual sight with real-time camera video; eSight was acquired by Gentex in 2024."
+          extra:
+            summary_tags: "低视力, low vision, wearable, magnification"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://ir.gentex.com/news-releases/news-release-details/gentex-highlight-new-automotive-tech-and-demonstrate-inroads-new"
+        - name: "Envision Glasses"
+          homepage_url: "https://www.letsenvision.com/"
+          description: "基于 Google Glass 企业版的 AI 读文眼镜；据第三方报道，2026 年 10 月创始人宣布若无合作方接手将于年底停止开发，眼镜已售罄（官网未见公告）。/ AI glasses on Google Glass EE2; third-party reports say founders announced in Oct 2026 that development ends 31 Dec 2026 absent a partner; sold out."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "视障, blind, smart glasses, OCR"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "ending"
+              source: "https://www.onedaymd.com/2026/10/envision-glasses-shutdown-alternatives.html"
+        - name: "Index Braille"
+          homepage_url: "https://www.indexbraille.com/"
+          description: "瑞典盲文压印机厂商，1982 年创立于吕勒奥，产品含 Basic-D、Everest-D 与 BrailleBox。/ Swedish braille embosser maker founded in Luleå in 1982: Basic-D, Everest-D and BrailleBox."
+          extra:
+            summary_tags: "视障, blind, braille embosser, Sweden"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.indexbraille.com/"
+        - name: "ViewPlus"
+          homepage_url: "https://viewplus.com/"
+          description: "美国盲文与触觉图形压印机厂商，以可变点高呈现图形，配套 Tiger 软件套件。/ US maker of braille and tactile graphics embossers using variable dot heights, with the Tiger software suite."
+          second_path: ["内容与出版 Content & Publishing / 数学图表与科学 Math, Charts & STEM"]
+          extra:
+            summary_tags: "视障, blind, braille embosser, tactile graphics, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://viewplus.com/"
+    - name: "沟通与控制硬件 Communication & Control Hardware"
+      items:
+        - name: "Cognixion ONE / Axon-R"
+          homepage_url: "https://www.cognixion.com/"
+          description: "美国公司，开发结合 AR、脑电与 AI 的非侵入式脑机接口沟通头显；Axon-R 为研究版，Cognixion ONE 仍为研究用器械，正进行 ALS 临床试验。/ Non-invasive AR + EEG + AI BCI communication headset; Axon-R is the research model, Cognixion ONE remains investigational in ALS trials."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, 肢体, speech, BCI, AAC, ALS"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.cognixion.com/axon-r"
+        - name: "七鑫易维 7invensun"
+          homepage_url: "https://www.7invensun.com/"
+          description: "北京眼球追踪公司，提供面向渐冻症、脊髓损伤等人群的眼控仪与眼控沟通辅具，并发起“瞳话行动”公益项目。/ Beijing eye-tracking company offering eye-gaze communication devices for ALS, SCI and others, plus a charity program."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, 肢体, eye gaze, AAC, ALS, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.7invensun.com/smykyxqy"
+        - name: "IntegraMouse Plus"
+          homepage_url: "https://www.integramouse.com/"
+          description: "源自奥地利 LIFEtool、现由林茨 IntegraTools 运营的口控无线鼠标，靠唇部微动移动光标、吸吹点击，供高位截瘫等人群使用。/ Mouth-operated wireless mouse originating at Austria's LIFEtool, now run by IntegraTools (Linz): lip movements steer, sip and puff click."
+          second_path: ["辅助技术软件 Assistive Software / 替代输入与语音控制 Alternative Input & Voice Control"]
+          extra:
+            summary_tags: "肢体, mobility, mouth mouse, sip and puff, Austria"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "active"
+              source: "https://integramouse.com/downloads/manual-integramouse-plus-en.pdf"
+        - name: "FLipMouse & FABI (AsTeRICS Foundation)"
+          homepage_url: "https://www.asterics-foundation.org/projects/the-flipmouse/"
+          repo_url: "https://github.com/asterics/FabiWare"
+          project: "open-source"
+          description: "维也纳技术学院与 AsTeRICS 基金会的开源替代输入设备：唇控鼠标 FLipMouse 与开关接口 FABI，固件 GPL-3.0，以套件提供。/ Open-source alternative input from FH Technikum Wien and AsTeRICS Foundation: FLipMouse lip mouse and FABI switch interface; GPL-3.0 firmware; sold as kits."
+          second_path: ["辅助技术软件 Assistive Software / 替代输入与语音控制 Alternative Input & Voice Control"]
+          extra:
+            summary_tags: "肢体, mobility, switch access, open hardware, Austria"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://github.com/asterics"
+        - name: "Makers Making Change"
+          homepage_url: "https://www.makersmakingchange.com/"
+          repo_url: "https://github.com/makersmakingchange"
+          description: "加拿大 Neil Squire 协会的项目，维护开源辅具设计库，连接志愿创客按材料成本为残障者制作辅具。/ Neil Squire program maintaining an open-source assistive device library and matching volunteer makers with disabled people at cost of parts."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "肢体, 通用, open hardware, makers, Canada"
+            annotations:
+              kind: "program"
+              region: "CA"
+              status: "active"
+              source: "https://www.makersmakingchange.com/news/celebrating-five-years-of-the-assistive-device-library-MC67DVBMIW3VCV3J4JV6T2MK5HZU"
+        - name: "LipSync"
+          homepage_url: "https://www.makersmakingchange.com/product/lipsync/01tJR000000698fYAA"
+          repo_url: "https://github.com/makersmakingchange/LipSync"
+          project: "open-source"
+          description: "Makers Making Change 的开源口控吸吹摇杆，可模拟 USB/蓝牙鼠标或游戏手柄；OSHWA 认证，硬件 CERN-OHL-W v2。/ Open-source mouth-operated sip-and-puff joystick emulating USB/Bluetooth mouse or gamepad; OSHWA-certified, CERN-OHL-W v2."
+          second_path: ["辅助技术软件 Assistive Software / 替代输入与语音控制 Alternative Input & Voice Control"]
+          extra:
+            summary_tags: "肢体, mobility, sip and puff, open hardware"
+            annotations:
+              kind: "project"
+              region: "CA"
+              status: "active"
+              source: "https://github.com/makersmakingchange/LipSync"
+        - name: "ByoWave Proteus"
+          homepage_url: "https://byowave.com/"
+          description: "爱尔兰 ByoWave 与 Xbox 合作的模块化无障碍游戏控制器，方块可自由拼接与重映射。/ Modular accessible game controller from Ireland's ByoWave, built with Xbox; snap-together cubes with remappable inputs."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "肢体, mobility, gaming, controller, Ireland"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "active"
+              source: "https://caniplaythat.com/2026/03/31/byowave-proteus-builder-accessibility-review/"
+        - name: "Xbox Adaptive Controller"
+          homepage_url: "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
+          description: "微软 2018 年推出的无障碍游戏控制器，提供大按键与 19 个 3.5mm 接口，可连接各类外部开关与辅具。/ Microsoft's accessible game controller (2018) with large buttons and 3.5mm ports for external switches and assistive devices."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "肢体, mobility, gaming, controller, switch access"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
+        - name: "PlayStation Access controller"
+          homepage_url: "https://www.playstation.com/en-us/accessories/access-controller/"
+          description: "索尼为 PS5 推出的可定制无障碍控制器，按键与摇杆布局可调，并可接入外部开关。/ Sony's customizable accessibility controller for PS5 with reconfigurable buttons and stick, plus ports for external switches."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "肢体, mobility, gaming, controller, PS5"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.playstation.com/en-us/accessories/access-controller/"
+        - name: "Logitech G Adaptive Gaming Kit"
+          homepage_url: "https://www.logitechg.com/en-us/products/gamepads/adaptive-gaming-kit-accessories.943-000318.html"
+          description: "罗技为 Xbox 无障碍控制器配套的开关、按键与魔术贴固定套件（官网显示暂时缺货）。/ Logitech kit of switches, buttons and mounting boards for the Xbox Adaptive Controller (listed as temporarily sold out)."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "肢体, mobility, gaming, switches"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.logitechg.com/en-us/products/gamepads/adaptive-gaming-kit-accessories.943-000318.html"
+        - name: "QuadStick"
+          homepage_url: "https://www.quadstick.com/"
+          description: "美国小型厂商的口控游戏控制器，结合摇杆、吸吹与唇部传感器，供四肢瘫痪者免手玩主机与 PC 游戏。/ Mouth-operated game controller for quadriplegic players combining joystick, sip/puff and lip sensors for console and PC games."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "肢体, mobility, gaming, sip and puff, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.quadstick.com/"
+        - name: "Tobii Dynavox"
+          homepage_url: "https://www.tobiidynavox.com/"
+          description: "瑞典辅助沟通（AAC）厂商，提供 TD I-Series 眼控沟通设备、TD Pilot 与 PCEye 眼动仪，企业主体为 Dynavox Group。/ Swedish AAC company offering TD I-Series eye-gaze communication devices, TD Pilot and PCEye; corporate entity Dynavox Group."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, 肢体, speech, AAC, eye gaze"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.tobiidynavox.com/"
+        - name: "Smartbox"
+          homepage_url: "https://smartboxaac.com/ukie/"
+          description: "英国 AAC 厂商，提供 Talk Pad、Grid Pad 沟通设备与眼控设备，旗舰软件为 Grid。/ UK AAC company making Talk Pad and Grid Pad communication devices and eye-gaze devices; flagship software Grid."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, 肢体, speech, AAC, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://smartboxaac.com/ukie/"
+        - name: "PRC-Saltillo"
+          homepage_url: "https://www.prc-saltillo.com/"
+          description: "美国语音生成 AAC 设备厂商（Accent、Via、NovaChat），旗下有 LAMP Words for Life、TouchChat、Liberator 等品牌。/ US maker of speech-generating AAC devices (Accent, Via, NovaChat); brands include LAMP Words for Life, TouchChat and Liberator."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, speech, AAC, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.prc-saltillo.com/"
+        - name: "AbleNet"
+          homepage_url: "https://www.ablenetinc.com/"
+          description: "美国辅具厂商，以辅助开关与 QuickTalker 等语音沟通器闻名，并提供免费 AAC 培训 ableU。/ US assistive technology maker known for accessibility switches and QuickTalker speech devices, with free AAC training via ableU."
+          extra:
+            summary_tags: "言语, 肢体, switches, AAC, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.ablenetinc.com/"
+        - name: "Eyegaze Edge"
+          homepage_url: "https://www.eyegaze.com/"
+          description: "美国 Eyegaze Inc. 的眼控沟通设备，供闭锁综合征等用户以眼动说话、上网和控制环境。/ Eye-driven communication device from US company Eyegaze Inc. letting locked-in users speak, browse and control their surroundings."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, 肢体, eye gaze, AAC, ALS, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.eyegaze.com/"
+        - name: "Control Bionics NeuroNode"
+          homepage_url: "https://www.controlbionics.com/"
+          description: "澳大利亚 Control Bionics 的可穿戴肌电/眼控开关系统 NeuroNode，供重度运动障碍者操作 AAC 与电脑。/ Wearable EMG-based switch system from Australia's Control Bionics, used by people with severe motor impairment to operate AAC and computers."
+          extra:
+            summary_tags: "言语, 肢体, EMG, switch access, ALS, Australia"
+            annotations:
+              kind: "product"
+              region: "AU"
+              status: "active"
+              source: "https://www.controlbionics.com/"
+        - name: "Tecla"
+          homepage_url: "https://gettecla.com/"
+          description: "加拿大 Komodo OpenLab 的开关接入与智能手机/平板控制设备 tecla-e；网店仍在，但约 2022 年后未见明显更新。/ Switch-access device tecla-e for phones, tablets and computers from Canada's Komodo OpenLab; store online but little visible activity since ~2022."
+          extra:
+            summary_tags: "肢体, mobility, switch access, smart home, Canada"
+            annotations:
+              kind: "product"
+              region: "CA"
+              status: "unknown"
+              source: "https://gettecla.com/"
+        - name: "Synchron Stentrode"
+          homepage_url: "https://synchron.com/"
+          description: "美澳脑机接口公司，经颈静脉植入血管内电极 Stentrode，帮助瘫痪者控制设备与沟通；仍为研究用器械，未获商业批准。/ BCI company implanting the Stentrode via the jugular vein so people with paralysis can control devices; investigational, not approved for commercial use."
+          extra:
+            summary_tags: "肢体, 言语, paralysis, BCI, investigational"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://synchron.com/"
+        - name: "Neuralink"
+          homepage_url: "https://neuralink.com/"
+          description: "美国植入式脑机接口公司，临床试验参与者用意念操作电脑与机械臂；目前仍处于临床试验阶段，未获商业上市批准。/ US implanted BCI company whose trial participants control computers and robotic arms by thought; still in clinical trials, not commercially approved."
+          extra:
+            summary_tags: "肢体, paralysis, BCI, investigational, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://neuralink.com/"
+        - name: "Blackrock Neurotech"
+          homepage_url: "https://blackrockneurotech.com/"
+          description: "美国植入式脑机接口公司（Utah 阵列），长期支持学术人体研究，参与者可用意念打字与操作机械臂；产品主要用于研究。/ US implanted BCI company (Utah array) behind long-running academic human studies of thought-driven typing and robotic arm control; research use."
+          extra:
+            summary_tags: "肢体, 言语, paralysis, BCI, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://blackrockneurotech.com/"
+    - name: "生活与康复 Daily Living & Rehab"
+      items:
+        - name: "Obi"
+          homepage_url: "https://meetobi.com/"
+          description: "美国机器人自助进食设备，用户通过开关选择食物并送到口边；当前型号 Obi 3，属 FDA I 类器械。/ US robotic self-feeding device; users pick food and trigger delivery with switches; current model Obi 3, FDA Class I."
+          extra:
+            summary_tags: "肢体, mobility, feeding, robotics, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://meetobi.com/"
+        - name: "Kinova Jaco"
+          homepage_url: "https://www.kinovarobotics.com/product/jaco"
+          description: "加拿大 Kinova 的轮椅搭载辅助机械臂，可用轮椅摇杆、头控或吸吹控制，完成进食、开门等日常动作。/ Wheelchair-mounted assistive robotic arm from Canada's Kinova, controlled via joystick, head array or sip-and-puff for daily tasks."
+          extra:
+            summary_tags: "肢体, mobility, robotic arm, wheelchair, Canada"
+            annotations:
+              kind: "product"
+              region: "CA"
+              status: "active"
+              source: "https://www.kinovarobotics.com/product/jaco"
+        - name: "iARM (Assistive Innovations)"
+          homepage_url: "https://www.assistive-innovations.com/"
+          description: "荷兰 Assistive Innovations（前身 Exact Dynamics，MANUS 机械臂开发者）的轮椅搭载辅助机械臂。/ Wheelchair-mounted assistive robotic arm from the Netherlands' Assistive Innovations (formerly Exact Dynamics, maker of MANUS)."
+          extra:
+            summary_tags: "肢体, mobility, robotic arm, wheelchair, Netherlands"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "active"
+              source: "https://www.assistive-innovations.com/en/robotic-arms/iarm"
+        - name: "Hocoma"
+          homepage_url: "https://www.dih.com/"
+          description: "瑞士康复机器人公司，DIH 集团成员，代表产品为 Lokomat 步态训练机器人。/ Swiss rehabilitation robotics company within DIH, known for the Lokomat robotic gait trainer."
+          extra:
+            summary_tags: "肢体, rehab, robotics, gait training, Switzerland"
+            annotations:
+              kind: "org"
+              region: "CH"
+              status: "active"
+              source: "https://www.hocoma.com/us/solutions/lokomat/"
+        - name: "傅利叶 Fourier"
+          homepage_url: "https://www.fftai.cn/"
+          description: "上海傅利叶智能，2015 年起做康复机器人（下肢外骨骼、上肢力反馈训练机器人等），后拓展至人形机器人。/ Shanghai Fourier, rehab robotics maker since 2015 (lower-limb exoskeletons, force-feedback upper-limb trainers), later expanding into humanoids."
+          second_path: ["辅助器具 Assistive Products / 假肢矫形与外骨骼 Prosthetics, Orthotics & Exoskeletons"]
+          extra:
+            summary_tags: "肢体, rehab, robotics, exoskeleton, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://zh.wikipedia.org/zh-hans/%E5%82%85%E5%88%A9%E5%8F%B6%E6%99%BA%E8%83%BD"
+        - name: "司羿智能 Siyi Intelligence (Syrebo)"
+          homepage_url: "https://www.siyizn.com/"
+          description: "上海司羿智能，生产气动软体手功能康复机器人手套（国内品牌羿生、国际品牌 Syrebo）及下肢软体外骨骼。/ Shanghai maker of pneumatic soft robotic hand-rehab gloves (Yisheng in China, Syrebo abroad) and soft lower-limb exosuits."
+          extra:
+            summary_tags: "肢体, rehab, stroke, soft robotics, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.siyizn.com/zh-cn/about-siyi.html"
+        - name: "Liftware"
+          homepage_url: "https://store.liftware.com/"
+          description: "Verily（Alphabet）的防抖勺与自平衡餐具；Verily 2025 年关闭医疗器械项目后，2026 年套装售罄、加拿大停售，未正式宣布停产。/ Tremor-stabilizing utensils from Verily (Alphabet); after Verily shut its device program in 2025, kits sold out in 2026; no formal end notice."
+          extra:
+            summary_tags: "肢体, 老年, tremor, Parkinson's, feeding"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "unknown"
+              source: "https://livingunlimited.ca/liftware-steady-review-tremor-spoon-2026/"
+        - name: "Etac"
+          homepage_url: "https://www.etac.com/"
+          description: "瑞典辅具公司，产品含洗浴如厕辅具、移位与翻身设备、可调轮椅及 R82 儿童辅具。/ Swedish assistive products company: bathing and toileting aids, transfer and repositioning equipment, adaptable wheelchairs and R82 pediatric devices."
+          second_path: ["辅助器具 Assistive Products / 移动辅具 Mobility"]
+          extra:
+            summary_tags: "肢体, 老年, daily living, transfer, Sweden"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.etac.com/"
+        - name: "Tyromotion"
+          homepage_url: "https://tyromotion.com/"
+          description: "奥地利格拉茨的神经康复机器人公司，产品含手指康复 Amadeo、上肢 Diego、步态 Lexo 等。/ Graz-based neurorehab robotics company: Amadeo (fingers), Diego (arm/shoulder), Lexo (gait) and Maya software."
+          extra:
+            summary_tags: "肢体, rehab, robotics, stroke, Austria"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://tyromotion.com/"
+        - name: "臻络科技 GYENNO"
+          homepage_url: "https://www.gyenno.com/"
+          description: "深圳臻络科技，以帕金森病为切入点，产品含智能防抖勺“睿餐”及步态、睡眠评估设备。/ Shenzhen company focused on Parkinson's disease, making the GYENNO Bravo anti-tremor spoon and gait and sleep assessment devices."
+          extra:
+            summary_tags: "肢体, 老年, tremor, Parkinson's, feeding, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.vbdata.cn/companyDetail/e294a420fd9711e68c6609c176444628"
+- name: "环境与出行 Built Environment & Travel"
+  subcategories:
+    - name: "无障碍地图与评价 Access Maps & Reviews"
+      items:
+        - name: "Google 地图无障碍信息 Google Maps Accessible Places"
+          homepage_url: "https://support.google.com/accessibility/answer/6396990"
+          description: "Google 地图显示商户入口、卫生间、座位、停车等轮椅无障碍属性，并提供轮椅可达公交路线，用户可补充修正。/ Google Maps shows wheelchair-access attributes (entrance, restroom, seating, parking) and wheelchair-accessible transit routes; users can suggest edits."
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, maps, crowdsourcing"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/answer/6396990"
+        - name: "高德地图 无障碍导航 Amap Accessible Navigation"
+          homepage_url: "https://www.amap.com/"
+          description: "高德地图与阿里公益 2022 年上线轮椅导航（避开天桥、地下通道），2024 年新增视障导航与听障手语点位指引，2024 年底覆盖 60 城。/ Amap wheelchair navigation (2022) avoiding stairs and underpasses, plus blind navigation and sign-language points (2024); 60 cities by end-2024."
+          second_path: ["环境与出行 Built Environment & Travel / 导航与寻路 Navigation & Wayfinding"]
+          extra:
+            summary_tags: "肢体, 视障, 听障, wheelchair, maps, China"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://m.thepaper.cn/newsDetail_forward_28457025"
+        - name: "Project Sidewalk"
+          homepage_url: "https://projectsidewalk.org/"
+          repo_url: "https://github.com/ProjectSidewalk/SidewalkWebpage"
+          project: "open-source"
+          description: "华盛顿大学 Makeability Lab 的开源（MIT）众包+AI 项目，在街景图像上标注人行道无障碍问题，数据以 CC0 公开。/ Open-source (MIT) crowd + AI project from UW's Makeability Lab labeling sidewalk accessibility issues on street imagery; data released CC0."
+          second_path: ["研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"]
+          extra:
+            summary_tags: "肢体, mobility, sidewalks, crowdsourcing, open data"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ProjectSidewalk"
+        - name: "AccessMap"
+          homepage_url: "https://tcat.cs.washington.edu/accessmap/"
+          repo_url: "https://github.com/TaskarCenterAtUW/AccessMap"
+          description: "华盛顿大学 Taskar 无障碍技术中心的步行路径规划应用，按坡度、路缘坡道等个人需求规划人行道路线。/ Pedestrian router from UW's Taskar Center that plans sidewalk routes by personal needs such as slope limits and curb ramps."
+          second_path: ["环境与出行 Built Environment & Travel / 导航与寻路 Navigation & Wayfinding"]
+          extra:
+            summary_tags: "肢体, mobility, routing, sidewalks, US"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/TaskarCenterAtUW/AccessMap"
+        - name: "OpenSidewalks Schema"
+          homepage_url: "https://taskarcenteratuw.github.io/tcat-wiki/opensidewalks/schema/"
+          repo_url: "https://github.com/OpenSidewalks/OpenSidewalks-Schema"
+          description: "Taskar 中心主导的人行道网络开放数据模式，描述人行道、路缘坡道、过街等，可供 AccessMap、OpenTripPlanner 使用。/ Open data schema led by UW's Taskar Center describing sidewalks, curb ramps and crossings, used by AccessMap and OpenTripPlanner."
+          second_path: ["标准与法规 Standards & Law / 建筑与产品标准 Built & Product Standards"]
+          extra:
+            specification: true
+            summary_tags: "肢体, mobility, sidewalks, open data, schema"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://taskarcenteratuw.github.io/tcat-wiki/opensidewalks/schema/"
+        - name: "ミライロマップ Mirairo Map (formerly Bmaps)"
+          homepage_url: "https://mirairo-id.jp/mirairo-map/"
+          description: "日本 Mirairo 与日本财团的无障碍地图 Bmaps（2016 起）于 2022 年 7 月停止独立服务，数据并入“ミライロ ID”应用。/ Japanese barrier-free map Bmaps (Mirairo + Nippon Foundation, from 2016) ended as a standalone app in Jul 2022; its data now lives in the Mirairo ID app."
+          extra:
+            summary_tags: "肢体, 通用, wheelchair, maps, crowdsourcing, Japan"
+            annotations:
+              kind: "product"
+              region: "JP"
+              status: "active"
+              source: "https://www.mirairo.co.jp/information/post-220622"
+        - name: "Wheelmap"
+          homepage_url: "https://wheelmap.org/"
+          repo_url: "https://github.com/sozialhelden/wheelmap-frontend"
+          project: "open-source"
+          description: "德国非营利组织 Sozialhelden 的众包轮椅无障碍地图，基于 OpenStreetMap 的 wheelchair 标签，前端以 MIT 开源。/ Crowdsourced wheelchair accessibility map from German non-profit Sozialhelden, built on OpenStreetMap's wheelchair tag; MIT-licensed frontend."
+          extra:
+            summary_tags: "肢体, mobility, wheelchair, maps, OpenStreetMap, Germany"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/sozialhelden"
+        - name: "accessibility.cloud"
+          homepage_url: "https://www.accessibility.cloud/"
+          repo_url: "https://github.com/sozialhelden/accessibility-cloud"
+          description: "Sozialhelden 运营的物理空间无障碍数据交换平台，汇聚多个来源并以统一格式提供 API。/ Sozialhelden's platform for exchanging physical accessibility data from many sources in a standardized format via API."
+          extra:
+            summary_tags: "通用, accessibility data, API, open data, Germany"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/sozialhelden"
+        - name: "A11yJSON"
+          homepage_url: "https://github.com/sozialhelden/a11yjson"
+          repo_url: "https://github.com/sozialhelden/a11yjson"
+          project: "open-source"
+          description: "Sozialhelden 发布的物理世界无障碍描述数据标准（入口、卫生间、设施等），MIT 许可。/ Open data standard from Sozialhelden for describing the accessibility of physical places (entrances, restrooms, facilities), MIT-licensed."
+          second_path: ["标准与法规 Standards & Law / 建筑与产品标准 Built & Product Standards"]
+          extra:
+            specification: true
+            summary_tags: "通用, accessibility data, schema, open data"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://github.com/sozialhelden"
+        - name: "OpenStreetMap wheelchair=* 标签"
+          homepage_url: "https://wiki.openstreetmap.org/wiki/Key:wheelchair"
+          description: "OpenStreetMap 已批准的轮椅可达性标签（yes/limited/no/designated），被 Wheelmap 等应用使用。/ Approved OpenStreetMap tag for wheelchair accessibility (yes/limited/no/designated), consumed by Wheelmap and other apps."
+          extra:
+            specification: true
+            summary_tags: "肢体, mobility, wheelchair, OpenStreetMap, tagging"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://wiki.openstreetmap.org/wiki/Key:wheelchair"
+        - name: "AccessNow"
+          homepage_url: "https://accessnow.com/"
+          description: "加拿大多伦多的众包无障碍评价应用与地图，记录场所的无障碍信息与用户评价。/ Toronto-based crowdsourced accessibility map and app collecting place accessibility details and reviews."
+          extra:
+            summary_tags: "肢体, 通用, maps, reviews, crowdsourcing, Canada"
+            annotations:
+              kind: "product"
+              region: "CA"
+              status: "active"
+              source: "https://accessnow.com/"
+        - name: "Euan's Guide"
+          homepage_url: "https://www.euansguide.com/"
+          description: "苏格兰注册慈善机构运营的无障碍评价网站，由残障者撰写场所无障碍点评。/ Disabled-access review site run by a Scottish registered charity, with venue reviews written by disabled people."
+          extra:
+            summary_tags: "通用, reviews, venues, UK, Scotland"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.euansguide.com/"
+    - name: "导航与寻路 Navigation & Wayfinding"
+      items:
+        - name: "Microsoft Soundscape"
+          homepage_url: "https://github.com/microsoft/soundscape"
+          repo_url: "https://github.com/microsoft/soundscape"
+          project: "archived"
+          description: "微软研究院的 3D 空间音频导航应用；2023 年 1 月下架、6 月停止服务，代码以 MIT 开源，仓库于 2026 年 10 月归档。/ Microsoft Research 3D-audio wayfinding app for blind users; pulled Jan 2023, service ended Jun 2023; MIT code, repo archived Oct 2026."
+          extra:
+            summary_tags: "视障, blind, spatial audio, iOS, OpenStreetMap"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "archived"
+              source: "https://www.perkins.org/resource/microsoft-soundscape-app-being-discontinued/"
+        - name: "Soundscape Community"
+          homepage_url: "https://github.com/soundscape-community/"
+          repo_url: "https://github.com/soundscape-community/soundscape"
+          project: "open-source"
+          description: "社区延续微软开源 Soundscape 的项目，保留原界面，iOS 应用采用 MIT 许可，另有网页客户端与瓦片服务。/ Community continuation of Microsoft's open-sourced Soundscape keeping the original UI; MIT-licensed iOS app plus web client and tile server."
+          extra:
+            summary_tags: "视障, blind, spatial audio, iOS, OpenStreetMap"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://vi.ie/a-new-era-for-soundscape/"
+        - name: "VoiceVista"
+          homepage_url: "https://drwjf.github.io/vvt/index.html"
+          description: "基于开源 Soundscape 代码的独立 iOS 音频导航应用，重新设计界面并加入离线搜索与逐向导航。/ Independent iOS audio navigation app built on the open-sourced Soundscape code, with a redesigned UI, offline search and turn-by-turn options."
+          extra:
+            summary_tags: "视障, blind, spatial audio, iOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://drwjf.github.io/vvt/faq/03.html"
+        - name: "HULOP / NavCog"
+          homepage_url: "https://github.com/hulop"
+          repo_url: "https://github.com/hulop/NavCogIOSv3"
+          project: "open-source"
+          description: "IBM 研究院与卡内基梅隆大学的开源人体尺度定位平台，NavCog 应用基于蓝牙信标为视障者提供室内外逐向导航，MIT 许可。/ IBM Research and CMU's open Human-scale Localization Platform; NavCog gives blind users BLE-beacon turn-by-turn indoor/outdoor guidance, MIT."
+          extra:
+            summary_tags: "视障, blind, indoor navigation, BLE beacons, iOS, Android"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://dl.acm.org/doi/fullHtml/10.1145/3340319"
+        - name: "AI スーツケース AI Suitcase"
+          homepage_url: "https://www.miraikan.jst.go.jp/en/lab/AIsuitcase/"
+          description: "日本科学未来馆与 CAAMP 联盟（Alps Alpine、Omron、清水建设、日本 IBM 等）开发的视障者自主导航机器人，2025 年大阪世博会全程运行。/ Self-driving suitcase robot guiding blind people, developed by Miraikan and the CAAMP consortium; ran throughout Expo 2025 Osaka."
+          extra:
+            summary_tags: "视障, blind, robotics, navigation, Japan"
+            annotations:
+              kind: "project"
+              region: "JP"
+              status: "active"
+              source: "https://caamp.jp/en/about/"
+        - name: "Wayfindr"
+          homepage_url: "https://www.itu.int/rec/T-REC-F.921"
+          description: "面向视障者的室内外音频导航开放标准，2017 年被采纳为 ITU-T F.921 建议书。/ Open standard for audio-based indoor/outdoor navigation for vision-impaired people, adopted as ITU-T Recommendation F.921 in 2017."
+          second_path: ["标准与法规 Standards & Law / 建筑与产品标准 Built & Product Standards"]
+          extra:
+            specification: true
+            summary_tags: "视障, blind, audio navigation, standard, ITU"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.itu.int/hub/2020/06/how-the-wayfindr-open-standard-uses-new-tech-to-help-the-visually-impaired/"
+        - name: "Clew"
+          homepage_url: "https://github.com/occamLab/Clew"
+          repo_url: "https://github.com/occamLab/Clew"
+          description: "奥林工学院 OCCaM Lab 的免费 iOS 室内路径记录与回溯应用，基于 ARKit，为视障者在 GPS 失效处导航；仓库未标明许可。/ Free iOS indoor route-retracing app from Olin College's OCCaM Lab built on ARKit for blind users where GPS fails; repo lists no license."
+          extra:
+            summary_tags: "视障, blind, indoor navigation, AR, iOS"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "unknown"
+              source: "http://www.olin.edu/news-events/2020/apps-accessibility-empower-the-blind-and-visually-impaired"
+        - name: "BlindSquare"
+          homepage_url: "https://www.blindsquare.com/"
+          description: "芬兰 MIPsoft 的 iOS 无障碍 GPS 导航应用，为视障者播报周边地点与路口信息。/ Accessible GPS navigation app for iOS from Finland's MIPsoft that announces nearby places and intersections to blind users."
+          extra:
+            summary_tags: "视障, blind, GPS, iOS, Finland"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.blindsquare.com/"
+        - name: "Lazarillo"
+          homepage_url: "https://lazarillo.app/"
+          description: "源自智利的无障碍导航应用与室内导航平台，为视障者提供语音地点播报与路径指引。/ Chile-born accessible navigation app and indoor wayfinding platform giving blind users spoken place announcements and directions."
+          extra:
+            summary_tags: "视障, blind, navigation, indoor, Latin America"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://lazarillo.app/"
+        - name: "NaviLens"
+          homepage_url: "https://www.navilens.com/"
+          description: "西班牙穆尔西亚的高对比彩色码系统，手机可在 30 米外、大角度识别并朗读标识内容，用于公交与公共空间。/ Spanish high-contrast color-code tags that phones detect from 30 m+ at wide angles and read aloud; used in transit and public spaces."
+          extra:
+            summary_tags: "视障, blind, signage, transit, Spain"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.navilens.com/"
+        - name: "GoodMaps"
+          homepage_url: "https://goodmaps.com/"
+          description: "美国基于摄像头定位的室内导航服务，为视障者在车站、机场等大型场所提供室内路径指引。/ US camera-based indoor navigation service guiding blind users through stations, airports and other large venues."
+          extra:
+            summary_tags: "视障, blind, indoor navigation, US"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://goodmaps.com/"
+        - name: "RightHear"
+          homepage_url: "https://www.right-hear.com/"
+          description: "以色列公司 RightHear 的蓝牙信标室内导引应用，为视障者播报场所内方位信息。/ Beacon-based indoor orientation app from Israel's RightHear that announces in-venue directions to blind users."
+          extra:
+            summary_tags: "视障, blind, indoor navigation, beacons"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.right-hear.com/"
+        - name: "Waymap"
+          homepage_url: "https://www.waymapnav.com/"
+          description: "英国 Waymap 的逐步导航应用，用手机运动传感器与离线地图实现室内外及地下导航，无需 GPS 或信标，最初为视障者设计。/ UK step-by-step navigation app using phone motion sensors and offline maps indoors, outdoors and underground without GPS or beacons; built for blind users."
+          extra:
+            summary_tags: "视障, blind, navigation, transit, UK"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://play.google.com/store/apps/details?id=com.waymap.app.waymap&hl=en_US"
+    - name: "交通出行 Transport"
+      items:
+        - name: "Uber WAV / Assist"
+          homepage_url: "https://www.uber.com/us/en/ride/uberwav/"
+          description: "Uber 的轮椅无障碍车（WAV，配坡道/升降机）与 Assist（经培训司机协助）出行选项，仅部分城市可用。/ Uber's wheelchair-accessible vehicle (ramp/lift) and Assist (trained-driver help) ride options, available in select markets."
+          extra:
+            summary_tags: "肢体, 老年, wheelchair, ride-hailing"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://help.uber.com/en/business/article/assist-and-wav-faq?nodeId=35d51caa-c6c6-4e13-83c9-72b6fee9beaa"
+        - name: "Waymo 无障碍出行 Waymo Accessibility"
+          homepage_url: "https://support.google.com/waymo/answer/10656347"
+          description: "Waymo 无人驾驶出租车提供读屏支持、鸣笛找车并允许服务犬；需坐轮椅乘车者只能转用人工驾驶无障碍车，受到残障倡导者批评。/ Waymo robotaxis offer screen-reader support and car-finding sounds; riders who must stay in a wheelchair get human-driven WAVs, criticized by advocates."
+          extra:
+            summary_tags: "视障, 肢体, autonomous vehicles, ride-hailing, US"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://waymo.com/blog/2022/10/launching-waymo-accessibility-network/"
+        - name: "12306 特殊重点旅客服务"
+          homepage_url: "https://kyfw.12306.cn/otn/gonggao/specialKeyPassengers.html"
+          description: "中国铁路为视听障、轮椅/担架、携导盲犬等旅客提供的预约协助服务，可通过 12306 App、热线或车站申请，2024 年 9 月起放宽预约时限。/ China Railway booking service for blind, deaf, wheelchair and guide-dog travelers via the 12306 app, hotline or station; rules relaxed Sept 2024."
+          extra:
+            summary_tags: "视障, 听障, 肢体, 老年, rail, China"
+            annotations:
+              kind: "service"
+              region: "CN"
+              status: "active"
+              source: "https://m.bjnews.com.cn/detail/1726797925129078.html"
+        - name: "滴滴 无障碍出行 DiDi Accessible Mobility"
+          homepage_url: "https://www.didiglobal.com/"
+          description: "滴滴的盲人无障碍出行服务（2023 年全国上线，含导盲犬乘车、司机提醒）及听障司乘服务；轮椅专用车型未见公开信息。/ DiDi's blind-rider service (nationwide 2023, guide dogs, driver alerts) and deaf rider/driver features; no public wheelchair vehicle option found."
+          extra:
+            summary_tags: "视障, 听障, ride-hailing, China"
+            annotations:
+              kind: "service"
+              region: "CN"
+              status: "active"
+              source: "http://finance.people.com.cn/n1/2023/0725/c1004-40043288.html"
+        - name: "Passenger Assistance (National Rail)"
+          homepage_url: "https://www.nationalrail.co.uk/help-and-assistance/passenger-assistance-app/"
+          description: "英国铁路的协助预约应用与网站，由 Transreport 与 National Rail 合作提供，覆盖全英所有列车运营商。/ Britain's rail assistance booking app and website, delivered by Transreport with National Rail across all train operators."
+          extra:
+            summary_tags: "肢体, 视障, 通用, rail, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://www.nationalrail.co.uk/help-and-assistance/passenger-assistance-app/"
+        - name: "TfL Turn up and go"
+          homepage_url: "https://tfl.gov.uk/help-with-travel/accessible-and-step-free-travel/turn-up-and-go"
+          description: "伦敦交通局在地铁、Overground 与伊丽莎白线提供无需预约的到站即助服务，无替代无台阶线路时可安排免费无障碍出租车。/ Transport for London's no-booking staff assistance on the Tube, Overground and Elizabeth line, with a free accessible taxi when no step-free alternative exists."
+          extra:
+            summary_tags: "肢体, 视障, 通用, metro, London, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://tfl.gov.uk/help-with-travel/accessible-and-step-free-travel/turn-up-and-go"
+        - name: "GTFS 无障碍字段 GTFS accessibility fields"
+          homepage_url: "https://gtfs.org/documentation/schedule/reference/"
+          description: "公交数据标准 GTFS 的无障碍字段：站点与班次的轮椅可达标记，及描述站内通道与电梯的 pathways.txt、levels.txt。/ GTFS transit spec accessibility fields: wheelchair_boarding, wheelchair_accessible, and pathways.txt / levels.txt for in-station routes."
+          second_path: ["标准与法规 Standards & Law / 建筑与产品标准 Built & Product Standards"]
+          extra:
+            specification: true
+            summary_tags: "肢体, 视障, transit data, open data, standard"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://gtfs.org/documentation/schedule/reference/"
+        - name: "Hidden Disabilities Sunflower"
+          homepage_url: "https://hdsunflower.com/"
+          description: "英国发起的隐性残障向日葵挂绳标识计划，佩戴者可示意需要协助，被希思罗等机场与交通、商业机构采用。/ UK-originated sunflower lanyard scheme signalling a non-visible disability; adopted by airports such as Heathrow, transport operators and retailers."
+          extra:
+            summary_tags: "认知, 通用, hidden disabilities, airports, transport"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://hdsunflower.com/"
+        - name: "BraunAbility"
+          homepage_url: "https://www.braunability.com/"
+          description: "美国轮椅无障碍车辆（WAV）改装与轮椅升降机、座椅、固定装置厂商。/ US maker of wheelchair-accessible vehicle conversions, wheelchair lifts, seating and securement products."
+          extra:
+            summary_tags: "肢体, wheelchair, accessible vehicles, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.braunability.com/"
+        - name: "トヨタ ウェルキャブ Toyota Welcab"
+          homepage_url: "https://toyota.jp/welcab/"
+          description: "丰田的福祉车辆系列，含轮椅坡道/升降车型、电动旋转升降座椅及适配驾驶辅助装置的车型。/ Toyota's welfare vehicle range: wheelchair ramp and lift models, powered swivel lift-up seats and cars prepared for driving aids."
+          extra:
+            summary_tags: "肢体, 老年, accessible vehicles, Japan"
+            annotations:
+              kind: "product"
+              region: "JP"
+              status: "active"
+              source: "https://toyota.jp/welcab/"
+    - name: "无障碍认证与设计 Certification & Universal Design"
+      items:
+        - name: "无障碍环境认证 China Barrier-free Environment Certification"
+          homepage_url: "https://www.gov.cn/zhengce/zhengceku/2022-11/13/content_5726630.htm"
+          description: "市场监管总局与中国残联 2022 年推出的国家自愿性无障碍环境认证，分三个星级，2023 年 11 月颁发首批证书。/ Voluntary national accessibility certification launched in 2022 by SAMR and the China Disabled Persons' Federation; three star levels, first certificates Nov 2023."
+          extra:
+            summary_tags: "通用, built environment, certification, China"
+            annotations:
+              kind: "program"
+              region: "CN"
+              status: "active"
+              source: "https://www.ccs.org.cn/ccswz/articleDetail?id=202311280980801958&columnId=201900002000000055"
+        - name: "Rick Hansen Foundation Accessibility Certification (RHFAC)"
+          homepage_url: "https://www.rickhansen.com/become-accessible/rating-certification"
+          description: "加拿大 Rick Hansen 基金会的建筑与场地无障碍评级认证体系，由受训 RHFAC 专业人员评级，分认证级与金级。/ Canadian rating system certifying meaningful access of buildings and sites, rated by trained RHFAC Professionals; Certified and Gold levels."
+          extra:
+            summary_tags: "通用, built environment, certification, Canada"
+            annotations:
+              kind: "program"
+              region: "CA"
+              status: "active"
+              source: "https://www.rickhansen.com/become-accessible/rating-certification"
+        - name: "isUD (innovative solutions for Universal Design)"
+          homepage_url: "https://thisisud.com/"
+          description: "布法罗大学 IDEA 中心开发的通用设计认证体系，含 500 余项解决方案；首个认证建筑为 2019 年的匹兹堡 MuseumLab。/ Universal design certification from the University at Buffalo's IDEA Center with 500+ solutions; first certified building was Pittsburgh's MuseumLab (2019)."
+          extra:
+            summary_tags: "通用, universal design, certification, US"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://archplan.buffalo.edu/news/2026/idea-center-pittsburgh-airport.html"
+        - name: "Center for Universal Design (NC State)"
+          homepage_url: "https://design.ncsu.edu/research/center-for-universal-design/"
+          description: "北卡州立大学通用设计中心，1997 年发布“通用设计七原则”；约 2008 年因预算削减停摆，2025 年以新联盟形式重启。/ NC State center behind the 7 Principles of Universal Design (1997); dormant from ~2008 after budget cuts, relaunched in 2025 as a new alliance."
+          second_path: ["研究数据与教育 Research, Data & Education / 研究机构 Research Labs"]
+          extra:
+            summary_tags: "通用, universal design, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://design.ncsu.edu/blog/2025/01/17/new-chapter-for-inclusive-design/"
+        - name: "共用品推進機構 Accessible Design Foundation of Japan"
+          homepage_url: "https://www.kyoyohin.org/ja/index.php"
+          description: "日本公益财团法人（Kyoyo-Hin Foundation），推广人人可用的“共用品”，维护无障碍设计数据库并参与 JIS/ISO 标准。/ Japanese public-interest foundation promoting kyoyohin (accessible design) products, running a database and contributing to JIS/ISO standards."
+          extra:
+            summary_tags: "通用, 老年, accessible design, standards, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://www.kyoyohin.org/en/kyoyohin/pdf/About_ADF.pdf"
+        - name: "IAUD 国際ユニヴァーサルデザイン協議会 International Association for Universal Design"
+          homepage_url: "https://www.iaud.net/global/"
+          description: "日本通用设计推广组织，源于 2002 年横滨国际通用设计会议，会员多为日本企业，举办国际 UD 会议与设计奖。/ Japanese universal design association born from the 2002 Yokohama conference; mostly corporate members, runs international UD conferences and awards."
+          extra:
+            summary_tags: "通用, universal design, industry, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://www.iaud.net/global/about/history/"
+        - name: "Centre for Excellence in Universal Design (CEUD)"
+          homepage_url: "https://universaldesign.ie/"
+          description: "爱尔兰国家残障署（NDA）下属的通用设计卓越中心，发布建成环境、产品与服务的通用设计指南与标准。/ Ireland's Centre for Excellence in Universal Design within the National Disability Authority, publishing UD guidance for built environment, products and services."
+          extra:
+            summary_tags: "通用, universal design, government, Ireland"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://universaldesign.ie/"
+        - name: "Inclusive Design Research Centre (IDRC)"
+          homepage_url: "https://idrc.ocadu.ca/"
+          description: "加拿大 OCAD 大学的包容性设计研究中心，以开源社区方式开展包容性设计研究与工具开发。/ OCAD University's Inclusive Design Research Centre, an international open-source community researching and building inclusive design."
+          second_path: ["研究数据与教育 Research, Data & Education / 研究机构 Research Labs"]
+          extra:
+            summary_tags: "通用, inclusive design, research, open source, Canada"
+            annotations:
+              kind: "org"
+              region: "CA"
+              status: "active"
+              source: "https://idrc.ocadu.ca/"
+        - name: "Design for All Foundation"
+          homepage_url: "https://designforall.org/"
+          description: "巴塞罗那的非营利基金会，推广“全民设计”理念并举办年度 Design for All 案例奖。/ Barcelona non-profit promoting Design for All and running annual Design for All good-practice awards."
+          extra:
+            summary_tags: "通用, design for all, awards, Spain"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://designforall.org/"
+        - name: "Reisen für Alle"
+          homepage_url: "https://www.reisen-fuer-alle.de/"
+          description: "德国全国统一的旅游无障碍标识体系，按统一标准检查场所并标注适用的障碍群体，由 Bayern Tourist GmbH 协调。/ Germany's national accessibility label for tourism, checking venues against uniform criteria per disability group; coordinated by Bayern Tourist GmbH."
+          extra:
+            summary_tags: "通用, tourism, certification, Germany"
+            annotations:
+              kind: "program"
+              region: "EU"
+              status: "active"
+              source: "https://www.reisen-fuer-alle.de/"
+        - name: "Kéroul"
+          homepage_url: "https://www.keroul.qc.ca/"
+          description: "加拿大魁北克的非营利组织，评估旅游与文化场所的无障碍并给予评级认可，提供咨询与改造补贴计划。/ Quebec non-profit that assesses and rates the accessibility of tourism and cultural venues and offers consulting and a renovation subsidy program."
+          extra:
+            summary_tags: "肢体, 通用, tourism, certification, Quebec, Canada"
+            annotations:
+              kind: "org"
+              region: "CA"
+              status: "active"
+              source: "https://www.keroul.qc.ca/"

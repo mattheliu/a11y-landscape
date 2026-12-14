@@ -1,0 +1,40 @@
+# slug<TAB>skip|https://icon-url<TAB>reason — reviewed by eye 2026-12-13
+a11y-dialog	skip	site icon is a person's photo
+aaate-association-for-the-advancement-of-assistive-technolog	skip	WordPress default icon
+accesslint	skip	too small to read
+adobe-acrobat-pro-adobe-acrobat-pro-accessibility-tools	skip	company logo, not the product's own icon
+aegisub	skip	too small to read
+ariakit	skip	blank on light background
+base-ui	skip	blank on light background
+bits-ui	skip	blank on light background
+blackrock-neurotech	skip	WordPress default icon
+bookshare	skip	blank on light background
+brain-in-hand	skip	blank on light background
+compose-multiplatform-accessibility	skip	too small to read
+deque-systems	skip	blank on light background
+fluent-ui	skip	blank on light background
+harmonyos-screen-reader	skip	company logo, not the product's own icon
+hearing-loss-association-of-america-hlaa	skip	blank on light background
+huawei-storysign	skip	company logo, not the product's own icon
+ibm-equal-access-accessibility-checker	skip	company logo, not the product's own icon
+inclusive-design-research-centre-idrc	skip	blank on light background
+item-11	skip	too small to read
+lighthouse	skip	browser/publisher logo, not the tool's own icon
+look-to-speak	skip	publisher logo, not the app's own icon
+material-web	skip	too small to read
+microsoft-inclusive-design	skip	company logo
+openhandaid	skip	icon shows a person
+openharmony-openharmony-accessibility	skip	code-hosting platform icon
+orcam-myeye	skip	blank on light background
+passenger-assistance-national-rail	skip	blank on light background
+radix-primitives	skip	blank on light background
+storybook-accessibility-addon	skip	too small to read
+the-a11y-project	skip	blank on light background
+toyota-welcab	skip	company logo, not the product line's own icon
+trace-research-development-center-university-of-maryland	skip	blank on light background
+un-partnership-on-the-rights-of-persons-with-disabilities-un	skip	may contain UN emblem (restricted use)
+unreal-engine-screen-reader-support	skip	publisher logo, not the engine's
+web-accessibility-udacity-ud891	skip	course platform logo
+window-eyes	skip	current owner's logo, not the product's
+ws-audiology	skip	blank on light background
+youdescribe	skip	React default icon

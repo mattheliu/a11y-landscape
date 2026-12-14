@@ -1,0 +1,2011 @@
+- name: "设计与开发 Design & Development"
+  subcategories:
+    - name: "设计工具 Design Tools"
+      items:
+        - name: "Stark"
+          homepage_url: "https://www.getstark.co/"
+          description: "面向设计与开发团队的商业无障碍工具套件，Figma 插件含对比度、焦点顺序、视觉模拟与无障碍注释 / Commercial accessibility suite for design and dev teams; its Figma plugin covers contrast, focus order, vision simulation and annotations."
+          extra:
+            summary_tags: "低视力, low vision, 通用, Figma, design"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.getstark.co/figma/"
+        - name: "Colour Contrast Analyser (CCA)"
+          homepage_url: "https://vispero.com/color-contrast-checker/"
+          repo_url: "https://github.com/ThePacielloGroup/CCAe"
+          project: "open-source"
+          description: "TPGi（Vispero 旗下）免费开源的桌面对比度检查工具，用取色器检测文本与界面元素是否满足 WCAG / Free, open-source desktop app from TPGi (Vispero) that checks text and UI contrast against WCAG with an eyedropper. Windows and macOS."
+          extra:
+            summary_tags: "低视力, low vision, Windows, macOS"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://vispero.com/color-contrast-checker/"
+        - name: "WebAIM Contrast Checker"
+          homepage_url: "https://webaim.org/resources/contrastchecker/"
+          description: "WebAIM 提供的免费在线对比度检查器，按 WCAG AA/AAA 判定文本与图形的颜色对比 / Free online checker from WebAIM that tests text and graphics colour pairs against WCAG AA and AAA contrast ratios."
+          extra:
+            summary_tags: "低视力, low vision, web"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://webaim.org/blog/webaim-color-contrast-checker/"
+        - name: "APCA (Accessible Perceptual Contrast Algorithm)"
+          homepage_url: "https://git.apcacontrast.com/documentation/APCAeasyIntro"
+          repo_url: "https://github.com/Myndex/SAPC-APCA"
+          description: "Myndex 开发的感知对比度算法，曾作为 WCAG 3 草案的候选对比度方法，公开参考实现与文档 / Perceptual contrast algorithm from Myndex, explored as a candidate contrast method in WCAG 3 drafts; reference code and docs are public."
+          extra:
+            summary_tags: "低视力, low vision, color, WCAG 3"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/Myndex/SAPC-APCA"
+        - name: "Leonardo"
+          homepage_url: "https://github.com/adobe/leonardo"
+          repo_url: "https://github.com/adobe/leonardo"
+          project: "open-source"
+          description: "Adobe 开源的色彩工具与库，按目标对比度生成自适应配色与主题 / Adobe's open-source tool and library for generating adaptive colour palettes and themes from target contrast ratios."
+          extra:
+            summary_tags: "低视力, low vision, color, design system"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/adobe/leonardo"
+        - name: "Accessible Palette"
+          homepage_url: "https://accessiblepalette.com/"
+          description: "Wildbit 发布的在线工具，基于 CIELCh 生成亮度一致、对比度可预期的色彩体系，同时显示 WCAG 2 与 APCA 对比度 / Web app from Wildbit that builds colour systems with consistent CIELCh lightness and predictable contrast, showing WCAG 2 and APCA values."
+          extra:
+            summary_tags: "低视力, low vision, color, design system"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.wildbit.com/blog/accessible-palette-stop-using-hsl-for-color-systems"
+        - name: "Sim Daltonism"
+          homepage_url: "https://michelf.ca/projects/sim-daltonism/"
+          repo_url: "https://github.com/michelf/sim-daltonism"
+          project: "open-source"
+          description: "macOS 与 iOS 上免费开源的实时色盲模拟器，可对屏幕局部或摄像头画面应用多种色觉缺陷滤镜 / Free, open-source real-time colour blindness simulator for macOS and iOS that filters part of the screen or the camera view."
+          extra:
+            summary_tags: "低视力, low vision, color vision, macOS, iOS"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/michelf/sim-daltonism"
+        - name: "Color Oracle"
+          homepage_url: "https://colororacle.org/"
+          repo_url: "https://github.com/nvkelso/color-oracle"
+          project: "open-source"
+          description: "Windows、macOS、Linux 上免费开源的全屏色盲模拟器；当前版本 1.3 发布于 2018 年，此后未再更新 / Free, open-source full-screen colour blindness simulator for Windows, macOS and Linux; current release 1.3 dates from 2018 with no update since."
+          extra:
+            summary_tags: "低视力, low vision, color vision, Windows, macOS, Linux"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://colororacle.org/"
+        - name: "GitHub Annotation Toolkit"
+          homepage_url: "https://github.com/github/annotation-toolkit"
+          repo_url: "https://github.com/github/annotation-toolkit"
+          description: "GitHub 于 2025-09 开源的 Figma 注释组件库，用于在设计稿中标注 Web 与移动端无障碍细节，派生自 CVS Health 注释套件 / Figma annotation library GitHub open-sourced in Sept 2025 for documenting web and mobile accessibility details; a fork of the CVS Health kit."
+          extra:
+            summary_tags: "通用, cross-disability, Figma, design handoff"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.blog/changelog/2025-09-22-open-sourcing-the-github-annotation-toolkit/"
+        - name: "CVS Health Web Accessibility Annotation Kit"
+          homepage_url: "https://www.figma.com/community/file/1311421011482282592/web-accessibility-annotation-kit"
+          repo_url: "https://github.com/cvs-health/annotations"
+          description: "CVS Health 包容性设计团队以知识共享许可发布的 Figma 无障碍注释套件（另有 iOS 版），文档托管于 GitHub / Figma accessibility annotation kits (web and iOS) from CVS Health's Inclusive Design team, released under Creative Commons with docs on GitHub."
+          extra:
+            summary_tags: "通用, cross-disability, Figma, iOS, design handoff"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/cvs-health/annotations/wiki/Web-Accessibility-Annotation-Kit"
+        - name: "Indeed A11y Annotation Kit"
+          homepage_url: "https://www.figma.com/community/file/953682768192596304/a11y-annotation-kit"
+          description: "Indeed 在 Figma 社区发布的无障碍注释套件，用于交付时标注标题层级、替代文本、焦点顺序与键盘交互 / Indeed's Figma Community kit for annotating heading levels, alt text, focus order and keyboard interactions at design handoff."
+          extra:
+            summary_tags: "通用, cross-disability, Figma, design handoff"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://www.figma.com/community/file/953682768192596304/a11y-annotation-kit"
+        - name: "Microsoft Inclusive Design"
+          homepage_url: "https://inclusive.microsoft.design/"
+          description: "微软自 2015 年发布的包容性设计方法与工具包，含原则、指南、工作坊活动，以及认知包容与无障碍包装指南 / Microsoft's inclusive design methodology and toolkit since 2015: principles, guidebooks and activities, plus guides on cognition and accessible packaging."
+          extra:
+            summary_tags: "通用, cross-disability, 认知, cognitive, design method"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://inclusive.microsoft.design/articles/inclusive-101-guidebook"
+    - name: "无障碍组件库 Accessible Components"
+      items:
+        - name: "React Aria"
+          homepage_url: "https://react-spectrum.adobe.com/"
+          repo_url: "https://github.com/adobe/react-spectrum"
+          project: "open-source"
+          description: "Adobe 开源的无样式 React 组件与 Hooks，内置键盘交互、焦点管理、国际化与读屏支持，属 React Spectrum 项目 / Adobe's open-source unstyled React components and hooks with built-in keyboard, focus, i18n and screen reader support; part of React Spectrum."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/adobe/react-spectrum"
+        - name: "Base UI"
+          homepage_url: "https://base-ui.com/"
+          repo_url: "https://github.com/mui/base-ui"
+          project: "open-source"
+          description: "MUI 团队开源的无样式无障碍 React 组件库；2026-07 起成为 shadcn/ui 的默认底层组件库 / Unstyled, accessible React component library from the MUI team; it became shadcn/ui's default primitives in July 2026."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://ui.shadcn.com/docs/changelog"
+        - name: "Radix Primitives"
+          homepage_url: "https://www.radix-ui.com/primitives"
+          repo_url: "https://github.com/radix-ui/primitives"
+          project: "open-source"
+          description: "WorkOS 出品的开源无样式 React 基础组件，遵循 WAI-ARIA 设计模式，长期是 shadcn/ui 的底层 / Open-source unstyled, accessible React primitives made by WorkOS following WAI-ARIA patterns; long the foundation of shadcn/ui."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.radix-ui.com/primitives"
+        - name: "Headless UI"
+          homepage_url: "https://headlessui.com/"
+          repo_url: "https://github.com/tailwindlabs/headlessui"
+          project: "open-source"
+          description: "Tailwind Labs 开源的无样式无障碍组件（React 与 Vue），配合 Tailwind CSS 使用；最近推送为 2026-04 / Unstyled, accessible UI components for React and Vue from Tailwind Labs, designed for Tailwind CSS; last push April 2026."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, Vue, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/tailwindlabs/headlessui"
+        - name: "Ariakit"
+          homepage_url: "https://ariakit.com/"
+          repo_url: "https://github.com/ariakit/ariakit"
+          project: "open-source"
+          description: "开源的 React 无障碍组件与底层工具库（前身 Reakit），以可组合方式实现 WAI-ARIA 模式 / Open-source toolkit of accessible React components and primitives (formerly Reakit) implementing WAI-ARIA patterns compositionally."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ariakit/ariakit"
+        - name: "Reka UI"
+          homepage_url: "https://reka-ui.com/"
+          repo_url: "https://github.com/unovue/reka-ui"
+          project: "open-source"
+          description: "Vue 生态的开源无样式无障碍组件库（原 Radix Vue），API 移植自 Radix / Open-source unstyled, accessible component library for Vue (formerly Radix Vue), porting Radix's API."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, Vue, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/unovue/reka-ui"
+        - name: "Angular CDK a11y & Angular Aria"
+          homepage_url: "https://angular.dev/guide/aria/overview"
+          repo_url: "https://github.com/angular/components"
+          project: "open-source"
+          description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令（开发者预览） / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives (developer preview since v21)."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, Angular, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://blog.angular.dev/announcing-angular-v21-57946c34f14b"
+        - name: "Reach UI"
+          homepage_url: "https://reacttraining.com/reach-ui/"
+          repo_url: "https://github.com/reach/reach-ui"
+          project: "archived"
+          description: "早期以无障碍为核心的 React 组件库；README 声明已不再维护，最后推送为 2025-02 / Early accessibility-first React component library; its README states it is no longer maintained (last push February 2025)."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "archived"
+              source: "https://github.com/reach/reach-ui"
+        - name: "GOV.UK Frontend"
+          homepage_url: "https://frontend.design-system.service.gov.uk/"
+          repo_url: "https://github.com/alphagov/govuk-frontend"
+          project: "open-source"
+          description: "英国政府设计系统的前端代码，组件以无障碍为前提设计，并与辅助技术用户一起研究测试 / Front-end code of the GOV.UK Design System, with components designed for accessibility and researched with assistive technology users."
+          extra:
+            summary_tags: "通用, cross-disability, 英国, UK, government, web"
+            annotations:
+              kind: "project"
+              region: "UK"
+              status: "active"
+              source: "https://github.com/alphagov/govuk-frontend"
+        - name: "U.S. Web Design System (USWDS)"
+          homepage_url: "https://designsystem.digital.gov/"
+          repo_url: "https://github.com/uswds/uswds"
+          description: "美国 GSA 维护的联邦网站设计系统，组件以 Section 508 与 WCAG 合规为目标 / U.S. Web Design System maintained by GSA, with components built toward Section 508 and WCAG conformance for federal websites."
+          extra:
+            summary_tags: "通用, cross-disability, 美国, US, government, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/uswds/uswds"
+        - name: "Carbon Design System"
+          homepage_url: "https://www.carbondesignsystem.com/"
+          repo_url: "https://github.com/carbon-design-system/carbon"
+          project: "open-source"
+          description: "IBM 开源设计系统，组件按 IBM 无障碍要求构建，与 IBM Equal Access 工具配套使用 / IBM's open-source design system whose components are built to IBM accessibility requirements, used alongside IBM Equal Access tooling."
+          extra:
+            summary_tags: "通用, cross-disability, React, Web Components"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/carbon-design-system/carbon"
+        - name: "Material Web"
+          homepage_url: "https://material-web.dev/"
+          repo_url: "https://github.com/material-components/material-web"
+          project: "open-source"
+          description: "Google 的 Material Design Web Components 实现；README 标注项目处于维护模式，等待新的维护者 / Google's Material Design web components; the README says the project is in maintenance mode pending new maintainers."
+          extra:
+            summary_tags: "通用, cross-disability, Web Components"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/material-components/material-web"
+        - name: "Fluent UI"
+          homepage_url: "https://react.fluentui.dev/"
+          repo_url: "https://github.com/microsoft/fluentui"
+          project: "open-source"
+          description: "微软的开源设计系统与 React 组件库，用于 Microsoft 365 等产品，内置键盘与读屏支持 / Microsoft's open-source design system and React components used across Microsoft 365, with built-in keyboard and screen reader support."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/microsoft/fluentui"
+        - name: "Chakra UI"
+          homepage_url: "https://chakra-ui.com/"
+          repo_url: "https://github.com/chakra-ui/chakra-ui"
+          project: "open-source"
+          description: "开源 React 组件库，底层使用同团队的 Zag.js 状态机与 Ark UI 无样式组件实现 WAI-ARIA 行为 / Open-source React component library built on the same team's Zag.js state machines and Ark UI headless components for WAI-ARIA behaviour."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/chakra-ui/chakra-ui"
+        - name: "Bits UI"
+          homepage_url: "https://bits-ui.com/"
+          repo_url: "https://github.com/huntabyte/bits-ui"
+          project: "open-source"
+          description: "Svelte 生态的开源无样式无障碍组件库，是 shadcn-svelte 的底层 / Open-source headless, accessible component library for Svelte and the foundation of shadcn-svelte."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, Svelte, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/huntabyte/bits-ui"
+        - name: "Kobalte"
+          homepage_url: "https://kobalte.dev/"
+          repo_url: "https://github.com/kobaltedev/kobalte"
+          project: "open-source"
+          description: "SolidJS 的开源无样式无障碍组件库，遵循 WAI-ARIA 设计模式 / Open-source unstyled, accessible UI toolkit for SolidJS following WAI-ARIA authoring practices."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, SolidJS, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/kobaltedev/kobalte"
+        - name: "a11y-dialog"
+          homepage_url: "https://a11y-dialog.netlify.app/"
+          repo_url: "https://github.com/KittyGiraudel/a11y-dialog"
+          project: "open-source"
+          description: "轻量的开源无障碍对话框脚本，处理焦点管理、ARIA 属性与键盘行为 / Lightweight open-source script for accessible dialog windows, handling focus management, ARIA attributes and keyboard behaviour."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, JavaScript, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/KittyGiraudel/a11y-dialog"
+        - name: "Inclusive Components"
+          homepage_url: "https://inclusive-components.design/"
+          description: "逐个组件讲解无障碍实现的博客，后扩展为同名书籍；网站最新文章为 2018 年 / Blog-turned-book explaining how to build accessible interface components one at a time; the site's latest post dates from 2018."
+          extra:
+            summary_tags: "通用, cross-disability, web, patterns"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://inclusive-components.design/"
+        - name: "Semi Design"
+          homepage_url: "https://semi.design/"
+          repo_url: "https://github.com/DouyinFE/semi-design"
+          project: "open-source"
+          description: "抖音前端团队开源的设计系统，设有专门的 A11y 项目，为组件提供键盘交互、焦点管理与 ARIA 语义 / Open-source design system from Douyin's front-end team, with a dedicated A11y effort giving components keyboard support, focus management and ARIA."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, 中国, React"
+            annotations:
+              kind: "project"
+              region: "CN"
+              status: "active"
+              source: "https://semi.design/blogs/zh-CN/article/Accessibility"
+        - name: "Système de design de l'État (DSFR)"
+          homepage_url: "https://www.systeme-de-design.gouv.fr/"
+          repo_url: "https://github.com/GouvernementFR/dsfr"
+          description: "法国政府网站设计系统，组件以满足法国 RGAA 无障碍要求为目标 / French government design system (DSFR), whose components are built toward the national RGAA accessibility requirements."
+          extra:
+            summary_tags: "通用, cross-disability, 法国, France, government, web"
+            annotations:
+              kind: "project"
+              region: "FR"
+              status: "active"
+              source: "https://github.com/GouvernementFR/dsfr"
+        - name: "shadcn/ui"
+          homepage_url: "https://ui.shadcn.com/"
+          repo_url: "https://github.com/shadcn-ui/ui"
+          project: "open-source"
+          description: "以复制源码方式分发的 React 组件集合；2026-07 将默认底层改为 Base UI，并新增 React Aria 选项 / Copy-into-your-project React component collection; in July 2026 it switched its default primitives to Base UI and added a React Aria option."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, React, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://ui.shadcn.com/docs/changelog"
+    - name: "静态检查 Linters"
+      items:
+        - name: "eslint-plugin-jsx-a11y"
+          homepage_url: "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y"
+          repo_url: "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y"
+          project: "open-source"
+          description: "对 JSX 元素做静态无障碍检查的 ESLint 插件，React 项目中常用；最近推送为 2026-01 / ESLint plugin for static accessibility checks on JSX elements, widely used in React projects; last push January 2026."
+          extra:
+            summary_tags: "通用, cross-disability, React, JSX, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y"
+        - name: "eslint-plugin-vuejs-accessibility"
+          homepage_url: "https://vue-a11y.github.io/eslint-plugin-vuejs-accessibility/"
+          repo_url: "https://github.com/vue-a11y/eslint-plugin-vuejs-accessibility"
+          project: "open-source"
+          description: "针对 Vue 单文件组件模板的无障碍 ESLint 规则集 / ESLint plugin with accessibility rules for Vue single-file component templates."
+          extra:
+            summary_tags: "通用, cross-disability, Vue, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/vue-a11y/eslint-plugin-vuejs-accessibility"
+        - name: "angular-eslint (template a11y rules)"
+          homepage_url: "https://github.com/angular-eslint/angular-eslint"
+          repo_url: "https://github.com/angular-eslint/angular-eslint"
+          project: "open-source"
+          description: "Angular 的 ESLint 工具链，模板插件含 alt-text、valid-aria、label-has-associated-control 等约 12 条无障碍规则 / ESLint tooling for Angular whose template plugin ships about 12 accessibility rules such as alt-text, valid-aria and label-has-associated-control."
+          extra:
+            summary_tags: "通用, cross-disability, Angular, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/angular-eslint/angular-eslint/tree/main/packages/eslint-plugin-template/docs/rules"
+        - name: "axe DevTools Linter"
+          homepage_url: "https://www.deque.com/axe/devtools/linter/"
+          description: "Deque 的静态代码无障碍检查器，支持 IDE、CLI、CI 与 React、Vue、Angular、HTML 等；另有免费的 VS Code 个人版 / Deque's static-code accessibility linter for IDEs, CLI and CI across React, Vue, Angular, HTML and more; a free personal VS Code edition exists."
+          extra:
+            summary_tags: "通用, cross-disability, VS Code, CI, lint"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.deque.com/axe/devtools/linter/"
+        - name: "Android Lint 无障碍检查 Android Lint accessibility checks"
+          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+          description: "Android Studio 内置 Lint 对布局做无障碍检查，例如提示图片缺少 contentDescription / Android Studio's built-in Lint flags accessibility issues in layouts, such as images missing a contentDescription."
+          extra:
+            summary_tags: "视障, blind, Android, lint"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+        - name: "stylelint-a11y"
+          homepage_url: "https://github.com/YozhikM/stylelint-a11y"
+          repo_url: "https://github.com/YozhikM/stylelint-a11y"
+          project: "open-source"
+          description: "检查 CSS 无障碍问题的 Stylelint 插件，如缺少 reduced-motion 查询或移除焦点轮廓；最近推送为 2023-10 / Stylelint plugin for CSS accessibility issues such as missing reduced-motion queries or removed focus outlines; last push October 2023."
+          extra:
+            summary_tags: "低视力, low vision, 认知, cognitive, CSS, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://github.com/YozhikM/stylelint-a11y"
+        - name: "eslint-plugin-react-native-a11y"
+          homepage_url: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
+          repo_url: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
+          project: "open-source"
+          description: "检查 React Native 组件无障碍属性的 ESLint 插件；最近推送为 2024-11 / ESLint plugin that checks accessibility props in React Native components; last push November 2024."
+          extra:
+            summary_tags: "视障, blind, React Native, iOS, Android, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
+        - name: "SwiftLint 无障碍规则 SwiftLint accessibility rules"
+          homepage_url: "https://realm.github.io/SwiftLint/"
+          repo_url: "https://github.com/realm/SwiftLint"
+          project: "open-source"
+          description: "Swift 代码检查工具，提供 accessibility_label_for_image 等可选规则，提示 SwiftUI 图片缺少无障碍标签 / Swift linter with opt-in rules such as accessibility_label_for_image that flag SwiftUI images lacking accessibility labels."
+          extra:
+            summary_tags: "视障, blind, iOS, Swift, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://realm.github.io/SwiftLint/accessibility_label_for_image.html"
+        - name: "Biome"
+          homepage_url: "https://biomejs.dev/linter/rules/"
+          repo_url: "https://github.com/biomejs/biome"
+          project: "open-source"
+          description: "Rust 编写的 Web 工具链，其 linter 含 a11y 规则组（JSX/HTML 约 37 条，如 useAltText） / Rust-based web toolchain whose linter includes an a11y rule group (about 37 JSX/HTML rules such as useAltText)."
+          extra:
+            summary_tags: "通用, cross-disability, JavaScript, HTML, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://biomejs.dev/linter/rules/"
+        - name: "markuplint"
+          homepage_url: "https://markuplint.dev/"
+          repo_url: "https://github.com/markuplint/markuplint"
+          project: "open-source"
+          description: "HTML 标记检查工具，内置 WAI-ARIA 与表单标签关联等无障碍相关规则，支持 Vue、Svelte、JSX 等模板 / HTML markup linter with built-in WAI-ARIA and form-labelling rules, supporting Vue, Svelte, JSX and other template syntaxes."
+          extra:
+            summary_tags: "通用, cross-disability, HTML, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/markuplint/markuplint"
+        - name: "Svelte 编译器无障碍警告 Svelte a11y warnings"
+          homepage_url: "https://svelte.dev/docs/svelte/compiler-warnings"
+          repo_url: "https://github.com/sveltejs/svelte"
+          project: "open-source"
+          description: "Svelte 编译器在构建时给出约 42 条 a11y_ 前缀的无障碍警告，如缺少 alt、点击元素无键盘事件 / The Svelte compiler emits about 42 a11y_-prefixed accessibility warnings at build time, such as missing alt or click handlers without key events."
+          extra:
+            summary_tags: "通用, cross-disability, Svelte, lint"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://svelte.dev/docs/svelte/compiler-warnings"
+- name: "测试与评估 Testing & Evaluation"
+  subcategories:
+    - name: "自动化检测引擎 Automated Checkers"
+      items:
+        - name: "axe-core"
+          homepage_url: "https://www.deque.com/axe/"
+          repo_url: "https://github.com/dequelabs/axe-core"
+          project: "open-source"
+          description: "Deque 开源的无障碍规则引擎，被 Lighthouse、Accessibility Insights 等大量工具集成；W3C ACT 页面记 30 条一致规则 / Deque's open-source accessibility rules engine, embedded in Lighthouse, Accessibility Insights and many other tools; W3C lists 30 consistent ACT rules."
+          extra:
+            summary_tags: "通用, cross-disability, web, JavaScript"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/implementations/"
+        - name: "axe DevTools"
+          homepage_url: "https://www.deque.com/axe/devtools/"
+          description: "Deque 基于 axe-core 的商业测试套件，含带引导式测试的浏览器扩展、CI 集成与 MCP 服务器等 / Deque's commercial testing suite built on axe-core, including a browser extension with Intelligent Guided Tests, CI integrations and an MCP server."
+          extra:
+            summary_tags: "通用, cross-disability, web, browser extension, CI"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.deque.com/axe/devtools/"
+        - name: "Lighthouse"
+          homepage_url: "https://developer.chrome.com/docs/lighthouse/overview/"
+          repo_url: "https://github.com/GoogleChrome/lighthouse"
+          project: "open-source"
+          description: "Google 开源的网页质量审计工具，内置于 Chrome DevTools，无障碍评分基于 axe-core 的部分检查 / Google's open-source web auditing tool built into Chrome DevTools; its accessibility score uses a subset of axe-core checks."
+          extra:
+            summary_tags: "通用, cross-disability, web, Chrome"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/GoogleChrome/lighthouse"
+        - name: "WAVE"
+          homepage_url: "https://wave.webaim.org/"
+          description: "WebAIM（犹他州立大学）的网页无障碍评估工具，提供在线检查、浏览器扩展、API 与可自建的测试引擎 / WebAIM's (Utah State University) web accessibility evaluation suite: online checker, browser extensions, APIs and a self-hostable testing engine."
+          extra:
+            summary_tags: "通用, cross-disability, web, browser extension"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://wave.webaim.org/"
+        - name: "Accessibility Insights for Web"
+          homepage_url: "https://accessibilityinsights.io/"
+          repo_url: "https://github.com/microsoft/accessibility-insights-web"
+          project: "open-source"
+          description: "微软开源的浏览器扩展，提供基于 axe-core 的 FastPass 自动检查与引导式人工评估 / Microsoft's open-source browser extension offering axe-core-based FastPass checks and guided manual assessments."
+          extra:
+            summary_tags: "通用, cross-disability, web, Chrome, Edge"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/microsoft/accessibility-insights-web"
+        - name: "IBM Equal Access Accessibility Checker"
+          homepage_url: "https://www.ibm.com/able/toolkit/tools"
+          repo_url: "https://github.com/IBMa/equal-access"
+          project: "open-source"
+          description: "IBM 开源的无障碍检查器，含浏览器扩展与 Node/CI 集成包；W3C ACT 页面记 21 条一致规则 / IBM's open-source accessibility checker with browser extensions and Node and CI packages; W3C lists 21 consistent ACT rules."
+          extra:
+            summary_tags: "通用, cross-disability, web, CI"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/IBMa/equal-access"
+        - name: "Alfa"
+          homepage_url: "https://github.com/Siteimprove/alfa"
+          repo_url: "https://github.com/Siteimprove/alfa"
+          project: "open-source"
+          description: "Siteimprove 开源的无障碍一致性测试引擎，围绕 W3C ACT 规则构建，全自动模式记 27 条一致规则 / Siteimprove's open-source accessibility conformance engine built around W3C ACT rules; 27 consistent rules in fully automated mode."
+          extra:
+            summary_tags: "通用, cross-disability, web, TypeScript"
+            annotations:
+              kind: "project"
+              region: "DK"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/implementations/"
+        - name: "QualWeb"
+          homepage_url: "https://github.com/qualweb/qualweb"
+          repo_url: "https://github.com/qualweb/qualweb"
+          project: "open-source"
+          description: "开源的 Web 无障碍自动评估引擎，实现 ACT 规则与 WCAG 技术检查；W3C 记 QualWeb 3.0.0 有 23 条一致 ACT 规则 / Open-source automated web accessibility evaluator implementing ACT rules and WCAG technique checks; W3C lists 23 consistent ACT rules for v3.0.0."
+          extra:
+            summary_tags: "通用, cross-disability, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/implementations/"
+        - name: "HTML_CodeSniffer"
+          homepage_url: "https://squizlabs.github.io/HTML_CodeSniffer/"
+          repo_url: "https://github.com/squizlabs/HTML_CodeSniffer"
+          project: "open-source"
+          description: "Squiz 开源的 JavaScript 无障碍检查脚本与书签工具，也是 Pa11y 的运行器之一；最近推送为 2024-01 / Squiz's open-source JavaScript accessibility checker and bookmarklet, also one of Pa11y's runners; last push January 2024."
+          extra:
+            summary_tags: "通用, cross-disability, web, bookmarklet"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://github.com/squizlabs/HTML_CodeSniffer"
+        - name: "Pa11y"
+          homepage_url: "https://pa11y.org/"
+          repo_url: "https://github.com/pa11y/pa11y"
+          project: "open-source"
+          description: "开源的命令行无障碍测试工具，可通过 Pa11y CI 接入持续集成，支持 HTML_CodeSniffer 与 axe 运行器 / Open-source command-line accessibility tester that plugs into CI via Pa11y CI and runs HTML_CodeSniffer and axe."
+          extra:
+            summary_tags: "通用, cross-disability, web, CLI, CI"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/pa11y/pa11y"
+        - name: "Sa11y"
+          homepage_url: "https://sa11y.netlify.app/"
+          repo_url: "https://github.com/ryersondmp/sa11y"
+          description: "多伦多都会大学数字媒体项目开发的面向内容编辑的无障碍检查器，在页面内直接标出问题 / Content-author-focused accessibility checker from Toronto Metropolitan University's Digital Media Projects that highlights issues inline on the page."
+          extra:
+            summary_tags: "通用, cross-disability, web, CMS"
+            annotations:
+              kind: "project"
+              region: "CA"
+              status: "active"
+              source: "https://github.com/ryersondmp/sa11y"
+        - name: "Editoria11y"
+          homepage_url: "https://editoria11y.com/"
+          repo_url: "https://github.com/itmaybejj/editoria11y"
+          description: "面向 CMS 编辑者的自动无障碍检查工具，提供 Drupal、WordPress 集成，在编辑时提示内容问题 / Automated accessibility checker for CMS content authors, with Drupal and WordPress integrations that flag content issues while editing."
+          extra:
+            summary_tags: "通用, cross-disability, web, CMS"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/itmaybejj/editoria11y"
+        - name: "ARC Toolkit"
+          homepage_url: "https://vispero.com/arc-toolkit/"
+          description: "TPGi（Vispero）免费的 Chrome 与 Firefox 开发者工具扩展，基于 ARC 规则引擎检测 WCAG A/AA 问题 / Free Chrome and Firefox DevTools extension from TPGi (Vispero) that tests pages against WCAG A/AA with the ARC rules engine."
+          extra:
+            summary_tags: "通用, cross-disability, web, browser extension"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.tpgi.com/arc-platform/arc-toolkit/"
+        - name: "ANDI (Accessible Name & Description Inspector)"
+          homepage_url: "https://www.ssa.gov/accessibility/andi/help/install.html"
+          repo_url: "https://github.com/SSAgov/ANDI"
+          description: "美国社会保障局开发的开源书签工具，用于人工检查可访问名称、描述、表格等，配合 Section 508 ICT 测试基线 / Open-source bookmarklet from the U.S. Social Security Administration for inspecting accessible names, descriptions and tables, aligned with the ICT Testing Baseline."
+          extra:
+            summary_tags: "通用, cross-disability, web, Section 508, 美国"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/tools/tools-for-testing-ict/"
+        - name: "tota11y"
+          homepage_url: "https://github.com/jdan/tota11y"
+          repo_url: "https://github.com/jdan/tota11y"
+          project: "archived"
+          description: "Khan Academy 开源的无障碍可视化工具包；README 已声明弃用、停止维护并归档，建议改用 axe 与浏览器自带工具 / Khan Academy's open-source accessibility visualisation toolkit; its README declares it deprecated, unmaintained and archived, pointing to axe and browser devtools."
+          extra:
+            summary_tags: "通用, cross-disability, web, bookmarklet"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "archived"
+              source: "https://github.com/jdan/tota11y"
+        - name: "Tenon"
+          homepage_url: "https://tenon.io/"
+          project: "archived"
+          description: "API 优先的自动化无障碍测试服务，2021-11 被 Level Access 收购，2023-08-07 停止服务、网站下线 / API-first automated accessibility testing service, acquired by Level Access in November 2021 and shut down on 7 August 2023."
+          extra:
+            summary_tags: "通用, cross-disability, web, API"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "archived"
+              source: "https://www.levelaccess.com/news/level-access-acquires-tenon-strengthening-its-best-in-class-digital-accessibility-solutions/"
+        - name: "AccessLint"
+          homepage_url: "https://www.accesslint.com/"
+          repo_url: "https://github.com/AccessLint/accesslint"
+          project: "open-source"
+          description: "在 GitHub 拉取请求中逐行评论无障碍问题的应用，规则来自开源引擎 @accesslint/core，公开仓库免费 / GitHub App that comments accessibility issues inline on pull requests using the open-source @accesslint/core engine; free for public repositories."
+          extra:
+            summary_tags: "通用, cross-disability, GitHub, CI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.accesslint.com/reviews/"
+        - name: "jest-axe"
+          homepage_url: "https://github.com/NickColley/jest-axe"
+          repo_url: "https://github.com/NickColley/jest-axe"
+          project: "open-source"
+          description: "为 Jest 提供 axe-core 断言（toHaveNoViolations）的开源库，用于在单元测试中检查无障碍问题 / Open-source Jest matcher (toHaveNoViolations) that runs axe-core accessibility checks inside unit tests."
+          extra:
+            summary_tags: "通用, cross-disability, Jest, JavaScript"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/NickColley/jest-axe"
+        - name: "axe-core-npm (@axe-core/playwright etc.)"
+          homepage_url: "https://github.com/dequelabs/axe-core-npm"
+          repo_url: "https://github.com/dequelabs/axe-core-npm"
+          project: "open-source"
+          description: "Deque 维护的 axe-core 集成包集合，含 @axe-core/playwright、Puppeteer、WebdriverIO 与 CLI / Deque's family of axe-core integration packages, including @axe-core/playwright, Puppeteer, WebdriverIO and a CLI."
+          extra:
+            summary_tags: "通用, cross-disability, Playwright, CI"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/dequelabs/axe-core-npm"
+        - name: "GitHub Accessibility Scanner"
+          homepage_url: "https://github.com/github/accessibility-scanner"
+          repo_url: "https://github.com/github/accessibility-scanner"
+          project: "open-source"
+          description: "GitHub 的 AI 无障碍扫描 Action（公开预览），将问题建为 Issue，并可交由 Copilot 起草修复 PR 供人工审核 / GitHub's AI-powered accessibility scanner Action (public preview) that files findings as issues and can hand them to Copilot to draft fix PRs for human review."
+          extra:
+            summary_tags: "通用, cross-disability, GitHub Actions, AI"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/github/accessibility-scanner"
+        - name: "Storybook Accessibility addon"
+          homepage_url: "https://storybook.js.org/docs/writing-tests/accessibility-testing"
+          repo_url: "https://github.com/storybookjs/storybook"
+          project: "open-source"
+          description: "Storybook 的无障碍插件，在每个组件 story 渲染后运行 axe-core，并可在 Vitest 与 CI 中将问题设为失败 / Storybook's accessibility addon runs axe-core on each rendered story and can treat issues as failures in Vitest and CI."
+          extra:
+            summary_tags: "通用, cross-disability, components, CI"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://storybook.js.org/docs/writing-tests/accessibility-testing"
+        - name: "Asqatasun"
+          homepage_url: "https://asqatasun.org/"
+          repo_url: "https://gitlab.com/asqatasun/Asqatasun"
+          project: "open-source"
+          description: "法国开源网站无障碍分析器（Tanaguru 的分支），支持 RGAA 4 与 WCAG、整站爬取与用户流程测试；开发已迁至 GitLab / French open-source website accessibility analyser (a Tanaguru fork) supporting RGAA 4 and WCAG, site crawling and user-workflow scans; development moved to GitLab."
+          extra:
+            summary_tags: "通用, cross-disability, 法国, France, RGAA, web"
+            annotations:
+              kind: "project"
+              region: "FR"
+              status: "active"
+              source: "https://doc.asqatasun.org/v6/"
+    - name: "读屏互操作测试 AT Interoperability Testing"
+      items:
+        - name: "ARIA-AT"
+          homepage_url: "https://aria-at.w3.org/"
+          repo_url: "https://github.com/w3c-cg/aria-at"
+          description: "W3C 社区组项目，为 ARIA 设计模式编写读屏测试，并报告 JAWS、NVDA、VoiceOver 的互操作结果 / W3C Community Group project writing screen reader tests for ARIA patterns and reporting interoperability across JAWS, NVDA and VoiceOver."
+          extra:
+            summary_tags: "视障, blind, screen reader, ARIA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/w3c-cg/aria-at"
+        - name: "AT Driver"
+          homepage_url: "https://w3c.github.io/at-driver/"
+          repo_url: "https://github.com/w3c/at-driver"
+          description: "W3C 浏览器测试与工具工作组的编辑草案，定义参照 WebDriver BiDi、基于 WebSocket 远程控制读屏等辅助技术的协议 / Editor's Draft from W3C's Browser Testing and Tools WG defining a WebSocket protocol, modelled on WebDriver BiDi, to remote-control screen readers."
+          extra:
+            specification: true
+            summary_tags: "视障, blind, screen reader, automation"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://w3c.github.io/at-driver/"
+        - name: "Guidepup"
+          homepage_url: "https://www.guidepup.dev/"
+          repo_url: "https://github.com/guidepup/guidepup"
+          project: "open-source"
+          description: "开源读屏自动化库，可用脚本驱动 VoiceOver、NVDA 与 Orca；配套的 CI setup-action 仓库已归档 / Open-source screen reader automation library that scripts VoiceOver, NVDA and Orca; its companion CI setup-action repository has been archived."
+          extra:
+            summary_tags: "视障, blind, screen reader, Playwright, macOS, Windows"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/guidepup/setup-action"
+        - name: "Virtual Screen Reader"
+          homepage_url: "https://github.com/guidepup/virtual-screen-reader"
+          repo_url: "https://github.com/guidepup/virtual-screen-reader"
+          project: "open-source"
+          description: "Guidepup 项目的虚拟读屏库，在 Jest、Vitest 等单元测试环境中模拟读屏输出 / Guidepup's virtual screen reader that simulates screen reader output in unit test environments such as Jest and Vitest."
+          extra:
+            summary_tags: "视障, blind, screen reader, unit test"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/guidepup/virtual-screen-reader"
+        - name: "Accessibility Support (a11ysupport.io)"
+          homepage_url: "https://a11ysupport.io/"
+          description: "社区维护的数据库，记录 HTML 与 ARIA 特性在不同读屏和浏览器组合下的支持情况 / Community-maintained database of how HTML and ARIA features are supported across screen reader and browser combinations."
+          extra:
+            summary_tags: "视障, blind, screen reader, ARIA"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "unknown"
+              source: "https://a11ysupport.io/"
+        - name: "PowerMapper 读屏兼容性测试 Screen Reader Compatibility"
+          homepage_url: "https://www.powermapper.com/tests/screen-readers/"
+          description: "PowerMapper 发布的 HTML、CSS、ARIA 特性在 JAWS、NVDA、VoiceOver 等读屏与浏览器组合下的可靠性测试结果，最新数据为 2025-12 / PowerMapper results on how reliably HTML, CSS and ARIA features work across screen reader and browser pairs; latest results December 2025."
+          extra:
+            summary_tags: "视障, blind, screen reader"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.powermapper.com/tests/screen-readers/"
+        - name: "Assistiv Labs"
+          homepage_url: "https://assistivlabs.com/"
+          description: "通过浏览器远程使用真实辅助技术（NVDA、JAWS、VoiceOver、TalkBack、高对比度模式等）进行测试的服务 / Service providing browser-based remote access to real assistive technologies such as NVDA, JAWS, VoiceOver, TalkBack and Windows High Contrast Mode for testing."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, screen reader"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://assistivlabs.com/"
+    - name: "移动与原生测试 Mobile & Native Testing"
+      items:
+        - name: "Accessibility Scanner (Android)"
+          homepage_url: "https://support.google.com/accessibility/android/answer/6376570"
+          description: "Google 的 Android 应用，扫描屏幕并就内容标签、触控目标、可点击元素与对比度给出建议，底层为 ATF / Google's Android app that scans screens and suggests fixes for content labels, touch targets, clickable items and contrast, built on ATF."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, Android"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/6376570"
+        - name: "Accessibility Test Framework for Android (ATF)"
+          homepage_url: "https://github.com/google/Accessibility-Test-Framework-for-Android"
+          repo_url: "https://github.com/google/Accessibility-Test-Framework-for-Android"
+          project: "open-source"
+          description: "Google 开源的 Android 无障碍检查库，Accessibility Scanner、Espresso 检查与 Play 预发布报告均基于它；最近推送 2024-04 / Google's open-source Android check library behind Accessibility Scanner, Espresso checks and Play pre-launch reports; last push April 2024."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, Android"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "unknown"
+              source: "https://developer.android.com/guide/topics/ui/accessibility/testing"
+        - name: "Espresso AccessibilityChecks"
+          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+          description: "AndroidX Espresso 的无障碍检查 API，在 UI 测试执行视图操作时自动运行 ATF 检查，可按规则抑制已知问题 / AndroidX Espresso API that automatically runs ATF accessibility checks on view actions in UI tests, with matchers to suppress known issues."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, Android, UI test"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+        - name: "Xcode Accessibility Inspector"
+          homepage_url: "https://developer.apple.com/documentation/accessibility/accessibility-inspector"
+          description: "Xcode 自带工具，可查看 macOS 与 iOS 界面元素的无障碍属性，并审计缺失标签、对比度、动态字体等问题 / Tool bundled with Xcode for inspecting accessibility properties on macOS and iOS and auditing missing labels, contrast and Dynamic Type issues."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, iOS, macOS"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://developer.apple.com/documentation/accessibility/accessibility-inspector"
+        - name: "XCUITest performAccessibilityAudit"
+          homepage_url: "https://developer.apple.com/videos/play/wwdc2023/10035/"
+          description: "Xcode 15（WWDC23）起提供的 XCUITest API，在 UI 测试中自动执行无障碍审计，发现问题即令测试失败 / XCUITest API introduced with Xcode 15 (WWDC23) that runs accessibility audits inside UI tests and fails the test when issues are found."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, iOS, UI test"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://developer.apple.com/videos/play/wwdc2023/10035/"
+        - name: "GTXiLib"
+          homepage_url: "https://github.com/google/GTXiLib"
+          repo_url: "https://github.com/google/GTXiLib"
+          project: "archived"
+          description: "Google 的 iOS 无障碍测试工具包（Google Toolbox for Accessibility），可在 XCTest 中运行检查；仓库已归档，最后推送 2024-04 / Google Toolbox for Accessibility for iOS, running accessibility checks in XCTest; the repository is archived, last pushed April 2024."
+          extra:
+            summary_tags: "视障, blind, iOS, UI test"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "archived"
+              source: "https://github.com/google/GTXiLib"
+        - name: "AccessibilitySnapshot"
+          homepage_url: "https://github.com/cashapp/AccessibilitySnapshot"
+          repo_url: "https://github.com/cashapp/AccessibilitySnapshot"
+          project: "open-source"
+          description: "Cash App 开源的 iOS 快照测试库，把 VoiceOver 读到的无障碍层级渲染成图片用于回归测试 / Cash App's open-source iOS snapshot testing library that renders the VoiceOver accessibility hierarchy into images for regression testing."
+          extra:
+            summary_tags: "视障, blind, iOS, snapshot test"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/cashapp/AccessibilitySnapshot"
+        - name: "Accessibility Insights for Android"
+          homepage_url: "https://github.com/microsoft/accessibility-insights-for-android-service"
+          repo_url: "https://github.com/microsoft/accessibility-insights-for-android-service"
+          project: "archived"
+          description: "微软的 Android 无障碍检测工具，因使用量不及预期于 2023-06-01 停止支持，仓库于 2023-11 归档 / Microsoft's Android accessibility testing tool; support ended on 1 June 2023 because usage fell short, and the repository was archived in November 2023."
+          extra:
+            summary_tags: "视障, blind, Android"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "archived"
+              source: "https://github.com/microsoft/accessibility-insights-web/issues/6744"
+        - name: "Accessibility Insights for Windows"
+          homepage_url: "https://accessibilityinsights.io/"
+          repo_url: "https://github.com/microsoft/accessibility-insights-windows"
+          project: "open-source"
+          description: "微软开源的 Windows 桌面应用无障碍检测工具，可查看 UI Automation 树并运行自动检查 / Microsoft's open-source tool for testing Windows desktop app accessibility: inspect the UI Automation tree and run automated checks."
+          extra:
+            summary_tags: "视障, blind, Windows, desktop"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/microsoft/accessibility-insights-windows"
+        - name: "axe DevTools Mobile"
+          homepage_url: "https://www.deque.com/axe/devtools/mobile-accessibility/"
+          description: "Deque 面向 iOS 与 Android 原生应用的无障碍测试工具，支持无代码扫描，并可集成 XCUITest、Espresso、Appium / Deque's accessibility testing for native iOS and Android apps, with no-code scans and integrations for XCUITest, Espresso and Appium."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, iOS, Android"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.deque.com/axe/devtools/mobile-accessibility/"
+        - name: "React Native AMA"
+          homepage_url: "https://github.com/FormidableLabs/react-native-ama"
+          repo_url: "https://github.com/FormidableLabs/react-native-ama"
+          project: "open-source"
+          description: "NearForm（原 Formidable）维护的 React Native 无障碍工具集，开发时扫描运行中的应用并提供无障碍组件与检查清单 / React Native accessibility toolkit from NearForm (formerly Formidable) that checks the running app in development and offers accessible components."
+          extra:
+            summary_tags: "视障, blind, React Native, iOS, Android"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/FormidableLabs/react-native-ama"
+        - name: "Flutter 无障碍指南测试 API Flutter Accessibility Guideline API"
+          homepage_url: "https://docs.flutter.dev/ui/accessibility/accessibility-testing"
+          repo_url: "https://github.com/flutter/flutter"
+          project: "open-source"
+          description: "flutter_test 中的 meetsGuideline API，可在组件测试里检查触控目标尺寸、标签与文字对比度 / The meetsGuideline API in flutter_test, checking tap target size, labels and text contrast in widget tests."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, Flutter, iOS, Android"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://docs.flutter.dev/ui/accessibility/accessibility-testing"
+    - name: "真人测试 User Testing"
+      items:
+        - name: "Fable"
+          homepage_url: "https://makeitfable.com/"
+          description: "由残障人士参与的无障碍研究与用户测试平台，按需招募使用辅助技术的测试者 / Accessibility research and user testing platform powered by people with disabilities, recruiting assistive technology users on demand."
+          extra:
+            summary_tags: "通用, cross-disability, user research"
+            annotations:
+              kind: "service"
+              region: "CA"
+              status: "active"
+              source: "https://makeitfable.com/"
+          second_path: ["合规与服务市场 Compliance & Services / 平台与咨询 Platforms & Consulting"]
+        - name: "AccessWorks (Knowbility)"
+          homepage_url: "https://knowbility.org/services/accessworks"
+          description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；其官网称须在年底前筹款 15 万美元才能维持至 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; the nonprofit says it must raise $150k by 31 Dec to continue into 2027."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, 认知, cognitive"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://knowbility.org/"
+        - name: "Applause 无障碍测试 Applause Accessibility Testing"
+          homepage_url: "https://www.applause.com/accessibility-testing/"
+          description: "众测公司 Applause 的托管无障碍测试服务，可组建包含残障测试者的定制团队 / Managed accessibility testing from crowdtesting company Applause, including custom teams with testers who have disabilities."
+          extra:
+            summary_tags: "通用, cross-disability, crowdtesting"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.applause.com/accessibility-testing/"
+        - name: "Digital Accessibility Centre (DAC)"
+          homepage_url: "https://digitalaccessibilitycentre.org/"
+          description: "位于英国斯旺西的无障碍机构，提供用户测试、审计、认证与培训，团队成员具有残障亲身经验 / Accessibility organisation in Swansea, UK, offering user testing, audits, accreditation and training with staff who have lived experience of disability."
+          extra:
+            summary_tags: "通用, cross-disability, 英国, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://digitalaccessibilitycentre.org/"
+        - name: "Open Inclusion"
+          homepage_url: "https://openinclusion.com/"
+          description: "伦敦的包容性研究机构，拥有 1,500 多名残障与老年人组成的自有研究小组，提供研究与共创设计 / London-based inclusive research agency with its own panel of 1,500+ disabled and older people, offering research and co-design."
+          extra:
+            summary_tags: "通用, cross-disability, 老年, aging, user research"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://openinclusion.com/"
+    - name: "评估方法 Evaluation Methods"
+      items:
+        - name: "WCAG-EM (WCAG Evaluation Methodology)"
+          homepage_url: "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/"
+          description: "W3C 的 WCAG 符合性评估方法（工作组笔记）；第 2 版于 2026-07-23 发布，范围从网站扩展到应用等数字产品 / W3C's WCAG conformance evaluation methodology (Group Note); version 2, published 23 July 2026, extends scope from websites to apps and other digital products."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, WCAG, audit"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/"
+        - name: "DHS Trusted Tester"
+          homepage_url: "https://www.dhs.gov/trusted-tester"
+          description: "美国国土安全部的 Section 508 代码检查测试流程与认证（5.1 版），基于 ICT 测试基线；W3C 记其 6 条一致 ACT 规则 / U.S. DHS Section 508 code-inspection test process and tester certification (v5.1), based on the ICT Testing Baseline; W3C lists 6 consistent ACT rules."
+          extra:
+            summary_tags: "通用, cross-disability, Section 508, 美国"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.dhs.gov/trusted-tester"
+        - name: "ICT Testing Baseline"
+          homepage_url: "https://www.section508.gov/test/ict-testing-baseline-portfolio/"
+          description: "美国联邦机构统一的 Section 508 最低测试要求组合，并有用于验证工具规则准确性的基线对齐框架 / U.S. federal portfolio of minimum Section 508 test requirements, plus an alignment framework whose test cases validate tool rules."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, Section 508, 美国"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/test/testing-overview/"
+        - name: "RGAA (Référentiel général d'amélioration de l'accessibilité)"
+          homepage_url: "https://accessibilite.numerique.gouv.fr/"
+          description: "法国 DINUM 发布的数字无障碍通用参考框架，现行 4.1.2 版含 106 条准则及测试方法，第 5 版预计 2026 年底发布 / France's general accessibility framework from DINUM; v4.1.2 has 106 criteria with tests and methodology, and v5 is expected by end of 2026."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, 法国, France, audit"
+            annotations:
+              kind: "standard"
+              region: "FR"
+              status: "active"
+              source: "https://accessibilite.numerique.gouv.fr/"
+          second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
+        - name: "BIK BITV-Test"
+          homepage_url: "https://www.bitvtest.de/"
+          description: "德国 BIK 测试网络运营的无障碍检测流程，依据 BITV 2.0/EN 301 549 或 WCAG 2.2 评估网站、Web 应用与原生应用 / German accessibility test procedure run by the BIK testing network, assessing websites, web apps and native apps against BITV 2.0/EN 301 549 or WCAG 2.2."
+          extra:
+            summary_tags: "通用, cross-disability, 德国, Germany, audit"
+            annotations:
+              kind: "program"
+              region: "DE"
+              status: "active"
+              source: "https://www.bitvtest.de/"
+        - name: "ACT Rules (Accessibility Conformance Testing)"
+          homepage_url: "https://www.w3.org/WAI/standards-guidelines/act/"
+          repo_url: "https://github.com/act-rules/act-rules.github.io"
+          description: "W3C 的无障碍一致性测试（ACT）规则格式及社区组编写的测试规则，W3C 公布各检测工具的一致实现数量 / W3C Accessibility Conformance Testing (ACT) rules format and community-written test rules; W3C publishes how consistently each tool implements them."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, WCAG, testing rules"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/implementations/"
+        - name: "W3C Easy Checks"
+          homepage_url: "https://www.w3.org/WAI/test-evaluate/preliminary/"
+          description: "W3C WAI 的快速初查指南，非技术人员也可粗略检查网页标题、替代文本、标题结构、对比度、键盘访问等 / W3C WAI's first-review guide that lets non-experts roughly check page titles, alt text, headings, contrast, keyboard access and more."
+          extra:
+            summary_tags: "通用, cross-disability, web, beginner"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/test-evaluate/preliminary/"
+        - name: "互联网应用适老化及无障碍水平评测 MIIT Age-friendly & Accessibility Evaluation"
+          homepage_url: "http://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
+          description: "工信部 2021 年起专项行动中的评测，中国信通院负责 App 评测与标识授予；2022-01 首批 51 款 App 通过 / Evaluation under MIIT's 2021 age-friendly and accessibility campaign; CAICT assesses apps and grants the mark, with 51 apps passing in the first batch (Jan 2022)."
+          extra:
+            summary_tags: "老年, aging, 视障, blind, 中国, China, App, website"
+            annotations:
+              kind: "program"
+              region: "CN"
+              status: "active"
+              source: "http://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
+          second_path: ["标准与法规 Standards & Law / 法律与政策 Laws & Policies"]
+        - name: "移动互联网产品信息无障碍检测建议 Mobile Internet Products Accessibility Check Suggestions"
+          homepage_url: "https://www.capa.run/static/image/img_media/%E7%A7%BB%E5%8A%A8%E4%BA%92%E8%81%94%E7%BD%91%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%97%A0%E9%9A%9C%E7%A2%8D%E6%A3%80%E6%B5%8B%E5%BB%BA%E8%AE%AE.pdf"
+          description: "信息无障碍研究会编写的移动产品无障碍检测建议，基于 WCAG 2.0 与腾讯捐赠的移动无障碍标准，并参考 IBM 检查清单 / Mobile product accessibility check guidance from CAPA (信息无障碍研究会), based on WCAG 2.0 and a Tencent-donated mobile standard, referencing IBM's checklist."
+          extra:
+            specification: true
+            summary_tags: "视障, blind, 中国, China, App"
+            annotations:
+              kind: "standard"
+              region: "CN"
+              status: "unknown"
+              source: "https://www.capa.run/static/image/img_media/%E7%A7%BB%E5%8A%A8%E4%BA%92%E8%81%94%E7%BD%91%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%97%A0%E9%9A%9C%E7%A2%8D%E6%A3%80%E6%B5%8B%E5%BB%BA%E8%AE%AE.pdf"
+- name: "内容与出版 Content & Publishing"
+  subcategories:
+    - name: "文档无障碍 Documents"
+      items:
+        - name: "veraPDF"
+          homepage_url: "https://verapdf.org/"
+          repo_url: "https://github.com/veraPDF/veraPDF-library"
+          project: "open-source"
+          description: "由 PDF 开发者社区支持的开源 PDF/A 与 PDF/UA 校验器，覆盖 PDF/UA 各部分与符合级别 / Open-source PDF/A and PDF/UA validator backed by the PDF developer community, covering all PDF/UA parts and conformance levels."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://verapdf.org/"
+        - name: "PAC (PDF Accessibility Checker)"
+          homepage_url: "https://pac.pdf-accessibility.org/en"
+          description: "axes4 开发的免费 PDF 无障碍检查器，按 PDF/UA 与 WCAG 检测；PAC 2026 加入 AI 辅助检查，由德国联邦劳动和社会事务部资助 / Free PDF accessibility checker from axes4 testing against PDF/UA and WCAG; PAC 2026 adds AI-assisted checks and is funded by Germany's labour ministry."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA, Windows"
+            annotations:
+              kind: "product"
+              region: "CH"
+              status: "active"
+              source: "https://pac.pdf-accessibility.org/en"
+        - name: "Adobe Acrobat Pro 无障碍工具 Adobe Acrobat Pro accessibility tools"
+          homepage_url: "https://www.adobe.com/accessibility/pdf/pdf-accessibility-overview.html"
+          description: "Acrobat Pro 提供 PDF 标签、阅读顺序编辑、无障碍表单与 Accessibility Checker；Reader 与 Standard 不含完整工具 / Acrobat Pro provides PDF tagging, reading order editing, accessible forms and the Accessibility Checker; Reader and Standard lack the full toolset."
+          extra:
+            summary_tags: "视障, blind, PDF"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.adobe.com/accessibility/pdf/pdf-accessibility-overview.html"
+        - name: "CommonLook"
+          homepage_url: "https://www.allyant.com/"
+          description: "PDF 与 Office 文档无障碍检查与修复软件，现为 Allyant 旗下产品，commonlook.com 已跳转至 Allyant / PDF and Office document accessibility validation and remediation software, now an Allyant product; commonlook.com redirects to Allyant."
+          extra:
+            summary_tags: "视障, blind, PDF, Office"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://commonlook.com/"
+        - name: "axes4 (axesPDF / axesWord)"
+          homepage_url: "https://www.axes4.com/en"
+          description: "瑞士 axes4 的文档无障碍工具：axesWord、axesSlide 转换 Office 文档，axesPDF 检测修复 PDF/UA 问题，另有 axesPAC REST API / Swiss axes4's document tools: axesWord and axesSlide convert Office files, axesPDF repairs PDF/UA issues, plus the axesPAC REST API."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA, Office"
+            annotations:
+              kind: "product"
+              region: "CH"
+              status: "active"
+              source: "https://www.axes4.com/en"
+        - name: "PDF 协会 PDF Association"
+          homepage_url: "https://pdfa.org/"
+          description: "推动 PDF 标准的国际行业协会，维护 PDF/UA（ISO 14289）相关资源与 Matterhorn 协议检测清单 / International industry association for PDF standards, maintaining PDF/UA (ISO 14289) resources and the Matterhorn Protocol testing checklist."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://pdfa.org/"
+          second_path: ["组织与社群 Organizations & Community / 标准与专业组织 Standards & Professional Bodies"]
+        - name: "LaTeX Tagging Project"
+          homepage_url: "https://latex3.github.io/tagging-project/"
+          repo_url: "https://github.com/latex3/tagging-project"
+          project: "open-source"
+          description: "LaTeX 项目组推动的标签化 PDF 计划，使 LaTeX 直接输出无障碍 PDF，已提供 PDF/UA-2 示例并对 1,800 多个宏包做持续测试 / LaTeX Project initiative to make LaTeX produce tagged, accessible PDF, with PDF/UA-2 samples and CI testing over 1,800 community packages."
+          extra:
+            summary_tags: "视障, blind, PDF, LaTeX, STEM"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://latex3.github.io/tagging-project/"
+        - name: "Typst"
+          homepage_url: "https://typst.app/"
+          repo_url: "https://github.com/typst/typst"
+          project: "open-source"
+          description: "开源排版系统，0.14 版（2025-10-24）起默认输出带标签 PDF 并支持 PDF/UA-1，PDF/UA-2 在计划中 / Open-source typesetting system; since v0.14 (24 October 2025) it emits tagged PDF by default and supports PDF/UA-1, with PDF/UA-2 planned."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://typst.app/docs/changelog/0.14.0/"
+        - name: "Microsoft Office 辅助功能检查器 Microsoft Accessibility Checker"
+          homepage_url: "https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f"
+          description: "Word、Excel、PowerPoint、Outlook 等 Office 应用内置的辅助功能检查器，列出错误与警告并给出修复建议 / Built-in checker in Word, Excel, PowerPoint, Outlook and other Office apps that lists errors and warnings with suggested fixes."
+          extra:
+            summary_tags: "视障, blind, Office, Windows, macOS, web"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f"
+        - name: "LibreOffice 无障碍检查 LibreOffice Accessibility Check"
+          homepage_url: "https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html"
+          repo_url: "https://github.com/LibreOffice/core"
+          project: "open-source"
+          description: "LibreOffice Writer 的无障碍检查侧边栏，检测文档标题、替代文本、标题顺序、对比度等，并在 PDF/UA 导出时触发 / LibreOffice Writer's accessibility check sidebar flags document title, alt text, heading order, contrast and more, and runs on PDF/UA export."
+          extra:
+            summary_tags: "视障, blind, Office, PDF/UA, Linux, Windows, macOS"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html"
+        - name: "PDFix"
+          homepage_url: "https://pdfix.net/"
+          description: "基于 AI 版面识别的 PDF 自动打标签与修复工具，提供桌面版与 SDK/REST API / PDF auto-tagging and remediation using AI layout recognition, offered as a desktop app and as an SDK with REST API."
+          extra:
+            summary_tags: "视障, blind, PDF, PDF/UA, SDK"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://pdfix.net/"
+    - name: "无障碍出版 Accessible Publishing"
+      items:
+        - name: "DAISY 联盟 DAISY Consortium"
+          homepage_url: "https://daisy.org/"
+          description: "面向印刷品阅读障碍者的全球非营利会员组织，提供 Ace、Pipeline、Obi、WordToEPUB 等工具与无障碍出版指导 / Global nonprofit membership body for people with print disabilities, providing tools such as Ace, Pipeline, Obi and WordToEPUB and accessible publishing guidance."
+          extra:
+            summary_tags: "视障, blind, 认知, cognitive, EPUB, DAISY"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://daisy.org/"
+          second_path: ["组织与社群 Organizations & Community / 标准与专业组织 Standards & Professional Bodies"]
+        - name: "Ace by DAISY"
+          homepage_url: "https://daisy.github.io/ace/"
+          repo_url: "https://github.com/daisy/ace"
+          project: "open-source"
+          description: "DAISY 联盟开源的 EPUB 无障碍检查器，提供命令行与桌面版 Ace App / DAISY Consortium's open-source accessibility checker for EPUB publications, available as a CLI and as the desktop Ace App."
+          extra:
+            summary_tags: "视障, blind, EPUB"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://daisy.github.io/ace/"
+          second_path: ["测试与评估 Testing & Evaluation / 自动化检测引擎 Automated Checkers"]
+        - name: "DAISY Pipeline"
+          homepage_url: "https://daisy.github.io/pipeline/"
+          repo_url: "https://github.com/daisy/pipeline"
+          project: "open-source"
+          description: "DAISY 开源的跨平台内容转换框架，支持 DAISY 2.02/3 与 EPUB 3 互转，输出 MP3 与盲文（PEF、eBraille） / DAISY's open-source framework converting between DAISY 2.02/3 and EPUB 3 and producing MP3 sets and braille (PEF, eBraille)."
+          extra:
+            summary_tags: "视障, blind, EPUB, DAISY, braille"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://daisy.github.io/pipeline/"
+        - name: "Thorium Reader"
+          homepage_url: "https://www.edrlab.org/software/thorium-reader/"
+          repo_url: "https://github.com/edrlab/thorium-reader"
+          project: "open-source"
+          description: "巴黎非营利机构 EDRLab 开发的开源桌面阅读器，支持 EPUB、PDF、DAISY 与有声书，面向读屏与读写障碍用户设计 / Open-source desktop reader from Paris nonprofit EDRLab for EPUB, PDF, DAISY and audiobooks, designed for screen reader and dyslexic users."
+          extra:
+            summary_tags: "视障, blind, 认知, cognitive, EPUB, Windows, macOS, Linux"
+            annotations:
+              kind: "project"
+              region: "FR"
+              status: "active"
+              source: "https://www.edrlab.org/software/thorium-reader/"
+          second_path: ["辅助技术软件 Assistive Software / 认知与阅读辅助 Cognitive & Reading Aids"]
+        - name: "Inclusive Publishing"
+          homepage_url: "https://inclusivepublishing.org/"
+          description: "DAISY 联盟运营的无障碍数字出版信息中心，为出版商、教育者与开发者提供资源、工具与标准指引 / DAISY Consortium hub on accessible digital publishing, offering resources, tools and standards guidance for publishers, educators and developers."
+          extra:
+            summary_tags: "视障, blind, 认知, cognitive, EPUB, publishing"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://inclusivepublishing.org/"
+        - name: "Bookshare"
+          homepage_url: "https://www.benetech.org/our-work/bookshare/"
+          description: "非营利组织 Benetech 运营的无障碍电子书馆，约 140 万种图书，服务读写障碍、视障等印刷品阅读障碍者 / Accessible ebook library run by the nonprofit Benetech, with about 1.4 million titles for readers with dyslexia, blindness and other print disabilities."
+          extra:
+            summary_tags: "视障, blind, 认知, cognitive, ebook"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.benetech.org/our-work/bookshare/"
+        - name: "无障碍图书联盟 Accessible Books Consortium (ABC)"
+          homepage_url: "https://www.accessiblebooksconsortium.org/"
+          description: "WIPO 牵头的公私合作联盟，其全球图书服务让各国参与机构免费跨境交换无障碍格式数字图书 / WIPO-led public-private alliance whose Global Book Service lets participating libraries exchange accessible digital titles across borders free of charge."
+          extra:
+            summary_tags: "视障, blind, Marrakesh, 国际, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.accessiblebooksconsortium.org/"
+        - name: "Learning Ally"
+          homepage_url: "https://learningally.org/"
+          description: "1948 年成立的美国非营利组织，提供 8 万多种真人朗读有声书，服务读写障碍、视障与低视力学生 / U.S. nonprofit founded in 1948 offering 80,000+ human-narrated audiobooks for students with dyslexia, blindness or low vision."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, 认知, cognitive, audiobook"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://learningally.org/"
+        - name: "NLS 美国国家盲人及印刷品阅读障碍者图书馆服务 National Library Service for the Blind and Print Disabled"
+          homepage_url: "https://www.loc.gov/nls/"
+          description: "美国国会图书馆的免费有声书与盲文借阅服务，经全国合作图书馆网络与 BARD 下载服务提供 / Library of Congress free audiobook and braille lending service, delivered through a network of partner libraries and the BARD download service."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, braille, audiobook"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.loc.gov/nls/"
+        - name: "中国盲文图书馆 China Braille Library"
+          homepage_url: "http://www.blc.org.cn/"
+          description: "中国面向视障读者的国家级公共图书馆，提供盲文、有声读物与数字阅读资源及到馆服务 / China's national public library for blind and visually impaired readers, offering braille, audio and digital reading resources and on-site services."
+          extra:
+            summary_tags: "视障, blind, 中国, China, braille, audiobook"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "http://www.blc.org.cn/"
+        - name: "サピエ Sapie"
+          homepage_url: "https://www.sapie.or.jp/"
+          description: "日本面向视障等印刷品阅读障碍者的全国盲文与有声资料网络，由日本点字图书馆管理系统、全国视障信息提供设施协会运营 / Japan's nationwide braille and audio content network for print-disabled readers; Japan Braille Library manages the system and the national facilities association runs it."
+          extra:
+            summary_tags: "视障, blind, 日本, Japan, braille, DAISY"
+            annotations:
+              kind: "service"
+              region: "JP"
+              status: "active"
+              source: "https://www.sapie.or.jp/"
+    - name: "数学图表与科学 Math, Charts & STEM"
+      items:
+        - name: "MathJax"
+          homepage_url: "https://www.mathjax.org/"
+          repo_url: "https://github.com/mathjax/MathJax"
+          project: "open-source"
+          description: "开源的浏览器数学排版引擎，现为 v4，支持读屏、表达式探索与语音，服务端流程可加入语音标注与盲文 / Open-source JavaScript display engine for mathematics, now at v4, with screen reader support and expression exploration; server workflows can add speech and Braille."
+          extra:
+            summary_tags: "视障, blind, STEM, math, web"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.mathjax.org/"
+        - name: "MathCAT"
+          homepage_url: "https://daisy.github.io/MathCAT/"
+          repo_url: "https://github.com/daisy/MathCAT"
+          project: "open-source"
+          description: "开源的数学语音、盲文与导航库，是已停止开发的 MathPlayer 的后继，现归 DAISY 组织，可作为 NVDA 插件使用 / Open-source library generating math speech, braille and navigation; successor to the discontinued MathPlayer, now under DAISY and available for NVDA."
+          extra:
+            summary_tags: "视障, blind, STEM, math, braille, NVDA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://daisy.github.io/MathCAT/"
+          second_path: ["辅助技术软件 Assistive Software / 盲文软件 Braille Software"]
+        - name: "Speech Rule Engine"
+          homepage_url: "https://zorkow.github.io/speech-rule-engine/"
+          repo_url: "https://github.com/Speech-Rule-Engine/speech-rule-engine"
+          project: "open-source"
+          description: "把 MathML 等转换为语音文本与盲文（含 Nemeth）的开源引擎，为 MathJax 的无障碍功能提供支撑 / Open-source engine converting MathML into speech strings and braille (including Nemeth); it powers MathJax's accessibility features."
+          extra:
+            summary_tags: "视障, blind, STEM, math, braille"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/Speech-Rule-Engine/speech-rule-engine"
+        - name: "arXiv HTML 论文 arXiv accessible HTML papers"
+          homepage_url: "https://info.arxiv.org/about/accessible_HTML.html"
+          description: "arXiv 在 PDF 之外提供由 LaTeX 自动转换的实验性 HTML 版论文以减少无障碍障碍，转换依托 LaTeXML / arXiv offers experimental HTML versions of papers alongside PDFs, converted automatically from LaTeX with LaTeXML, to reduce accessibility barriers."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, STEM, research papers"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://info.arxiv.org/about/accessible_HTML.html"
+        - name: "LaTeXML"
+          homepage_url: "https://dlmf.nist.gov/LaTeXML/"
+          repo_url: "https://github.com/brucemiller/LaTeXML"
+          description: "美国 NIST 开发的 LaTeX 转 XML/HTML 转换器，可输出 MathML，是 arXiv HTML 论文的核心工具 / LaTeX-to-XML/HTML converter with MathML output developed at NIST; the core tool behind arXiv's HTML papers."
+          extra:
+            summary_tags: "视障, blind, STEM, math, LaTeX"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/brucemiller/LaTeXML"
+        - name: "Olli"
+          homepage_url: "https://umwelt-data.github.io/olli/"
+          repo_url: "https://github.com/umwelt-data/olli"
+          project: "open-source"
+          description: "开源的无障碍可视化库，把图表转换为可用键盘与读屏逐层浏览的文本结构；仓库已从 MIT 可视化组迁至 umwelt-data / Open-source library turning charts into keyboard- and screen-reader-navigable text hierarchies; moved from MIT's visualization group to umwelt-data."
+          extra:
+            summary_tags: "视障, blind, data visualization, charts"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://mitvis.github.io/olli/"
+        - name: "Chart2Music"
+          homepage_url: "https://www.chart2music.com/"
+          repo_url: "https://github.com/julianna-langston/chart2music"
+          project: "open-source"
+          description: "开源 JavaScript 库，把图表转为可交互的声化（sonification）体验，并支持键盘与读屏 / Open-source JavaScript library that turns charts into interactive sonifications with keyboard and screen reader support."
+          extra:
+            summary_tags: "视障, blind, sonification, charts"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/julianna-langston/chart2music"
+        - name: "MAIDR"
+          homepage_url: "https://maidr.ai/"
+          repo_url: "https://github.com/xability/maidr"
+          project: "open-source"
+          description: "开源的多模态无障碍图表库，提供盲文、文本、声化与审阅模式来访问统计图 / Open-source multimodal access library for data visualisations, offering braille, text, sonification and review modes."
+          extra:
+            summary_tags: "视障, blind, braille, sonification, charts"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/xability/maidr"
+        - name: "Data Navigator"
+          homepage_url: "http://dig.cmu.edu/data-navigator/"
+          repo_url: "https://github.com/cmudig/data-navigator"
+          project: "open-source"
+          description: "卡内基梅隆大学数据交互组开源的工具包，为图表与图形构建可用键盘、读屏等多种输入导航的结构 / Open-source toolkit from CMU's Data Interaction Group for building navigable structures over charts and graphics for keyboard, screen reader and other inputs."
+          extra:
+            summary_tags: "视障, blind, 肢体, mobility, charts"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/cmudig/data-navigator"
+        - name: "Highcharts 无障碍模块 Highcharts Accessibility module"
+          homepage_url: "https://www.highcharts.com/docs/accessibility/accessibility-module"
+          description: "商业图表库 Highcharts 随附的无障碍模块，提供图表描述、键盘导航、ARIA、声化与触觉导出；另有 Sonification Studio / Accessibility module bundled with Highcharts: chart descriptions, keyboard navigation, ARIA, sonification and tactile export; plus Sonification Studio."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, sonification, charts"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.highcharts.com/docs/accessibility/accessibility-module"
+        - name: "SAS Graphics Accelerator"
+          homepage_url: "https://support.sas.com/software/products/graphics-accelerator/"
+          description: "SAS 免费的 Chrome 扩展，为盲人与低视力用户提供图表的文字描述、数据表与声化 / Free Chrome extension from SAS giving blind and low-vision users text descriptions, data tables and sonification of data graphics."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, sonification, Chrome"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://support.sas.com/software/products/graphics-accelerator/"
+        - name: "Desmos 无障碍 Desmos Accessibility"
+          homepage_url: "https://www.desmos.com/accessibility"
+          description: "在线图形计算器 Desmos 的无障碍功能，包括读屏支持、音频描摹函数图像与盲文输入输出 / Accessibility features of the Desmos online graphing calculator, including screen reader support, audio trace of graphs and braille input and output."
+          extra:
+            summary_tags: "视障, blind, STEM, math, education"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.desmos.com/accessibility"
+        - name: "Astronify"
+          homepage_url: "https://astronify.readthedocs.io/"
+          repo_url: "https://github.com/spacetelescope/astronify"
+          description: "美国太空望远镜科学研究所（STScI）开源的 Python 包，将光变曲线等天文数据声化 / Open-source Python package from the Space Telescope Science Institute (STScI) that sonifies astronomical data such as light curves."
+          extra:
+            summary_tags: "视障, blind, STEM, astronomy, sonification"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/spacetelescope/astronify"
+    - name: "音视频无障碍 Audio & Video"
+      items:
+        - name: "Able Player"
+          homepage_url: "https://ableplayer.github.io/ableplayer/"
+          repo_url: "https://github.com/ableplayer/ableplayer"
+          description: "完全无障碍的开源 HTML5 音视频播放器，支持键盘控制、字幕、音频描述、手语视频与交互式文稿 / Fully accessible open-source HTML5 media player with keyboard controls, captions, audio description, sign language video and interactive transcripts."
+          extra:
+            summary_tags: "听障, deaf/HoH, 视障, blind, 肢体, mobility, video, web"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://ableplayer.github.io/ableplayer/"
+        - name: "Subtitle Edit"
+          homepage_url: "https://www.nikse.dk/subtitleedit"
+          repo_url: "https://github.com/SubtitleEdit/subtitleedit"
+          project: "open-source"
+          description: "免费开源的字幕编辑器，支持多种字幕格式、音频波形对齐与基于语音识别的字幕生成 / Free, open-source subtitle editor supporting many subtitle formats, waveform-based syncing and speech-recognition subtitle generation."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, Windows"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/SubtitleEdit/subtitleedit"
+        - name: "Aegisub"
+          homepage_url: "https://aegisub.org/"
+          repo_url: "https://github.com/TypesettingTools/Aegisub"
+          description: "免费开源的跨平台字幕制作工具，可按音频时间轴同步并实时预览视频，现由 TypesettingTools 维护（3.5.1 版） / Free, open-source cross-platform subtitle tool for timing to audio with real-time video preview, now maintained by TypesettingTools (v3.5.1)."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, Windows, macOS, Linux"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://aegisub.org/"
+        - name: "Amara"
+          homepage_url: "https://amara.org/"
+          description: "非营利组织 Participatory Culture Foundation 运营的在线字幕平台，提供协作字幕编辑器与付费专业服务 / Online subtitling platform run by the nonprofit Participatory Culture Foundation, with a collaborative caption editor and a paid professional service."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, translation"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://amara.org/"
+        - name: "YouDescribe"
+          homepage_url: "https://youdescribe.org/"
+          description: "Smith-Kettlewell 眼科研究所运营的平台，志愿者为 YouTube 视频录制音频描述供视障观众使用 / Platform run by the Smith-Kettlewell Eye Research Institute where volunteers record audio descriptions for YouTube videos for blind viewers."
+          extra:
+            summary_tags: "视障, blind, audio description, video"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://youdescribe.org/"
+        - name: "Described and Captioned Media Program (DCMP)"
+          homepage_url: "https://dcmp.org/"
+          description: "美国教育部资助的项目，为残障学生提供带字幕、音频描述与美国手语的教育视频及教师培训 / U.S. Department of Education-funded programme providing educational videos with captions, audio description and ASL, plus educator training."
+          extra:
+            summary_tags: "听障, deaf/HoH, 视障, blind, education, 美国"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://dcmp.org/"
+        - name: "3Play Media"
+          homepage_url: "https://www.3playmedia.com/"
+          description: "提供字幕、实时字幕、音频描述与配音的 AI 加人工服务商，并有视频库无障碍审计工具 / AI-plus-human provider of captioning, live captioning, audio description and dubbing, with a tool to audit video libraries for accessibility."
+          extra:
+            summary_tags: "听障, deaf/HoH, 视障, blind, captions, audio description"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.3playmedia.com/"
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+        - name: "Verbit"
+          homepage_url: "https://verbit.ai/"
+          description: "AI 加人工的字幕、转写与音频描述服务商，旗下包括 VITAC 与 AST 等品牌 / AI-plus-human captioning, transcription and audio description provider whose brands include VITAC and AST."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, transcription"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://verbit.ai/"
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+        - name: "Rev"
+          homepage_url: "https://www.rev.com/"
+          description: "提供 AI 与人工转写、字幕和多语种字幕的服务商，其平台目前主打面向法律案件的 AI 功能 / Provider of AI and human transcription, captions and subtitles, whose platform now centres on AI features for legal case work."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, transcription"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.rev.com/"
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+        - name: "NCAM 国家无障碍媒体中心 National Center for Accessible Media (GBH)"
+          homepage_url: "https://www.wgbh.org/foundation/what-we-do/ncam"
+          description: "GBH 于 1991 年设立的研究与咨询机构，推动字幕、音频描述等数字媒体无障碍 / Research, development and consulting group founded at GBH in 1991 to make digital media, including captions and audio description, accessible."
+          extra:
+            summary_tags: "听障, deaf/HoH, 视障, blind, media"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.wgbh.org/foundation/what-we-do/ncam"
+        - name: "光明影院（中国传媒大学）"
+          homepage_url: "https://www.bjwmb.gov.cn/yw/10118902.html"
+          description: "中国传媒大学师生 2017 年发起的无障碍电影公益项目，在对白间隙插入画面讲述，已制作 800 余部；2026-12 在联合国总部放映 / Accessible film project started in 2017 at Communication University of China, adding narration between dialogue; 800+ films made, screened at UN HQ in Dec 2026."
+          extra:
+            summary_tags: "视障, blind, 中国, China, audio description, film"
+            annotations:
+              kind: "program"
+              region: "CN"
+              status: "active"
+              source: "https://www.jianhuadaily.com/20261206/381136"
+- name: "合规与服务市场 Compliance & Services"
+  subcategories:
+    - name: "平台与咨询 Platforms & Consulting"
+      items:
+        - name: "Deque Systems"
+          homepage_url: "https://www.deque.com/"
+          description: "美国数字无障碍公司，提供 axe 平台（DevTools、Monitor、开源 axe-core）、审计、VPAT 与 Deque University 培训 / U.S. digital accessibility company offering the axe platform (DevTools, Monitor, open-source axe-core), audits, VPATs and Deque University training."
+          extra:
+            summary_tags: "通用, cross-disability, audit, training"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.deque.com/"
+        - name: "Level Access"
+          homepage_url: "https://www.levelaccess.com/"
+          description: "美国无障碍平台与服务商，曾与 eSSENTIAL Accessibility 合并，2024-03-20 完成对 UserWay 的收购 / U.S. accessibility platform and services firm, formerly merged with eSSENTIAL Accessibility, which completed its acquisition of UserWay on 20 March 2024."
+          extra:
+            summary_tags: "通用, cross-disability, audit, monitoring"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.levelaccess.com/news/level-access-completes-acquisition-of-userway-signaling-the-next-evolution-of-digital-accessibility/"
+        - name: "Siteimprove"
+          homepage_url: "https://www.siteimprove.com/"
+          description: "丹麦数字内容平台公司，提供网站与 PDF 无障碍监测与修复并维护开源 Alfa 引擎，现以 Siteimprove.ai 品牌呈现 / Danish content platform offering web and PDF accessibility monitoring and remediation and maintaining the open-source Alfa engine; now branded Siteimprove.ai."
+          extra:
+            summary_tags: "通用, cross-disability, monitoring, PDF"
+            annotations:
+              kind: "org"
+              region: "DK"
+              status: "active"
+              source: "https://www.siteimprove.com/"
+        - name: "TPGi (Vispero)"
+          homepage_url: "https://vispero.com/"
+          description: "Vispero 旗下的数字无障碍品牌，提供审计、ARC 平台与免费 CCA；tpgi.com 现已跳转至 vispero.com / Vispero's digital accessibility brand offering audits, the ARC platform and the free CCA; tpgi.com now redirects to vispero.com."
+          extra:
+            summary_tags: "通用, cross-disability, audit, monitoring"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://vispero.com/"
+        - name: "Evinced"
+          homepage_url: "https://www.evinced.com/"
+          description: "AI 驱动的 Web 与移动应用无障碍测试公司，提供 Mobile/Web Flow Analyzer 及可接入 XCUITest、Espresso、Appium 的 SDK / AI-driven web and mobile accessibility testing company offering Mobile and Web Flow Analyzers and SDKs that plug into XCUITest, Espresso and Appium."
+          extra:
+            summary_tags: "通用, cross-disability, iOS, Android, web"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.evinced.com/"
+          second_path: ["测试与评估 Testing & Evaluation / 移动与原生测试 Mobile & Native Testing"]
+        - name: "Allyant"
+          homepage_url: "https://www.allyant.com/"
+          description: "美国无障碍服务商，提供审计、扫描、VPAT、PDF 修复（CommonLook）及盲文、触觉图、大字等替代格式 / U.S. accessibility provider of audits, scanning, VPATs, PDF remediation (CommonLook) and alternative formats such as braille, tactile and large print."
+          extra:
+            summary_tags: "视障, blind, 通用, cross-disability, PDF, braille"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.allyant.com/"
+        - name: "AudioEye"
+          homepage_url: "https://www.audioeye.com/"
+          description: "美国网站无障碍平台，结合脚本自动修复、监测、审计与法律保障服务；已收购 Equally AI / U.S. web accessibility platform combining script-based automated fixes, monitoring, audits and legal assurance; it has acquired Equally AI."
+          extra:
+            summary_tags: "通用, cross-disability, web, monitoring"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.audioeye.com/equallyai/"
+          second_path: ["合规与服务市场 Compliance & Services / 叠加插件 Overlays"]
+        - name: "UsableNet"
+          homepage_url: "https://usablenet.com/"
+          description: "美国数字无障碍公司，提供 AQA 测试平台、审计与修复，并定期发布美国无障碍诉讼统计 / U.S. digital accessibility firm offering the AQA testing platform, audits and remediation, and publishing regular U.S. accessibility lawsuit reports."
+          extra:
+            summary_tags: "通用, cross-disability, audit, litigation data"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.w3.org/WAI/standards-guidelines/act/implementations/"
+        - name: "Silktide"
+          homepage_url: "https://silktide.com/"
+          description: "英国网站治理平台，按 WCAG 与 ARIA 检测网页和 PDF，并提供免费浏览器工具栏与无障碍指数 / UK website governance platform testing pages and PDFs against WCAG and ARIA, with a free browser toolbar and an Accessibility Index."
+          extra:
+            summary_tags: "通用, cross-disability, monitoring, PDF"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://silktide.com/"
+        - name: "Pope Tech"
+          homepage_url: "https://pope.tech/"
+          description: "基于 WebAIM WAVE 引擎的网站与 Canvas 课程无障碍扫描平台，结合引导式人工测试与培训 / Accessibility scanning platform for websites and Canvas courses built on WebAIM's WAVE engine, combined with guided manual testing and training."
+          extra:
+            summary_tags: "通用, cross-disability, education, monitoring"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://pope.tech/"
+        - name: "Acquia Web Governance (formerly Monsido)"
+          homepage_url: "https://www.acquia.com/products/acquia-optimize"
+          description: "Acquia 的网站无障碍与质量监测产品，源自其收购的 Monsido（monsido.com 现跳转至 Acquia），曾称 Acquia Optimize / Acquia's site accessibility and quality monitoring product, from its acquisition of Monsido (monsido.com now redirects to Acquia); formerly Acquia Optimize."
+          extra:
+            summary_tags: "通用, cross-disability, monitoring, CMS"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://monsido.com/"
+        - name: "BrowserStack Accessibility Testing"
+          homepage_url: "https://www.browserstack.com/accessibility-testing"
+          description: "BrowserStack 的无障碍测试套件，Spectra 规则引擎结合 AI，并可在真实设备上运行 NVDA、VoiceOver、TalkBack / BrowserStack's accessibility suite with the Spectra rule engine and AI agents, plus NVDA, VoiceOver and TalkBack testing on real devices."
+          extra:
+            summary_tags: "视障, blind, 通用, cross-disability, web, mobile"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.browserstack.com/accessibility-testing"
+        - name: "TetraLogical"
+          homepage_url: "https://tetralogical.com/"
+          description: "伦敦的小型无障碍专业公司，提供审计、咨询与培训，侧重培养客户自身的无障碍能力 / Small London-based accessibility specialist offering audits, consultancy and training focused on building clients' own capability."
+          extra:
+            summary_tags: "通用, cross-disability, 英国, UK, consulting"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://tetralogical.com/"
+        - name: "Intopia"
+          homepage_url: "https://intopia.digital/"
+          description: "澳大利亚残障者主导的社会企业，提供无障碍策略、审计、VPAT 报告、残障用户研究与培训 / Disability-led Australian social enterprise offering accessibility strategy, audits, VPAT-based reports, user research with disabled people and training."
+          extra:
+            summary_tags: "通用, cross-disability, 澳大利亚, Australia, consulting"
+            annotations:
+              kind: "org"
+              region: "AU"
+              status: "active"
+              source: "https://intopia.digital/"
+        - name: "AccessiWay"
+          homepage_url: "https://www.accessiway.com/"
+          description: "欧洲数字无障碍合规服务商，提供审计与真人用户测试，团队持 IAAP 认证 / European digital accessibility compliance provider offering audits and testing with real users, with IAAP-certified experts."
+          extra:
+            summary_tags: "通用, cross-disability, EU, consulting"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.accessiway.com/it"
+        - name: "BarrierBreak"
+          homepage_url: "https://www.barrierbreak.com/"
+          description: "印度孟买的数字无障碍公司，提供 A11yNow 平台、A11yInspect 测试工具及审计、VPAT 与培训 / Mumbai-based accessibility company offering the A11yNow platform, A11yInspect testing tools, audits, VPAT/ACRs and training."
+          extra:
+            summary_tags: "通用, cross-disability, 印度, India, consulting"
+            annotations:
+              kind: "org"
+              region: "IN"
+              status: "active"
+              source: "https://www.barrierbreak.com/"
+        - name: "Access42"
+          homepage_url: "https://access42.net/"
+          description: "法国数字无障碍合作社，提供 RGAA、WCAG、EN 301 549 审计、项目陪伴、残障用户研究与培训 / French cooperative offering RGAA, WCAG and EN 301 549 audits, project support, user research with disabled people and training."
+          extra:
+            summary_tags: "通用, cross-disability, 法国, France, RGAA"
+            annotations:
+              kind: "org"
+              region: "FR"
+              status: "active"
+              source: "https://access42.net/"
+        - name: "ミツエーリンクス Mitsue-Links"
+          homepage_url: "https://www.mitsue.co.jp/service/accessibility/"
+          description: "日本网站制作公司，提供依据 WCAG 与 JIS X 8341-3 的无障碍诊断、建站与视频无障碍制作及读屏培训 / Japanese web agency offering accessibility audits against WCAG and JIS X 8341-3, accessible site and video production, and screen reader training."
+          extra:
+            summary_tags: "通用, cross-disability, 日本, Japan, JIS X 8341-3"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://www.mitsue.co.jp/service/accessibility/"
+        - name: "联谛信息无障碍 Link Accessibility"
+          homepage_url: "https://www.linkacce.com/"
+          description: "深圳的信息无障碍社会企业，2016 年由信息无障碍研究会团队发起，提供产品无障碍测试整改、适老化与 EAA/ADA 出海合规服务 / Shenzhen accessibility social enterprise started in 2016 by the CAPA team, offering testing and remediation, age-friendly design and EAA/ADA compliance support."
+          extra:
+            summary_tags: "视障, blind, 老年, aging, 中国, China, App"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.linkacce.com/about-us"
+    - name: "叠加插件 Overlays"
+      items:
+        - name: "accessiBe"
+          homepage_url: "https://accessibe.com/"
+          description: "销售 accessWidget 叠加插件及扫描与人工服务；FTC 2025-04 终裁命令其支付 100 万美元，并禁止无证据宣称自动工具可使网站符合 WCAG / Sells the accessWidget overlay plus scanning and services; an April 2025 FTC final order imposed $1M and bars unsupported WCAG-conformance claims."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, web"
+            annotations:
+              kind: "product"
+              region: "IL"
+              status: "active"
+              source: "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million"
+        - name: "UserWay"
+          homepage_url: "https://userway.org/"
+          description: "AI 无障碍小部件（overlay）及监测工具，2024-03 被 Level Access 收购，专家服务现由 Level Access 提供 / AI accessibility widget (overlay) and monitoring tools; acquired by Level Access in March 2024, with expert services now delivered by Level Access."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, web"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.levelaccess.com/news/level-access-completes-acquisition-of-userway-signaling-the-next-evolution-of-digital-accessibility/"
+        - name: "EqualWeb"
+          homepage_url: "https://www.equalweb.com/"
+          description: "提供网站 AI 无障碍小部件（overlay）及相关审计服务的公司 / Company offering an AI website accessibility widget (overlay) and related audit services."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, web"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "unknown"
+              source: "https://www.equalweb.com/"
+        - name: "Equally AI"
+          homepage_url: "https://equally.ai/"
+          project: "archived"
+          description: "AI 无障碍小部件与合规工具；已被 AudioEye 收购，equally.ai 现跳转至 AudioEye，免费 ARIA 检查器停用 / AI accessibility widget and compliance tools; acquired by AudioEye, equally.ai now redirects there, accounts were migrated and its free ARIA checker retired."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, web"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "archived"
+              source: "https://www.audioeye.com/equallyai/"
+        - name: "Recite Me"
+          homepage_url: "https://reciteme.com/"
+          description: "英国盖茨黑德公司的网站辅助工具栏，提供朗读、翻译与显示调整，另有网站检查与 PDF 修复服务 / Website assistive toolbar from a Gateshead, UK company, offering text-to-speech, translation and display adjustments, plus site checks and PDF remediation."
+          extra:
+            summary_tags: "认知, cognitive, 低视力, low vision, toolbar, web"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://reciteme.com/"
+          second_path: ["辅助技术软件 Assistive Software / 认知与阅读辅助 Cognitive & Reading Aids"]
+        - name: "ReachDeck"
+          homepage_url: "https://www.everway.com/products/reachdeck/"
+          description: "Everway（原 Texthelp，texthelp.com 现跳转至 Everway）的网站辅助工具栏，提供朗读、翻译、图片词典与页面简化 / Website toolbar from Everway (formerly Texthelp, whose site now redirects) offering read-aloud, translation, a picture dictionary and page simplification."
+          extra:
+            summary_tags: "认知, cognitive, 低视力, low vision, toolbar, web"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://www.everway.com/products/reachdeck/"
+          second_path: ["辅助技术软件 Assistive Software / 认知与阅读辅助 Cognitive & Reading Aids"]
+        - name: "Ally by Elementor"
+          homepage_url: "https://elementor.com/products/ally-web-accessibility/"
+          description: "Elementor 的 WordPress 无障碍插件，检查 180 多项问题、给出 AI 修复建议并添加访客调整小部件，自称无法保证完全合规 / Elementor's WordPress plugin: checks 180+ issues, suggests AI fixes and adds a visitor adjustment widget, while stating it cannot certify full compliance."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, WordPress"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://elementor.com/products/ally-web-accessibility/"
+        - name: "Overlay Fact Sheet"
+          homepage_url: "https://overlayfactsheet.com/en/"
+          description: "无障碍从业者与残障用户联署的声明，阐述 overlay 的技术局限与隐私风险，主张从源头修复，已有 1,048 人签署 / Statement signed by accessibility practitioners and disabled users explaining overlays' technical limits and privacy risks and urging fixes at the source; 1,048 signatories."
+          extra:
+            summary_tags: "通用, cross-disability, overlay, advocacy"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://overlayfactsheet.com/en/"
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+    - name: "合规文档 Conformance Reports"
+      items:
+        - name: "VPAT (Voluntary Product Accessibility Template)"
+          homepage_url: "https://www.itic.org/policy/accessibility/vpat"
+          description: "ITI 提供的免费无障碍符合性报告模板，填写后形成 ACR；最新为 2.5Rev（2025-04），有 508、EN 301 549、WCAG 与国际版 / ITI's free template for documenting product accessibility as an ACR; latest is 2.5Rev (April 2025) in 508, EN 301 549, WCAG and International editions."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, procurement, Section 508"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "active"
+              source: "https://www.itic.org/policy/accessibility/vpat"
+        - name: "OpenACR"
+          homepage_url: "https://gsa.github.io/openacr/"
+          repo_url: "https://github.com/GSA/openacr"
+          description: "美国 GSA 维护的机器可读无障碍符合性报告格式与编辑器；主分支最近一次提交为 2024-03-12 / Machine-readable Accessibility Conformance Report format and editor maintained by U.S. GSA; the latest commit on its main branch dates from 12 March 2024."
+          extra:
+            specification: true
+            summary_tags: "通用, cross-disability, procurement, machine-readable"
+            annotations:
+              kind: "standard"
+              region: "US"
+              status: "unknown"
+              source: "https://api.github.com/repos/GSA/openacr/commits"
+        - name: "W3C 无障碍声明生成器 W3C Accessibility Statement Generator"
+          homepage_url: "https://www.w3.org/WAI/planning/statements/generator/"
+          repo_url: "https://github.com/w3c/wai-statements"
+          description: "W3C WAI 的表单式工具，生成可下载的网站无障碍声明，填写的信息只保存在浏览器本地 / W3C WAI form-based tool that generates a downloadable accessibility statement; the information entered stays in the browser."
+          extra:
+            summary_tags: "通用, cross-disability, accessibility statement"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/planning/statements/generator/"
+        - name: "Apple 无障碍营养标签 Apple Accessibility Nutrition Labels"
+          homepage_url: "https://support.apple.com/en-us/123073"
+          description: "App Store 于 2025 年推出的无障碍信息标签，开发者按苹果标准自行声明支持 VoiceOver、更大字体等九项功能 / App Store accessibility labels introduced in 2025: developers self-declare support for nine features, such as VoiceOver and Larger Text, against Apple's criteria."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, 听障, deaf/HoH, iOS, App Store"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://developer.apple.com/videos/play/tech-talks/111433/"
+        - name: "Section508.gov ACR 指南 Section508.gov ACR guidance"
+          homepage_url: "https://www.section508.gov/sell/acr/"
+          description: "美国 GSA 面向联邦供应商的 ACR 指南，说明如何基于 VPAT 编制并公开 ACR，并指向 OpenACR 编辑器 / U.S. GSA guidance for federal vendors on preparing and publishing ACRs from the VPAT, pointing to the OpenACR editor."
+          extra:
+            summary_tags: "通用, cross-disability, procurement, Section 508"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/sell/acr/"
+        - name: "欧盟无障碍声明范本 EU Model Accessibility Statement"
+          homepage_url: "https://eur-lex.europa.eu/eli/dec_impl/2018/1523/oj/eng"
+          description: "欧盟委员会实施决定 (EU) 2018/1523 规定的公共部门网站与应用无障碍声明范本，须列明符合程度与反馈途径 / Commission Implementing Decision (EU) 2018/1523 setting the model accessibility statement for public-sector sites and apps, including conformance status and feedback routes."
+          extra:
+            summary_tags: "通用, cross-disability, EU, public sector"
+            annotations:
+              kind: "law"
+              region: "EU"
+              status: "active"
+              source: "https://eur-lex.europa.eu/eli/dec_impl/2018/1523/oj/eng"
+        - name: "Microsoft 无障碍符合性报告 Microsoft Accessibility Conformance Reports"
+          homepage_url: "https://www.microsoft.com/en-us/accessibility/conformance-reports"
+          description: "微软产品 ACR 的检索中心，多采用 ITI VPAT 格式，覆盖 Section 508、WCAG 与 EN 301 549 / Searchable hub of Microsoft product ACRs, mostly in ITI VPAT format, covering Section 508, WCAG and EN 301 549."
+          extra:
+            summary_tags: "通用, cross-disability, procurement"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.microsoft.com/en-us/accessibility/conformance-reports"

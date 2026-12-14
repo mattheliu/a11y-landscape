@@ -1,0 +1,1716 @@
+# Fragment 02: 辅助技术软件 Assistive Software + AI 与视觉助手 AI & Visual Assistance
+# Compiled 2026-12-13. Every item verified via its homepage or search results naming the official site.
+- name: "辅助技术软件 Assistive Software"
+  subcategories:
+    - name: "读屏 Screen Readers"
+      items:
+        - name: "NVDA"
+          homepage_url: "https://www.nvaccess.org/"
+          repo_url: "https://github.com/nvaccess/nvda"
+          project: "open-source"
+          description: "Windows 上免费开源的读屏软件，由澳大利亚非营利组织 NV Access 维护，2026 年末最新版为 2026.3.x。/ Free, open-source Windows screen reader maintained by the Australian charity NV Access; latest release line is 2026.3.x."
+          extra:
+            summary_tags: "视障, blind, Windows, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.nvaccess.org/"
+        - name: "JAWS"
+          homepage_url: "https://support.freedomscientific.com/Downloads/JAWS/JAWSWhatsNew?version=2026"
+          description: "Vispero（Freedom Scientific 品牌，2026 年起改用 Vispero 品牌）的 Windows 商业读屏；2026 版在美国须登录 Vispero 账户。/ Commercial Windows screen reader from Vispero (ex-Freedom Scientific brand); the 2026 release requires a Vispero account in the US."
+          extra:
+            summary_tags: "视障, blind, Windows, commercial"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://blog.freedomscientific.com/whats-new-in-jaws-zoomtext-and-fusion-2026/"
+        - name: "Fusion"
+          homepage_url: "https://www.freedomscientific.com/"
+          description: "Vispero 将 ZoomText 放大与 JAWS 读屏合二为一的 Windows 商业软件，面向同时需要放大与读屏的用户。/ Vispero's commercial Windows product combining ZoomText magnification with the JAWS screen reader for users who need both."
+          second_path: ["辅助技术软件 Assistive Software / 放大与低视力 Magnification & Low Vision"]
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, Windows"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://blog.freedomscientific.com/whats-new-in-jaws-zoomtext-and-fusion-2026/"
+        - name: "Narrator 讲述人"
+          homepage_url: "https://www.microsoft.com/en-us/windows/tips/narrator"
+          description: "Windows 内置读屏软件，支持语音、盲文显示器与自然语音，Win+Ctrl+Enter 启动。/ Screen reader built into Windows, with speech, braille display and natural-voice support; toggled with Win+Ctrl+Enter."
+          extra:
+            summary_tags: "视障, blind, Windows, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/windows/chapter-1-introducing-narrator-7fe8fd72-541f-4536-7658-bfc37ddaf9c6"
+        - name: "VoiceOver"
+          homepage_url: "https://support.apple.com/guide/voiceover/welcome/mac"
+          description: "苹果全平台内置读屏，支持手势、语音与盲文输出，并可借助端侧 AI 描述图像与界面元素。/ Apple's built-in screen reader across its platforms, with gestures, speech and braille output, plus on-device AI recognition of images and unlabeled UI."
+          extra:
+            summary_tags: "视障, blind, iOS, macOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/vision/"
+        - name: "TalkBack"
+          homepage_url: "https://support.google.com/accessibility/android/answer/6283677"
+          repo_url: "https://github.com/google/talkback"
+          project: "open-source"
+          description: "Android 内置读屏，提供手势导航、语音与盲文支持；Google 以 Apache-2.0 公开其开源版本代码。/ Android's built-in screen reader with gesture navigation, speech and braille; Google publishes an open-source (Apache-2.0) incarnation of its code."
+          extra:
+            summary_tags: "视障, blind, Android, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://github.com/google/talkback"
+        - name: "Orca"
+          homepage_url: "https://orca.gnome.org/"
+          repo_url: "https://gitlab.gnome.org/GNOME/orca"
+          project: "open-source"
+          description: "GNOME 项目的自由开源读屏软件，通过 AT-SPI 为 Linux 桌面提供语音与盲文访问。/ Free, open-source screen reader from the GNOME project, giving speech and braille access to the Linux desktop via AT-SPI."
+          extra:
+            summary_tags: "视障, blind, Linux, GNOME"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://orca.gnome.org/"
+        - name: "ChromeVox"
+          homepage_url: "https://support.google.com/chromebook/answer/7031755"
+          description: "ChromeOS 内置读屏（Ctrl+Alt+Z 开关），支持盲文显示器、PDF 与数学朗读；已不再作为 Chrome 扩展提供。/ ChromeOS built-in screen reader (Ctrl+Alt+Z) with braille display, PDF and math support; no longer offered as a Chrome extension."
+          extra:
+            summary_tags: "视障, blind, ChromeOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/chromebook/answer/7031755"
+        - name: "Speakup"
+          homepage_url: "http://www.linux-speakup.org/"
+          project: "open-source"
+          description: "并入 Linux 内核主线的控制台读屏，可从开机到关机朗读文本控制台，支持硬件与软件语音合成器（GPL）。/ Console screen reader in the mainline Linux kernel that speaks the text console from boot to shutdown, driving hardware and software synthesizers (GPL)."
+          extra:
+            summary_tags: "视障, blind, Linux, console"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.kernel.org/doc//Documentation/admin-guide/spkguide.txt"
+        - name: "Emacspeak"
+          homepage_url: "https://github.com/tvraman/emacspeak"
+          repo_url: "https://github.com/tvraman/emacspeak"
+          project: "open-source"
+          description: "为 Emacs 全面加入语音的「有声桌面」，使用听觉图标与语音格式化（Aural CSS）呈现结构。/ Speech interface that turns Emacs into a complete audio desktop, using auditory icons and audio formatting (Aural CSS) to convey structure."
+          extra:
+            summary_tags: "视障, blind, Emacs, Linux"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/tvraman/emacspeak"
+        - name: "Fenrir"
+          homepage_url: "https://git.stormux.org/storm/fenrir"
+          repo_url: "https://git.stormux.org/storm/fenrir"
+          project: "open-source"
+          description: "模块化的 Linux TTY 控制台读屏（Python，LGPL-3.0）；开发已从 GitHub 迁至 Stormux 自建 Gitea。/ Modular Linux TTY console screen reader (Python, LGPL-3.0); development moved from GitHub to Stormux's self-hosted Gitea."
+          extra:
+            summary_tags: "视障, blind, Linux, console"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/chrys87/fenrir"
+        - name: "Odilia"
+          homepage_url: "https://github.com/odilia-app/odilia"
+          repo_url: "https://github.com/odilia-app/odilia"
+          project: "open-source"
+          description: "以 Rust 编写的 Linux 桌面新读屏，基于 AT-SPI 与 speech-dispatcher，仍处早期开发阶段。/ New Linux desktop screen reader written in Rust on AT-SPI and speech-dispatcher; still in early development."
+          extra:
+            summary_tags: "视障, blind, Linux, Rust"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/odilia-app/odilia"
+        - name: "解说读屏 Jieshuo (Commentary Screen Reader)"
+          homepage_url: "https://jieshuo.ltd/"
+          description: "国内开发者的 Android 第三方读屏，内置 OCR、图像描述、翻译与插件，分中文版与国际版，未上架 Google Play。/ Third-party Android screen reader from a Chinese developer with OCR, image description, translation and plug-ins; Chinese and international editions, not on Google Play."
+          extra:
+            summary_tags: "视障, blind, Android, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://jieshuo.ltd/"
+        - name: "点明安卓 Dianming Android"
+          homepage_url: "http://www.dmrjkj.com/"
+          description: "南京点明软件科技出品的安卓/鸿蒙读屏套件，含输入法、通讯、读书等约 30 款视障专用应用。/ Android and HarmonyOS screen-reader suite from Nanjing Dianming Software, bundling about 30 apps for blind users (input method, calls, reading, etc.)."
+          extra:
+            summary_tags: "视障, blind, Android, HarmonyOS, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "http://www.dmrjkj.com/software_detail.do?id=1"
+        - name: "天坦读屏 TBack"
+          homepage_url: "https://www.tatans.cn/"
+          description: "宁波天坦信息技术出品的安卓读屏，提供自定义手势、快捷菜单、内置 TTS 与通知播报，另有天坦输入法。/ Android screen reader from Ningbo Tiantan with custom gestures, shortcut menus, built-in TTS and notification reading; companion input method available."
+          extra:
+            summary_tags: "视障, blind, Android, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://www.tatans.cn/product.html"
+        - name: "争渡读屏 ZDSR"
+          homepage_url: "https://www.zdsr.com/"
+          description: "国产 Windows 读屏软件，提供免费授权与付费授权（在线、加密锁、局域网），支持多通道朗读与低视力功能。/ Chinese Windows screen reader with free and paid licences (online, dongle, LAN), multi-channel speech and low-vision support."
+          extra:
+            summary_tags: "视障, blind, Windows, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://www.zdsr.com/purchase/"
+        - name: "保益悦听 Baoyi Yueting"
+          homepage_url: "http://www.bjbyhd.com/"
+          description: "北京保益互动科技出品的安卓与电脑读屏，付费解锁完整设置；电脑版 2026 年 11 月升级至 v12.2。/ Android and Windows screen readers from Beijing Baoyi Interactive; full settings require payment; the PC version reached v12.2 in Nov 2026."
+          extra:
+            summary_tags: "视障, blind, Android, Windows, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "http://www.bjbyhd.com/"
+        - name: "阳光读屏 Sunshine Screen Reader"
+          homepage_url: "http://www.mwyg123.com/"
+          description: "中国盲文出版社开发的 Windows 读屏软件；其专业版是盲文编辑器，用于残联、盲校等印制盲文文件。/ Windows screen reader developed by China Braille Press; its Professional edition is a braille editor used by disability federations and schools for the blind."
+          second_path: ["辅助技术软件 Assistive Software / 盲文软件 Braille Software"]
+          extra:
+            summary_tags: "视障, blind, Windows, 盲文, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "http://www.downcc.com/soft/113429.html"
+        - name: "心智无障碍助手 Xinzhi Accessibility Assistant"
+          homepage_url: "https://sj.qq.com/appdetail/com.aaa.xzhd.xzreader.voiceback"
+          description: "北京心智互动科技的安卓读屏，源自科大讯飞公益计划，内置讯飞语音库、语音识别与输入法，免费使用；暂无独立官网。/ Free Android screen reader from Beijing Xinzhi Interactive, born of an iFLYTEK charity programme, bundling iFLYTEK voices, ASR and an input method; no standalone website."
+          extra:
+            summary_tags: "视障, blind, Android, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://sj.qq.com/appdetail/com.aaa.xzhd.xzreader.voiceback"
+        - name: "Prudence Screen Reader"
+          homepage_url: "https://play.google.com/store/apps/details?id=com.prudence.reader"
+          description: "免费的 Android 第三方读屏，定位为响应更快的 TalkBack 替代品，支持手势、语音命令与 OCR，2026 年仍在更新。/ Free third-party Android screen reader positioned as a more responsive TalkBack alternative, with gestures, voice commands and OCR; still updated in 2026."
+          extra:
+            summary_tags: "视障, blind, Android"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://accessibleandroid.com/app/prudence-screen-reader/"
+        - name: "HarmonyOS 屏幕朗读 Screen Reader"
+          homepage_url: "https://consumer.huawei.com/cn/support/content/zh-cn16025853/"
+          description: "华为自主研发、内置于 HarmonyOS 的读屏功能，提供触摸语音反馈、手势、智能识别播报与隐藏屏幕内容。/ Huawei's own screen reader built into HarmonyOS, with touch speech feedback, gestures, AI image/text recognition and a screen curtain."
+          extra:
+            summary_tags: "视障, blind, HarmonyOS, 中国, built-in"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://consumer.huawei.com/cn/support/content/zh-cn16100513/"
+        - name: "NVDA 中文社区 NVDA Chinese Community"
+          homepage_url: "https://www.nvdacn.com/"
+          description: "志愿者运营的 NVDA 中文社区，负责翻译、国内镜像源、插件与「懒人版」预配置发行，并向上游贡献。/ Volunteer-run Chinese NVDA community providing translations, a domestic mirror, add-ons and a preconfigured build, and contributing upstream."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "视障, blind, Windows, 中国, community"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://nvdacn.com/index.php/about.html"
+        - name: "Window-Eyes"
+          homepage_url: "http://www.gwmicro.com/"
+          project: "archived"
+          description: "GW Micro 的 Windows 读屏（约 1995 年起），被 VFO（现 Vispero）收购后于 2017 年 5 月停止开发与销售，用户被引导转向 JAWS。/ GW Micro's Windows screen reader (from c. 1995); after VFO (now Vispero) acquired it, development and sales ended in May 2017, steering users to JAWS."
+          extra:
+            summary_tags: "视障, blind, Windows, discontinued"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "archived"
+              source: "https://blogs.ucl.ac.uk/digital-education/2017/06/08/window-eyes-discontinued/"
+    - name: "放大与低视力 Magnification & Low Vision"
+      items:
+        - name: "ZoomText"
+          homepage_url: "https://support.freedomscientific.com/Downloads/ZoomText/ZoomTextWhatsNew?version=2026"
+          description: "Vispero 出品的 Windows 屏幕放大与朗读软件，2026 版起在美国须登录 Vispero 账户。/ Windows screen magnifier and reader from Vispero; from the 2026 release a Vispero account sign-in is required in the US."
+          extra:
+            summary_tags: "低视力, low vision, Windows, commercial"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://blog.freedomscientific.com/whats-new-in-jaws-zoomtext-and-fusion-2026/"
+        - name: "Dolphin SuperNova"
+          homepage_url: "https://yourdolphin.com/supernova"
+          description: "英国 Dolphin 的 Windows 套件：SuperNova 放大、放大+语音、放大+读屏，专业版含 Dolphin ScreenReader。/ Windows suite from UK-based Dolphin: SuperNova Magnifier, Magnifier & Speech, Magnifier & Screen Reader; Professional licences add Dolphin ScreenReader."
+          second_path: ["辅助技术软件 Assistive Software / 读屏 Screen Readers"]
+          extra:
+            summary_tags: "低视力, low vision, 视障, blind, Windows"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://yourdolphin.com/supernova"
+        - name: "Windows Magnifier 放大镜"
+          homepage_url: "https://support.microsoft.com/en-us/accessibility/windows/magnifier/chapter-1-introducing-magnifier"
+          description: "Windows 内置屏幕放大工具，提供全屏、停靠与镜头视图及朗读功能，Win+加号启动。/ Built-in Windows screen magnifier with full-screen, docked and lens views plus read-aloud; started with Win+Plus."
+          extra:
+            summary_tags: "低视力, low vision, Windows, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/accessibility/windows/magnifier/chapter-1-introducing-magnifier"
+        - name: "Windows Contrast Themes 对比度主题"
+          homepage_url: "https://support.microsoft.com/en-us/windows/change-color-contrast-in-windows-fedc744c-90ac-69df-aed5-c8a90125e696"
+          description: "Windows 高对比度/对比度主题，可自定义背景、文本、链接等配色，左 Alt+左 Shift+PrtScn 快速切换。/ Windows high-contrast (contrast themes) mode with customizable colours for background, text and links; toggled with Left Alt+Left Shift+PrtScn."
+          extra:
+            summary_tags: "低视力, low vision, Windows, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/windows/change-color-contrast-in-windows-fedc744c-90ac-69df-aed5-c8a90125e696"
+        - name: "Apple Zoom 缩放"
+          homepage_url: "https://support.apple.com/guide/iphone/zoom-iph3e2e367e/ios"
+          description: "苹果设备内置屏幕放大，支持全屏、窗口与分屏模式及跟随焦点；在 Vision Pro 上还可放大周围环境。/ Apple's built-in screen magnifier with full-screen, window and split modes and focus following; on Vision Pro it can also magnify surroundings."
+          extra:
+            summary_tags: "低视力, low vision, iOS, macOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/vision/"
+        - name: "Apple Magnifier 放大器"
+          homepage_url: "https://www.apple.com/accessibility/vision/"
+          description: "苹果相机放大器应用，含滤镜与冻结画面，以及检测模式（人、门）、文字检测、指读朗读与阅读模式。/ Apple's camera magnifier app with filters and freeze-frame, plus Detection Mode (people, doors), Text Detection, Point and Speak and Reader Mode."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "低视力, low vision, 视障, blind, iOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/vision/"
+        - name: "Android Magnification 放大功能"
+          homepage_url: "https://support.google.com/accessibility/android/answer/6006949"
+          description: "Android 内置放大功能，支持全屏、临时与局部放大、键盘快捷键及光标跟随。/ Android's built-in magnification with full-screen, temporary and partial-screen modes, keyboard shortcuts and cursor following."
+          extra:
+            summary_tags: "低视力, low vision, Android, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/6006949"
+        - name: "Dark Reader"
+          homepage_url: "https://darkreader.org/"
+          repo_url: "https://github.com/darkreader/darkreader"
+          project: "open-source"
+          description: "开源浏览器扩展，为任意网站生成暗色主题并可调亮度、对比度与棕褐色，支持 Chrome、Firefox、Safari、Edge。/ Open-source browser extension that generates dark themes for any website with adjustable brightness, contrast and sepia; for Chrome, Firefox, Safari and Edge."
+          extra:
+            summary_tags: "低视力, low vision, 光敏, browser extension"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://darkreader.org/"
+        - name: "Atkinson Hyperlegible"
+          homepage_url: "https://www.brailleinstitute.org/freefont/"
+          description: "美国 Braille Institute 为低视力读者设计的免费字体，强化易混字符的区分；2025 年推出 Next 版，另有等宽 Mono 版。/ Free typeface from Braille Institute designed for low-vision readers by making confusable characters distinct; Next (2025) and monospaced Mono versions followed."
+          extra:
+            summary_tags: "低视力, low vision, typography, font"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://www.brailleinstitute.org/freefont/"
+        - name: "KMag"
+          homepage_url: "https://apps.kde.org/kmag/"
+          repo_url: "https://invent.kde.org/accessibility/kmag"
+          project: "open-source"
+          description: "KDE 的 Linux 屏幕局部放大小工具（GPL-2.0+）。/ KDE's small Linux utility for magnifying part of the screen (GPL-2.0+)."
+          extra:
+            summary_tags: "低视力, low vision, Linux, KDE"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://apps.kde.org/kmag/"
+    - name: "盲文软件 Braille Software"
+      items:
+        - name: "Liblouis"
+          homepage_url: "https://liblouis.io/"
+          repo_url: "https://github.com/liblouis/liblouis"
+          project: "open-source"
+          description: "开源多语种盲文翻译库（LGPL），NVDA、Orca、JAWS 等采用；已进入维护模式，计划 2027 年 11 月末版后由 louis-rs 接替。/ Open-source braille translation library (LGPL) used by NVDA, Orca and JAWS; in maintenance mode, succeeded by louis-rs after a last release planned for Nov 2027."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, library"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "ending"
+              source: "https://liblouis.io/"
+        - name: "louis-rs"
+          homepage_url: "https://github.com/liblouis/louis-rs"
+          repo_url: "https://github.com/liblouis/louis-rs"
+          project: "open-source"
+          description: "Liblouis 的纯 Rust 净室重写，沿用同一套盲文表并通过几乎全部测试，2026 年 11 月发布首个 beta（0.4.0）。/ Clean-room pure-Rust reimplementation of Liblouis using the same braille tables and passing nearly all its tests; first beta (0.4.0) in Nov 2026."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, Rust"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://liblouis.io/"
+        - name: "Liblouisutdml"
+          homepage_url: "https://github.com/liblouis/liblouisutdml"
+          repo_url: "https://github.com/liblouis/liblouisutdml"
+          project: "open-source"
+          description: "基于 Liblouis 的开源库，将 XML、HTML 与纯文本排版为可直接压印的盲文，附 file2brl 命令行工具。/ Open-source companion to Liblouis that formats XML, HTML and text into embosser-ready braille, with the file2brl CLI."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, embossing"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/liblouis/liblouisutdml"
+        - name: "BRLTTY"
+          homepage_url: "https://brltty.app/"
+          repo_url: "https://github.com/brltty/brltty"
+          project: "open-source"
+          description: "为 Linux/Unix 控制台（及 Android、Windows）驱动可刷新盲文显示器的后台程序，含 BrlAPI（LGPL-2.1+），2026 年 4 月发布 6.9.1。/ Daemon driving refreshable braille displays for Linux/Unix consoles (also Android, Windows), with BrlAPI (LGPL-2.1+); 6.9.1 released April 2026."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, Linux"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/brltty/brltty"
+        - name: "Duxbury Braille Translator (DBT)"
+          homepage_url: "https://www.duxburysystems.com/"
+          description: "Duxbury Systems 的商业盲文翻译排版软件（Windows/Mac），支持 180 多种语言及 UEB、Nemeth 数学盲文。/ Commercial braille translation and formatting software (Windows/Mac) from Duxbury Systems, covering 180+ languages plus UEB and Nemeth math."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, publishing"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.duxburysystems.com/"
+        - name: "BrailleBlaster"
+          homepage_url: "https://www.brailleblaster.org/"
+          repo_url: "https://github.com/aphtech/brailleblaster"
+          project: "open-source"
+          description: "美国盲人印刷所 APH 的盲文转写软件，基于 Liblouis 处理 NIMAS/EPUB 教材，2025 年 3.0 版起以 GPL-3.0 开源。/ Braille transcription software from APH built on Liblouis for NIMAS/EPUB textbooks; open-sourced under GPL-3.0 with v3.0 in March 2025."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, education"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://github.com/aphtech/brailleblaster"
+        - name: "RoboBraille"
+          homepage_url: "https://www.robobraille.org/"
+          description: "自 2004 年起提供的在线文件转换服务，可将文件转为盲文等无障碍格式，现由丹麦 Sensus ApS 运营。/ Online file-conversion service (since 2004) turning files into braille and other accessible formats; operated by Denmark's Sensus ApS."
+          second_path: ["内容与出版 Content & Publishing / 文档无障碍 Documents"]
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, documents"
+            annotations:
+              kind: "service"
+              region: "EU"
+              status: "active"
+              source: "https://www.robobraille.org/"
+        - name: "MathCAT"
+          homepage_url: "https://github.com/daisy/MathCAT"
+          repo_url: "https://github.com/daisy/MathCAT"
+          project: "open-source"
+          description: "DAISY 联盟托管的开源库（MIT），把 MathML 转为多语种语音、Nemeth/UEB 等数学盲文与导航，用于 NVDA、JAWS。/ Open-source library (MIT) hosted by DAISY that turns MathML into multilingual speech, Nemeth/UEB and other math braille, and navigation; used in NVDA and JAWS."
+          second_path: ["内容与出版 Content & Publishing / 数学图表与科学 Math, Charts & STEM"]
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, math, STEM"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/daisy/MathCAT"
+        - name: "Apple Braille Access & Braille Screen Input"
+          homepage_url: "https://www.apple.com/accessibility/vision/"
+          description: "苹果系统盲文功能：触屏盲文输入、盲文显示器支持，以及把设备变为盲文笔记本的 Braille Access。/ Apple's braille features: touchscreen Braille Screen Input, braille display support and Braille Access, a built-in braille notetaker with BRF and math codes."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, iOS, macOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/vision/"
+        - name: "TalkBack Braille Keyboard 盲文键盘"
+          homepage_url: "https://support.google.com/accessibility/android/answer/9728765"
+          description: "TalkBack 内置的六点盲文触屏键盘，支持背屏与桌面模式、一级/二级盲文与多语言。/ Six-dot braille touchscreen keyboard built into TalkBack, with screen-away and tabletop modes, grade 1/grade 2 braille and multiple languages."
+          extra:
+            summary_tags: "视障, blind, 盲文, braille, Android"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/9728765"
+    - name: "替代输入与语音控制 Alternative Input & Voice Control"
+      items:
+        - name: "Apple Voice Control 语音控制"
+          homepage_url: "https://support.apple.com/en-us/111778"
+          description: "iOS/iPadOS/macOS 内置的全语音操控，可通过名称、编号与网格叠层点击任意界面元素，首次下载后可离线使用。/ Built-in full voice control on iOS, iPadOS and macOS, targeting any UI element via name, number or grid overlays; works offline after a one-time download."
+          extra:
+            summary_tags: "肢体, mobility, iOS, macOS, built-in, voice"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.apple.com/en-us/111778"
+        - name: "Apple Switch Control 切换控制"
+          homepage_url: "https://www.apple.com/accessibility/mobility/"
+          description: "苹果设备内置开关扫描访问，可用外接开关、游戏手柄、头部动作或口腔声音操作。/ Apple's built-in switch scanning access, operated with adaptive switches, game controllers, head gestures or mouth sounds."
+          extra:
+            summary_tags: "肢体, mobility, iOS, macOS, built-in, switch"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/mobility/"
+        - name: "Apple Eye Tracking & Head Tracking"
+          homepage_url: "https://www.apple.com/accessibility/mobility/"
+          description: "iPhone/iPad 内置眼动追踪与头部追踪，用前置摄像头移动指针并以面部动作或停留触发操作，无需额外硬件。/ Built-in eye tracking and head tracking on iPhone and iPad, using the front camera to move a pointer and trigger actions via facial gestures or dwell, without extra hardware."
+          extra:
+            summary_tags: "肢体, mobility, iOS, built-in, eye gaze"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/mobility/"
+        - name: "Google Voice Access"
+          homepage_url: "https://support.google.com/accessibility/android/answer/6151848"
+          description: "Google 的 Android 语音操控应用，可用口令点击、滚动、输入与导航，免手操作设备。/ Google's Android app for operating a device hands-free by voice: tapping, scrolling, typing and navigating with spoken commands."
+          extra:
+            summary_tags: "肢体, mobility, Android, voice"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/6151848"
+        - name: "Android Switch Access 开关控制"
+          homepage_url: "https://support.google.com/accessibility/android/answer/6122836"
+          description: "Android 内置开关访问，用外接开关、键盘或机身按键扫描高亮并选择屏幕项目，替代触屏。/ Android's built-in switch access: scan and select on-screen items with external switches, a keyboard or device buttons instead of the touchscreen."
+          extra:
+            summary_tags: "肢体, mobility, Android, built-in, switch"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/6122836"
+        - name: "Windows Voice Access 语音访问"
+          homepage_url: "https://support.microsoft.com/en-us/accessibility/windows/voice-access/set-up-voice-access"
+          description: "Windows 11 内置语音操控；2024 年 9 月起在 22H2 及更高版本取代已于 2023 年 12 月弃用的 Windows 语音识别（WSR）。/ Windows 11's built-in voice control; from Sept 2024 it replaced Windows Speech Recognition (deprecated Dec 2023) on 22H2 and later."
+          extra:
+            summary_tags: "肢体, mobility, Windows, built-in, voice"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/windows/use-voice-recognition-in-windows-83ff75bd-63eb-0b6c-18d4-6fae94050571"
+        - name: "Windows Eye Control 眼控"
+          homepage_url: "https://support.microsoft.com/en-us/accessibility/windows/eye-control/get-started-with-eye-control-in-windows"
+          description: "Windows 内置眼控功能，配合 Tobii 等眼动仪通过启动板控制鼠标、键盘与文字转语音。/ Built-in Windows eye control that, with a supported eye tracker such as Tobii, drives mouse, keyboard and text-to-speech from a launchpad."
+          extra:
+            summary_tags: "肢体, mobility, Windows, built-in, eye gaze"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/accessibility/windows/eye-control/eye-control-basics-in-windows"
+        - name: "Dragon Professional Anywhere"
+          homepage_url: "https://dragon.nuance.com/en-us/dragon-professional-anywhere"
+          description: "Nuance（微软旗下）Dragon 语音识别听写产品线的云端企业版，广泛被肢体障碍者用作免手输入工具。/ Cloud-hosted enterprise edition of Nuance's (Microsoft) Dragon speech-recognition dictation line, widely used as hands-free input by people with mobility impairments."
+          extra:
+            summary_tags: "肢体, mobility, Windows, dictation, commercial"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://dragon.nuance.com/en-us/dragon-professional-anywhere"
+        - name: "Talon Voice"
+          homepage_url: "https://talonvoice.com/"
+          description: "免手操作电脑的输入系统，结合语音命令与听写、眼动追踪与口腔声音（如弹舌点击），支持 macOS、Windows、Linux。/ Hands-free computer input combining voice commands and dictation, eye tracking and mouth noises (pop to click); for macOS, Windows and Linux."
+          extra:
+            summary_tags: "肢体, mobility, RSI, voice, eye gaze, coding"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://talonvoice.com/"
+        - name: "Cursorless"
+          homepage_url: "https://www.cursorless.org/"
+          repo_url: "https://github.com/cursorless-dev/cursorless"
+          project: "open-source"
+          description: "基于 Talon 的 VS Code 结构化语音编程扩展（MIT），为屏幕上每个词元加标记以便口述编辑代码。/ Talon-based VS Code extension (MIT) for structural voice coding that decorates every on-screen token so code can be edited by speech."
+          extra:
+            summary_tags: "肢体, mobility, RSI, voice, coding"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/cursorless-dev/cursorless"
+        - name: "Caster"
+          homepage_url: "https://github.com/dictation-toolbox/Caster"
+          repo_url: "https://github.com/dictation-toolbox/Caster"
+          project: "open-source"
+          description: "基于 Dragonfly 的开源语音编程与无障碍工具包，可配合 Dragon、Kaldi 或 Windows 语音识别控制应用、鼠标与键盘。/ Open-source Dragonfly-based voice programming and accessibility toolkit controlling apps, mouse and keyboard with Dragon, Kaldi or Windows Speech Recognition."
+          extra:
+            summary_tags: "肢体, mobility, voice, coding, Windows"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/dictation-toolbox/Caster"
+        - name: "nerd-dictation"
+          homepage_url: "https://github.com/ideasman42/nerd-dictation"
+          repo_url: "https://github.com/ideasman42/nerd-dictation"
+          project: "open-source"
+          description: "基于 VOSK 的 Linux 桌面离线听写单文件脚本（GPL-3.0），以模拟按键输出识别文本。/ Single-file offline dictation script for desktop Linux built on VOSK (GPL-3.0), typing recognised text as simulated keystrokes."
+          extra:
+            summary_tags: "肢体, mobility, Linux, dictation, offline"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ideasman42/nerd-dictation"
+        - name: "Dasher"
+          homepage_url: "https://github.com/dasher-project/dasher"
+          repo_url: "https://github.com/dasher-project/dasher"
+          project: "open-source"
+          description: "以缩放与语言模型预测实现的开源文字输入法（GPL-2.0），只需极少的肢体动作即可较快输入。/ Open-source zooming, predictive text-entry system (GPL-2.0) allowing fast typing with very limited physical input."
+          extra:
+            summary_tags: "肢体, mobility, text entry, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/dasher-project/dasher"
+        - name: "OptiKey"
+          homepage_url: "https://github.com/OptiKey/OptiKey"
+          repo_url: "https://github.com/OptiKey/OptiKey"
+          project: "open-source"
+          description: "免费开源的 Windows 屏幕键盘（GPL-3.0），可用眼动仪、鼠标或摄像头实现完整电脑控制与语音输出，面向渐冻症等用户。/ Free, open-source Windows on-screen keyboard (GPL-3.0) for full computer control and speech via eye tracker, mouse or webcam, built for people with MND/ALS."
+          extra:
+            summary_tags: "肢体, mobility, 言语, speech, eye gaze, Windows"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/OptiKey/OptiKey"
+        - name: "Enable Viacam (eViacam)"
+          homepage_url: "https://eviacam.crea-si.com/"
+          repo_url: "https://github.com/cmauri/eviacam"
+          project: "open-source"
+          description: "免费开源的头控鼠标替代软件（GPL-3.0），用普通摄像头追踪头部移动指针并支持停留点击，适用于 Windows 与 Linux。/ Free, open-source head-controlled mouse replacement (GPL-3.0) that moves the pointer via an ordinary webcam with dwell clicking; Windows and Linux."
+          extra:
+            summary_tags: "肢体, mobility, webcam, Windows, Linux"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://eviacam.crea-si.com/"
+        - name: "EVA Facial Mouse"
+          homepage_url: "https://github.com/cmauri/eva_facial_mouse"
+          repo_url: "https://github.com/cmauri/eva_facial_mouse"
+          project: "open-source"
+          description: "eViacam 团队的开源 Android 面部鼠标（GPL-3.0），用前置摄像头追踪面部操控指针；近年更新不明。/ Open-source Android facial mouse (GPL-3.0) from the eViacam team, steering a pointer by tracking the face with the front camera; recent maintenance unclear."
+          extra:
+            summary_tags: "肢体, mobility, Android, camera"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "unknown"
+              source: "https://github.com/cmauri/eva_facial_mouse"
+        - name: "Project GameFace"
+          homepage_url: "https://github.com/google/project-gameface"
+          repo_url: "https://github.com/google/project-gameface"
+          project: "archived"
+          description: "Google 开源的头部与面部表情控制鼠标项目（Apache-2.0，含 Windows 与 Android 版），仓库已于 2025 年 9 月 5 日归档。/ Google's open-source head- and facial-gesture mouse control (Apache-2.0, Windows and Android builds); the repository was archived on 5 Sept 2025."
+          extra:
+            summary_tags: "肢体, mobility, gaming, MediaPipe, discontinued"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "archived"
+              source: "https://github.com/google/project-gameface"
+    - name: "字幕与语音 Captions, ASR & TTS"
+      items:
+        - name: "Android Live Caption 实时字幕"
+          homepage_url: "https://support.google.com/accessibility/android/answer/9350862"
+          description: "Android 端侧实时字幕，可为视频、播客、语音消息与通话生成字幕，支持表情化字幕、翻译与文字回复来电。/ On-device Android captions for videos, podcasts, audio messages and calls, with expressive captions, translation and typed call replies."
+          extra:
+            summary_tags: "听障, deaf/HoH, Android, built-in, captions"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/9350862"
+        - name: "Live Transcribe 实时转写"
+          homepage_url: "https://support.google.com/accessibility/android/answer/9158064"
+          description: "Google 的 Android 实时语音转文字应用，可标注门铃等声音、下载离线语言包，并支持 ASL 手语转文字。/ Google's Android app transcribing speech and labelling sounds in real time, with offline language packs and an ASL sign-to-text mode."
+          extra:
+            summary_tags: "听障, deaf/HoH, Android, captions"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/9158064"
+        - name: "Windows Live Captions 实时辅助字幕"
+          homepage_url: "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio"
+          description: "Windows 11（22H2+）系统级端侧实时字幕，音频不离开设备；Copilot+ PC 可将 40 多种语言翻译成英文或简体中文。/ System-wide on-device live captions in Windows 11 (22H2+), with audio never leaving the device; Copilot+ PCs translate 40+ languages into English or Simplified Chinese."
+          extra:
+            summary_tags: "听障, deaf/HoH, Windows, built-in, captions"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio"
+        - name: "Apple Live Captions 实时字幕"
+          homepage_url: "https://www.apple.com/accessibility/hearing/"
+          description: "苹果设备端侧实时转写通话、媒体与面对面对话的字幕功能。/ Apple's on-device real-time transcription of calls, media audio and in-person conversations."
+          extra:
+            summary_tags: "听障, deaf/HoH, iOS, macOS, built-in, captions"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/hearing/"
+        - name: "Ava"
+          homepage_url: "https://www.ava.me/"
+          description: "面向聋人与听障者的字幕服务，结合 AI 实时字幕与人工校对（Ava Scribe），并提供 ASL 口译、会议字幕与打字转语音。/ Captioning service for deaf and hard-of-hearing people combining AI live captions with human-reviewed Ava Scribe, plus ASL interpreting, meeting captions and type-to-speak."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, iOS, Android, web"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.ava.me/"
+        - name: "Otter.ai"
+          homepage_url: "https://otter.ai/"
+          description: "通用 AI 会议记录与实时转写服务，带说话人识别；官网未以无障碍定位，但常被听障者用作实时字幕。/ General AI meeting-notes and live transcription service with speaker identification; not marketed for accessibility, but commonly used by deaf/HoH people as live captions."
+          extra:
+            summary_tags: "听障, deaf/HoH, captions, transcription"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://otter.ai/"
+        - name: "Rogervoice"
+          homepage_url: "https://www.rogervoice.com/"
+          description: "由聋人创办（2014）的通话字幕应用，以 AI 为来电与面对面对话实时出字幕；在美国为 FCC 认证的 IP CTS 服务商。/ Deaf-founded (2014) call-captioning app using AI for real-time captions of phone calls and face-to-face talk; an FCC-certified IP CTS provider in the US."
+          extra:
+            summary_tags: "听障, deaf/HoH, phone, captions, FR, US"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://www.rogervoice.com/"
+        - name: "InnoCaption"
+          homepage_url: "https://www.innocaption.com/"
+          description: "美国 FCC 认证的 IP 字幕电话服务，可选 AI 或真人速记员实时为通话出字幕，费用由 TRS 基金承担。/ FCC-certified US IP captioned-telephone service offering AI or live-stenographer captions for calls, funded by the TRS fund."
+          extra:
+            summary_tags: "听障, deaf/HoH, phone, captions, US"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.innocaption.com/"
+        - name: "讯飞听见 iFlyrec"
+          homepage_url: "https://www.iflyrec.com/"
+          description: "科大讯飞的 AI 录音转写平台，提供多语种转写、纪要与说话人区分；曾与中国聋协发起听障公益项目。/ iFLYTEK's AI transcription platform with multilingual transcription, minutes and speaker separation; ran a hearing-loss campaign with the China Association of the Deaf."
+          extra:
+            summary_tags: "听障, deaf/HoH, 中国, transcription"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://www.iflyrec.com/"
+        - name: "vivo 听说 vivo Tingshuo"
+          homepage_url: "https://accessibility.vivo.com/list/hear"
+          description: "vivo 面向听障者的实时语音文字互译工具，支持说话人区分、文字放大、离线普通话转写，另有通用版下载（Android 10+）。/ vivo's speech-to-text and text-to-speech tool for deaf/HoH users, with speaker labelling, large text and offline Mandarin; a generic Android 10+ build is offered."
+          extra:
+            summary_tags: "听障, deaf/HoH, Android, 中国, captions"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://www.vivo.com.cn/service/questions/all?categoryId=170&questionId=2056"
+        - name: "Whisper"
+          homepage_url: "https://github.com/openai/whisper"
+          repo_url: "https://github.com/openai/whisper"
+          project: "open-source"
+          description: "OpenAI 开源的多语种语音识别模型（代码与权重均为 MIT），被大量本地字幕与听写无障碍工具采用。/ OpenAI's open multilingual speech-recognition model (code and weights MIT), underpinning many local captioning and dictation accessibility tools."
+          extra:
+            summary_tags: "听障, deaf/HoH, ASR, open source, model"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/openai/whisper"
+        - name: "whisper.cpp"
+          homepage_url: "https://github.com/ggml-org/whisper.cpp"
+          repo_url: "https://github.com/ggml-org/whisper.cpp"
+          project: "open-source"
+          description: "Whisper 的 C/C++ 高性能移植（MIT），可在手机、树莓派与浏览器端离线运行语音识别。/ High-performance C/C++ port of Whisper (MIT) running offline speech recognition on phones, Raspberry Pi and in the browser."
+          extra:
+            summary_tags: "听障, deaf/HoH, ASR, offline, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ggml-org/whisper.cpp"
+        - name: "Vosk"
+          homepage_url: "https://alphacephei.com/vosk/"
+          repo_url: "https://github.com/alphacep/vosk-api"
+          project: "open-source"
+          description: "Alpha Cephei 的离线语音识别工具包，约 50MB 小模型可在树莓派与手机运行，支持中文等 20 多种语言。/ Offline speech-recognition toolkit from Alpha Cephei with ~50MB models for Raspberry Pi and phones, covering 20+ languages including Chinese."
+          extra:
+            summary_tags: "听障, deaf/HoH, 肢体, mobility, ASR, offline"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://alphacephei.com/vosk/"
+        - name: "sherpa-onnx"
+          homepage_url: "https://github.com/k2-fsa/sherpa-onnx"
+          repo_url: "https://github.com/k2-fsa/sherpa-onnx"
+          project: "open-source"
+          description: "新一代 Kaldi 团队的离线语音工具包（Apache-2.0），含 ASR、TTS 与 VAD，并提供可作系统 TTS 引擎的 Android APK。/ Offline speech toolkit from the next-gen Kaldi team (Apache-2.0) with ASR, TTS and VAD, including an Android APK usable as a system TTS engine."
+          extra:
+            summary_tags: "视障, blind, 听障, deaf/HoH, TTS, ASR, offline"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/k2-fsa/sherpa-onnx"
+        - name: "eSpeak NG"
+          homepage_url: "https://github.com/espeak-ng/espeak-ng"
+          repo_url: "https://github.com/espeak-ng/espeak-ng"
+          project: "open-source"
+          description: "小巧的开源共振峰语音合成器（GPL-3.0+），支持 100 多种语言与口音，高语速下仍清晰，是读屏用户常用语音。/ Compact open-source formant speech synthesizer (GPL-3.0+) for 100+ languages and accents, intelligible at high speeds; a staple voice for screen-reader users."
+          extra:
+            summary_tags: "视障, blind, TTS, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/espeak-ng/espeak-ng"
+        - name: "RHVoice"
+          homepage_url: "https://rhvoice.org/"
+          repo_url: "https://github.com/RHVoice/RHVoice"
+          project: "open-source"
+          description: "开源统计参数语音合成器（GPL-2.0），起于俄语，支持 Windows SAPI5、Linux、Android 及 NVDA 驱动。/ Open-source statistical parametric speech synthesizer (GPL-2.0), started for Russian, with Windows SAPI5, Linux, Android and a built-in NVDA driver."
+          extra:
+            summary_tags: "视障, blind, TTS, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/RHVoice/RHVoice"
+        - name: "Piper"
+          homepage_url: "https://github.com/OHF-Voice/piper1-gpl"
+          repo_url: "https://github.com/OHF-Voice/piper1-gpl"
+          project: "open-source"
+          description: "快速本地神经网络 TTS，NVDA 等采用；原 rhasspy/piper 仓库 2025 年 10 月归档，开发转至 OHF-Voice/piper1-gpl（GPL-3.0）并招募维护者。/ Fast local neural TTS used by NVDA; rhasspy/piper was archived in Oct 2025 and work moved to GPL-3.0 OHF-Voice/piper1-gpl, now seeking maintainers."
+          extra:
+            summary_tags: "视障, blind, TTS, offline, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/rhasspy/piper"
+        - name: "Festival Speech Synthesis System"
+          homepage_url: "https://www.cstr.ed.ac.uk/projects/festival/"
+          project: "open-source"
+          description: "爱丁堡大学 CSTR 的通用语音合成框架（X11 类许可），提供多种合成引擎与 FestVox 建声工具，最新免费版为 2.4。/ General speech-synthesis framework from the University of Edinburgh's CSTR (X11-style licence) with multiple synthesis engines and FestVox voice building; latest free release 2.4."
+          extra:
+            summary_tags: "视障, blind, TTS, Linux, open source"
+            annotations:
+              kind: "project"
+              region: "UK"
+              status: "active"
+              source: "https://www.cstr.ed.ac.uk/projects/festival/"
+        - name: "Live Captions (Linux)"
+          homepage_url: "https://github.com/abb128/LiveCaptions"
+          repo_url: "https://github.com/abb128/LiveCaptions"
+          project: "open-source"
+          description: "Linux 桌面本地实时字幕应用（GPL-3.0），目前仅支持英语。/ Linux desktop app providing local live captions (GPL-3.0); English only for now."
+          extra:
+            summary_tags: "听障, deaf/HoH, Linux, captions, offline"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/abb128/LiveCaptions"
+        - name: "Voiceitt"
+          homepage_url: "https://www.voiceitt.com/"
+          description: "面向非典型言语（中风、渐冻症、帕金森、脑瘫等）的个性化语音识别，经录制短语训练后用于听写、合成语音输出与会议字幕。/ Personalised speech recognition for atypical speech (stroke, ALS, Parkinson's, CP), trained on recorded phrases, for dictation, synthesized voice output and meeting captions."
+          second_path: ["辅助技术软件 Assistive Software / 辅助沟通 AAC"]
+          extra:
+            summary_tags: "言语, speech, ASR, atypical speech"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.voiceitt.com/"
+        - name: "Project Relate"
+          homepage_url: "https://sites.research.google/relate/"
+          description: "Google Research 面向非标准言语者的 Android 测试版，录制 500 句后生成个人识别模型；目前暂停接收新用户。/ Google Research beta Android app that builds a personal speech model for people with non-standard speech from 500 phrases; not accepting new users."
+          extra:
+            summary_tags: "言语, speech, ASR, Android, atypical speech"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "unknown"
+              source: "https://sites.research.google/relate/"
+        - name: "Speech Accessibility Project"
+          homepage_url: "https://speechaccessibilityproject.beckman.illinois.edu/"
+          description: "伊利诺伊大学贝克曼研究所牵头、五大科技公司支持的项目，采集残障相关言语数据以改进语音识别，数据可申请使用。/ UIUC Beckman Institute project backed by Amazon, Apple, Google, Meta and Microsoft, collecting disability-related speech to improve ASR; data on application."
+          second_path: ["研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"]
+          extra:
+            summary_tags: "言语, speech, 听障, deaf/HoH, dataset, ASR"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://speechaccessibilityproject.beckman.illinois.edu/"
+    - name: "辅助沟通 AAC"
+      items:
+        - name: "Proloquo2Go"
+          homepage_url: "https://www.assistiveware.com/products/proloquo2go"
+          description: "AssistiveWare 的符号式 AAC 应用（iPhone/iPad/Apple Watch/Mac），含 2.7 万多个符号与 Crescendo 词汇，支持多语种语音。/ Symbol-based AAC app from AssistiveWare for iPhone, iPad, Apple Watch and Mac, with 27,000+ symbols, Crescendo vocabulary and multilingual voices."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, iOS, macOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.assistiveware.com/products/proloquo2go"
+        - name: "TD Snap"
+          homepage_url: "https://us.tobiidynavox.com/pages/td-snap"
+          description: "Tobii Dynavox 的 AAC 软件，提供 Core First、Motor Plan、PODD 等页面集，支持眼控、触屏与开关访问。/ AAC software from Tobii Dynavox with page sets such as Core First, Motor Plan and PODD, supporting eye gaze, touch and switch access."
+          extra:
+            summary_tags: "言语, speech, 肢体, mobility, eye gaze"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://us.tobiidynavox.com/pages/td-snap"
+        - name: "Grid (Smartbox Grid 3)"
+          homepage_url: "https://smartboxaac.com/ukie/grid-software/"
+          description: "英国 Smartbox 的 AAC 与电脑/环境控制软件，支持 40 多种语言及眼控、开关、触屏；Windows 版 Grid 3，另有 iPad 版。/ AAC and computer/environment-control software from UK-based Smartbox, 40+ languages, eye-gaze, switch and touch access; Grid 3 for Windows plus an iPad app."
+          second_path: ["辅助技术软件 Assistive Software / 替代输入与语音控制 Alternative Input & Voice Control"]
+          extra:
+            summary_tags: "言语, speech, 肢体, mobility, Windows, iPad"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://smartboxaac.com/ukie/grid-software/"
+        - name: "LAMP Words for Life"
+          homepage_url: "https://prc-saltillo.com/apps"
+          description: "PRC-Saltillo 基于 Minspeak 运动规划理念的 iOS AAC 应用；该公司还提供 TouchChat、Unity AAC 与 Dialogue AAC。/ iOS AAC app from PRC-Saltillo built on Minspeak motor-planning vocabulary; the company also offers TouchChat, Unity AAC and Dialogue AAC."
+          extra:
+            summary_tags: "言语, speech, autism, iOS"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://prc-saltillo.com/apps"
+        - name: "Cboard"
+          homepage_url: "https://www.cboard.io/"
+          repo_url: "https://github.com/cboard-org/cboard"
+          project: "open-source"
+          description: "开源 AAC 网页应用（GPL-3.0），以符号与 TTS 帮助言语障碍者沟通，支持离线与开关扫描，提供 50 余种语言。/ Open-source AAC web app (GPL-3.0) using symbols and TTS, with offline use and switch scanning in 50+ languages."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, web, open source"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/cboard-org/cboard"
+        - name: "AsTeRICS Grid (Asterics AAC)"
+          homepage_url: "https://grid.asterics.eu/"
+          repo_url: "https://github.com/asterics/AsTeRICS-Grid"
+          project: "open-source"
+          description: "免费开源网格式 AAC（AGPL-3.0，现名 Asterics AAC），支持离线及触屏/开关/眼控输入与智能家居控制，经费延续至 2028 年。/ Free, open-source grid AAC (AGPL-3.0, now Asterics AAC) with offline use, touch/switch/eye-gaze input and smart-home control; funded through 2028."
+          extra:
+            summary_tags: "言语, speech, 肢体, mobility, web, open source"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://github.com/asterics/AsTeRICS-Grid"
+        - name: "CoughDrop"
+          homepage_url: "https://www.coughdrop.com/"
+          description: "跨平台 AAC 软件（iOS/Android/Windows/网页），提供可成长词汇集、远程示范、眼控/开关访问与学校管理工具。/ Cross-platform AAC software (iOS, Android, Windows, web) with growable vocabulary sets, remote modelling, eye/switch access and team tools."
+          extra:
+            summary_tags: "言语, speech, autism, web"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.coughdrop.com/"
+        - name: "Avaz AAC"
+          homepage_url: "https://www.avazapp.com/"
+          description: "源自印度班加罗尔的图文 AAC 应用（iOS/Android），提供 15 种以上语言并可个性化图片与语音。/ Picture- and text-based AAC app from Bangalore, India (iOS/Android), in 15+ languages with personalised images and audio."
+          extra:
+            summary_tags: "言语, speech, autism, India"
+            annotations:
+              kind: "product"
+              region: "IN"
+              status: "active"
+              source: "https://www.avazapp.com/"
+        - name: "Spoken AAC"
+          homepage_url: "https://www.spokenaac.com/"
+          description: "以 AI 词语预测与 TTS 为核心的 AAC 应用（iOS/Android/Mac），面向自闭症、失语症、中风、渐冻症等无法使用口语者。/ AAC app built on AI word prediction and TTS (iOS, Android, Mac) for people who cannot use their voice due to autism, aphasia, stroke or ALS."
+          extra:
+            summary_tags: "言语, speech, aphasia, iOS, Android"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.spokenaac.com/"
+        - name: "Otsimo AAC"
+          homepage_url: "https://www.otsimo.com/"
+          description: "Otsimo 面向自闭症儿童的应用系列之一，「点按符号、打字、发声」的 AAC 应用，另有特教与言语治疗应用。/ Part of Otsimo's apps for autistic children: a tap-symbols-type-and-speak AAC app alongside special-education and speech-therapy apps."
+          extra:
+            summary_tags: "言语, speech, autism, 认知, cognitive"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.otsimo.com/"
+        - name: "Jellow Communicator"
+          homepage_url: "https://jellow.org/"
+          description: "印度的图标式 AAC 系统，含免费的 Jellow Basic（卡片、网页、Android/iOS、开关访问）及面向成人与失语者的扩展应用。/ Icon-based AAC system from India, with free Jellow Basic (cards, web, Android/iOS, switch access) and add-on apps for adults and people with aphasia."
+          extra:
+            summary_tags: "言语, speech, autism, India"
+            annotations:
+              kind: "product"
+              region: "IN"
+              status: "active"
+              source: "https://jellow.org/"
+        - name: "Look to Speak"
+          homepage_url: "https://experiments.withgoogle.com/looktospeak"
+          description: "Google Creative Lab 2020 年与一位渐冻症艺术家及其言语治疗师共创的 Android 应用，用眼神选择预设短语朗读。/ Android app from Google Creative Lab (2020), co-created with an artist living with MND and her speech therapist, to speak pre-written phrases chosen by eye."
+          second_path: ["辅助技术软件 Assistive Software / 替代输入与语音控制 Alternative Input & Voice Control"]
+          extra:
+            summary_tags: "言语, speech, 肢体, mobility, eye gaze, Android"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://experiments.withgoogle.com/looktospeak"
+        - name: "Apple Live Speech 实时语音"
+          homepage_url: "https://www.apple.com/accessibility/speech/"
+          description: "苹果设备内置的「打字代说」功能，可在通话或面对面交流中朗读输入文字并保存常用短语。/ Apple's built-in type-to-speak feature that speaks typed text during calls or in person, with saved phrases."
+          extra:
+            summary_tags: "言语, speech, iOS, macOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/speech/"
+        - name: "Apple Personal Voice 个人声音"
+          homepage_url: "https://www.apple.com/accessibility/speech/"
+          description: "苹果端侧声音银行功能，录制 10 句短语即可生成近似本人的合成语音，可用于实时语音与第三方 AAC 应用。/ Apple's on-device voice banking: record 10 phrases to create a synthesized voice resembling your own, usable in Live Speech and third-party AAC apps."
+          extra:
+            summary_tags: "言语, speech, ALS, voice banking, iOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/speech/"
+        - name: "SpeakUnique"
+          homepage_url: "https://www.speakunique.co.uk/"
+          description: "提供声音银行平台的语音科技公司，用户可录制、生成并管理个性化合成语音，另开展神经疾病语音生物标志物研究。/ Voice-technology company offering a voice-banking platform to record, generate and manage a personalised synthetic voice, plus vocal-biomarker work for neurological conditions."
+          extra:
+            summary_tags: "言语, speech, MND, voice banking"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://www.speakunique.co.uk/"
+        - name: "Global Symbols"
+          homepage_url: "https://globalsymbols.com/"
+          description: "开放 AAC 符号集平台，收录 Mulberry Symbols 等可自由使用的符号库。/ Platform for openly licensed AAC symbol sets, featuring Mulberry Symbols among others."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, symbols, open content"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://mulberrysymbols.org/"
+        - name: "ARASAAC"
+          homepage_url: "https://arasaac.org/"
+          description: "西班牙阿拉贡辅助沟通门户的开放象形图库（CC BY-NC-SA），被 Cboard、OpenSymbols 等广泛采用。/ Open pictogram library of the Aragonese AAC portal in Spain (CC BY-NC-SA), widely used by Cboard, OpenSymbols and others."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, symbols, open content"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://www.opensymbols.org/"
+        - name: "Mulberry Symbols"
+          homepage_url: "https://mulberrysymbols.org/"
+          description: "面向成人的开放 SVG AAC 符号集（CC BY-SA 4.0），在 GitHub 协作维护，可商用但须署名并同样共享。/ Open SVG AAC symbol set aimed at adults (CC BY-SA 4.0), maintained on GitHub; commercial use allowed with attribution and share-alike."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, symbols, open content"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://mulberrysymbols.org/"
+        - name: "OpenSymbols"
+          homepage_url: "https://www.opensymbols.org/"
+          description: "OpenAAC 倡议下的开放符号检索库，聚合 ARASAAC、Sclera、Mulberry 等 5 万多个符号并提供开放 API。/ Searchable library under the OpenAAC Initiative aggregating 50,000+ symbols from ARASAAC, Sclera, Mulberry and others, with an open API."
+          extra:
+            summary_tags: "言语, speech, symbols, open content, API"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.opensymbols.org/"
+        - name: "Sclera Symbols"
+          homepage_url: "https://www.sclera.be/en/"
+          description: "比利时非营利组织 Sclera 提供的免费象形图（CC BY-NC 2.0），用于沟通与视觉支持。/ Free pictograms (CC BY-NC 2.0) from the Belgian non-profit Sclera, used for communication and visual supports."
+          extra:
+            summary_tags: "言语, speech, 认知, cognitive, symbols"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://www.sclera.be/en/"
+        - name: "Open Board Format (OBF)"
+          homepage_url: "https://www.openboardformat.org/"
+          description: "开放的 AAC 沟通板文件格式规范，旨在让沟通板在不同 AAC 应用间迁移与共享。/ Open file-format specification for AAC communication boards, meant to let boards move and be shared between AAC apps."
+          extra:
+            specification: true
+            summary_tags: "言语, speech, interoperability, format"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.openboardformat.org/"
+        - name: "Widgit Symbols"
+          homepage_url: "https://www.widgit.com/"
+          description: "英国 Widgit Software 的符号集与制作工具（Widgit Online、InPrint 4），用于易读材料、沟通板与标识。/ Symbol set and authoring tools (Widgit Online, InPrint 4) from UK-based Widgit Software, used for easy-read materials, communication boards and signage."
+          second_path: ["辅助技术软件 Assistive Software / 认知与阅读辅助 Cognitive & Reading Aids"]
+          extra:
+            summary_tags: "认知, cognitive, 言语, speech, symbols, easy read"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://www.widgit.com/"
+    - name: "认知与阅读辅助 Cognitive & Reading Aids"
+      items:
+        - name: "Microsoft Immersive Reader 沉浸式阅读器"
+          homepage_url: "https://www.microsoft.com/en-us/education/learning-tools"
+          description: "微软免费阅读辅助工具，内置于 Word、OneNote、Outlook、Edge、Teams 等，用经验证的技巧帮助不同年龄与能力者读写，也提供开发者 SDK。/ Microsoft's free reading tool built into Word, OneNote, Outlook, Edge, Teams and more, applying proven techniques to help readers of any age or ability; also a developer SDK."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, education"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/azure/ai-services/immersive-reader/"
+        - name: "Read&Write"
+          homepage_url: "https://www.everway.com/products/read-and-write-education/"
+          description: "读写辅助工具栏，含朗读、OCR、听写、词语预测与 AI 文本简化；原属 Texthelp，Texthelp 与 n2y 合并后更名 Everway。/ Literacy toolbar with text-to-speech, OCR, dictation, word prediction and AI simplification; formerly Texthelp, now Everway after merging with n2y."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, education"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.everway.com/products/read-and-write-education/"
+        - name: "Kurzweil 3000"
+          homepage_url: "https://www.kurzweiledu.com/"
+          description: "Kurzweil Education（Cambium Learning 旗下）的读写学习辅助软件，提供多语种朗读、听写、标注与学习工具。/ Literacy software from Kurzweil Education (a Cambium Learning brand) with multilingual text-to-speech, dictation, annotation and study tools."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, education"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.kurzweiledu.com/"
+        - name: "BeeLine Reader"
+          homepage_url: "https://www.beelinereader.com/"
+          description: "为文本叠加行间颜色渐变以引导视线换行的阅读辅助，提供浏览器扩展、iOS Safari、PDF 与网站集成。/ Reading aid that overlays colour gradients across lines to guide the eye, available as browser extensions, iOS Safari, PDF viewer and site integrations."
+          extra:
+            summary_tags: "认知, cognitive, ADHD, 阅读障碍, dyslexia, browser extension"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.beelinereader.com/"
+        - name: "Helperbird"
+          homepage_url: "https://www.helperbird.com/"
+          description: "浏览器读写与无障碍助手，提供 40 多种工具：朗读、阅读障碍字体、彩色遮罩、阅读尺与 OCR，核心功能免费。/ Browser reading, writing and accessibility assistant with 40+ tools such as text-to-speech, dyslexia fonts, colour overlays, reading ruler and OCR; core tools free."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, browser extension"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.helperbird.com/"
+        - name: "Goblin Tools"
+          homepage_url: "https://goblin.tools/"
+          description: "一组简单的 AI 小工具（任务拆解、语气改写、时间估计等），用于应对任务过多或过于复杂的时刻，常被神经多样性人群使用。/ Collection of simple AI tools (task breakdown, tone rewriting, time estimates) for when things feel too big; popular with neurodivergent users."
+          extra:
+            summary_tags: "认知, cognitive, ADHD, autism, executive function"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://goblin.tools/"
+        - name: "OpenDyslexic"
+          homepage_url: "https://opendyslexic.org/"
+          description: "免费字体（新版采用 SIL OFL），自称针对阅读障碍常见症状设计；官网未提供疗效数据，研究证据有限。/ Free typeface (newest version under SIL OFL) that describes itself as designed against common dyslexia symptoms; the site offers no efficacy data and evidence is limited."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://opendyslexic.org/"
+        - name: "Lexend"
+          homepage_url: "https://www.lexend.com/"
+          description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading."
+          repo_url: "https://github.com/googlefonts/lexend"
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.lexend.com/"
+        - name: "Inclusion Europe Easy-to-read 易读标准"
+          homepage_url: "https://www.inclusion-europe.eu/easy-to-read/"
+          description: "欧洲智力障碍者组织 Inclusion Europe 发布的多语种易读写作指南与欧洲易读标识，符合指南即可免申请使用标识。/ Multilingual easy-to-read writing guidelines and European Easy-to-Read logo from Inclusion Europe; the logo may be used without permission when the guidelines are followed."
+          second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
+          extra:
+            specification: true
+            summary_tags: "认知, cognitive, intellectual disability, easy read, EU"
+            annotations:
+              kind: "standard"
+              region: "EU"
+              status: "active"
+              source: "https://www.inclusion-europe.eu/easy-to-read/"
+        - name: "Netzwerk Leichte Sprache 德国易读语言网络"
+          homepage_url: "https://www.netzwerk-leichte-sprache.de/ls/"
+          description: "2006 年起推广德语 Leichte Sprache（易读语言）的协会，制定规则、培训审校者与译者并颁发质量标识。/ German association promoting Leichte Sprache (Easy Language) since 2006, publishing rules, training reviewers and translators and awarding a quality seal."
+          extra:
+            summary_tags: "认知, cognitive, intellectual disability, easy read, DE"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.netzwerk-leichte-sprache.de/ls/"
+        - name: "Tiimo"
+          homepage_url: "https://www.tiimoapp.com/"
+          description: "丹麦 Tiimo 由神经多样性人群参与打造的可视化日程应用，含时间轴、专注计时与 AI 任务拆解，2025 年苹果年度 iPhone 应用。/ Visual planner from Denmark's Tiimo, built by and for neurodivergent people, with timelines, focus timers and AI task breakdown; Apple's 2025 iPhone App of the Year."
+          extra:
+            summary_tags: "认知, cognitive, ADHD, autism, planning"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "active"
+              source: "https://www.tiimoapp.com/"
+        - name: "Brain in Hand"
+          homepage_url: "https://braininhand.co.uk/"
+          description: "英国的数字神经多样性支持服务，结合规划应用、一对一教练与按需真人支持，面向自闭症、ADHD 与焦虑人群。/ UK digital neurodiversity support service combining a planning app, one-to-one coaching and on-demand human support for autistic, ADHD and anxious people."
+          extra:
+            summary_tags: "认知, cognitive, autism, ADHD, mental health"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://braininhand.co.uk/"
+        - name: "Apple Assistive Access 辅助访问"
+          homepage_url: "https://www.apple.com/accessibility/cognitive/"
+          description: "iPhone/iPad 的精简界面模式，以大按钮与少量核心应用降低认知负担，面向认知障碍用户。/ Simplified iPhone and iPad interface with large buttons and a few core apps to reduce cognitive load for people with cognitive disabilities."
+          extra:
+            summary_tags: "认知, cognitive, intellectual disability, iOS, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/cognitive/"
+        - name: "Apple Accessibility Reader 辅助功能阅读器"
+          homepage_url: "https://www.apple.com/accessibility/vision/"
+          description: "苹果系统级阅读视图，可在任意应用中自定义字体、颜色与间距，并提供朗读、摘要与翻译。/ Apple's system-wide reading view, available from any app, with custom font, colour and spacing plus read-aloud, summaries and translation."
+          second_path: ["辅助技术软件 Assistive Software / 放大与低视力 Magnification & Low Vision"]
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, 低视力, low vision, built-in"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.apple.com/accessibility/vision/"
+        - name: "Chrome Reading Mode 阅读模式"
+          homepage_url: "https://support.google.com/chrome/answer/14218344"
+          description: "Chrome 桌面版阅读模式，提供去干扰视图、字体/行距/字距与配色调整、朗读高亮及行聚焦。/ Chrome desktop reading mode with a distraction-free view, adjustable font, line height, letter spacing and colours, read-aloud highlighting and line focus."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, 低视力, low vision, browser"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/chrome/answer/14218344"
+        - name: "Voice Dream Reader"
+          homepage_url: "https://www.voicedream.com/"
+          description: "Apple 平台的文本朗读应用，可导入 PDF、EPUB、网页等并离线收听，兼容 VoiceOver 与盲文显示器。/ Text-to-speech reading app for Apple platforms that imports PDFs, EPUBs and web pages for offline listening, compatible with VoiceOver and braille displays."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, 视障, blind, iOS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.voicedream.com/"
+        - name: "NaturalReader"
+          homepage_url: "https://www.naturalreaders.com/"
+          description: "NaturalSoft 的 AI 文本转语音阅读服务（网页、移动端、Chrome 扩展），支持 90 多种语言与阅读障碍字体。/ AI text-to-speech reading service from NaturalSoft (web, mobile, Chrome extension) with 90+ languages and a dyslexia font."
+          extra:
+            summary_tags: "认知, cognitive, 阅读障碍, dyslexia, TTS"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.naturalreaders.com/"
+    - name: "手语技术 Sign Language Tech"
+      items:
+        - name: "Signapse"
+          homepage_url: "https://www.signapse.ai/"
+          description: "英国剑桥的生成式 AI 手语翻译公司，聋人与听人共同组建，提供 BSL/ASL/DGS 视频翻译、直播 API 与英国铁路手语广播。/ Cambridge, UK generative-AI sign-language company with Deaf and hearing staff, offering BSL/ASL/DGS video translation, a streaming API and BSL rail announcements."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, BSL, ASL, AI"
+            annotations:
+              kind: "product"
+              region: "UK"
+              status: "active"
+              source: "https://www.signapse.ai/"
+        - name: "Hand Talk"
+          homepage_url: "https://www.handtalk.me/en/"
+          description: "巴西公司，以虚拟形象将网站与文本译为 Libras/ASL；CB Insights 称其 2025 年被 Sorenson 收购，部分聋人质疑其 ASL 质量。/ Brazilian firm whose avatars translate web content into Libras/ASL; CB Insights reports a 2025 Sorenson acquisition; some Deaf users question its ASL quality."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, Libras, ASL, avatar"
+            annotations:
+              kind: "product"
+              region: "BR"
+              status: "active"
+              source: "https://www.cbinsights.com/company/hand-talk"
+        - name: "Sign-Speak"
+          homepage_url: "https://sign-speak.com/for-enterprises"
+          description: "聋人持股的美国 AI 公司（2020 年成立），提供 ASL 识别转语音/字幕、ASL 数字人与企业 API，定位为补充真人译员。/ Deaf-owned US AI company (2020) offering ASL recognition to speech/captions, an ASL avatar and enterprise APIs, positioned to complement human interpreters."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, ASL, AI"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://sign-speak.com/faq"
+        - name: "PopSign"
+          homepage_url: "https://www.popsign.org/"
+          description: "佐治亚理工与 RIT/NTID 开发、Google 支持的 ASL 学习游戏（Android 测试版），PopSignAI 加入手语识别，面向聋童的听人父母。/ ASL-learning game (Android beta) by Georgia Tech and RIT/NTID with Google support; PopSignAI adds sign recognition, for hearing parents of deaf children."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, ASL, learning, Android"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://www.popsign.org/"
+        - name: "Rylo Translate（原 sign.mt）"
+          homepage_url: "https://rylo.com/sign/translate/"
+          repo_url: "https://github.com/sign/translate"
+          description: "源码公开的实时口语↔手语翻译网页应用（CC BY-NC-SA 4.0，非 OSI 许可），原名 sign.mt，现以 Rylo Translate 名义提供测试版。/ Source-available spoken-to-signed language translation web app (CC BY-NC-SA 4.0, not OSI), formerly sign.mt, now the Rylo Translate beta."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, translation, source-available"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/sign/translate"
+        - name: "SignON"
+          homepage_url: "https://cordis.europa.eu/project/id/101017255"
+          project: "archived"
+          description: "欧盟 Horizon 2020 资助的手语—口语移动翻译项目，强调与聋人社区共创，2021 年 1 月至 2023 年 12 月，已结束。/ EU Horizon 2020-funded sign/spoken language mobile translation project stressing co-creation with Deaf communities; ran Jan 2021 to Dec 2023 and has ended."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, research, EU"
+            annotations:
+              kind: "program"
+              region: "EU"
+              status: "archived"
+              source: "https://cordis.europa.eu/project/id/101017255/reporting"
+        - name: "Spread The Sign"
+          homepage_url: "https://www.spreadthesign.com/en.gb/about/"
+          description: "瑞典非营利组织欧洲手语中心运营的国际多语种手语词典，自 2006 年起建设，含网站与移动应用。/ International multilingual sign-language dictionary run by the non-profit European Sign Language Centre in Sweden since 2006, on the web and mobile."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, dictionary"
+            annotations:
+              kind: "project"
+              region: "EU"
+              status: "active"
+              source: "https://www.spreadthesign.com/en.gb/about/"
+        - name: "ASL Signbank"
+          homepage_url: "https://aslsignbank.com/"
+          description: "康涅狄格大学与加劳德特大学维护的 ASL 词汇库，以 ID gloss 关联手语视频，供 ELAN 语料标注；2025 年 5 月迁至新地址。/ ASL lexical database maintained by UConn and Gallaudet University linking sign videos to ID glosses for ELAN corpus annotation; moved to a new address in May 2025."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, ASL, lexicon, research"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://aslsignbank.com/"
+        - name: "SignWriting"
+          homepage_url: "https://www.signwriting.org/"
+          description: "1974 年创立的手语书写系统，用于 40 多种手语，拥有 ISO 15924 代码 Sgnw；内容 CC BY-SA，符号字体采用 SIL OFL。/ Writing system for sign languages created in 1974 and used for 40+ sign languages, with ISO 15924 code Sgnw; content CC BY-SA and symbol fonts under SIL OFL."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, writing system"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.signwriting.org/"
+        - name: "Signly"
+          homepage_url: "https://signly.co/"
+          description: "为网站提供真人聋人译员录制的 BSL/ASL 手语翻译服务，访客点选文本即可观看手语视频。/ Service adding BSL/ASL translations recorded by Deaf human translators to websites; visitors tap text to see it signed."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, BSL, ASL, web"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://signly.co/"
+        - name: "国家通用手语词典 App National Common Sign Language Dictionary"
+          homepage_url: "https://apps.apple.com/us/app/%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E6%89%8B%E8%AF%AD%E8%AF%8D%E5%85%B8-%E6%89%8B%E8%AF%AD%E4%B8%AD%E7%9A%84-%E6%99%AE%E9%80%9A%E8%AF%9D/id1447603697"
+          description: "《国家通用手语词典》官方数字版（中国残联组织编写，华夏出版社发布），收录 8214 个常用手语词与汉语手指字母。/ Official digital edition of China's National Common Sign Language Dictionary (compiled under CDPF, published by Huaxia Press), with 8,214 signs and the finger alphabet."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, CSL, 中国, dictionary"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://m.app.so.com/detail/index?id=4165150"
+        - name: "百度智能云曦灵 AI 手语平台 Baidu Xiling AI Sign Language Platform"
+          homepage_url: "https://cloud.baidu.com/article/3376942"
+          description: "百度智能云 2022 年推出的 AI 手语数字人平台，可将文本、语音、视频转为手语并支持直播，2025 年入选 ITU AI 向善案例。/ Baidu AI Cloud's sign-language avatar platform (2022) turning text, speech and video into Chinese Sign Language incl. live streams; an ITU AI for Good case in 2025."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, CSL, avatar, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://tech.cnr.cn/techgd/20250710/t20250710_527255327.shtml"
+        - name: "vivo 手语翻译官 vivo Sign Language Translator"
+          homepage_url: "https://wuzhangai.vivo.com/"
+          description: "vivo 无障碍套件中的手语功能，提供手语翻译与手语学习，与 vivo 听说、声音识别等听障辅助功能并列。/ Sign-language feature in vivo's accessibility suite offering sign translation and learning, alongside vivo Tingshuo and sound recognition."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, CSL, Android, 中国"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://wuzhangai.vivo.com/"
+        - name: "Huawei StorySign"
+          homepage_url: "https://www.huawei.com/nz/news/2018/huawei-helps-deaf-children-enjoy-reading-together"
+          description: "华为 2018 年推出的免费 Android 应用，识别绘本文字后由虚拟形象用欧洲多种手语讲故事；近年状况不明。/ Free Android app Huawei launched in 2018: it reads picture-book text and an avatar signs the story in several European sign languages; recent status unclear."
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, children, literacy"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "unknown"
+              source: "https://www.androidauthority.com/huawei-storysign-app-deaf-reading-931161/"
+        - name: "ASL Citizen"
+          homepage_url: "https://www.microsoft.com/en-us/research/project/asl-citizen/"
+          description: "微软研究院牵头、聋人成员全程参与的众包孤立手语识别数据集，约 8.4 万段视频、2700 个 ASL 词。/ Crowdsourced isolated sign-recognition dataset led by Microsoft Research with Deaf team members throughout, about 84,000 videos of ~2,700 ASL signs."
+          second_path: ["研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"]
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, ASL, dataset"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://www.microsoft.com/en-us/research/project/asl-citizen/"
+        - name: "How2Sign"
+          homepage_url: "https://how2sign.github.io/"
+          description: "首个大规模多模态多视角连续 ASL 数据集（80 多小时，CC BY-NC 4.0），由 BSC、UPC、CMU 与加劳德特大学开发。/ First large-scale multimodal, multiview continuous ASL dataset (80+ hours, CC BY-NC 4.0) from BSC, UPC, CMU and Gallaudet University."
+          second_path: ["研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"]
+          extra:
+            summary_tags: "听障, deaf/HoH, sign language, ASL, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://how2sign.github.io/"
+- name: "AI 与视觉助手 AI & Visual Assistance"
+  subcategories:
+    - name: "视觉描述 Visual Interpreters"
+      items:
+        - name: "Be My Eyes / Be My AI"
+          homepage_url: "https://www.bemyeyes.com/"
+          description: "免费应用，经视频连接盲人与 1100 多万志愿者及企业客服，并提供 AI 图像描述 Be My AI 与智能眼镜版本；现拥有 AppleVis。/ Free app connecting blind users by video with 11M+ volunteers and company support, plus Be My AI image description and a smart-glasses edition; now owns AppleVis."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, volunteers, AI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.bemyeyes.com/"
+        - name: "Seeing AI"
+          homepage_url: "https://www.microsoft.com/en-us/ai/seeing-ai"
+          description: "微软与盲人及低视力社区共同设计的免费应用，可朗读文字、描述场景与照片、识别商品与条码（iOS/Android）。/ Free Microsoft app designed with the blind and low-vision community that reads text, describes scenes and photos and identifies products and barcodes (iOS/Android)."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, iOS, Android, AI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://apps.apple.com/us/app/seeing-ai/id999062298"
+        - name: "Google Lookout"
+          homepage_url: "https://support.google.com/accessibility/android/answer/9031274"
+          description: "Google 的 Android 应用，用摄像头识别文字、物体、货币、食品标签与文档，图像模式支持 AI 描述与追问。/ Google's Android app using the camera to identify text, objects, currency, food labels and documents; Images mode offers AI descriptions and follow-up questions."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, Android, AI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://support.google.com/accessibility/android/answer/9031274"
+        - name: "Envision"
+          homepage_url: "https://www.letsenvision.com/"
+          description: "荷兰 AI 视觉辅助应用与智能眼镜；2026 年 10 月宣布若年底无合作方接手，将于 12 月 31 日停止开发，并留下免费离线终版。/ Dutch AI visual-assistance apps and smart glasses; said in Oct 2026 that without a partner, development stops on 31 Dec 2026, leaving a free offline final version."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, smart glasses, AI"
+            annotations:
+              kind: "product"
+              region: "EU"
+              status: "ending"
+              source: "https://www.letsenvision.com/blog/all-we-had-as-far-as-we-could"
+        - name: "Aira"
+          homepage_url: "https://aira.io/"
+          description: "美国按需视觉口译服务，受训真人口译员通过视频为盲人描述环境，合作场所免费；另有 ASL 视频口译与 AI 功能。/ US on-demand visual interpreting: trained human agents describe surroundings by video, free at partner sites; also ASL video interpreting and AI features."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, 听障, deaf/HoH, human interpreters"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://aira.io/"
+        - name: "TapTapSee"
+          homepage_url: "http://taptapseeapp.com/"
+          description: "CloudSight 2012 年推出的拍照识物应用，通过云端图像识别以语音播报照片或短视频内容；近年更新情况不明。/ Photo-identification app launched by CloudSight in 2012 that speaks cloud-recognised descriptions of photos and short videos; recent update activity unclear."
+          extra:
+            summary_tags: "视障, blind, iOS, Android, image recognition"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "unknown"
+              source: "http://taptapseeapp.com/"
+        - name: "Supersense"
+          homepage_url: "https://www.supersense.app/"
+          description: "MIT 衍生公司 Mediate 的盲人扫描应用，自动判断要读取的内容（文字、长文档、货币、条码）并引导对准，多数功能可离线。/ Scanner app for blind users from MIT spin-off Mediate that detects what to read (text, documents, currency, barcodes) and guides camera aim; most features work offline."
+          extra:
+            summary_tags: "视障, blind, iOS, Android, OCR"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "unknown"
+              source: "https://www.supersense.app/"
+        - name: "PiccyBot"
+          homepage_url: "https://www.piccybot.com/"
+          description: "Sparkling Apps 的 AI 图像与视频描述应用（iOS/Android），可选择多种大模型并追问，支持 55 种语言及 Meta 智能眼镜。/ AI image and video description app from Sparkling Apps (iOS/Android) with selectable AI models, follow-up questions, 55 languages and Meta smart-glasses support."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, video description, AI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.piccybot.com/"
+        - name: "Speakaboo"
+          homepage_url: "https://www.speakaboo.app/"
+          description: "iPhone 上的 AI 视觉描述应用，对准即答并可追问，可从操作按钮或快捷指令启动，离线时使用端侧模型。/ iPhone AI visual-description app that answers what the camera sees with follow-up questions, launchable from the Action button or Shortcuts, falling back to on-device models offline."
+          extra:
+            summary_tags: "视障, blind, 低视力, low vision, iOS, AI"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://www.applevis.com/apps/ios/utilities/speakaboo-blind-ai-assistance"
+        - name: "vivo 看见 vivo Kanjian"
+          homepage_url: "https://www.vivo.com.cn/service/questions/all?categoryId=170&questionId=1424"
+          description: "vivo 为视障者打造的 AI 应用，基于蓝心大模型实时播报画面与文字、环境问答与找物，2025 年新增「智能记忆」识人。/ vivo's AI app for blind users on its BlueLM model: live scene and text narration, Q&A and object finding; added Smart Memory person recognition in 2025."
+          extra:
+            summary_tags: "视障, blind, Android, 中国, AI"
+            annotations:
+              kind: "product"
+              region: "CN"
+              status: "active"
+              source: "https://wuzhangai.vivo.com/"
+        - name: "Cash Reader"
+          homepage_url: "https://cashreader.app/"
+          description: "离线纸币识别应用，支持 113 种货币，以语音或可计数振动播报面额，适合盲聋人；免费版仅识别小面额。/ Offline banknote identifier for 113 currencies announcing values by voice or countable vibration, useful for deafblind users; free tier covers only small notes."
+          extra:
+            summary_tags: "视障, blind, 盲聋, deafblind, currency, offline"
+            annotations:
+              kind: "product"
+              region: "global"
+              status: "active"
+              source: "https://cashreader.app/"
+    - name: "智能体与无障碍树 Agents & Accessibility Tree"
+      items:
+        - name: "Playwright MCP"
+          homepage_url: "https://github.com/microsoft/playwright-mcp"
+          repo_url: "https://github.com/microsoft/playwright-mcp"
+          project: "open-source"
+          description: "微软的浏览器自动化 MCP 服务器（Apache-2.0），默认让大模型通过无障碍树快照而非截图操作网页。/ Microsoft's browser-automation MCP server (Apache-2.0) that by default lets LLMs act on pages via accessibility-tree snapshots instead of screenshots."
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, accessibility tree"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/microsoft/playwright-mcp"
+        - name: "Chrome DevTools MCP"
+          homepage_url: "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          repo_url: "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          project: "open-source"
+          description: "Chrome 团队面向编码智能体的 MCP 服务器（Apache-2.0），take_snapshot 基于无障碍树生成页面文本快照，并附无障碍调试技能。/ Chrome team's MCP server for coding agents (Apache-2.0); take_snapshot builds a text snapshot from the a11y tree, and an a11y-debugging skill is included."
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, accessibility tree"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/tool-reference.md"
+        - name: "Axe MCP Server"
+          homepage_url: "https://www.deque.com/axe/mcp-server/"
+          description: "Deque 基于 axe 引擎的 MCP 服务器，供 IDE 中的 AI 编码智能体检测渲染页面并获取修复建议；基础扫描免费。/ Deque's axe-engine MCP server letting AI coding agents in the IDE test rendered pages and get remediation guidance; basic scans free, more with Axe DevTools."
+          second_path: ["测试与评估 Testing & Evaluation / 自动化检测引擎 Automated Checkers"]
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, testing"
+            annotations:
+              kind: "product"
+              region: "US"
+              status: "active"
+              source: "https://www.deque.com/axe/mcp-server/"
+        - name: "A11y MCP"
+          homepage_url: "https://github.com/ronantakizawa/a11ymcp"
+          repo_url: "https://github.com/ronantakizawa/a11ymcp"
+          project: "open-source"
+          description: "非官方开源 MCP 服务器（MIT），基于 axe-core 与 Puppeteer 让大模型按 WCAG 2.0–2.2 检测网址或 HTML、对比度与 ARIA。/ Unofficial open-source MCP server (MIT) using axe-core and Puppeteer so LLMs can test URLs or HTML against WCAG 2.0–2.2, contrast and ARIA."
+          second_path: ["测试与评估 Testing & Evaluation / 自动化检测引擎 Automated Checkers"]
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, testing"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/ronantakizawa/a11ymcp"
+        - name: "Stagehand"
+          homepage_url: "https://github.com/browserbase/stagehand"
+          repo_url: "https://github.com/browserbase/stagehand"
+          project: "open-source"
+          description: "Browserbase 的 AI 浏览器自动化框架（MIT），通过裁剪无障碍树为智能体提供精简页面上下文。/ Browserbase's AI browser-automation framework (MIT) that trims the accessibility tree to give agents compact page context."
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, accessibility tree"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/browserbase/stagehand"
+        - name: "Windows-MCP"
+          homepage_url: "https://github.com/CursorTouch/Windows-MCP"
+          repo_url: "https://github.com/CursorTouch/Windows-MCP"
+          project: "open-source"
+          description: "开源 Windows 桌面 MCP 服务器（MIT），通过 UI Automation 无障碍树而非计算机视觉操控应用。/ Open-source Windows desktop MCP server (MIT) that drives apps through the UI Automation accessibility tree rather than computer vision."
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, Windows, UIA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/CursorTouch/Windows-MCP"
+        - name: "Mobile MCP"
+          homepage_url: "https://github.com/mobile-next/mobile-mcp"
+          repo_url: "https://github.com/mobile-next/mobile-mcp"
+          project: "open-source"
+          description: "iOS/Android 移动端 MCP 服务器（Apache-2.0），以原生无障碍树快照驱动应用，必要时才回退到截图坐标。/ MCP server for iOS and Android (Apache-2.0) that drives apps from native accessibility-tree snapshots, falling back to screenshot coordinates only when needed."
+          second_path: ["测试与评估 Testing & Evaluation / 移动与原生测试 Mobile & Native Testing"]
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, MCP, iOS, Android"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/mobile-next/mobile-mcp"
+        - name: "Microsoft UFO"
+          homepage_url: "https://github.com/microsoft/UFO"
+          repo_url: "https://github.com/microsoft/UFO"
+          project: "open-source"
+          description: "微软的 Windows 桌面智能体框架 UFO²（MIT），结合 Windows UIA 无障碍控件检测与视觉检测执行 GUI 操作。/ Microsoft's Windows desktop agent framework UFO² (MIT), combining Windows UI Automation control detection with visual detection for GUI actions."
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, Windows, UIA"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://github.com/microsoft/UFO"
+        - name: "WebArena"
+          homepage_url: "https://github.com/web-arena-x/webarena"
+          repo_url: "https://github.com/web-arena-x/webarena"
+          project: "open-source"
+          description: "网页智能体基准环境（Apache-2.0），可将无障碍树作为观测输入，推动智能体研究依赖页面的无障碍语义。/ Web-agent benchmark environment (Apache-2.0) that can use the accessibility tree as the observation, making agent research depend on pages' accessibility semantics."
+          second_path: ["研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"]
+          extra:
+            summary_tags: "通用, cross-disability, AI agents, benchmark, accessibility tree"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://github.com/web-arena-x/webarena"
+        - name: "W3C WAI AI and Accessibility Research Symposium 2023"
+          homepage_url: "https://www.w3.org/WAI/research/ai2023/"
+          description: "W3C WAI 2023 年 1 月在线举办的 AI 与无障碍研究研讨会，涵盖计算机视觉、NLP 与机器学习用于无障碍评估，公开全部纪要。/ Online W3C WAI symposium (Jan 2023) on AI and accessibility, covering computer vision, NLP and ML for accessibility evaluation; transcripts published."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "通用, cross-disability, AI, research, W3C"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "archived"
+              source: "https://www.w3.org/WAI/research/ai2023/"

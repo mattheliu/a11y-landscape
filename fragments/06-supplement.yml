@@ -1,0 +1,27 @@
+# Items added after the parallel collection (search budget ran out for some agents).
+- name: "资助与投资 Funding & Investment"
+  subcategories:
+    - name: "投资与加速器 Investors & Accelerators"
+      items:
+        - name: "Adaptation Ventures"
+          homepage_url: "https://adaptation.vc/"
+          description: "美国首个专注残障与无障碍科技的天使投资社群（2025-05 成立），投资残障、神经多样性、照护与诊断方向的早期公司。/ First US angel group dedicated to disability and accessible tech (launched May 2025), backing pre-seed companies in disability, neurodivergence, caregiving and diagnostics."
+          extra:
+            summary_tags: "通用, cross-disability, venture, angel"
+            annotations: {kind: "fund", region: "US", status: "active", source: "https://adaptation.vc/"}
+        - name: "Perkins 创新中心 Perkins Innovation Center"
+          homepage_url: "https://www.perkins.org/innovation/"
+          description: "Perkins 盲校旗下的残障科技（DisabilityTech）中心，原名 Howe Innovation Center；维护残障科技公司数据库并与 MassChallenge 等合办加速项目。/ Perkins School for the Blind's DisabilityTech hub (formerly Howe Innovation Center); maintains a DisabilityTech company database and runs accelerator programmes with partners such as MassChallenge."
+          extra:
+            summary_tags: "视障, 通用, blind, cross-disability, accelerator, market map"
+            annotations: {kind: "program", region: "US", status: "active", source: "https://www.perkins.org/innovation/"}
+- name: "组织与社群 Organizations & Community"
+  subcategories:
+    - name: "辅具获取与服务 AT Access & Services"
+      items:
+        - name: "ATscale"
+          homepage_url: "https://atscalepartnership.org/"
+          description: "推动中低收入国家辅助技术普及的全球跨部门伙伴关系，与 WHO、UNICEF 等合作塑造市场、降低价格。/ Global cross-sector partnership to increase access to assistive technology in low- and middle-income countries, working with WHO, UNICEF and others on market shaping."
+          extra:
+            summary_tags: "通用, cross-disability, global health, LMIC"
+            annotations: {kind: "program", region: "global", status: "active", source: "https://atscalepartnership.org/"}

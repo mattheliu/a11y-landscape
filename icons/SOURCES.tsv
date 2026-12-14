@@ -1,0 +1,739 @@
+# Icons are trademarks of their owners, used only to identify the item; not covered by CC BY 4.0.
+slug	name	icon_source	format	original_px	note
+12306	12306 特殊重点旅客服务				site
+2010-ada-standards-for-accessible-design	2010 ADA Standards for Accessible Design				kind standard
+21st-century-communications-and-video-accessibility-act-cvaa	21st Century Communications and Video Accessibility Act (CVAA)				kind law
+3play-media	3Play Media	https://www.3playmedia.com/apple-touch-icon.png	png	180x180	site
+7invensun	七鑫易维 7invensun				site
+a11y-dialog	a11y-dialog				override: skip (site icon is a person's photo)
+a11y-mcp	A11y MCP				platform host
+a11yjson	A11yJSON				kind standard
+a11ytalks	A11yTalks				site
+a11yto	#a11yTO				site
+aaate-association-for-the-advancement-of-assistive-technolog	AAATE (Association for the Advancement of Assistive Technology in Europe)				override: skip (WordPress default icon)
+abilitynet	AbilityNet	https://abilitynet.org.uk/apple-touch-icon.png	png	180x180	site
+able-player	Able Player	https://github.com/ableplayer (organisation avatar)	png	128x128	site+github:ableplayer
+ablegamers-charity	AbleGamers Charity	https://ablegamers.org/wp-content/uploads/2026/08/ablegamers-logo-icon.png	png	362x376	site
+ablenet	AbleNet	https://cdn11.bigcommerce.com/s-rwcdtzv1dl/product_images/Ablenet%20Favicon%20V2%2032x32.png?t=1598889895	png	32x32	site
+academy-of-accessibility-research-aar	信息无障碍研究院 Academy of Accessibility Research (AAR)	https://www.aar.org.cn/static/templates/home/research/images/icon.jpg	jpg	52x52	site
+access-kit	ACCESS@KIT	https://www.access.kit.edu/img/content/Ringe2.ico	ico	189x203	site
+access42	Access42	https://access42.net/themes/access42/android-chrome-256x256.png	png	256x256	site
+accessibe	accessiBe	https://accessibe.com/wp-content/uploads/2026/01/favicon.png	png	71x64	site
+accessibility-cloud	accessibility.cloud	https://www.accessibility.cloud/apple-touch-icon-precomposed.png	png	120x120	site
+accessibility-club	Accessibility Club	https://accessibility.club/_assets/94c97486298ca34e4047274634b54a6d/Icons/A11yclub.svg?1795637438	svg	128x128	site
+accessibility-for-ontarians-with-disabilities-act-aoda	Accessibility for Ontarians with Disabilities Act (AODA)				kind law
+accessibility-insights-for-android	Accessibility Insights for Android				platform host
+accessibility-insights-for-web	Accessibility Insights for Web	https://accessibilityinsights.io/img/accessibilityinsights.png	png	1200x1200	site
+accessibility-insights-for-windows	Accessibility Insights for Windows	https://accessibilityinsights.io/img/accessibilityinsights.png	png	1200x1200	site
+accessibility-joint-conference-capa	信息无障碍联席会议 Accessibility Joint Conference (CAPA)	https://www.capa.run/static/image/logoA.jpg	png	11614x11614	site
+accessibility-object-model-aom	Accessibility Object Model (AOM)				kind standard
+accessibility-scanner-android	Accessibility Scanner (Android)				shared host, not the item's own site
+accessibility-support-a11ysupport-io	Accessibility Support (a11ysupport.io)				site
+accessibility-test-framework-for-android-atf	Accessibility Test Framework for Android (ATF)				platform host
+accessibilitysnapshot	AccessibilitySnapshot				platform host
+accessible-books-consortium-abc	无障碍图书联盟 Accessible Books Consortium (ABC)	https://cdn.webcms.wipo.int/o/wipo-abc-theme/images/favicon.ico	ico	256x256	site
+accessible-canada-act	Accessible Canada Act				kind law
+accessible-design-foundation-of-japan	共用品推進機構 Accessible Design Foundation of Japan	https://www.kyoyohin.org/favicon.ico	ico	32x32	site
+accessible-games-initiative	Accessible Games Initiative	https://accessiblegames.com/wp-content/uploads/2025/02/favicon-512-252x252.png	png	252x252	site
+accessible-palette	Accessible Palette	https://accessiblepalette.com/favicon.png	png	32x32	site
+accessibleeu-centre	AccessibleEU Centre				government / intergovernmental / restricted-logo host
+accessiway	AccessiWay				site
+accesskit	AccessKit	https://github.com/AccessKit (organisation avatar)	jpg	128x128	site+github:AccessKit
+accesslint	AccessLint				override: skip (too small to read)
+accessmap	AccessMap	https://i0.wp.com/tcat.cs.washington.edu/wp-content/uploads/2017/10/cropped-TCATicon-2.png?fit=192%2C192&ssl=1	png	192x192	site
+accessnow	AccessNow				site
+accessworks-knowbility	AccessWorks (Knowbility)				shared host, not the item's own site
+ace-by-daisy	Ace by DAISY	https://github.com/daisy (organisation avatar)	png	128x128	shared host, not the item's own site
+acm-sigaccess-assets-conference	ACM SIGACCESS & ASSETS Conference	https://sigaccess.hosting.acm.org/sigaccess-wordpress/wp-content/uploads/2013/02/sigACCESSFavicon1.png	png	78x78	site
+acquia-web-governance-formerly-monsido	Acquia Web Governance (formerly Monsido)	https://www.acquia.com/themes/custom/juice/favicon.ico	ico	48x48	site
+act-for-eliminating-discrimination-against-persons-with-disa	障害者差別解消法 Act for Eliminating Discrimination against Persons with Disabilities (Japan)				kind law
+act-rules	ACT Rules				kind standard
+act-rules-accessibility-conformance-testing	ACT Rules (Accessibility Conformance Testing)				kind standard
+ada-title-ii-web-and-mobile-accessibility-rule	ADA Title II Web and Mobile Accessibility Rule				kind law
+adaptation-ventures	Adaptation Ventures	https://adaptation.vc/favicon.png	png	64x64	site
+adobe-acrobat-pro-adobe-acrobat-pro-accessibility-tools	Adobe Acrobat Pro 无障碍工具 Adobe Acrobat Pro accessibility tools				override: skip (company logo, not the product's own icon)
+advanced-bionics	Advanced Bionics				site
+aegisub	Aegisub				override: skip (too small to read)
+ai-ai-suitcase	AI スーツケース AI Suitcase				government / intergovernmental / restricted-logo host
+ai-baidu-xiling-ai-sign-language-platform	百度智能云曦灵 AI 手语平台 Baidu Xiling AI Sign Language Platform	https://bce.bdstatic.com/img/newfavicon.ico	ico	96x96	site
+ai-gap-accessible-by-default-ai-coding	空位：默认无障碍的 AI 编码 Gap: accessible-by-default AI coding				kind gap
+ai-gap-reliable-ai-visual-description	空位：可靠的 AI 视觉描述 Gap: reliable AI visual description				kind gap
+ai-robotics	大艾机器人 AI-Robotics				site
+aira	Aira	https://aira.io/wp-content/uploads/2026/10/Aira_RGB_White_Icon.svg	svg	128x128	site
+airpods-pro-hearing-aid-feature	AirPods Pro 助听功能 Hearing Aid feature				shared host, not the item's own site
+alfa	Alfa				platform host
+ally-by-elementor	Ally by Elementor	https://elementor.com/wp-content/uploads/2025/10/logo-symbol-1.svg	svg	128x128	site
+allyant	Allyant	https://allyant.com/wp-content/uploads/2026/11/Allyant-LLs_inverted-300x300.png	png	300x300	site
+amap-accessible-navigation	高德地图 无障碍导航 Amap Accessible Navigation	https://a.amap.com/pc/static/favicon.ico	ico	64x64	site
+amara	Amara	https://static.amara.org/af306aff/img/apple-touch-icon.png	png	180x180	site
+american-council-of-the-blind-acb	American Council of the Blind (ACB)	https://www.acb.org/sites/default/files/favicon.ico	ico	235x233	site
+american-foundation-for-the-blind-afb	American Foundation for the Blind (AFB)	https://afb.org/themes/custom/afb/favicon.ico	png	1500x1500	site
+americans-with-disabilities-act-ada	Americans with Disabilities Act (ADA)				kind law
+ampetronic	Ampetronic				site
+andi-accessible-name-description-inspector	ANDI (Accessible Name & Description Inspector)				government / intergovernmental / restricted-logo host
+android-accessibility-framework	Android Accessibility Framework				shared host, not the item's own site
+android-lint-android-lint-accessibility-checks	Android Lint 无障碍检查 Android Lint accessibility checks				shared host, not the item's own site
+android-live-caption	Android Live Caption 实时字幕				shared host, not the item's own site
+android-magnification	Android Magnification 放大功能				shared host, not the item's own site
+android-switch-access	Android Switch Access 开关控制				shared host, not the item's own site
+angular-cdk-a11y-angular-aria	Angular CDK a11y & Angular Aria	https://angular.dev/assets/icons/apple-touch-icon.png	png	180x180	site+github:angular
+angular-eslint-template-a11y-rules	angular-eslint (template a11y rules)	https://github.com/angular-eslint (organisation avatar)	png	128x128	github org
+apca-accessible-perceptual-contrast-algorithm	APCA (Accessible Perceptual Contrast Algorithm)	https://git.myndex.com/images/favicons2020/apple-touch-icon-180x180.png?ver=fav20	png	180x180	site
+aph-american-printing-house-for-the-blind	APH 美国盲人印刷所 American Printing House for the Blind	https://www.aph.org/app/themes/mightily/favicon/android-chrome-192x192.png	png	192x192	site
+app	互联网网站/移动互联网应用（APP）适老化通用设计规范				kind standard
+app-national-common-sign-language-dictionary	国家通用手语词典 App National Common Sign Language Dictionary				platform host
+applause-applause-accessibility-testing	Applause 无障碍测试 Applause Accessibility Testing	https://www.applause.com/wp-content/uploads/favicon-96x96-1.png	png	96x96	site
+apple-accessibility-apis-nsaccessibility-uiaccessibility	Apple Accessibility APIs (NSAccessibility / UIAccessibility)				shared host, not the item's own site
+apple-accessibility-reader	Apple Accessibility Reader 辅助功能阅读器				shared host, not the item's own site
+apple-apple-accessibility-nutrition-labels	Apple 无障碍营养标签 Apple Accessibility Nutrition Labels				shared host, not the item's own site
+apple-assistive-access	Apple Assistive Access 辅助访问				shared host, not the item's own site
+apple-braille-access-braille-screen-input	Apple Braille Access & Braille Screen Input				shared host, not the item's own site
+apple-eye-tracking-head-tracking	Apple Eye Tracking & Head Tracking				shared host, not the item's own site
+apple-live-captions	Apple Live Captions 实时字幕				shared host, not the item's own site
+apple-live-speech	Apple Live Speech 实时语音				shared host, not the item's own site
+apple-magnifier	Apple Magnifier 放大器				shared host, not the item's own site
+apple-personal-voice	Apple Personal Voice 个人声音				shared host, not the item's own site
+apple-switch-control	Apple Switch Control 切换控制				shared host, not the item's own site
+apple-voice-control	Apple Voice Control 语音控制				shared host, not the item's own site
+apple-zoom	Apple Zoom 缩放				shared host, not the item's own site
+arasaac	ARASAAC	https://arasaac.org/favicon.ico	ico	256x256	site
+arc-toolkit	ARC Toolkit				shared host, not the item's own site
+aria-at	ARIA-AT				government / intergovernmental / restricted-logo host
+ariakit	Ariakit				override: skip (blank on light background)
+arxiv-html-arxiv-accessible-html-papers	arXiv HTML 论文 arXiv accessible HTML papers				platform host
+asl-citizen	ASL Citizen				shared host, not the item's own site
+asl-signbank	ASL Signbank				site
+asqatasun	Asqatasun	https://asqatasun.org/Images/favicon/android-icon-192x192.png	png	192x192	site
+assistiv-labs	Assistiv Labs	https://assistivlabs.com/static/favicon-192.png	png	192x192	site
+assistive-technology-industry-association-atia	Assistive Technology Industry Association (ATIA)	https://www.atia.org/wp-content/themes/atia/images/favicon/android-icon-192x192.png	png	192x192	site
+association-for-technical-aids	テクノエイド協会 Association for Technical Aids				site
+asterics-grid-asterics-aac	AsTeRICS Grid (Asterics AAC)	https://grid.asterics.eu/app/img/favicon-no-circle.svg	svg	128x128	site+github:asterics
+astronify	Astronify				platform host
+at-driver	AT Driver				kind standard
+at-impact-fund	AT Impact Fund	https://www.atimpactfund.com/favicon/android-icon-192x192.png	png	192x192	site
+at-spi2-at-spi2-core-incl-atk	AT-SPI2 (at-spi2-core, incl. ATK)				platform host
+at2030	AT2030	https://at2030.org/static/website_creator/img/favicon_copy_CF01BRu.png	png	48x48	site
+atag-2-0-authoring-tool-accessibility-guidelines	ATAG 2.0 (Authoring Tool Accessibility Guidelines)				kind standard
+atkinson-hyperlegible	Atkinson Hyperlegible	https://www.brailleinstitute.org/wp-content/uploads/2026/01/cropped-bia_b_icon-192x192.jpg	jpg	192x192	site
+atscale	ATscale	https://atscalepartnership.org/sites/default/files/favicon_0.ico	ico	64x64	site
+audioeye	AudioEye				site
+audiogames-net	AudioGames.net	https://audiogames.net/favicon.ico	ico	32x32	site
+austar-hearing	欧仕达 Austar Hearing	https://www.austar-hearing.com/favicon.ico	ico	48x48	site
+autistic-self-advocacy-network-asan	Autistic Self Advocacy Network (ASAN)	https://autisticadvocacy.org/wp-content/uploads/2021/05/ASAN-site-icon.png	png	512x501	site
+ava	Ava	https://cdn.prod.website-files.com/5f0a37756175633fbb9b9e84/5f135c28e6e352287eb17866_ava-logo-fresh.png	png	256x256	site
+avaz-aac	Avaz AAC	https://www.avazapp.com/wp-content/uploads/2020/09/cropped-vertical_1x-1-192x192.png.webp	webp	192x192	site
+axe-con	axe-con				shared host, not the item's own site
+axe-core	axe-core				shared host, not the item's own site
+axe-core-npm-axe-core-playwright-etc	axe-core-npm (@axe-core/playwright etc.)				platform host
+axe-devtools	axe DevTools				shared host, not the item's own site
+axe-devtools-linter	axe DevTools Linter				shared host, not the item's own site
+axe-devtools-mobile	axe DevTools Mobile				shared host, not the item's own site
+axe-mcp-server	Axe MCP Server				shared host, not the item's own site
+axes4-axespdf-axesword	axes4 (axesPDF / axesWord)	https://www.axes4.com/favicon.svg	svg	128x128	site
+baoyi-yueting	保益悦听 Baoyi Yueting				site
+barrier-free-act-japan	バリアフリー法 Barrier-Free Act (Japan)				kind law
+barrier-free-environment-construction-law-of-the-prc	中华人民共和国无障碍环境建设法 Barrier-Free Environment Construction Law of the PRC				kind law
+barrierbreak	BarrierBreak	https://www.barrierbreak.com/wp-content/uploads/2024/03/cropped-bbsite_icon-192x192.png	png	192x192	site
+barrierefreiheitsstarkungsgesetz-bfsg	Barrierefreiheitsstärkungsgesetz (BFSG)				kind law
+base-ui	Base UI				override: skip (blank on light background)
+be-my-eyes-be-my-ai	Be My Eyes / Be My AI	https://www.bemyeyes.com/wp-content/uploads/2025/02/cropped-favicon-32x32-1-192x192.png	png	192x192	site
+beeline-reader	BeeLine Reader	https://www.beelinereader.com/favicon.ico	png	32x32	site
+bellman-symfon	Bellman & Symfon				site
+bik-bitv-test	BIK BITV-Test	https://bitvtest.de/favicon.ico	ico	64x64	site
+biome	Biome	https://github.com/biomejs (organisation avatar)	png	128x128	site+github:biomejs
+bits-ui	Bits UI				override: skip (blank on light background)
+bitv-2-0-barrierefreie-informationstechnik-verordnung	BITV 2.0 (Barrierefreie-Informationstechnik-Verordnung)				kind law
+blackrock-neurotech	Blackrock Neurotech				override: skip (WordPress default icon)
+blatchford	Blatchford	https://bldtecomukprod.dfs.core.windows.net/media/lu5lme23/favicon.ico	ico	48x48	site
+blindsquare	BlindSquare	https://www.blindsquare.com/_astro/4e5ae657-cropped-c59d68d8-blindsquare_favicon_512-192x192.D3fiOwP4.png	png	192x192	site
+bookshare	Bookshare				override: skip (blank on light background)
+braille-authority-of-north-america-bana	Braille Authority of North America (BANA)				site
+brailleblaster	BrailleBlaster	https://www.brailleblaster.org/favicon.ico	ico	48x48	site
+braillerap	BrailleRAP	https://www.braillerap.org/favicon.ico	ico	48x48	site+github:braillerap
+brain-in-hand	Brain in Hand				override: skip (blank on light background)
+brainco	强脑科技 BrainCo	https://www.brainco.cn/apple-touch-icon.png	png	180x180	site
+braunability	BraunAbility	https://www.braunability.com/etc.clientlibs/braunability/clientlibs/clientlib-base/resources/icons/apple-touch-icon.png	png	57x57	site
+bristol-braille-canute	Bristol Braille Canute	https://bristolbraille.org/wp-content/uploads/2023/06/favicon.png	png	32x32	site+github:Bristol-Braille
+brltty	BRLTTY				site+github:brltty
+browserstack-accessibility-testing	BrowserStack Accessibility Testing	https://bstackprod.kinsta.cloud/wp-content/themes/browserstack/img/brand-v2/apple-touch-icon.png	png	180x180	site
+business-disability-forum	Business Disability Forum	https://b3976998.assetcdn.net/2.0/3976998/wp-content/uploads/2024/02/cropped-Site-Icon-192x192.png?lossy=2&strip=1&webp=0	png	192x192	site
+byowave-proteus	ByoWave Proteus	https://byowave.com/cdn/shop/files/ByoWave-Logo-500px_d752ed24-d088-4be1-b92d-1f8282e04326.png?v=1740495636&width=180	png	180x180	site
+caict	中国信息通信研究院《数字技术适老化发展报告》 CAICT				shared host, not the item's own site
+can-i-play-that	Can I Play That?	https://i0.wp.com/caniplaythat.com/wp-content/uploads/2025/03/social-2025.png?fit=192%2C192&ssl=1	png	192x192	site
+canvas-gap-canvas-self-drawn-ui	空位：Canvas 与自绘界面的无障碍通路 Gap: canvas & self-drawn UI				kind gap
+carbon-design-system	Carbon Design System	https://www.carbondesignsystem.com/favicon.svg	svg	128x128	site+github:carbon-design-system
+cash-reader	Cash Reader	https://cashreader.app/favicon.png	png	200x200	site
+caster	Caster				platform host
+cboard	Cboard	https://www.cboard.io/favicons/android-icon-192x192.png	png	192x192	site+github:cboard-org
+center-for-inclusive-design-and-innovation-cidi-georgia-tech	Center for Inclusive Design and Innovation (CIDI), Georgia Tech				site
+center-for-universal-design-nc-state	Center for Universal Design (NC State)	https://cdn.ncsu.edu/brand-assets/favicons/favicon.svg	svg	128x128	site
+centre-for-excellence-in-universal-design-ceud	Centre for Excellence in Universal Design (CEUD)	https://universaldesign.ie/android-chrome-512x512.png	png	512x512	site
+chakra-ui	Chakra UI	https://chakra-ui.com/favicon.ico?favicon.3r3cm3ezx_ick.ico	ico	48x48	site+github:chakra-ui
+chart2music	Chart2Music	https://www.chart2music.com/favicon.ico	ico	48x48	site
+china-assistive-devices-and-technology-centre-for-persons-wi	中国残疾人辅助器具中心 China Assistive Devices and Technology Centre for Persons with Disabilities				site
+china-association-of-persons-with-psychiatric-disabilities-a	中国精神残疾人及亲友协会 China Association of Persons with Psychiatric Disabilities and Their Relatives (CAPPDR)				shared host, not the item's own site
+china-barrier-free-environment-certification	无障碍环境认证 China Barrier-free Environment Certification				government / intergovernmental / restricted-logo host
+china-braille-library	中国盲文图书馆 China Braille Library	http://www.blc.org.cn/favicon.ico	ico	256x256	site
+china-disabled-persons-federation-cdpf	中国残疾人联合会 China Disabled Persons' Federation (CDPF)	https://www.cdpf.org.cn/favicon.ico	png	64x64	site
+china-foundation-for-disabled-persons-cfdp	中国残疾人福利基金会 China Foundation for Disabled Persons (CFDP)				site
+christopher-dana-reeve-foundation	Christopher & Dana Reeve Foundation	https://www.christopherreeve.org/apple-touch-icon.png	png	180x180	site
+chrome-devtools-mcp	Chrome DevTools MCP				github org
+chrome-reading-mode	Chrome Reading Mode 阅读模式				shared host, not the item's own site
+chromevox	ChromeVox				shared host, not the item's own site
+chromium-accessibility	Chromium Accessibility	https://chromium.googlesource.com/+static/favicon.svg	svg	128x128	site
+clew	Clew				platform host
+cnib-foundation	CNIB Foundation				site
+cochlear	Cochlear	https://www.cochlear.com/dist/cochlear/favicon.ico	png	32x32	site
+cognixion-one-axon-r	Cognixion ONE / Axon-R	https://www.cognixion.com/apple-touch-icon.png	png	180x180	site
+color-oracle	Color Oracle				site
+colour-contrast-analyser-cca	Colour Contrast Analyser (CCA)				shared host, not the item's own site
+commonlook	CommonLook	https://allyant.com/wp-content/uploads/2026/11/Allyant-LLs_inverted-300x300.png	png	300x300	site
+compose-multiplatform-accessibility	Compose Multiplatform Accessibility				override: skip (too small to read)
+control-bionics-neuronode	Control Bionics NeuroNode	https://controlbionics.com/wp-content/uploads/2026/05/cropped-Control-bionics-favicon-192x192.png	png	192x192	site
+core-accessibility-api-mappings-core-aam	Core Accessibility API Mappings (Core-AAM)				kind standard
+coughdrop	CoughDrop	https://static.wixstatic.com/media/2b2e96_a890bf2ddb8041c2aa140f792c309bb8%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/2b2e96_a890bf2ddb8041c2aa140f792c309bb8%7Emv2.png	png	192x192	site
+csl-daily	CSL-Daily	https://ustc-slr.github.io/media/icon_hu393e4df0623b7154086f58675ba04221_25427_180x180_fill_lanczos_center_3.png	png	180x180	site
+csun-assistive-technology-conference	CSUN Assistive Technology Conference	https://live-csu-northridge.pantheonsite.io/sites/default/files/csun-n-fav.ico	png	180x180	site
+cursorless	Cursorless	https://www.cursorless.org/apple-touch-icon.png?v=1	png	180x180	site+github:cursorless-dev
+cvs-health-web-accessibility-annotation-kit	CVS Health Web Accessibility Annotation Kit				platform host
+cyberdyne-hal	CYBERDYNE HAL	https://www.cyberdyne.jp/favicon.ico	ico	256x256	site
+daisy-daisy-consortium	DAISY 联盟 DAISY Consortium	https://daisy.org/wp-content/uploads/fbrfg/favicon.svg	svg	128x128	site
+daisy-pipeline	DAISY Pipeline	https://github.com/daisy (organisation avatar)	png	128x128	shared host, not the item's own site
+dare-index-digital-accessibility-rights-evaluation-index	DARE Index (Digital Accessibility Rights Evaluation Index)				shared host, not the item's own site
+dark-reader	Dark Reader	https://darkreader.org/images/icon-256.png	png	256x256	site+github:darkreader
+dasher	Dasher	https://github.com/dasher-project (organisation avatar)	jpg	88x88	github org
+data-navigator	Data Navigator	https://dig.cmu.edu/favicon.ico	ico	32x32	site
+demant	Demant	https://www.demant.com/~/media/Demant/shared/images/favicons/demant-favicon-64x64	png	64x64	site
+deque-systems	Deque Systems				override: skip (blank on light background)
+deque-university	Deque University	https://dequeuniversity.com/assets/images/icons/logos/apple-touch-icon.png	png	124x124	site
+described-and-captioned-media-program-dcmp	Described and Captioned Media Program (DCMP)	https://dcmp.org/apple-touch-icon.png	png	180x180	site
+design-for-all-foundation	Design for All Foundation	https://designforall.org/themes/custom/drupy/favicon.ico	ico	64x64	site
+desmos-desmos-accessibility	Desmos 无障碍 Desmos Accessibility	https://www.desmos.com/apple-touch-icon.png	png	180x180	site
+dhs-trusted-tester	DHS Trusted Tester				government / intergovernmental / restricted-logo host
+dianming-android	点明安卓 Dianming Android				site
+didi-accessible-mobility	滴滴 无障碍出行 DiDi Accessible Mobility	https://website.didiglobal.com/DDlogo.ico	ico	44x44	site
+digital-accessibility-centre-dac	Digital Accessibility Centre (DAC)	https://digitalaccessibilitycentre.org/img/dac-favicon.png	png	64x64	site
+digital-inclusion-act-korea	디지털포용법 Digital Inclusion Act (Korea)				kind law
+disability-data-initiative	Disability Data Initiative	https://www.disabilitydatainitiative.org/wp-content/uploads/2025/01/favicon.png	png	50x50	site
+disability-discrimination-act-1992-australia	Disability Discrimination Act 1992 (Australia)				kind law
+disability-discrimination-act-korea	장애인차별금지법 Disability Discrimination Act (Korea)				kind law
+disability-in	Disability:IN	https://cdn.prod.website-files.com/689a59b7e2ce0dfd93b93074/68f697079d73ae448713d909_DIN-webclip.png	png	256x256	site
+disability-opportunity-fund-dof	Disability Opportunity Fund (DOF)	https://thedof.org/wp-content/uploads/2022/10/cropped-thedof_512x512px1006221147-192x192.png	png	192x192	site
+disability-rights-fund	Disability Rights Fund	https://www.disabilityrightsfund.org/wp-content/themes/landslide/img/favicons/favicon-228.png	png	228x228	site
+disability-rights-uk	Disability Rights UK				site
+dolphin-supernova	Dolphin SuperNova	https://yourdolphin.com/assets/images/favicon.png	png	512x512	site
+dot-pad	Dot Pad	https://www.dotincorp.com/favicon.ico	png	64x64	site
+dragon-professional-anywhere	Dragon Professional Anywhere				site
+duxbury-braille-translator-dbt	Duxbury Braille Translator (DBT)	https://www.duxburysystems.com/images/duxbury.png	png	85x85	site
+e-nable	e-NABLE	https://i0.wp.com/enablingthefuture.org/wp-content/uploads/2016/01/cropped-siteicon.jpg?fit=192%2C192&ssl=1	jpg	192x192	site
+eastin-european-assistive-technology-information-network	EASTIN (European Assistive Technology Information Network)				site
+editoria11y	Editoria11y	https://editoria11y.com/assets/favicons/favicon.svg	svg	128x128	site
+egoblind	EgoBlind				platform host
+egui	egui				platform host
+ekso-bionics	Ekso Bionics	https://eksobionics.com/icons/icon-512x512.png?v=aa305f02b7db129e1b4ce8564f936e40	png	512x512	site
+electron-accessibility	Electron Accessibility	https://www.electronjs.org/assets/img/favicon.ico	ico	64x64	site+github:electron
+emacspeak	Emacspeak				platform host
+emag-modelo-de-acessibilidade-em-governo-eletronico	eMAG (Modelo de Acessibilidade em Governo Eletrônico)				kind standard
+embla-medical-ossur	Embla Medical (Össur)	https://www.emblamedical.com/favicon.ico	ico	67x67	site
+en-301-549	EN 301 549				kind standard
+enable-viacam-eviacam	Enable Viacam (eViacam)				site
+enabling-accessibility-fund-canada	Enabling Accessibility Fund (Canada)				government / intergovernmental / restricted-logo host
+envision	Envision	https://cdn.prod.website-files.com/5ac150ab7e9bbe927474fbde/62f0d861bf33036a6bb75d87_Webclip.png	png	256x256	site
+envoy-medical	Envoy Medical	https://www.envoymedical.com/hubfs/apple-icon-152x152.png	png	152x152	site
+epub-accessibility-1-1	EPUB Accessibility 1.1				kind standard
+equality-act-2010-uk	Equality Act 2010 (UK)				kind law
+equally-ai	Equally AI				site
+equalweb	EqualWeb	https://www.equalweb.com/favicon.ico	ico	256x256	site
+esight-go	eSight Go	https://www.esighteyewear.com/wp-content/uploads/2023/01/android-chrome-256x256-1.png	png	256x256	site
+eslint-plugin-jsx-a11y	eslint-plugin-jsx-a11y	https://github.com/jsx-eslint (organisation avatar)	png	128x128	github org
+eslint-plugin-react-native-a11y	eslint-plugin-react-native-a11y				platform host
+eslint-plugin-vuejs-accessibility	eslint-plugin-vuejs-accessibility				site
+espeak-ng	eSpeak NG				github org
+espresso-accessibilitychecks	Espresso AccessibilityChecks				shared host, not the item's own site
+etac	Etac	https://www.etac.com/assets/img/icons/favicon.ico	ico	32x32	site
+eu-model-accessibility-statement	欧盟无障碍声明范本 EU Model Accessibility Statement				kind law
+eu-web-accessibility-directive-directive-eu-2016-2102	EU Web Accessibility Directive (Directive (EU) 2016/2102)				kind law
+euan-s-guide	Euan's Guide	https://www.euansguide.com/favicon.ico?favicon.0caazmhk3voc_.ico	ico	48x48	site
+european-accessibility-act-directive-eu-2019-882	European Accessibility Act (Directive (EU) 2019/882)				kind law
+european-blind-union-ebu	European Blind Union (EBU)	https://www.euroblind.org/themes/custom/euroblind/favicon.ico	ico	32x32	site
+european-disability-forum-edf	European Disability Forum (EDF)	https://www.edf-feph.org/content/uploads/2019/07/48-x-48@3x.png	png	144x144	site
+eva-facial-mouse	EVA Facial Mouse				platform host
+evinced	Evinced	https://www.evinced.com/favicon.ico	ico	48x48	site
+eyegaze-edge	Eyegaze Edge	https://eyegaze.com/wp-content/uploads/cropped-favicon-eyegaze-1-192x192.png	png	192x192	site
+fable	Fable	https://makeitfable.com/wp-content/uploads/2021/11/apple-touch-icon-120x120-1.png	png	120x120	site
+fenrir	Fenrir	https://git.stormux.org/assets/img/apple-touch-icon.png	png	180x180	site
+festival-speech-synthesis-system	Festival Speech Synthesis System	https://www.cstr.ed.ac.uk/favicon.ico	ico	32x32	site
+fillauer	Fillauer	https://media.fillauer.com/website-content/2024/12/cropped-favicon-1-192x192.jpg	jpg	192x192	site
+firefox-gecko-accessibility	Firefox (Gecko) Accessibility	https://source.firefox.dev/docs/_static/firefox.ico	ico	256x256	site
+flipmouse-fabi-asterics-foundation	FLipMouse & FABI (AsTeRICS Foundation)	https://www.asterics-foundation.org/wp-content/uploads/2023/02/cropped-AsTeRICS_Logo_ohneText-192x192.png	png	192x192	site+github:asterics
+fluent-ui	Fluent UI				override: skip (blank on light background)
+flutter-accessibility-semantics	Flutter Accessibility (Semantics)				shared host, not the item's own site
+flutter-api-flutter-accessibility-guideline-api	Flutter 无障碍指南测试 API Flutter Accessibility Guideline API				shared host, not the item's own site
+fourier	傅利叶 Fourier	https://fftai.com/favicon.svg	svg	128x128	site
+free-wheelchair-mission	Free Wheelchair Mission	https://freewheelchairmission.org/wp-content/uploads/2026/04/cropped-FWM-25th-Anniversary-logo-vertical-color-512-x-512-192x192.png	png	192x192	site
+fusion	Fusion				site
+g3ict-global-initiative-for-inclusive-icts	G3ict (Global Initiative for Inclusive ICTs)	https://g3ict.org/upload/favicon.png	png	32x32	site
+gaates-global-alliance-on-accessible-technologies-and-enviro	GAATES (Global Alliance on Accessible Technologies and Environments)				site
+gaconf-game-accessibility-conference	GAconf (Game Accessibility Conference)	https://www.gaconf.com/wp-content/uploads/2017/11/igdaicon-300x300.png	png	300x300	site
+gallaudet-university	Gallaudet University				site
+game-accessibility-guidelines	Game Accessibility Guidelines				kind standard
+gap-an-open-chinese-a11y-landscape	空位：开放的中文无障碍全景 Gap: an open Chinese a11y landscape				kind gap
+gap-automated-screen-reader-output-testing	空位：读屏输出自动验证 Gap: automated screen-reader output testing				kind gap
+gap-barrier-feedback-loop-open-data	空位：障碍反馈回路与开放数据 Gap: barrier feedback loop & open data				kind gap
+gap-captions-asr-for-low-resource-languages	空位：低资源语言的字幕与语音 Gap: captions & ASR for low-resource languages				kind gap
+gap-charts-audio-description-tooling	空位：图表与音频描述工具 Gap: charts & audio-description tooling				kind gap
+gap-checkers-beyond-one-engine-with-ground-truth	空位：超越单一引擎的检测与基准 Gap: checkers beyond one engine, with ground truth				kind gap
+gap-chinese-a11y-dataset-benchmark	空位：中文无障碍测评数据集与基准 Gap: Chinese a11y dataset & benchmark				kind gap
+gap-cognitive-accessibility-tooling-evaluation	空位：认知无障碍工具与评测 Gap: cognitive accessibility tooling & evaluation				kind gap
+gap-open-atypical-speech-data	空位：非典型语音开放数据 Gap: open atypical-speech data				kind gap
+gap-open-source-a11y-funding-cliff	空位：开源无障碍资助断档 Gap: open-source a11y funding cliff				kind gap
+gap-open-source-chinese-screen-reader-tts	空位：开源中文读屏与语音 Gap: open-source Chinese screen reader & TTS				kind gap
+gap-platform-level-barriers-in-china	空位：平台层障碍（小程序、验证码、自绘界面） Gap: platform-level barriers in China				kind gap
+gap-rules-for-agents-sharing-the-accessibility-tree	空位：智能体与读屏共用无障碍树的规则 Gap: rules for agents sharing the accessibility tree				kind gap
+gap-sign-language-data-with-deaf-led-governance	空位：手语数据与聋人主导的治理 Gap: sign-language data with Deaf-led governance				kind gap
+gap-single-maintainer-core-at	空位：核心开源辅助技术的维护者单点 Gap: single-maintainer core AT				kind gap
+gap-standards-measurement-for-native-apps	空位：移动与原生应用的标准与测量 Gap: standards & measurement for native apps				kind gap
+gap-verifiable-conformance-reports	空位：可验证的合规声明 Gap: verifiable conformance reports				kind gap
+gb-55019-2021	GB 55019-2021 建筑与市政工程无障碍通用规范				kind standard
+gb-t-363532026	GB/T 36353—2026 读屏软件技术要求				kind standard
+gb-t-376682026	GB/T 37668—2026 信息技术 互联网内容无障碍可访问性技术要求与测试方法				kind standard
+gb-t-46070-2025	GB/T 46070-2025 移动智能终端信息无障碍通用规范				kind standard
+gb-t-485542026	GB/T 48554—2026 无障碍出版 声频视频通用技术规范				kind standard
+gigw-3-0-guidelines-for-indian-government-websites-and-apps	GIGW 3.0 (Guidelines for Indian Government Websites and Apps)				kind standard
+github-accessibility-scanner	GitHub Accessibility Scanner				platform host
+github-annotation-toolkit	GitHub Annotation Toolkit				platform host
+glide-glidance	Glide (Glidance)	https://cdn.prod.website-files.com/6a39148a246d50f4de336212/6a53ce519db2a8e14cb93f3b_favicon.png	png	512x512	site
+global-accessibility-awareness-day-gaad	Global Accessibility Awareness Day (GAAD)	https://accessibility.day/wp-content/uploads/2020/05/favicon.ico	ico	48x48	site
+global-alliance-of-assistive-technology-organizations-gaato	Global Alliance of Assistive Technology Organizations (GAATO)	https://static.wixstatic.com/media/10eb9e_09727c65ec0440e781f3a97b7444da3f%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/10eb9e_09727c65ec0440e781f3a97b7444da3f%7Emv2.jpg	jpg	192x192	site
+global-disability-innovation-hub-gdi-hub	Global Disability Innovation Hub (GDI Hub)	https://cdn.disabilityinnovation.com/assets/v20261210_202522/img/apple-touch.png	png	180x180	site
+global-report-on-assistive-technology-who-unicef	Global Report on Assistive Technology (WHO/UNICEF)				government / intergovernmental / restricted-logo host
+global-symbols	Global Symbols				site
+gn-hearing-resound-beltone	GN Hearing (ReSound, Beltone)	https://www.resound.com/-/media/resound/resound-international/settings/logo/rs_favicon_icon_r.png	png	71x71	site
+goblin-tools	Goblin Tools	https://goblin.tools/assets/apple-touch-icon.png?v=utJZDTQaz5vgeZO3b_ioTKY8cNnQJUn7a-oOmBNKeDU	png	180x180	site
+godot-engine-accessibility-accesskit	Godot Engine Accessibility (AccessKit)	https://godotengine.org/assets/favicon.svg	svg	128x128	site+github:godotengine
+goodmaps	GoodMaps	https://framerusercontent.com/images/Oxzq80LyvUN4BmCbAs9wHFWW8.png	png	180x180	site
+google-google-maps-accessible-places	Google 地图无障碍信息 Google Maps Accessible Places				shared host, not the item's own site
+google-lookout	Google Lookout				shared host, not the item's own site
+google-voice-access	Google Voice Access				shared host, not the item's own site
+gov-uk-frontend	GOV.UK Frontend				government / intergovernmental / restricted-logo host
+grid-smartbox-grid-3	Grid (Smartbox Grid 3)				shared host, not the item's own site
+gtfs-accessibility-fields	GTFS Accessibility Fields				kind standard
+gtk-4-accessibility	GTK 4 Accessibility	https://docs.gtk.org/gtk4/favicon.svg	svg	128x128	site
+gtxilib	GTXiLib				platform host
+guidepup	Guidepup	https://www.guidepup.dev/img/favicon.ico	ico	48x48	site+github:guidepup
+gyenno	臻络科技 GYENNO	https://www.gyenno.com/favicon.ico	png	32x32	site
+hand-talk	Hand Talk	https://www.handtalk.me/en/wp-content/uploads/sites/3/2021/10/favicon1.png	png	179x179	site
+harmonyos-screen-reader	HarmonyOS 屏幕朗读 Screen Reader				override: skip (company logo, not the product's own icon)
+headless-ui	Headless UI	https://headlessui.com/apple-touch-icon.png	png	180x180	site
+hearing-loss-association-of-america-hlaa	Hearing Loss Association of America (HLAA)				override: skip (blank on light background)
+helperbird	Helperbird	https://www.helperbird.com/assets/images/branding/social-graph/icon-apple-touch-180.png	png	150x150	site
+hidden-disabilities-sunflower	Hidden Disabilities Sunflower	https://hdsunflower.com/media/favicon/default/hidfav_1.jpg	jpg	200x200	site
+highcharts-highcharts-accessibility-module	Highcharts 无障碍模块 Highcharts Accessibility module	https://www.highcharts.com/docs/img/favicon.png	png	192x192	site
+hocoma	Hocoma	https://www.dih.com/favicon.ico	ico	48x48	site
+how2sign	How2Sign				site
+html-codesniffer	HTML_CodeSniffer	https://squizlabs.github.io/HTML_CodeSniffer/images/favicon.png	png	50x50	site
+http-archive-web-almanac-accessibility	HTTP Archive Web Almanac: Accessibility				shared host, not the item's own site
+huawei-storysign	Huawei StorySign				override: skip (company logo, not the product's own icon)
+hubang	互邦 Hubang	https://www.hubang.net.cn/favicon.ico	ico	64x64	site
+hulop-navcog	HULOP / NavCog				github org
+humanity-inclusion-hi	Humanity & Inclusion (HI)	https://www.hi.org/favicon.ico	png	32x32	site
+humanware	HumanWare	https://www.humanware.com/wp-content/uploads/cropped-HumanWare-Icon-192x192.jpg	jpg	192x192	site
+iaap-certifications-cpacc-was-cpwa-ads	IAAP Certifications (CPACC, WAS, CPWA, ADS)				shared host, not the item's own site
+iaccessible2	IAccessible2				platform host
+iarm-assistive-innovations	iARM (Assistive Innovations)	https://www.assistive-innovations.com/wp-content/uploads/2025/02/cropped-android-chrome-512x512-1-192x192.png	png	192x192	site
+iaud-international-association-for-universal-design	IAUD 国際ユニヴァーサルデザイン協議会 International Association for Universal Design	https://www.iaud.net/favicon.ico	ico	48x48	site
+ibm-equal-access-accessibility-checker	IBM Equal Access Accessibility Checker				override: skip (company logo, not the product's own icon)
+icc-a117-1	ICC A117.1				kind standard
+icchp-international-conference-on-computers-helping-people-w	ICCHP (International Conference on Computers Helping People with Special Needs)	https://icchp.org/wp-content/uploads/2026/03/cropped-icchp_logo_smol-192x192.png	png	192x192	site
+icrc-physical-rehabilitation-programme	ICRC Physical Rehabilitation Programme	https://www.icrc.org/themes/custom/icrc_theme/html/images/favicon/favicon.svg	svg	128x128	site
+ict-testing-baseline	ICT Testing Baseline				kind standard
+iflyrec	讯飞听见 iFlyrec	https://www.iflyrec.com/static/imgs/favicon.ico	ico	32x32	site
+igda-game-accessibility-sig	IGDA Game Accessibility SIG	https://igda-gasig.org/wp-content/uploads/2018/12/igdaicon.png	png	146x138	site
+inclusion-europe-easy-to-read	Inclusion Europe Easy-to-read 易读标准				kind standard
+inclusion-international	Inclusion International	https://s38312.pcdn.co/wp-content/uploads/cropped-Favicon-192x192.png	png	192x192	site
+inclusive-components	Inclusive Components				site
+inclusive-design-24-id24	Inclusive Design 24 (#id24)	https://inclusivedesign24.org/2026/images/id24_logo_color_square.svg	svg	128x128	site
+inclusive-design-research-centre-idrc	Inclusive Design Research Centre (IDRC)				override: skip (blank on light background)
+inclusive-design-toolkit-university-of-cambridge	Inclusive Design Toolkit (University of Cambridge)				site
+inclusive-publishing	Inclusive Publishing	https://inclusivepublishing.org/wp-content/uploads/2017/10/cropped-IncPubLogoSquare-192x192.png	png	192x192	site
+indeed-a11y-annotation-kit	Indeed A11y Annotation Kit				platform host
+index-braille	Index Braille	https://indexbraille.com/wp-content/uploads/2026/03/cropped-Index-braille-favicon-192x192.png	png	192x192	site
+innocaption	InnoCaption	https://cdn.prod.website-files.com/655d1528a0b32e81e04f3276/656464ad5a17a5a8fadeaa8a_big-favicon.png	png	256x256	site
+innovate-now	Innovate Now	https://atinnovatenow.com/wp-content/uploads/2020/05/cropped-iN_favicon_colour-192x192.png	png	192x192	site
+integramouse-plus	IntegraMouse Plus	https://integramouse.com/favicon.svg	svg	128x128	site
+international-association-of-accessibility-professionals-iaa	International Association of Accessibility Professionals (IAAP)	https://www.accessibilityassociation.org/vforcesite/favicon.ico	ico	32x32	site
+international-council-on-english-braille-iceb	International Council on English Braille (ICEB)				site
+international-disability-alliance-ida	International Disability Alliance (IDA)	https://cdn.prod.website-files.com/69316fc672392711f4fb100b/6a84736bb72e9a99bf5ca18c_webclip%20(1).png	png	512x512	site
+international-federation-of-hard-of-hearing-people-ifhoh	International Federation of Hard of Hearing People (IFHOH)	https://static.wixstatic.com/media/4e728a_92c0bd7d34f04236b95f2fd072d3d002%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/4e728a_92c0bd7d34f04236b95f2fd072d3d002%7Emv2.jpg	jpg	192x192	site
+international-society-for-prosthetics-and-orthotics-ispo	International Society for Prosthetics and Orthotics (ISPO)	https://www.ispoint.org/wp-content/uploads/2025/05/ispo-logomark_1-100x100.png	png	100x100	site
+intopia	Intopia	https://intopia.digital/wp-content/uploads/2017/06/cropped-Intopia_FINAL_icon-192x192.png	png	192x192	site
+invacare	Invacare	https://www.invacare.com/storage/2025/07/logo-invacare.png	png	500x237	site
+iso-21542-2021	ISO 21542:2021				kind standard
+iso-9999-2022	ISO 9999:2022				kind standard
+iso-iec-30071-1-2019	ISO/IEC 30071-1:2019				kind standard
+iso-iec-guide-71-cen-cenelec-guide-6	ISO/IEC Guide 71 / CEN-CENELEC Guide 6				kind standard
+iso-iec-jtc-1-sc-35-user-interfaces	ISO/IEC JTC 1/SC 35 User interfaces				government / intergovernmental / restricted-logo host
+isud-innovative-solutions-for-universal-design	isUD (innovative solutions for Universal Design)				site
+item	光明影院（中国传媒大学）				government / intergovernmental / restricted-logo host
+item-10	清华大学无障碍发展研究院				site
+item-11	北京联合大学特殊教育学院				override: skip (too small to read)
+item-12	天津理工大学聋人工学院				site
+item-2	信息无障碍研究会	https://www.aar.org.cn/static/templates/home/research/images/icon.jpg	jpg	52x52	site
+item-3	中国互联网应用适老化及无障碍公共服务平台（中国互联网协会）				site
+item-4	中国盲人协会				site
+item-5	中国聋人协会				shared host, not the item's own site
+item-6	中国肢残人协会				shared host, not the item's own site
+item-7	中国智力残疾人及亲友协会				site
+item-8	一加一残障公益集团	http://www.yijiayi.org.cn/favicon.ico	ico	32x32	site
+item-9	中国残联《残疾人事业发展统计公报》				shared host, not the item's own site
+itu-digital-inclusion-accessibility-trainings	ITU Digital Inclusion Accessibility Trainings				government / intergovernmental / restricted-logo host
+itu-ict-accessibility	ITU ICT Accessibility				government / intergovernmental / restricted-logo host
+jaipur-foot-bmvss	斋浦尔假肢 Jaipur Foot (BMVSS)	https://www.jaipurfoot.org/wp-content/uploads/2023/03/cropped-jaipur-fav-192x192.png	png	192x192	site
+japanese-federation-of-the-deaf	全日本ろうあ連盟 Japanese Federation of the Deaf	https://www.jfd.or.jp/android-icon-192x192.png	png	192x192	site
+jaws	JAWS				shared host, not the item's own site
+jellow-communicator	Jellow Communicator				site
+jest-axe	jest-axe				platform host
+jetpack-compose-accessibility	Jetpack Compose Accessibility				shared host, not the item's own site
+jieshuo-commentary-screen-reader	解说读屏 Jieshuo (Commentary Screen Reader)				site
+jis-x-8341-3	JIS X 8341-3				kind standard
+karma-medical	康扬 Karma Medical	https://www.karmamedical.com/wp-content/uploads/2018/09/cropped-Logo_webicon-192x192.png	png	192x192	site
+keroul	Kéroul	https://www.keroul.qc.ca/assets/img/favicon.png	png	32x32	site
+kinova-jaco	Kinova Jaco	https://www.kinovarobotics.com/favicon/apple-touch-icon.png	png	180x180	site
+kmag	KMag	https://apps.kde.org/apple-touch-icon.png	png	180x180	site
+knowbility-accessu-air	Knowbility (AccessU & AIR)	https://knowbility.org/icon.svg	svg	128x128	site
+kobalte	Kobalte	https://kobalte.dev/apple-touch-icon.png	png	180x180	site+github:kobaltedev
+kurzweil-3000	Kurzweil 3000				site
+kwcag-2-2	KWCAG 2.2 한국형 웹 콘텐츠 접근성 지침				kind standard
+lamp-words-for-life	LAMP Words for Life				shared host, not the item's own site
+latex-tagging-project	LaTeX Tagging Project	https://latex3.github.io/favicon.ico	ico	64x64	site+github:latex3
+latexml	LaTeXML				government / intergovernmental / restricted-logo host
+lazarillo	Lazarillo	https://lazarillo.app/wp-content/uploads/2020/02/cropped-logo_horizontal_gris_-192x192.png	png	192x192	site
+learn-accessibility-web-dev	Learn Accessibility (web.dev)	https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/web/images/touchicon-180.png	png	180x180	site
+learning-ally	Learning Ally	https://i0.wp.com/learningally.org/wp-content/uploads/2026/08/cropped-LA-Soundwaves-Icon-.png?fit=192%2C192&quality=82&ssl=1	png	192x192	site
+lei-brasileira-de-inclusao-lei-no-13-146-2015	Lei Brasileira de Inclusão (Lei nº 13.146/2015)				kind law
+leonardo	Leonardo				platform host
+level-access	Level Access	https://cdn-ileifnf.nitrocdn.com/qnYhyygsAysFuGkRrxJtNxivHvhkDvyh/assets/images/optimized/rev-83a6351/www.levelaccess.com/wp-content/uploads/2025/07/2025-LevelAccess_FavIcon_Midnight-RGB_512x512-new-313x313.png	png	313x313	site
+lexend	Lexend	https://www.lexend.com/static/favicon/apple-touch-icon.png	png	180x180	site
+liblouis	Liblouis	https://github.com/liblouis (organisation avatar)	png	89x89	site+github:liblouis
+liblouisutdml	Liblouisutdml				github org
+libreoffice-libreoffice-accessibility-check	LibreOffice 无障碍检查 LibreOffice Accessibility Check	https://help.libreoffice.org/favicon.ico	ico	32x32	site+github:LibreOffice
+lifeward-rewalk	Lifeward (ReWalk)	https://golifeward.com/wp-content/uploads/2024/01/fav-icon-2.png	png	153x150	site
+liftware	Liftware				site
+lighthouse	Lighthouse				override: skip (browser/publisher logo, not the tool's own icon)
+limbitless-solutions	Limbitless Solutions				site
+link-accessibility	联谛信息无障碍 Link Accessibility	https://www.linkacce.com/static/templates/home/research/images/icon.jpg?=2	png	128x128	site
+linux-wayland-gap-linux-wayland-accessibility-stack	空位：Linux/Wayland 无障碍栈 Gap: Linux & Wayland accessibility stack				kind gap
+lipsync	LipSync				shared host, not the item's own site
+listent	力声特 Listent	http://www.shlst.com.cn/images/favicon.ico	ico	64x64	site
+live-captions-linux	Live Captions (Linux)				platform host
+live-transcribe	Live Transcribe 实时转写				shared host, not the item's own site
+living-made-easy	Living Made Easy				site
+logitech-g-adaptive-gaming-kit	Logitech G Adaptive Gaming Kit	https://www.logitechg.com/favicon-gaming.ico	png	144x144	site
+look-to-speak	Look to Speak				override: skip (publisher logo, not the app's own icon)
+louis-rs	louis-rs	https://github.com/liblouis (organisation avatar)	png	89x89	github org
+luci	LUCI	https://www.luci.com/hubfs/Screenshot%202026-01-27%20at%202.26.00%20PM.png	png	652x650	site
+lumen-glasses-for-the-blind	.lumen Glasses for the Blind	https://static.wixstatic.com/media/094fd1_06cb5609033643748d6f78a8897e6a8d%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/094fd1_06cb5609033643748d6f78a8897e6a8d%7Emv2.png	png	192x192	site
+m-enabling-summit	M-Enabling Summit				shared host, not the item's own site
+maidr	MAIDR	https://maidr.ai/media/logo.svg	svg	128x128	site
+makers-making-change	Makers Making Change	https://www.makersmakingchange.com/sfsites/c/cms/delivery/media/MC2TZ4MKP3YRCFZEQFQRCPWC7WQ4?width=180&height=180	png	180x180	site+github:makersmakingchange
+making-content-usable-for-people-with-cognitive-and-learning	Making Content Usable for People with Cognitive and Learning Disabilities				kind standard
+markuplint	markuplint	https://markuplint.dev/img/favicon.svg	svg	128x128	site+github:markuplint
+marrakesh-treaty-wipo	Marrakesh Treaty (WIPO)				kind law
+material-web	Material Web				override: skip (too small to read)
+mathcat	MathCAT				platform host
+mathjax	MathJax	https://www.mathjax.org/favicon.ico	ico	48x48	site+github:mathjax
+mathml-4	MathML 4				kind standard
+mdn-web-docs-accessibility	MDN Web Docs: Accessibility	https://developer.mozilla.org/favicon.svg	svg	128x128	site
+med-el	MED-EL	https://www.medel.com/ResourcePackages/images/icons/android-icon-192x192.png	png	192x192	site
+microsoft-active-accessibility-msaa	Microsoft Active Accessibility (MSAA)				shared host, not the item's own site
+microsoft-ai-for-accessibility	Microsoft AI for Accessibility				shared host, not the item's own site
+microsoft-immersive-reader	Microsoft Immersive Reader 沉浸式阅读器				shared host, not the item's own site
+microsoft-inclusive-design	Microsoft Inclusive Design				override: skip (company logo)
+microsoft-learn-accessibility-fundamentals	Microsoft Learn: Accessibility fundamentals				shared host, not the item's own site
+microsoft-microsoft-accessibility-conformance-reports	Microsoft 无障碍符合性报告 Microsoft Accessibility Conformance Reports				shared host, not the item's own site
+microsoft-office-microsoft-accessibility-checker	Microsoft Office 辅助功能检查器 Microsoft Accessibility Checker				shared host, not the item's own site
+microsoft-research-ability	Microsoft Research Ability				shared host, not the item's own site
+microsoft-soundscape	Microsoft Soundscape				platform host
+microsoft-ufo	Microsoft UFO				platform host
+microsoft-ui-automation	Microsoft UI Automation				shared host, not the item's own site
+miit-age-friendly-accessibility-evaluation	互联网应用适老化及无障碍水平评测 MIIT Age-friendly & Accessibility Evaluation				shared host, not the item's own site
+miit-age-friendly-and-accessibility-retrofit-campaign	互联网应用适老化及无障碍改造专项行动 MIIT Age-Friendly and Accessibility Retrofit Campaign				government / intergovernmental / restricted-logo host
+milebot	迈步机器人 MileBot				site
+mirairo-map-formerly-bmaps	ミライロマップ Mirairo Map (formerly Bmaps)	https://mirairo-id.jp/wp-content/uploads/2019/06/favicon.ico	ico	46x48	site
+mitsue-links	ミツエーリンクス Mitsue-Links	https://www.mitsue.co.jp/apple-touch-icon.png	png	57x57	site
+mobile-internet-products-accessibility-check-suggestions	移动互联网产品信息无障碍检测建议 Mobile Internet Products Accessibility Check Suggestions				kind standard
+mobile-mcp	Mobile MCP	https://github.com/mobile-next (organisation avatar)	png	128x128	github org
+mobility-unlimited-challenge-toyota-mobility-foundation	Mobility Unlimited Challenge (Toyota Mobility Foundation)				site
+monarch	Monarch				shared host, not the item's own site
+motivation	Motivation	https://motivationafrica.org/wp-content/uploads/2025/05/cropped-Screenshot-2025-05-26-102128-192x192.png	png	192x192	site
+mulberry-symbols	Mulberry Symbols				site
+myomo-myopro	Myomo MyoPro	https://myomo.com/wp-content/uploads/2025/01/cropped-Untitled-design-25-192x192.png	png	192x192	site
+narrator	Narrator 讲述人				shared host, not the item's own site
+national-association-of-the-deaf-nad	National Association of the Deaf (NAD)	https://nad.org/wp-content/uploads/2026/05/NADLogoBlueRed2025-300x300.png	png	300x300	site
+national-federation-of-the-blind-nfb	National Federation of the Blind (NFB)				site
+national-technical-institute-for-the-deaf-ntid-rit	National Technical Institute for the Deaf (NTID), RIT	https://www.rit.edu/sites/all/themes/uwbase/rit_bootstrap_2019/favicon/apple-touch-icon.png	png	180x180	site
+naturalreader	NaturalReader				site
+navilens	NaviLens	https://www.navilens.com/logo-navilens.png	png	198x198	site
+ncam-national-center-for-accessible-media-gbh	NCAM 国家无障碍媒体中心 National Center for Accessible Media (GBH)	https://www.wgbh.org/apple-touch-icon.png	png	180x180	site
+nerd-dictation	nerd-dictation				platform host
+net-maui-semantic-properties	.NET MAUI Semantic Properties				shared host, not the item's own site
+netzwerk-leichte-sprache	Netzwerk Leichte Sprache 德国易读语言网络	https://www.netzwerk-leichte-sprache.de/_assets/ad9b685a71138f690bf70c411ccba78d/Icons/Favicon/apple-touch-icon-152x152.png	png	152x152	site
+neuralink	Neuralink	https://neuralink.com/favicon.png	png	96x96	site
+newton-wayland-accessibility-prototype	Newton (Wayland accessibility prototype)				site
+nidilrr-national-institute-on-disability-independent-living-	NIDILRR (National Institute on Disability, Independent Living, and Rehabilitation Research)				government / intergovernmental / restricted-logo host
+nlnet-ngi-zero-commons-fund	NLnet NGI Zero Commons Fund				shared host, not the item's own site
+nlnet-ngi-zero-entrust	NLnet NGI Zero Entrust				shared host, not the item's own site
+nlnet-ngi-zero-review	NLnet NGI Zero Review				shared host, not the item's own site
+nls-national-library-service-for-the-blind-and-print-disable	NLS 美国国家盲人及印刷品阅读障碍者图书馆服务 National Library Service for the Blind and Print Disabled				government / intergovernmental / restricted-logo host
+nurotron	诺尔康 Nurotron	https://www.nurotron.com/favicon.ico	ico	128x128	site
+nvda	NVDA	https://www.nvaccess.org/wp-content/themes/nvaccess2017/img/favicon.png	png	300x313	site
+nvda-nvda-chinese-community	NVDA 中文社区 NVDA Chinese Community	https://www.nvdacn.com/usr/themes/default/favicon.jpg	jpg	256x256	site
+obi	Obi	https://meetobi.com/wp-content/uploads/2025/12/cropped-Untitled-design-18-192x192.png	png	192x192	site
+odilia	Odilia	https://github.com/odilia-app (organisation avatar)	png	128x128	github org
+olli	Olli				site
+open-bionics	Open Bionics	https://openbionics.com/wp-content/uploads/2021/05/cropped-OB-Favicon-512x512-1-300x300.png	png	300x300	site
+open-board-format-obf	Open Board Format (OBF)				kind standard
+open-inclusion	Open Inclusion	https://openinclusion.com/wp-content/uploads/cropped-OpenInclusion_Favicon_Navy-192x192.png	png	192x192	site
+open-speech-platform-ucsd	Open Speech Platform (UCSD)				platform host
+openacr	OpenACR				kind standard
+opendyslexic	OpenDyslexic				site
+openhandaid	OpenHandAid 开源手展辅助手套				override: skip (icon shows a person)
+openharmony-openharmony-accessibility	OpenHarmony 无障碍子系统 OpenHarmony Accessibility				override: skip (code-hosting platform icon)
+openmha	openMHA	https://www.openmha.org/images/apple-touch-icon.png	png	180x180	site
+opensidewalks-schema	OpenSidewalks Schema				kind standard
+openstreetmap-wheelchair	OpenStreetMap wheelchair=* 标签				kind standard
+opensymbols	OpenSymbols				site
+optikey	OptiKey	https://github.com/OptiKey (organisation avatar)	png	128x128	github org
+orbit-dataset	ORBIT Dataset				platform host
+orbit-reader-20	Orbit Reader 20	https://www.orbitresearch.com/wp-content/uploads/2026/04/orbit-research-new-favicon.svg	svg	128x128	site
+orca	Orca	https://orca.gnome.org/assets/favicons/apple-touch-icon.png	png	256x256	site
+orcam-myeye	OrCam MyEye				override: skip (blank on light background)
+otsimo-aac	Otsimo AAC	https://www.otsimo.com/icons/icon-512x512.png?v=8904a00a5335ec9ba083ea891b591cde	png	512x512	site
+otter-ai	Otter.ai	https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png	png	256x256	site
+ottobock	Ottobock	https://www.ottobock.com/favicon.ico	ico	46x46	site
+overlay-fact-sheet	Overlay Fact Sheet	https://overlayfactsheet.com/favicon.ico	ico	32x32	site
+pa11y	Pa11y	https://pa11y.org/resources/brand/favicon/favicon-196x196.png	png	196x196	site+github:pa11y
+pac-pdf-accessibility-checker	PAC (PDF Accessibility Checker)	https://pac.pdf-accessibility.org/favicon.svg	svg	128x128	site
+passenger-assistance-national-rail	Passenger Assistance (National Rail)				override: skip (blank on light background)
+pdf-gap-pdf-scholarly-document-remediation	空位：PDF 与学术文档自动修复 Gap: PDF & scholarly document remediation				kind gap
+pdf-pdf-association	PDF 协会 PDF Association				site
+pdf-ua-iso-14289	PDF/UA (ISO 14289)				kind standard
+pdfix	PDFix	https://pdfix.net/wp-content/uploads/2023/03/cropped-pdfix-fav-net-192x192.png	png	192x192	site
+people-with-disabilities-rights-protection-act-taiwan	身心障礙者權益保障法 People with Disabilities Rights Protection Act (Taiwan)				kind law
+perkins-perkins-innovation-center	Perkins 创新中心 Perkins Innovation Center				site
+permobil	Permobil				site
+piccybot	PiccyBot	https://www.piccybot.com/og-image.png	png	550x550	site
+piper	Piper				platform host
+playstation-access-controller	PlayStation Access controller				shared host, not the item's own site
+playstation-accessibility	PlayStation Accessibility				shared host, not the item's own site
+playwright-mcp	Playwright MCP				platform host
+pope-tech	Pope Tech	https://www.pope.tech/web/image/website/1/favicon?unique=3add550	ico	32x32	site
+popsign	PopSign	https://cdn.prod.website-files.com/645a52ad4967027ba3094d19/645a923999a063c5114d2c02_Popsign-logo-256.png	png	256x256	site
+powermapper-screen-reader-compatibility	PowerMapper 读屏兼容性测试 Screen Reader Compatibility	https://www.powermapper.com/favicon.ico	ico	48x48	site
+prc-saltillo	PRC-Saltillo	https://prc-saltillo.com/favicon.ico	ico	48x48	site
+pride-mobility	Pride Mobility	https://www.pridemobility.com/favicon.png	png	64x64	site
+project-euphonia	Project Euphonia				shared host, not the item's own site
+project-gameface	Project GameFace				platform host
+project-relate	Project Relate				shared host, not the item's own site
+project-sidewalk	Project Sidewalk	https://sidewalk-st-louis.cs.washington.edu/assets/images/9ab79a0d9559ae2cb11f223060f69557-favicon.png	png	32x32	site+github:ProjectSidewalk
+proloquo2go	Proloquo2Go	https://www.assistiveware.com/apple-touch-icon.png	png	180x180	site
+prudence-screen-reader	Prudence Screen Reader				platform host
+psyonic-ability-hand	PSYONIC Ability Hand	https://images.squarespace-cdn.com/content/v1/61229f1b98e6c829c570bace/10227d27-d28c-4eff-a557-3288c139c925/favicon.ico?format=100w	webp	100x100	site
+public-right-of-way-accessibility-guidelines-prowag	Public Right-of-Way Accessibility Guidelines (PROWAG)				kind standard
+public-sector-bodies-accessibility-regulations-2018-uk	Public Sector Bodies Accessibility Regulations 2018 (UK)				kind law
+qt-accessibility	Qt Accessibility	https://d33sqmjvzgs8hq.cloudfront.net/wp-content/themes/oneqt/assets/images/favicon-32x32.png	png	32x32	site
+quadstick	QuadStick	https://images.squarespace-cdn.com/content/v1/54507415e4b0208fa297346b/1414560460528-KNOY5UQ43H4K107FJ2D7/favicon.ico?format=100w	gif	100x100	site
+qualweb	QualWeb	https://github.com/qualweb (organisation avatar)	png	128x128	github org
+radix-primitives	Radix Primitives				override: skip (blank on light background)
+reach-ui	Reach UI	https://reacttraining.com/favicon.ico	ico	256x256	site+github:reach
+reachdeck	ReachDeck				shared host, not the item's own site
+react-aria	React Aria	https://react-spectrum.adobe.com/server/rsp-favicon.3fd52c8d.svg	svg	128x128	site
+react-native-accessibility	React Native Accessibility	https://reactnative.dev/img/pwa/manifest-icon-512.png	png	512x512	site
+react-native-ama	React Native AMA				platform host
+read-write	Read&Write				shared host, not the item's own site
+recite-me	Recite Me	https://reciteme.com/wp-content/uploads/2022/04/cropped-favicon-192x192.png	png	192x192	site
+rehacare	REHACARE	https://www.rehacare.com/cache/picf/1/5/4/9/4822301776409298/rehacare_logo_1063x536_transparent.png	png	100x82	site
+reisen-fur-alle	Reisen für Alle	https://reisen-fuer-alle.de/wp-content/uploads/2025/12/cropped-favicon-1-192x192.png	png	192x192	site
+reka-ui	Reka UI	https://reka-ui.com/logo.svg	svg	128x128	site
+remap	Remap				site
+remarkable	Remarkable				site
+ren-py-self-voicing	Ren'Py Self-Voicing	https://github.com/renpy (organisation avatar)	png	128x128	site+github:renpy
+resna-rehabilitation-engineering-and-assistive-technology-so	RESNA (Rehabilitation Engineering and Assistive Technology Society of North America)	https://www.resna.org/Portals/_default/skins/siteskin/images/favicon.png	png	73x72	site
+rev	Rev	https://cdn.prod.website-files.com/65dd0e80788a2f545d95cd65/65faf5f97edb77ea176b4634_logo-large.png	png	256x256	site
+revised-section-508-standards-and-section-255-guidelines	Revised Section 508 Standards and Section 255 Guidelines				kind standard
+rgaa-referentiel-general-d-amelioration-de-l-accessibilite	RGAA (Référentiel général d'amélioration de l'accessibilité)				kind standard
+rhvoice	RHVoice	https://rhvoice.org/apple-touch-icon.png	png	180x180	site+github:RHVoice
+rick-hansen-foundation-accessibility-certification-rhfac	Rick Hansen Foundation Accessibility Certification (RHFAC)	https://www.rickhansen.com/themes/custom/rhf/images/favicon/apple-touch-icon.png	png	180x180	site
+rico	Rico	https://www.interactionmining.org/favicon.ico	ico	256x256	site
+righthear	RightHear	https://www.right-hear.com/wp-content/uploads/2024/04/cropped-RH-App-Icon-Transperant-192x192.png	png	192x192	site
+rights-of-persons-with-disabilities-act-2016-india	Rights of Persons with Disabilities Act, 2016 (India)				kind law
+rnib-royal-national-institute-of-blind-people	RNIB (Royal National Institute of Blind People)	https://www.rnib.org.uk/apple-touch-icon.png	png	180x180	site
+rnid	RNID	https://rnid.org.uk/wp-content/uploads/2026/06/cropped-favicon4-scaled-1-192x192.png	png	192x192	site
+robobraille	RoboBraille	https://www.robobraille.org/wp-content/uploads/2020/11/cropped-favicon-1-192x192.jpg	jpg	192x192	site
+roboct	程天科技 RoboCT				site
+rogervoice	Rogervoice	https://rogervoice.com/wp-content/uploads/2025/05/cropped-logo_rounded_square-192x192.png	png	192x192	site
+rylo-translate-sign-mt	Rylo Translate（原 sign.mt）	https://rylo.com/sign/translate/assets/icons/favicon.svg	svg	128x128	site+github:sign
+sa11y	Sa11y	https://sa11y.netlify.app/favicons/apple-touch-icon.png	png	180x180	site
+sapie	サピエ Sapie	https://www.sapie.or.jp/favicon.ico	ico	32x32	site
+sas-graphics-accelerator	SAS Graphics Accelerator				site
+scewo	Scewo	https://www.scewo.com/wp-content/uploads/2026/04/cropped-cropped-SCEWO-Favicon-Blue-Round-480x480.png	png	480x480	site
+sclera-symbols	Sclera Symbols	https://www.sclera.be/resources/img/icon-vzw.png	png	156x156	site
+section-504-of-the-rehabilitation-act	Section 504 of the Rehabilitation Act				kind law
+section-508-governmentwide-assessment	Section 508 Governmentwide Assessment				government / intergovernmental / restricted-logo host
+section-508-of-the-rehabilitation-act	Section 508 of the Rehabilitation Act				kind law
+section508-gov-acr-section508-gov-acr-guidance	Section508.gov ACR 指南 Section508.gov ACR guidance				government / intergovernmental / restricted-logo host
+section508-gov-training	Section508.gov Training				government / intergovernmental / restricted-logo host
+seeing-ai	Seeing AI				shared host, not the item's own site
+semi-design	Semi Design	https://lf9-static.semi.design/obj/semi-tos/images/favicon.ico	ico	48x48	site
+shadcn-ui	shadcn/ui	https://ui.shadcn.com/apple-touch-icon.png	png	180x180	site+github:shadcn-ui
+sherpa-onnx	sherpa-onnx				platform host
+sight-tech-global	Sight Tech Global	https://sighttechglobal.com/wp-content/uploads/2020/11/cropped-sight-tech-global-logo-favicon3-1-192x192.png	png	192x192	site
+sign-speak	Sign-Speak	https://www.sign-speak.com/favicon.ico	ico	32x32	site
+signapse	Signapse	https://cdn.prod.website-files.com/668828ae5eaa496aa054ed7f/669808b33ee04731ff8be436_webclip.png	png	256x256	site
+signly	Signly	https://images.signly.co/signlywebsite/images/2025/1/6161_25922_signly-icon-blue-on-yellow.png	png	250x250	site
+signon	SignON				government / intergovernmental / restricted-logo host
+signwriting	SignWriting				site
+silktide	Silktide	https://silktide.com/app/themes/silktide-2026/public/favicons/favicon.svg?v=816a796a	svg	128x128	site
+sim-daltonism	Sim Daltonism	https://michelf.ca/apple-touch-icon.png	png	129x129	site
+siteimprove	Siteimprove	https://www.siteimprove.com/frontend/favicons/apple_favicon_180x180.png	png	180x180	site
+siyi-intelligence-syrebo	司羿智能 Siyi Intelligence (Syrebo)	https://www.siyizn.com/images/favicon.ico	ico	48x48	site
+smartbox	Smartbox				shared host, not the item's own site
+smith-kettlewell-eye-research-institute	Smith-Kettlewell Eye Research Institute	https://i0.wp.com/www.ski.org/wp-content/uploads/2026/06/cropped-Smith-Kettlewell_icon_color_rgb-e1781037737521.png?fit=192%2C162&ssl=1	png	192x162	site
+sonova	Sonova	https://www.sonova.com/wp-content/uploads/2026/08/SON_Web_Favicon_Icon_512x512.svg?w=32	svg	128x128	site
+soundscape-community	Soundscape Community	https://github.com/soundscape-community (organisation avatar)	png	128x128	github org
+sovereign-tech-agency	Sovereign Tech Agency	https://www.sovereign.tech/static/images/favicons/apple-touch-icon.png	png	180x180	site
+speakaboo	Speakaboo	https://www.speakaboo.app/speakaboo_logo.svg	svg	128x128	site
+speakunique	SpeakUnique	https://www.speakunique.co.uk/favicon.png	png	178x178	site
+speakup	Speakup				site
+specialeffect	SpecialEffect	https://www.specialeffect.org.uk/wp-content/themes/html5blank-stable/img/favicon.ico	png	32x32	site
+speech-accessibility-project	Speech Accessibility Project				site
+speech-rule-engine	Speech Rule Engine				site+github:Speech-Rule-Engine
+spoken-aac	Spoken AAC	https://spokenaac.com/images/spoken_logo_crop2.png	png	106x106	site
+spread-the-sign	Spread The Sign				site
+stagehand	Stagehand				platform host
+stark	Stark	https://www.getstark.co/icon.svg	svg	128x128	site
+starkey	Starkey	https://www.starkey.com/sites/starkey2015/starkey/img/favicon.ico	ico	48x48	site
+storybook-accessibility-addon	Storybook Accessibility addon				override: skip (too small to read)
+stylelint-a11y	stylelint-a11y				platform host
+subtitle-edit	Subtitle Edit	https://www.nikse.dk/favicon.ico	ico	256x256	site+github:SubtitleEdit
+sunrise-medical	Sunrise Medical				site
+sunshine-screen-reader	阳光读屏 Sunshine Screen Reader				site
+supersense	Supersense	https://uploads-ssl.webflow.com/5eab317544240520bcba5d7d/5ebc2a57f367d54bedbc9ebb_5eac8acacd114670606cd0b7_logo_single_black_X1I_icon.ico	ico	256x256	site
+svelte-svelte-a11y-warnings	Svelte 编译器无障碍警告 Svelte a11y warnings	https://svelte.dev/images/svelte-android-chrome-512.png	png	512x512	site+github:sveltejs
+swiftlint-swiftlint-accessibility-rules	SwiftLint 无障碍规则 SwiftLint accessibility rules				site
+swiftui-accessibility	SwiftUI Accessibility				shared host, not the item's own site
+synchron-stentrode	Synchron Stentrode	https://synchron.com/icon.svg?icon.0tpkky7_drk2v.svg	svg	128x128	site
+systeme-de-design-de-l-etat-dsfr	Système de design de l'État (DSFR)				government / intergovernmental / restricted-logo host
+talkback	TalkBack				shared host, not the item's own site
+talkback-braille-keyboard	TalkBack Braille Keyboard 盲文键盘				shared host, not the item's own site
+talon-voice	Talon Voice	https://talonvoice.com/favicon.svg	svg	128x128	site
+taptapsee	TapTapSee	http://taptapseeapp.com/assets/favicons/apple-touch-icon.png	png	180x180	site
+tback	天坦读屏 TBack	https://www.tatans.cn/img/icon.png	png	32x32	site
+td-snap	TD Snap	https://us.tobiidynavox.com/cdn/shop/files/tobii-dynavox-favicon_228x228.png?v=1741764452	png	32x32	site
+teach-access	Teach Access	https://www.teachaccess.org/wp-content/uploads/2020/01/teach_access_logo.svg	svg	128x128	site
+technology-accessibility-development-conference-tadc	科技无障碍发展大会 Technology Accessibility Development Conference (TADC)	https://cdn.tadc.org.cn/image/ico.ico	ico	32x32	site
+techowl	TechOWL	https://i0.wp.com/techowlpa.org/wp-content/uploads/2023/06/Tilted-Owl.png?fit=192%2C192&ssl=1	png	192x192	site
+tecla	Tecla	https://gettecla.com/cdn/shop/files/tecla-logo-square500x500_1_32x32.png?v=1613514677	png	32x32	site
+tenon	Tenon				site
+tetralogical	TetraLogical	https://tetralogical.com/_images/favicons/icon.svg	svg	128x128	site
+tfl-turn-up-and-go	TfL Turn up and go				government / intergovernmental / restricted-logo host
+the-a11y-project	The A11Y Project				override: skip (blank on light background)
+the-league-for-persons-with-disabilities-r-o-c-taiwan	中華民國身心障礙聯盟 The League For Persons With Disabilities, R.O.C. (Taiwan)	https://www.enable.org.tw/web/images/icon.png	png	114x114	site
+the-valuable-500	The Valuable 500	https://www.thevaluable500.com/wp-content/themes/v500/assets/img/favicons/apple-touch-icon.png	png	180x180	site
+thorium-reader	Thorium Reader	https://www.edrlab.org/wp-content/uploads/2016/12/edrlab_logo@2x.jpg	jpg	132x132	site
+tiimo	Tiimo	https://cdn.prod.website-files.com/64786b619e5c33d650d5499e/6915e9f7e03933aaa9d81128_tiimoapp-iOS-Default-1024x1024%401x%201.png	png	256x256	site
+tobii-dynavox	Tobii Dynavox	https://www.tobiidynavox.com/cdn/shop/files/tobii-dynavox-favicon_228x228.png?v=1741764769	png	32x32	site
+tom-tikkun-olam-makers	TOM: Tikkun Olam Makers				site
+torgo-database	TORGO Database				site
+tota11y	tota11y				platform host
+toyota-welcab	トヨタ ウェルキャブ Toyota Welcab				override: skip (company logo, not the product line's own icon)
+tpgi-vispero	TPGi (Vispero)	https://vispero.com/wp-content/uploads/2026/10/cropped-VIspero_26_Icon_CMYK-192x192.jpg	jpg	192x192	site
+trace-research-development-center-university-of-maryland	Trace Research & Development Center (University of Maryland)				override: skip (blank on light background)
+tympan	Tympan	https://github.com/tympan (organisation avatar)	png	128x128	site+github:tympan
+typst	Typst	https://typst.app/assets/apple-touch-icon.png	png	180x180	site+github:typst
+tyromotion	Tyromotion	https://www.tyromotion.com/wp-content/uploads/2026/05/favicon-t-32x32-black-transparent.png	png	32x32	site
+u-s-web-design-system-uswds	U.S. Web Design System (USWDS)				government / intergovernmental / restricted-logo host
+uaag-2-0-user-agent-accessibility-guidelines	UAAG 2.0 (User Agent Accessibility Guidelines)				kind standard
+uber-wav-assist	Uber WAV / Assist	https://www.uber.com/favicon.ico	ico	48x48	site
+un-convention-on-the-rights-of-persons-with-disabilities-crp	UN Convention on the Rights of Persons with Disabilities (CRPD)				kind law
+un-partnership-on-the-rights-of-persons-with-disabilities-un	UN Partnership on the Rights of Persons with Disabilities (UNPRPD)				override: skip (may contain UN emblem (restricted use))
+unity-accessibility-module	Unity Accessibility Module	https://docs.unity.com/icon.svg?2c1df8490d5770f8	svg	128x128	site
+unreal-engine-screen-reader-support	Unreal Engine Screen Reader Support				override: skip (publisher logo, not the engine's)
+us-state-assistive-technology-act-programs-at3-center	US State Assistive Technology Act Programs (AT3 Center)				government / intergovernmental / restricted-logo host
+usablenet	UsableNet	https://usablenet.com/favicon.ico	ico	48x48	site
+userway	UserWay	https://userway.org/icons/icon-512x512.png?v=f2ebe96a3229d13825dab8e3a3be4f89	png	512x512	site
+uw-create-center-for-research-and-education-on-accessible-te	UW CREATE (Center for Research and Education on Accessible Technology and Experiences)	https://create.uw.edu/wp-content/uploads/2020/05/cropped-prosthetic-lightbulb-for-homepage-192x192.png	png	192x192	site
+verapdf	veraPDF	https://verapdf.org/wp-content/themes/verapdf/includes/img/favicon.ico	png	64x64	site+github:veraPDF
+verbit	Verbit	https://verbit.ai/wp-content/uploads/2026/03/Verbit-favicon-RGB_purple-1.svg	svg	128x128	site
+victoria-hand-project	Victoria Hand Project	https://static.wixstatic.com/media/459502_9a1ba7bd88b74bf9b256ca7f9844d827%7Emv2_d_1650_1650_s_2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/459502_9a1ba7bd88b74bf9b256ca7f9844d827%7Emv2_d_1650_1650_s_2.png	png	192x192	site
+viewplus	ViewPlus	https://viewplus.com/wp-content/uploads/2023/02/cropped-viewplus-icon-192x192.png	png	192x192	site
+virtual-screen-reader	Virtual Screen Reader				platform host
+vivo-vivo-kanjian	vivo 看见 vivo Kanjian				dropped: same icon on 3+ sites (platform default)
+vivo-vivo-sign-language-translator	vivo 手语翻译官 vivo Sign Language Translator				dropped: same icon on 3+ sites (platform default)
+vivo-vivo-tingshuo	vivo 听说 vivo Tingshuo				dropped: same icon on 3+ sites (platform default)
+vizwiz	VizWiz				site
+voice-dream-reader	Voice Dream Reader	https://www.voicedream.com/icon.png?icon.b891522c.png	png	136x136	site
+voiceitt	Voiceitt	https://cdn.prod.website-files.com/64bcd35b2013e5d1f0557e8c/64bf8460472f9d895d6ec36c_256.png	png	256x256	site
+voiceover	VoiceOver				shared host, not the item's own site
+voicevista	VoiceVista				site
+vosk	Vosk				site
+vpat-voluntary-product-accessibility-template	VPAT (Voluntary Product Accessibility Template)				kind standard
+w3c-easy-checks	W3C Easy Checks				government / intergovernmental / restricted-logo host
+w3c-w3c-accessibility-statement-generator	W3C 无障碍声明生成器 W3C Accessibility Statement Generator				government / intergovernmental / restricted-logo host
+w3c-wai-ai-and-accessibility-research-symposium-2023	W3C WAI AI and Accessibility Research Symposium 2023				government / intergovernmental / restricted-logo host
+w3c-wai-introduction-to-web-accessibility-edx	W3C WAI Introduction to Web Accessibility (edX)				government / intergovernmental / restricted-logo host
+w3c-web-accessibility-initiative-wai	W3C Web Accessibility Initiative (WAI)				government / intergovernmental / restricted-logo host
+w4a-web-for-all-conference	W4A (Web for All Conference)	https://www.w4a.info/wp-includes/images/w-logo-gray-white-bg.png	png	80x80	site
+wai-aria	WAI-ARIA				kind standard
+wandercraft	Wandercraft	https://cdn.prod.website-files.com/6a5e1730e4dc3d8a81f2d73d/6a7a06edb8bb27c05b633d01_62372edf8e3d0c45948853f5_webclip.png	png	512x512	site
+washington-group-on-disability-statistics	Washington Group on Disability Statistics				kind standard
+wave	WAVE	https://wave.webaim.org/favicon.ico	ico	48x48	site
+wayfindr	Wayfindr				kind standard
+waymap	Waymap	https://cdn.prod.website-files.com/66ec1491030ec64d4401dfd5/6718f7a482cb0d896daef5b0_waymap-favicon256.png	png	256x256	site
+waymo-waymo-accessibility	Waymo 无障碍出行 Waymo Accessibility				shared host, not the item's own site
+wcag-2-2-iso-iec-40500-2025	WCAG 2.2 (ISO/IEC 40500:2025)				kind standard
+wcag-3-0	WCAG 3.0				kind standard
+wcag-em-wcag-evaluation-methodology	WCAG-EM (WCAG Evaluation Methodology)				kind standard
+wcag2ict	WCAG2ICT				kind standard
+web-accessibility-infrastructure-committee-waic	ウェブアクセシビリティ基盤委員会 Web Accessibility Infrastructure Committee (WAIC)	https://waic.jp/wp-content/themes/waic/images/icons/apple-touch-icon.png	png	57x57	site
+web-accessibility-udacity-ud891	Web Accessibility (Udacity ud891)				override: skip (course platform logo)
+webaim	WebAIM	https://webaim.org/media/favicon.ico	ico	64x64	site
+webaim-contrast-checker	WebAIM Contrast Checker				shared host, not the item's own site
+webaim-million	WebAIM Million				shared host, not the item's own site
+webaim-screen-reader-user-survey	WebAIM Screen Reader User Survey				shared host, not the item's own site
+webarena	WebArena	https://github.com/web-arena-x (organisation avatar)	png	128x128	github org
+webkit-accessibility	WebKit Accessibility	https://webkit.org/apple-touch-icon.png	png	181x181	site
+wewalk-smart-cane	WeWALK Smart Cane				site
+wheelmap	Wheelmap	https://wheelmap.org/favicon.ico	png	32x32	site
+whill	WHILL	https://whill.inc/us/wp-content/uploads/2025/05/cropped-Favicon32px_WHILLInc_V1R1-192x192.png	png	192x192	site
+whisper	Whisper				platform host
+whisper-cpp	whisper.cpp				platform host
+who-global-cooperation-on-assistive-technology-gate	WHO Global Cooperation on Assistive Technology (GATE)				government / intergovernmental / restricted-logo host
+who-global-report-on-health-equity-for-persons-with-disabili	WHO Global Report on Health Equity for Persons with Disabilities				government / intergovernmental / restricted-logo host
+who-priority-assistive-products-list-apl	WHO Priority Assistive Products List (APL)				government / intergovernmental / restricted-logo host
+widgit-symbols	Widgit Symbols				site
+window-eyes	Window-Eyes				override: skip (current owner's logo, not the product's)
+windows-contrast-themes	Windows Contrast Themes 对比度主题				shared host, not the item's own site
+windows-eye-control	Windows Eye Control 眼控				shared host, not the item's own site
+windows-live-captions	Windows Live Captions 实时辅助字幕				shared host, not the item's own site
+windows-magnifier	Windows Magnifier 放大镜				shared host, not the item's own site
+windows-mcp	Windows-MCP				platform host
+windows-voice-access	Windows Voice Access 语音访问				shared host, not the item's own site
+wlasl	WLASL				site
+world-association-of-sign-language-interpreters-wasli	World Association of Sign Language Interpreters (WASLI)	https://wasli.org/wp-content/themes/wasli/assets/images/favicon/apple-touch-icon.png	png	180x180	site
+world-blind-union-wbu	World Blind Union (WBU)	https://wbu.ngo/wp-content/uploads/2025/03/cropped-World-Blind-Union_Favicon_412x412-192x192.png	png	192x192	site
+world-federation-of-the-deaf-wfd	World Federation of the Deaf (WFD)	https://wfdeaf.org/wp-content/uploads/cropped-WFD-logo.png	png	512x512	site
+world-federation-of-the-deafblind-wfdb	World Federation of the DeafBlind (WFDB)	https://wfdb.eu/wp-content/uploads/2017/03/cropped-WFDB_custom_logo_png-1-300x300.png	png	300x300	site
+ws-audiology	WS Audiology				override: skip (blank on light background)
+xbox-accessibility-guidelines-xag	Xbox Accessibility Guidelines (XAG)				kind standard
+xbox-adaptive-controller	Xbox Adaptive Controller	https://www.xbox.com/favicon.ico	ico	256x256	site
+xcode-accessibility-inspector	Xcode Accessibility Inspector				shared host, not the item's own site
+xcuitest-performaccessibilityaudit	XCUITest performAccessibilityAudit				shared host, not the item's own site
+xinzhi-accessibility-assistant	心智无障碍助手 Xinzhi Accessibility Assistant				site
+youdescribe	YouDescribe				override: skip (React default icon)
+youtube-sl-25	YouTube-SL-25				platform host
+yuwell	鱼跃医疗 Yuwell	https://www.yuwell.com/favicon.ico	ico	256x256	site
+zdsr	争渡读屏 ZDSR				site
+zero-project	Zero Project	https://zeroproject.org/_assets/3d0c427c3495bc6049e556d7912cde22/img/favicons/android-icon-192x192.png	png	192x192	site
+zero-project-scaling-solutions	Zero Project Scaling Solutions				shared host, not the item's own site
+zoomtext	ZoomText				shared host, not the item's own site

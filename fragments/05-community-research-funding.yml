@@ -1,0 +1,1612 @@
+- name: "组织与社群 Organizations & Community"
+  subcategories:
+    - name: "标准与专业组织 Standards & Professional Bodies"
+      items:
+        - name: "W3C Web Accessibility Initiative (WAI)"
+          homepage_url: "https://www.w3.org/WAI/"
+          description: "W3C 的无障碍工作体系，制定 WCAG、WAI-ARIA、ATAG 等标准并提供教程与资源。/ W3C's accessibility initiative developing WCAG, WAI-ARIA, ATAG and related standards, plus guidance and tutorials."
+          second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
+          extra:
+            summary_tags: "通用, cross-disability, Web, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/"
+        - name: "International Association of Accessibility Professionals (IAAP)"
+          homepage_url: "https://www.accessibilityassociation.org/"
+          description: "G3ict 旗下的无障碍从业者会员组织，提供 CPACC、WAS、ADS 等认证与继续教育。/ Membership association for accessibility professionals, a division of G3ict, offering the CPACC, WAS and ADS certifications."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, professionals, certification, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.accessibilityassociation.org/sfsites/c/resource/CertHandbook2025"
+        - name: "G3ict (Global Initiative for Inclusive ICTs)"
+          homepage_url: "https://g3ict.org/"
+          description: "推动全球数字无障碍的独立非营利多方倡议，发布 DARE 指数并主办 M-Enabling 峰会。/ Independent global non-profit, multistakeholder initiative advancing digital accessibility; publishes the DARE Index and runs the M-Enabling Summit."
+          extra:
+            summary_tags: "通用, cross-disability, ICT, policy, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://g3ict.org/"
+        - name: "GAATES (Global Alliance on Accessible Technologies and Environments)"
+          homepage_url: "https://gaates.org/"
+          description: "2007 年在加拿大注册的国际非营利组织，推动建成环境与 ICT 无障碍；2026-12 官网返回 SSL 错误，状态待核。/ Canada-registered international non-profit (2007) promoting accessible built environments and ICT; site returned an SSL error in Dec 2026."
+          extra:
+            summary_tags: "通用, cross-disability, built environment, ICT, Canada, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "unknown"
+              source: "https://en.wikipedia.org/wiki/Global_Alliance_on_Accessible_Technologies_and_Environments"
+        - name: "Assistive Technology Industry Association (ATIA)"
+          homepage_url: "https://www.atia.org/"
+          description: "美国辅助技术产业的行业协会，每年在奥兰多举办 ATIA 大会（2027 年 1 月 22–24 日）。/ US trade association for the assistive technology industry; runs the annual ATIA conference in Orlando (Jan 22–24, 2027)."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, industry, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.atia.org/"
+        - name: "RESNA (Rehabilitation Engineering and Assistive Technology Society of North America)"
+          homepage_url: "https://www.resna.org/"
+          description: "北美辅助技术专业会员组织，颁发 ATP、SMS、RET 等专业认证。/ Professional membership organization for assistive technology; administers the ATP, SMS and RET credentials."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, 肢体 mobility, rehabilitation engineering, certification, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.resna.org/"
+        - name: "AAATE (Association for the Advancement of Assistive Technology in Europe)"
+          homepage_url: "https://aaate.net/"
+          description: "推动辅助技术与包容性设计的欧洲协会；第 19 届大会定于 2027 年 9 月在比利时梅赫伦举行。/ European association promoting assistive technology and inclusive design; 19th conference set for Sept 8–10, 2027 in Mechelen, Belgium."
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, Europe"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://aaate.net/"
+        - name: "DAISY Consortium"
+          homepage_url: "https://daisy.org/"
+          description: "国际非营利会员组织，为阅读障碍者制定无障碍阅读与出版的标准、工具和指南。/ International non-profit membership organization building standards, tools and guidance for accessible reading and publishing for people with print disabilities."
+          second_path: ["内容与出版 Content & Publishing / 无障碍出版 Accessible Publishing"]
+          extra:
+            summary_tags: "视障, blind, 认知 cognitive, print disabilities, EPUB, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://daisy.org/"
+        - name: "Teach Access"
+          homepage_url: "https://teachaccess.org/"
+          description: "美国 501(c)(3) 非营利组织，联合高校与企业，弥合教育与产业之间的无障碍技能缺口。/ US 501(c)(3) non-profit bridging the accessibility skills gap between education and industry."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, higher education, industry, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://teachaccess.org/"
+        - name: "The A11Y Project"
+          homepage_url: "https://www.a11yproject.com/"
+          repo_url: "https://github.com/a11yproject/a11yproject.com"
+          project: "open-source"
+          description: "社区驱动的数字无障碍知识站点，提供检查清单、文章与资源；站点源码以 Apache-2.0 发布。/ Community-driven effort to make digital accessibility easier, with a checklist, posts and resources; site source under Apache-2.0."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, Web, community, global"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://www.a11yproject.com/"
+        - name: "WebAIM"
+          homepage_url: "https://webaim.org/"
+          description: "设在美国犹他州立大学的 Web 无障碍机构，提供培训、技术支持与评估，并发布 WebAIM Million 等研究。/ Web accessibility organization at Utah State University offering training, technical assistance and evaluation; publishes the WebAIM Million."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, Web, training, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://webaim.org/"
+        - name: "信息无障碍研究会"
+          homepage_url: "https://www.siaa.org.cn/"
+          description: "深圳 5A 级社会组织，自 2005 年起专注信息无障碍，团队发起成立信息无障碍研究院并联合企业发起信息无障碍联席会议。/ Shenzhen-based social organization (5A rated) working on information accessibility since 2005; its team founded the AAR and co-founded CAPA."
+          extra:
+            summary_tags: "通用, cross-disability, 视障 blind, information accessibility, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.aar.org.cn/about-us"
+        - name: "信息无障碍研究院 Academy of Accessibility Research (AAR)"
+          homepage_url: "https://www.aar.org.cn/"
+          description: "由信息无障碍研究会团队发起的研究机构，提供 Web/App 无障碍测试、WCAG/EAA 合规与工信部适老化评测服务，参与国家标准制定。/ Institute founded by the SIAA team offering web/app testing, WCAG/EAA compliance and MIIT ageing-friendly evaluation; contributes to national standards."
+          second_path: ["合规与服务市场 Compliance & Services / 平台与咨询 Platforms & Consulting"]
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, testing, compliance, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.aar.org.cn/profile/"
+        - name: "信息无障碍联席会议 Accessibility Joint Conference (CAPA)"
+          homepage_url: "https://www.capa.run/"
+          description: "由 2013 年成立的中国信息无障碍产品联盟更名而来，阿里、腾讯、华为、微软（中国）等 50 余家单位参与，发布行业月报并主办 TADC。/ Industry body renamed from the China Accessibility Products Alliance (2013), with 50+ members; publishes monthly reports and hosts TADC."
+          extra:
+            summary_tags: "通用, cross-disability, industry alliance, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.capa.run/introduction"
+        - name: "中国互联网应用适老化及无障碍公共服务平台（中国互联网协会）"
+          homepage_url: "http://wza.isc.org.cn/"
+          description: "工信部授权中国互联网协会运营的平台，提供标准解读与改造指导，按评测体系对网站开展适老化及无障碍评测并授予标识。/ MIIT-authorized platform run by the Internet Society of China; guides retrofits and evaluates websites for ageing-friendly and accessible design, awarding a mark."
+          second_path: ["测试与评估 Testing & Evaluation / 评估方法 Evaluation Methods"]
+          extra:
+            summary_tags: "老年 aging, 通用 cross-disability, Web, evaluation, China"
+            annotations:
+              kind: "program"
+              region: "CN"
+              status: "active"
+              source: "http://wza.isc.org.cn/rzpt/ywzd/tx/20230310/1393.html"
+        - name: "ISO/IEC JTC 1/SC 35 User interfaces"
+          homepage_url: "https://www.iso.org/committee/45382.html"
+          description: "ISO/IEC 联合技术委员会下负责 ICT 用户界面标准的分委会，其 WG 6 专注用户界面无障碍（如 ISO/IEC 29138、30071-1）。/ ISO/IEC JTC 1 subcommittee on ICT user interfaces; its WG 6 covers user interface accessibility (e.g., ISO/IEC 29138, 30071-1)."
+          second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
+          extra:
+            summary_tags: "通用, cross-disability, ICT standards, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://jtc1info.org/sd-2-history/jtc1-subcommittees/sc-35/"
+        - name: "Disability:IN"
+          homepage_url: "https://disabilityin.org/"
+          description: "与企业合作推动全球残障包容的美国非营利组织，运营企业残障包容基准 Disability Index。/ US non-profit partnering with business to advance disability inclusion globally; runs the Disability Index corporate benchmark."
+          extra:
+            summary_tags: "通用, cross-disability, employment, business, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://disabilityin.org/"
+        - name: "The Valuable 500"
+          homepage_url: "https://www.thevaluable500.com/"
+          description: "由 500 多家企业与伙伴组成的全球组织，致力于消除商业中的残障排斥。/ Global organisation of 500+ partners and companies working together to end disability exclusion in business."
+          extra:
+            summary_tags: "通用, cross-disability, business, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.thevaluable500.com/"
+        - name: "Business Disability Forum"
+          homepage_url: "https://businessdisabilityforum.org.uk/"
+          description: "英国慈善机构，为 600 多家会员与伙伴组织提供残障包容咨询、研究、活动与奖项。/ UK charity helping 600+ member and partner organisations become inclusive of disabled staff and customers through advice, research and events."
+          extra:
+            summary_tags: "通用, cross-disability, employment, business, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://businessdisabilityforum.org.uk/"
+        - name: "ウェブアクセシビリティ基盤委員会 Web Accessibility Infrastructure Committee (WAIC)"
+          homepage_url: "https://waic.jp/"
+          description: "推动日本 Web 无障碍国家标准 JIS X 8341-3 普及的委员会，提供 WCAG 日译、测试资源与研讨会。/ Japanese committee promoting JIS X 8341-3, Japan's web accessibility standard; publishes WCAG translations, testing resources and seminars."
+          second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
+          extra:
+            summary_tags: "通用, cross-disability, Web, JIS X 8341-3, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://waic.jp/"
+        - name: "AccessibleEU Centre"
+          homepage_url: "https://accessible-eu-centre.ec.europa.eu/"
+          description: "欧盟委员会设立的无障碍资源中心网站，汇集无障碍知识与实践，提供 24 种欧盟语言。/ European Commission accessibility resource centre gathering accessibility knowledge and practice, available in 24 EU languages."
+          second_path: ["标准与法规 Standards & Law / 法律与政策 Laws & Policies"]
+          extra:
+            summary_tags: "通用, cross-disability, EU, policy"
+            annotations:
+              kind: "program"
+              region: "EU"
+              status: "active"
+              source: "https://accessible-eu-centre.ec.europa.eu/"
+        - name: "ITU ICT Accessibility"
+          homepage_url: "https://www.itu.int/en/action/accessibility/Pages/default.aspx"
+          description: "国际电信联盟推动 ICT 无障碍的工作，涵盖政策、区域论坛、专项信托基金与指南出版。/ ITU's work on ICT accessibility, covering policy, regional forums, a dedicated trust fund and published guidance."
+          extra:
+            summary_tags: "通用, cross-disability, telecom, UN, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.itu.int/en/action/accessibility/Pages/default.aspx"
+        - name: "Braille Authority of North America (BANA)"
+          homepage_url: "https://www.brailleauthority.org/"
+          description: "制定并维护北美盲文规范（UEB、Nemeth 等）的机构，发布盲文规则手册与指南。/ Body that sets braille codes for North America (UEB, Nemeth) and publishes codebooks and guidance."
+          extra:
+            summary_tags: "视障, blind, braille, US, Canada"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.brailleauthority.org/"
+        - name: "International Council on English Braille (ICEB)"
+          homepage_url: "https://www.iceb.org/"
+          description: "1991 年成立的英语盲文规范管理机构，与成员国合作推广盲文使用。/ Established in 1991 as custodian of the English Braille code, working with member nations to promote braille."
+          extra:
+            summary_tags: "视障, blind, braille, UEB, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.iceb.org/"
+        - name: "Global Alliance of Assistive Technology Organizations (GAATO)"
+          homepage_url: "https://www.gaato.org/"
+          description: "总部在日内瓦的辅助技术会员组织联盟，现列 15 个成员组织；官网近期动态较少。/ Geneva-based non-profit alliance of assistive technology membership organisations (15 members listed); little recent dated activity on its site."
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "unknown"
+              source: "https://www.gaato.org/"
+    - name: "残障者组织 Disabled People's Organizations"
+      items:
+        - name: "International Disability Alliance (IDA)"
+          homepage_url: "https://www.internationaldisabilityalliance.org/"
+          description: "1999 年成立的全球残障者组织联盟，由 14 个网络、约 5,500 个成员组织组成，覆盖 182 个国家。/ Global alliance founded in 1999 of 14 networks of organisations of persons with disabilities, with about 5,500 members in 182 nations."
+          extra:
+            summary_tags: "通用, cross-disability, CRPD, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.internationaldisabilityalliance.org/"
+        - name: "World Blind Union (WBU)"
+          homepage_url: "https://wbu.ngo/"
+          description: "代表全球盲人与弱视者的国际组织，会员遍及 190 多个国家，2026 年发布 2026–2029 战略。/ Global organization representing blind and partially sighted people with members in 190+ countries; launched a 2026–2029 strategic plan."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://wbu.ngo/"
+        - name: "World Federation of the Deaf (WFD)"
+          homepage_url: "https://wfdeaf.org/"
+          description: "1951 年成立的国际聋人组织，倡导聋人的语言权与人权，2026 年迎来 75 周年。/ International organization of deaf people founded in 1951, advocating linguistic and human rights; marks 75 years in 2026."
+          extra:
+            summary_tags: "听障, deaf, sign language, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://wfdeaf.org/"
+        - name: "World Federation of the DeafBlind (WFDB)"
+          homepage_url: "https://www.wfdb.eu/"
+          description: "总部在布鲁塞尔、由聋盲人主导的全球倡导组织，正在筹备 2027 年世界大会。/ Brussels-based global advocacy organization by and for persons with deafblindness; preparing its 2027 world conference."
+          extra:
+            summary_tags: "视障, blind, 听障, deaf, deafblind, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.wfdb.eu/"
+        - name: "Inclusion International"
+          homepage_url: "https://inclusion-international.org/"
+          description: "总部在伦敦的智力障碍者及其家庭的国际网络，倡导平等融入社会。/ London-based international network of people with intellectual disabilities and their families advocating equal inclusion."
+          extra:
+            summary_tags: "认知, cognitive, intellectual disability, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://inclusion-international.org/"
+        - name: "World Association of Sign Language Interpreters (WASLI)"
+          homepage_url: "https://wasli.org/"
+          description: "总部在日内瓦的国际手语翻译员协会，推动手语翻译职业发展，本身不提供翻译服务。/ Geneva-based association developing the sign language interpreting profession worldwide; does not supply interpreters itself."
+          extra:
+            summary_tags: "听障, deaf, sign language interpreting, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://wasli.org/"
+        - name: "European Disability Forum (EDF)"
+          homepage_url: "https://www.edf-feph.org/"
+          description: "欧洲残障者组织的伞形组织，由残障者及其家庭主导，代表逾 1 亿欧洲残障者。/ Umbrella organisation of persons with disabilities in Europe, led by disabled people and families, representing 100M+ Europeans."
+          extra:
+            summary_tags: "通用, cross-disability, EU, policy"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.edf-feph.org/"
+        - name: "National Federation of the Blind (NFB)"
+          homepage_url: "https://nfb.org/"
+          description: "由盲人组成的美国全国性会员组织，倡导盲人平等权利与独立生活。/ US national membership organization of blind people advocating equality and independence."
+          extra:
+            summary_tags: "视障, blind, advocacy, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/National_Federation_of_the_Blind"
+        - name: "American Council of the Blind (ACB)"
+          homepage_url: "https://www.acb.org/"
+          description: "由会员主导的美国盲人与低视力者组织，倡导平等权利并提供社群与资源。/ Member-led US organization promoting equal rights, community and resources for people who are blind or have low vision."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.acb.org/"
+        - name: "National Association of the Deaf (NAD)"
+          homepage_url: "https://www.nad.org/"
+          description: "由聋人领袖创立的美国非营利组织，维护聋人与重听者的公民权、人权与语言权。/ US non-profit founded by Deaf leaders protecting the civil, human and linguistic rights of deaf and hard of hearing people."
+          extra:
+            summary_tags: "听障, deaf, ASL, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.nad.org/"
+        - name: "RNIB (Royal National Institute of Blind People)"
+          homepage_url: "https://www.rnib.org.uk/"
+          description: "英国盲人与弱视者慈善机构，提供眼健康信息、支持服务与倡导。/ UK charity for blind and partially sighted people providing eye health information, support and campaigning."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.rnib.org.uk/"
+        - name: "RNID"
+          homepage_url: "https://rnid.org.uk/"
+          description: "英国聋人、听力损失与耳鸣人群的全国性慈善机构（原 Royal National Institute for Deaf People）。/ UK national charity supporting people who are deaf, have hearing loss or tinnitus (Royal National Institute for Deaf People)."
+          extra:
+            summary_tags: "听障, deaf, hard of hearing, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://rnid.org.uk/"
+        - name: "Disability Rights UK"
+          homepage_url: "https://www.disabilityrightsuk.org/"
+          description: "2012 年由 Disability Alliance、RADAR 与 NCIL 合并成立的英国跨障别慈善机构。/ UK pan-disability charity formed in 2012 from the merger of Disability Alliance, RADAR and the National Centre for Independent Living."
+          extra:
+            summary_tags: "通用, cross-disability, UK"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/Disability_Rights_UK"
+        - name: "Autistic Self Advocacy Network (ASAN)"
+          homepage_url: "https://autisticadvocacy.org/"
+          description: "由自闭症者主导的美国倡导组织（2006 年成立），发布政策立场与自我倡导资源。/ US advocacy organization run by and for autistic people (founded 2006), publishing policy positions and self-advocacy resources."
+          extra:
+            summary_tags: "认知, cognitive, autism, neurodivergent, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://autisticadvocacy.org/"
+        - name: "International Federation of Hard of Hearing People (IFHOH)"
+          homepage_url: "https://www.ifhoh.org/"
+          description: "国际重听者联合会，下设欧洲与亚太区域；官网最新内容为 2024 年。/ International federation of hard of hearing people with European and Asia-Pacific regions; latest site content dates from 2024."
+          extra:
+            summary_tags: "听障, hard of hearing, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "unknown"
+              source: "https://www.ifhoh.org/"
+        - name: "European Blind Union (EBU)"
+          homepage_url: "https://www.euroblind.org/"
+          description: "总部在巴黎的欧洲盲人联盟，成员覆盖 42 国，倡导无障碍的欧洲。/ Paris-based European Blind Union with members in 42 countries, campaigning for a barrier-free Europe."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, EU"
+            annotations:
+              kind: "org"
+              region: "EU"
+              status: "active"
+              source: "https://www.euroblind.org/"
+        - name: "Hearing Loss Association of America (HLAA)"
+          homepage_url: "https://www.hearingloss.org/"
+          description: "美国全国性听力损失者非营利组织，提供教育资源、地方分会与倡导活动。/ US national non-profit for people with hearing loss offering education, local chapters and advocacy."
+          extra:
+            summary_tags: "听障, hard of hearing, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.hearingloss.org/"
+        - name: "American Foundation for the Blind (AFB)"
+          homepage_url: "https://afb.org/"
+          description: "美国非营利组织，倡导视障者在教育、就业与老龄领域的权益，出版 AccessWorld 并设政策与研究所。/ US non-profit advocating for blind and low-vision people in education, employment and aging; publishes AccessWorld and runs a policy and research institute."
+          second_path: ["研究数据与教育 Research, Data & Education / 研究机构 Research Labs"]
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://afb.org/"
+        - name: "中国残疾人联合会 China Disabled Persons' Federation (CDPF)"
+          homepage_url: "https://www.cdpf.org.cn/"
+          description: "1988 年成立的全国性残疾人组织，领导盲、聋、肢、智、精五个专门协会，发布年度统计公报。/ National federation of persons with disabilities founded in 1988; leads five specialized associations and publishes annual statistics."
+          extra:
+            summary_tags: "通用, cross-disability, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/"
+        - name: "中国盲人协会"
+          homepage_url: "https://www.zgmx.org.cn/"
+          description: "1953 年成立、由中国残联主管的全国盲人组织，官网按无障碍设计要求建设。/ National organization of blind people under the CDPF, founded in 1953; its website follows accessible design requirements."
+          extra:
+            summary_tags: "视障, blind, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
+        - name: "中国聋人协会"
+          homepage_url: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/0f90c754f81c48d4a272f124a2e4d4f3.htm"
+          description: "中国残联专门协会之一，代表聋人与听力言语残疾人，2012 年完成法人登记；中国残联所链接的独立网站 zglx.org.cn 于 2026-12 显示已暂停。/ CDPF association of deaf people, registered 2012; its linked standalone site appeared suspended in Dec 2026."
+          extra:
+            summary_tags: "听障, deaf, 言语 speech, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
+        - name: "中国肢残人协会"
+          homepage_url: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/38fa46573d774b0c9597c3d65e10ccbe.htm"
+          description: "1988 年成立、由中国残联主管的全国肢体残疾人组织（链接为中国残联发布的协会章程页）。/ National organization of persons with physical disabilities under the CDPF, founded in 1988 (link is its charter page on the CDPF site)."
+          extra:
+            summary_tags: "肢体, mobility, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
+        - name: "中国智力残疾人及亲友协会"
+          homepage_url: "https://www.capidr.org.cn/"
+          description: "由中国残联主管的智力残疾人及其亲友组织（中国智协），1989 年起步，官网 2012 年开通。/ CDPF association of persons with intellectual disabilities and their relatives, with roots in 1989; website launched in 2012."
+          extra:
+            summary_tags: "认知, cognitive, intellectual disability, families, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.capidr.org.cn/zhixiejianjie.html"
+        - name: "中国精神残疾人及亲友协会 China Association of Persons with Psychiatric Disabilities and Their Relatives (CAPPDR)"
+          homepage_url: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/3ab856be430e4401a9d4d8ad283f3aa0.htm"
+          description: "中国残联五个专门协会之一，代表精神残疾人及其亲友，2012 年完成登记（链接为协会章程页）。/ One of the CDPF's five specialized associations, representing persons with psychosocial disabilities and their relatives; registered 2012."
+          extra:
+            summary_tags: "认知, cognitive, psychosocial disability, families, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/3ab856be430e4401a9d4d8ad283f3aa0.htm"
+        - name: "一加一残障公益集团"
+          homepage_url: "http://www.yijiayi.org.cn/"
+          description: "2006 年创办、由残障人自行管理的民间残障人自助组织（DPO），下设社会服务、就业与教育机构；官网可见内容多停留在 2016 年前后。/ Disabled-led Chinese DPO founded in 2006 with service, employment and education units; most site content dates from around 2016."
+          extra:
+            summary_tags: "通用, cross-disability, 视障 blind, DPO, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "unknown"
+              source: "http://www.yijiayi.org.cn/"
+        - name: "中華民國身心障礙聯盟 The League For Persons With Disabilities, R.O.C. (Taiwan)"
+          homepage_url: "https://www.enable.org.tw/"
+          description: "台北的身心障碍团体联盟，从事 CRPD 倡议、无障碍推动与「真人图书馆」等项目。/ Taipei-based alliance of disability organizations working on CRPD advocacy, accessibility and a Human Library programme."
+          extra:
+            summary_tags: "通用, cross-disability, CRPD, Taiwan"
+            annotations:
+              kind: "org"
+              region: "TW"
+              status: "active"
+              source: "https://www.enable.org.tw/"
+        - name: "全日本ろうあ連盟 Japanese Federation of the Deaf"
+          homepage_url: "https://www.jfd.or.jp/"
+          description: "日本全国性聋人组织，成立逾 70 年，推动手语立法、聋人体育与灾害援助，出版《日本聴力障害新聞》。/ Japan's national federation of deaf people (70+ years), working on sign language legislation, Deaf sports, disaster relief and publishing."
+          extra:
+            summary_tags: "听障, deaf, sign language, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://www.jfd.or.jp/"
+    - name: "社区与会议 Communities & Events"
+      items:
+        - name: "CSUN Assistive Technology Conference"
+          homepage_url: "https://www.csun.edu/cod/conference"
+          description: "加州州立大学北岭分校残障中心主办的国际辅助技术大会，第 42 届定于 2027 年 3 月 8–12 日在阿纳海姆举行。/ International AT conference hosted by CSUN's Center on Disabilities; the 42nd edition runs March 8–12, 2027 in Anaheim."
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, conference, US"
+            annotations:
+              kind: "event"
+              region: "US"
+              status: "active"
+              source: "https://www.csun.edu/cod/conference"
+        - name: "axe-con"
+          homepage_url: "https://www.deque.com/axe-con/"
+          description: "Deque Systems 主办的免费线上数字无障碍大会，下一届为 2027 年 2 月 23–24 日。/ Free virtual digital accessibility conference run by Deque Systems; next edition Feb 23–24, 2027."
+          extra:
+            summary_tags: "通用, cross-disability, Web, conference, virtual"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://www.deque.com/axe-con/"
+        - name: "ACM SIGACCESS & ASSETS Conference"
+          homepage_url: "https://www.sigaccess.org/"
+          description: "ACM 无障碍计算专业兴趣组，主办 ASSETS 学术会议（2026 年 10 月 25–28 日于葡萄牙波尔图）。/ ACM's special interest group on accessible computing, which runs the ASSETS research conference (Oct 25–28, 2026, Porto, Portugal)."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, research, conference, global"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://assets26.sigaccess.org/"
+        - name: "Global Accessibility Awareness Day (GAAD)"
+          homepage_url: "https://accessibility.day/"
+          description: "每年 5 月第三个星期四的全球数字无障碍意识日，由 GAAD 基金会运营；第 16 届为 2027 年 5 月 20 日。/ Annual day raising awareness of digital accessibility, run by the GAAD Foundation; the 16th takes place May 20, 2027."
+          extra:
+            summary_tags: "通用, cross-disability, awareness, global"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://accessibility.day/"
+        - name: "Inclusive Design 24 (#id24)"
+          homepage_url: "https://inclusivedesign24.org/"
+          description: "免费的 24 小时全球线上包容性设计活动，最近一届于 2026 年 9 月 24 日举行。/ Free 24-hour online event on inclusive design for the global community; latest edition held 24 September 2026."
+          extra:
+            summary_tags: "通用, cross-disability, inclusive design, virtual, global"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://inclusivedesign24.org/"
+        - name: "A11yTalks"
+          homepage_url: "https://www.a11ytalks.com/"
+          description: "通常在每月最后一个周三举行的线上数字无障碍分享会。/ Monthly online meetup with talks and conversations on digital accessibility, usually on the last Wednesday of the month."
+          extra:
+            summary_tags: "通用, cross-disability, meetup, virtual"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://www.a11ytalks.com/"
+        - name: "Accessibility Club"
+          homepage_url: "https://accessibility.club/"
+          description: "2014 年起源于德国纽伦堡的 Web 无障碍与辅助技术社区活动，2027 年 1 月在汉堡举行第 16 次聚会。/ Community events on web accessibility and assistive technology, started in Nuremberg in 2014; Meetup #16 in Hamburg in Jan 2027."
+          extra:
+            summary_tags: "通用, cross-disability, meetup, Germany"
+            annotations:
+              kind: "event"
+              region: "DE"
+              status: "active"
+              source: "https://accessibility.club/"
+        - name: "Zero Project"
+          homepage_url: "https://zeroproject.org/"
+          description: "维也纳 Essl 基金会运营的项目，发掘推广残障领域创新实践与政策，年会在联合国维也纳办事处举行（2027 年 2 月 10–12 日）。/ Essl Foundation initiative spreading innovative disability practices and policies; annual conference at UN Vienna (Feb 10–12, 2027)."
+          extra:
+            summary_tags: "通用, cross-disability, innovation, policy, global"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://zeroproject.org/"
+        - name: "M-Enabling Summit"
+          homepage_url: "https://g3ict.org/what-we-do/m-enabling-summit"
+          description: "G3ict 主办的旗舰峰会，展示数字无障碍与辅助技术创新。/ G3ict's flagship summit bringing together leaders and practitioners to showcase digital accessibility innovations."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, summit"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://g3ict.org/"
+        - name: "科技无障碍发展大会 Technology Accessibility Development Conference (TADC)"
+          homepage_url: "https://www.tadc.org.cn/"
+          description: "信息无障碍联席会议发起的年度大会，2018 年首届；第八届于 2026 年 9 月 18 日在北京联合大学举行，聚焦 AI 包容与出海合规。/ Annual conference initiated by CAPA since 2018; the 8th was held Sept 18, 2026 in Beijing, on inclusive AI and global compliance."
+          extra:
+            summary_tags: "通用, cross-disability, conference, China"
+            annotations:
+              kind: "event"
+              region: "CN"
+              status: "active"
+              source: "https://www.tadc.org.cn/"
+        - name: "Knowbility (AccessU & AIR)"
+          homepage_url: "https://knowbility.org/"
+          description: "美国奥斯汀的非营利组织，举办 AccessU 培训大会与 Accessibility Internet Rally（AIR）无障碍建站竞赛。/ Austin-based non-profit running the AccessU training conference and the Accessibility Internet Rally (AIR) competition."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "通用, cross-disability, training, Web, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://knowbility.org/"
+        - name: "ICCHP (International Conference on Computers Helping People with Special Needs)"
+          homepage_url: "https://www.icchp.org/"
+          description: "关于数字包容、辅助技术与无障碍 ICT 的国际会议，第 20 届于 2026 年 7 月在捷克布尔诺举行。/ International conference on digital inclusion, assistive technology and accessible ICT; 20th edition held July 2026 in Brno, Czechia."
+          extra:
+            summary_tags: "通用, cross-disability, research, conference, Europe"
+            annotations:
+              kind: "event"
+              region: "EU"
+              status: "active"
+              source: "https://www.icchp.org/"
+        - name: "W4A (Web for All Conference)"
+          homepage_url: "https://www.w4a.info/"
+          description: "关于 Web 无障碍的国际学术会议，官网当前指向 W4A 2027。/ International research conference on web accessibility; the site currently points to W4A 2027."
+          extra:
+            summary_tags: "通用, cross-disability, Web, research, conference"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://www.w4a.info/"
+        - name: "#GAconf (Game Accessibility Conference)"
+          homepage_url: "https://gaconf.com/"
+          description: "关于残障玩家游戏无障碍的演讲与交流活动，并举办 GAConf Awards（2027 年 1 月线上）。/ Day of talks and networking on accessibility for disabled gamers, plus the GAConf Awards (online, Jan 2027)."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "通用, cross-disability, games, conference"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://gaconf.com/"
+        - name: "#a11yTO"
+          homepage_url: "https://a11yto.com/"
+          description: "多伦多的数字无障碍社区，面向设计与开发者推动数字包容，举办 #a11yTO Conf（2026 年 10 月）。/ Toronto accessibility community promoting digital inclusion for designers and developers; runs #a11yTO Conf (Oct 2026)."
+          extra:
+            summary_tags: "通用, cross-disability, meetup, conference, Canada"
+            annotations:
+              kind: "event"
+              region: "CA"
+              status: "active"
+              source: "https://a11yto.com/"
+        - name: "Sight Tech Global"
+          homepage_url: "https://sighttechglobal.com/"
+          description: "非营利组织 Vista Center 主办的免费线上大会，探讨 AI 如何重塑视障辅助技术（2026 年 12 月 8–9 日）。/ Free virtual conference by the non-profit Vista Center on how AI is reshaping AT for blind and low-vision people (Dec 8–9, 2026)."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, AI, virtual"
+            annotations:
+              kind: "event"
+              region: "global"
+              status: "active"
+              source: "https://sighttechglobal.com/"
+        - name: "REHACARE"
+          homepage_url: "https://www.rehacare.com/"
+          description: "德国杜塞尔多夫的康复、预防、融合与护理国际贸易展，下届 2027 年 9 月 15–18 日。/ International trade fair for rehabilitation, prevention, inclusion and care in Düsseldorf; next edition Sept 15–18, 2027."
+          extra:
+            summary_tags: "通用, cross-disability, 肢体 mobility, 老年 aging, trade fair, Germany"
+            annotations:
+              kind: "event"
+              region: "DE"
+              status: "active"
+              source: "https://www.rehacare.com/"
+        - name: "AbleGamers"
+          homepage_url: "https://ablegamers.org/"
+          description: "非营利组织，为残障玩家提供定制适配设备、为游戏工作室提供无障碍指导并组织包容性电竞。/ Non-profit helping disabled players game through adaptive equipment, studio accessibility guidance and inclusive esports."
+          second_path: ["平台与框架 Platforms & Frameworks / 游戏无障碍 Game Accessibility"]
+          extra:
+            summary_tags: "通用, cross-disability, 肢体 mobility, games, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://ablegamers.org/"
+    - name: "辅具获取与服务 AT Access & Services"
+      items:
+        - name: "WHO Global Cooperation on Assistive Technology (GATE)"
+          homepage_url: "https://www.who.int/initiatives/global-cooperation-on-assistive-technology-(gate)"
+          description: "世界卫生组织的辅助技术全球合作倡议，汇集 135 国 2,500 多名成员，推动人人可获得辅助技术。/ WHO initiative uniting 2,500+ members in 135 countries toward universal access to assistive technology."
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, WHO, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.who.int/initiatives/global-cooperation-on-assistive-technology-(gate)"
+        - name: "WHO Priority Assistive Products List (APL)"
+          homepage_url: "https://www.who.int/publications/i/item/priority-assistive-products-list"
+          description: "WHO 于 2016 年发布的 50 种优先辅助产品示范清单，作为 GATE 第一步，供各国制定本国清单。/ WHO model list of 50 priority assistive products released in 2016 as GATE's first step, for countries to adapt into national lists."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, WHO, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.who.int/publications/i/item/priority-assistive-products-list"
+        - name: "AT2030"
+          homepage_url: "https://at2030.org/"
+          description: "由 GDI Hub 牵头、英国国际发展资助的项目，测试改善辅助技术获取的有效路径，现为第三期。/ Programme led by GDI Hub and funded by UK International Development that tests what works to improve access to assistive technology; now in phase 3."
+          second_path: ["资助与投资 Funding & Investment / 公共与开源资助 Public & Open-source Funding"]
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, Africa, Asia, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://at2030.org/"
+        - name: "International Society for Prosthetics and Orthotics (ISPO)"
+          homepage_url: "https://www.ispoint.org/"
+          description: "国际假肢矫形学会，汇集 109 国 3,300 多名成员的多学科组织。/ Global multidisciplinary organization for prosthetics, orthotics and assistive technology with 3,300+ members in 109 countries."
+          second_path: ["辅助器具 Assistive Products / 假肢矫形与外骨骼 Prosthetics, Orthotics & Exoskeletons"]
+          extra:
+            summary_tags: "肢体, mobility, prosthetics, orthotics, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.ispoint.org/"
+        - name: "ICRC Physical Rehabilitation Programme"
+          homepage_url: "https://www.icrc.org/en/what-we-do/health/physical-rehabilitation"
+          description: "红十字国际委员会自 1979 年开展的项目，为冲突致残者提供假肢、矫形器、轮椅、康复与社会融入支持。/ ICRC programme since 1979 providing prostheses, orthoses, wheelchairs, therapy and reintegration support to people disabled by armed conflict."
+          extra:
+            summary_tags: "肢体, mobility, rehabilitation, humanitarian, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.icrc.org/en/what-we-do/health/physical-rehabilitation"
+        - name: "中国残疾人辅助器具中心 China Assistive Devices and Technology Centre for Persons with Disabilities"
+          homepage_url: "https://www.cadtc.org.cn/"
+          description: "中国残联主管的国家级辅助器具资源与技术中心，提供辅具资源库、产品库、检验与在线咨询。/ CDPF-affiliated national centre for assistive technology resources, with a product database, device testing and online consultation."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.cadtc.org.cn/"
+        - name: "EASTIN (European Assistive Technology Information Network)"
+          homepage_url: "https://www.eastin.eu/"
+          description: "聚合欧洲多国辅具数据库的检索门户；2026-12 访问返回 HTTP 403，运营状态不明。/ Portal aggregating national assistive product databases in Europe; returned HTTP 403 in Dec 2026, operating status unclear."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, database, Europe"
+            annotations:
+              kind: "service"
+              region: "EU"
+              status: "unknown"
+              source: "https://www.eastin.eu/"
+        - name: "Makers Making Change"
+          homepage_url: "https://www.makersmakingchange.com/"
+          description: "加拿大 Neil Squire Society 的项目，连接残障者、临床人员与志愿创客，提供 200 多个开源辅具设计。/ Neil Squire Society program connecting disabled people, clinicians and volunteer makers; library of 200+ open-source assistive device designs."
+          second_path: ["辅助器具 Assistive Products / 沟通与控制硬件 Communication & Control Hardware"]
+          extra:
+            summary_tags: "肢体, mobility, open hardware, makers, Canada"
+            annotations:
+              kind: "program"
+              region: "CA"
+              status: "active"
+              source: "https://www.makersmakingchange.com/"
+        - name: "Remap"
+          homepage_url: "https://www.remap.org.uk/"
+          description: "英国志愿者慈善机构，在英格兰、威尔士与苏格兰设 65 个分会，免费为残障者定制或改装设备。/ UK volunteer charity with 65 branches that custom-builds or adapts equipment for disabled people free of charge."
+          extra:
+            summary_tags: "通用, cross-disability, custom equipment, volunteers, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://www.remap.org.uk/"
+        - name: "US State Assistive Technology Act Programs (AT3 Center)"
+          homepage_url: "https://acl.gov/programs/assistive-technology/assistive-technology"
+          description: "美国《辅助技术法》资助的各州辅具项目，提供设备演示、短期借用、再利用与融资，由 AT3 Center 提供培训与技术支持。/ Formula-funded AT programs in every US state and territory offering device demos, loans, reuse and financing, supported by the AT3 Center."
+          extra:
+            summary_tags: "通用, cross-disability, device loan, reuse, US"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://acl.gov/programs/assistive-technology/assistive-technology"
+        - name: "TechOWL"
+          homepage_url: "https://techowlpa.org/"
+          description: "宾夕法尼亚州指定的 AT Act 项目，由天普大学残障研究所运营，免费提供辅具了解、试用与借用。/ Pennsylvania's designated AT Act program at Temple University's Institute on Disabilities; free help to find, try and borrow devices."
+          extra:
+            summary_tags: "通用, cross-disability, device loan, Pennsylvania, US"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://techowlpa.org/"
+        - name: "TOM: Tikkun Olam Makers"
+          homepage_url: "https://tomglobal.org/"
+          description: "全球创客社区，为残障者开发并开源平价辅具，已公开 1,500 多个设计。/ Worldwide maker community building and open-sourcing affordable assistive technology; 1,500+ freely shared designs."
+          second_path: ["辅助器具 Assistive Products / 生活与康复 Daily Living & Rehab"]
+          extra:
+            summary_tags: "通用, cross-disability, open hardware, makers, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://tomglobal.org/"
+        - name: "Humanity & Inclusion (HI)"
+          homepage_url: "https://www.hi.org/"
+          description: "独立的国际人道组织，在贫困、冲突与灾害环境中支持残障者与弱势群体，提供康复等服务。/ Independent international humanitarian organization supporting disabled and vulnerable people in poverty, conflict and disasters, including rehabilitation."
+          extra:
+            summary_tags: "通用, cross-disability, 肢体 mobility, humanitarian, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.hi.org/"
+        - name: "AbilityNet"
+          homepage_url: "https://abilitynet.org.uk/"
+          description: "1998 年成立的英国慈善机构，提供辅具咨询热线与免费志愿技术支持，并主办 TechShare Pro 大会。/ UK charity (1998) offering an AT advice helpline and free volunteer tech support, and hosting the TechShare Pro conference."
+          second_path: ["组织与社群 Organizations & Community / 社区与会议 Communities & Events"]
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, AT advice, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://abilitynet.org.uk/"
+        - name: "Living Made Easy"
+          homepage_url: "https://livingmadeeasy.org.uk/"
+          description: "英国长期运营的独立生活辅具与设备信息目录（原 DLF 运营），网站称已由新管理方接手。/ Long-running UK directory of impartial information on independent-living equipment (originally DLF), now under new management."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, daily living, directory, UK"
+            annotations:
+              kind: "service"
+              region: "UK"
+              status: "active"
+              source: "https://livingmadeeasy.org.uk/"
+        - name: "テクノエイド協会 Association for Technical Aids"
+          homepage_url: "https://www.techno-aids.or.jp/"
+          description: "日本福祉辅具推广机构，运营福祉用具信息系统 TAIS 数据库。/ Japanese association promoting assistive products; operates the TAIS assistive product information database."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, assistive products, database, Japan"
+            annotations:
+              kind: "org"
+              region: "JP"
+              status: "active"
+              source: "https://www.techno-aids.or.jp/"
+        - name: "e-NABLE (Enabling the Future)"
+          homepage_url: "https://enablingthefuture.org/"
+          description: "全球志愿者网络，用开源设计 3D 打印免费或低价的假手与假臂。/ Global network of volunteers 3D-printing free or low-cost prosthetic hands and arms from open-source designs."
+          second_path: ["辅助器具 Assistive Products / 假肢矫形与外骨骼 Prosthetics, Orthotics & Exoskeletons"]
+          extra:
+            summary_tags: "肢体, mobility, prosthetics, 3D printing, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://enablingthefuture.org/"
+        - name: "Free Wheelchair Mission"
+          homepage_url: "https://www.freewheelchairmission.org/"
+          description: "美国加州的宗教背景非营利组织，已向 95 国提供 150 多万辆轮椅。/ Faith-based non-profit in Irvine, California that has provided 1.5M+ wheelchairs in 95 countries."
+          second_path: ["辅助器具 Assistive Products / 移动辅具 Mobility"]
+          extra:
+            summary_tags: "肢体, mobility, wheelchairs, global"
+            annotations:
+              kind: "org"
+              region: "global"
+              status: "active"
+              source: "https://www.freewheelchairmission.org/"
+        - name: "CNIB Foundation"
+          homepage_url: "https://www.cnib.ca/"
+          description: "加拿大慈善机构，为盲人、聋盲与低视力者提供导盲犬、辅助技术、就业与同伴支持等免费项目。/ Canadian charity offering free programs for people who are blind, Deafblind or have low vision, incl. guide dogs, AT and employment."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, deafblind, Canada"
+            annotations:
+              kind: "org"
+              region: "CA"
+              status: "active"
+              source: "https://www.cnib.ca/"
+- name: "研究数据与教育 Research, Data & Education"
+  subcategories:
+    - name: "数据与测量 Data & Measurement"
+      items:
+        - name: "WebAIM Million"
+          homepage_url: "https://webaim.org/projects/million/"
+          description: "WebAIM 对百万网站首页的年度自动化无障碍检测报告；2026 年 95.9% 首页存在可检测的 WCAG 失败。/ WebAIM's annual automated accessibility analysis of the top one million home pages; in 2026, 95.9% had detected WCAG 2 failures."
+          extra:
+            summary_tags: "通用, cross-disability, Web, WCAG, measurement"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://webaim.org/projects/million/"
+        - name: "WebAIM Screen Reader User Survey"
+          homepage_url: "https://webaim.org/projects/screenreadersurvey11/"
+          description: "WebAIM 定期开展的读屏用户调查，第 11 次于 2026 年 7–8 月进行，收到 1,780 份有效回复。/ WebAIM's recurring survey of screen reader users; survey #11 ran July–August 2026 with 1,780 valid responses."
+          extra:
+            summary_tags: "视障, blind, screen readers, survey"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://webaim.org/projects/screenreadersurvey11/"
+        - name: "HTTP Archive Web Almanac: Accessibility"
+          homepage_url: "https://almanac.httparchive.org/en/2025/accessibility"
+          description: "HTTP Archive 年度 Web 状况报告的无障碍章节，基于大规模爬取数据；2025 版于 2026 年 1 月发布。/ Accessibility chapter of HTTP Archive's annual Web Almanac, based on large-scale crawl data; 2025 edition published Jan 2026."
+          extra:
+            summary_tags: "通用, cross-disability, Web, measurement"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://almanac.httparchive.org/en/2025/accessibility"
+        - name: "VizWiz"
+          homepage_url: "https://vizwiz.org/"
+          description: "由盲人拍摄的图像与提问构成的视觉问答数据集与挑战赛，2026 年仍在 CVPR 举办研讨会。/ Datasets and challenges built from photos and questions captured by blind people; workshop held at CVPR 2026."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "视障, blind, VQA, computer vision, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://cvpr.thecvf.com/virtual/2026/workshop/35980"
+        - name: "Speech Accessibility Project"
+          homepage_url: "https://speechaccessibilityproject.beckman.illinois.edu/"
+          description: "伊利诺伊大学主导、多家科技公司支持的项目，采集多样言语模式录音以改进语音识别，数据可申请使用。/ UIUC-led project backed by major tech companies collecting speech from people with diverse speech patterns to improve ASR; data available by application."
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+          extra:
+            summary_tags: "言语, speech, dysarthria, ASR, dataset, US"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://speechaccessibilityproject.beckman.illinois.edu/"
+        - name: "Project Euphonia"
+          homepage_url: "https://sites.research.google/euphonia/about/"
+          repo_url: "https://github.com/google/project-euphonia-app"
+          description: "Google Research 面向非标准语音的识别研究项目；数据集不对外开放，通过 GitHub 提供开源工具。/ Google Research initiative on speech recognition for non-standard speech; its dataset is not shared externally, but tools are on GitHub."
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+          extra:
+            summary_tags: "言语, speech, ASR, research"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://sites.research.google/euphonia/about/"
+        - name: "YouTube-SL-25"
+          homepage_url: "https://github.com/google-research/google-research/tree/master/youtube_sl_25"
+          repo_url: "https://github.com/google-research/google-research"
+          project: "open-source"
+          description: "Google 发布的开放领域多语种手语平行语料，覆盖 25+ 种手语、逾 3,000 小时，以元数据形式提供（ICLR 2025）。/ Google's open-domain multilingual sign language corpus: 3,000+ hours across 25+ sign languages, released as metadata (ICLR 2025)."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "听障, deaf, sign language, dataset, multilingual"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://huggingface.co/papers/2407.11144"
+        - name: "How2Sign"
+          homepage_url: "https://how2sign.github.io/"
+          description: "80 多小时的多模态多视角美国手语连续语料，含语音、英文文本与深度数据，CC BY-NC 4.0。/ Multimodal, multiview continuous ASL dataset with 80+ hours of video plus speech, English text and depth; CC BY-NC 4.0."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "听障, deaf, ASL, sign language, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://how2sign.github.io/"
+        - name: "CSL-Daily"
+          homepage_url: "https://ustc-slr.github.io/datasets/2021_csl_daily/"
+          description: "中国科学技术大学发布的大规模连续中国手语翻译数据集（约 2 万段视频，日常生活主题），仅限科研申请使用。/ USTC's large-scale continuous Chinese Sign Language translation dataset (~20K videos, daily-life topics); research use by request."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "听障, deaf, Chinese Sign Language, dataset, China"
+            annotations:
+              kind: "dataset"
+              region: "CN"
+              status: "active"
+              source: "https://ustc-slr.github.io/datasets/2021_csl_daily/"
+        - name: "WLASL"
+          homepage_url: "https://dxli94.github.io/WLASL/"
+          description: "词级美国手语识别视频数据集，覆盖 2,000 个常用词，仅限学术非商业使用（C-UDA 协议）。/ Large word-level ASL recognition video dataset covering 2,000 common words; academic non-commercial use under C-UDA."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "听障, deaf, ASL, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://dxli94.github.io/WLASL/"
+        - name: "ASL Citizen"
+          homepage_url: "https://www.microsoft.com/en-us/research/project/asl-citizen/"
+          repo_url: "https://github.com/microsoft/ASL-citizen-code"
+          description: "微软研究院等发布的众包孤立手语数据集，52 名手语者录制 83,399 段视频、2,731 个词，聋人社区知情参与并获报酬。/ Community-sourced isolated ASL dataset (83,399 videos, 2,731 signs, 52 signers) collected with Deaf community consent and pay."
+          second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]
+          extra:
+            summary_tags: "听障, deaf, ASL, dataset, US"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://www.microsoft.com/en-us/research/project/asl-citizen/"
+        - name: "Rico"
+          homepage_url: "http://www.interactionmining.org/rico"
+          description: "2017 年发布的移动 UI 数据集，含 9,300 多个安卓应用的 6.6 万多个界面截图与视图层级；页面位于存档路径但仍可下载。/ 2017 mobile UI dataset with 66k+ screens and view hierarchies from 9.3k+ Android apps; page sits under an archive path but remains downloadable."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 智能体与无障碍树 Agents & Accessibility Tree"]
+          extra:
+            summary_tags: "通用, cross-disability, mobile UI, Android, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "http://www.interactionmining.org/rico"
+        - name: "EgoBlind"
+          homepage_url: "https://github.com/doc-doc/EgoBlind"
+          repo_url: "https://github.com/doc-doc/EgoBlind"
+          description: "由盲人拍摄的第一视角视频问答基准，含 1,392 段视频与 5,311 个问题，评估多模态大模型的视觉辅助能力（NeurIPS 2025）。/ Egocentric VideoQA benchmark from blind users (1,392 videos, 5,311 questions) evaluating MLLMs as visual assistants; NeurIPS 2025."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "视障, blind, egocentric video, MLLM, benchmark"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://arxiv.org/abs/2503.08221"
+        - name: "ORBIT Dataset"
+          homepage_url: "https://github.com/microsoft/ORBIT-Dataset"
+          repo_url: "https://github.com/microsoft/ORBIT-Dataset"
+          project: "open-source"
+          description: "微软发布的盲人与低视力者拍摄的物体视频数据集，用作小样本可教式物体识别基准，MIT 许可。/ Microsoft dataset of object videos recorded by blind and low-vision people, a few-shot teachable object recognition benchmark; MIT license."
+          second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, object recognition, dataset"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://github.com/microsoft/ORBIT-Dataset"
+        - name: "TORGO Database"
+          homepage_url: "https://www.cs.toronto.edu/~complingweb/data/TORGO/torgo.html"
+          description: "多伦多大学的构音障碍语音数据库，含对齐音频与发音运动测量（脑瘫、ALS 说话人），学术非营利免费使用。/ University of Toronto dysarthric speech database (cerebral palsy, ALS) pairing aligned audio with articulatory data; free for academic non-profit use."
+          second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
+          extra:
+            summary_tags: "言语, speech, dysarthria, dataset, Canada"
+            annotations:
+              kind: "dataset"
+              region: "CA"
+              status: "active"
+              source: "https://www.cs.toronto.edu/~complingweb/data/TORGO/torgo.html"
+        - name: "DARE Index (Digital Accessibility Rights Evaluation Index)"
+          homepage_url: "https://g3ict.org/digital-accessibility-rights-evaluation-index/"
+          description: "G3ict 评估各国落实 CRPD 第 9 条 ICT 无障碍情况的基准，含 137 国报告卡；最新为 2020 年第二版。/ G3ict benchmark of countries' implementation of CRPD Article 9 on ICT accessibility, with 137 country report cards; latest is the 2020 2nd edition."
+          extra:
+            summary_tags: "通用, cross-disability, policy, CRPD, index, global"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "unknown"
+              source: "https://g3ict.org/digital-accessibility-rights-evaluation-index/"
+        - name: "Disability Data Initiative"
+          homepage_url: "https://disabilitydatainitiative.org/"
+          description: "源于福特汉姆大学的项目，分析各国普查与调查中的残障数据以推进残障者权利，最新报告为 2023 年。/ Initiative originating at Fordham University analysing disability data in censuses and surveys to advance rights; latest report 2023."
+          extra:
+            summary_tags: "通用, cross-disability, statistics, global"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://disabilitydatainitiative.org/"
+        - name: "Washington Group on Disability Statistics"
+          homepage_url: "https://www.washingtongroup-disability.com/"
+          description: "向联合国统计委员会报告的城市小组，开发可用于普查与调查的残障测量问题集（如 WG-SS、儿童功能模块）。/ Group reporting to the UN Statistical Commission that develops disability measures for censuses and surveys (e.g., WG Short Set, Child Functioning Module)."
+          extra:
+            summary_tags: "通用, cross-disability, statistics, census, global"
+            annotations:
+              kind: "standard"
+              region: "global"
+              status: "active"
+              source: "https://www.washingtongroup-disability.com/"
+        - name: "Section 508 Governmentwide Assessment"
+          homepage_url: "https://www.section508.gov/manage/section-508-assessment/"
+          description: "美国 GSA 依法发布的联邦机构 ICT 无障碍年度评估，FY2026 报告于 2026 年 12 月 11 日提交国会。/ Annual GSA report on US federal agencies' ICT accessibility compliance; the FY 2026 report was submitted to Congress on Dec 11, 2026."
+          second_path: ["标准与法规 Standards & Law / 法律与政策 Laws & Policies"]
+          extra:
+            summary_tags: "通用, cross-disability, Section 508, government, US"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/manage/section-508-assessment/"
+        - name: "Global Report on Assistive Technology (WHO/UNICEF)"
+          homepage_url: "https://www.who.int/publications/i/item/9789240049451"
+          description: "WHO 与 UNICEF 于 2022 年 5 月联合发布的全球辅助技术获取状况报告，提出十项建议。/ Joint WHO–UNICEF report (May 2022) analysing global access to assistive technology, with ten recommendations."
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, report, global"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.who.int/publications/i/item/9789240049451"
+        - name: "WHO Global Report on Health Equity for Persons with Disabilities"
+          homepage_url: "https://www.who.int/publications/i/item/9789240063600"
+          description: "WHO 2022 年 12 月发布的报告，估计全球约 13 亿残障者（16%），分析其健康不平等。/ WHO report (Dec 2022) estimating 1.3 billion people (16%) live with disabilities and analysing their health inequities."
+          extra:
+            summary_tags: "通用, cross-disability, health, statistics, global"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.who.int/publications/i/item/9789240063600"
+        - name: "中国残联《残疾人事业发展统计公报》"
+          homepage_url: "https://www.cdpf.org.cn/zwgk/zccx/tjgb/"
+          description: "中国残联每年发布的残疾人事业发展统计数据，2025 年公报于 2026 年 4 月发布。/ CDPF's annual statistical bulletin on disability services and programs in China; the 2025 edition was published in April 2026."
+          extra:
+            summary_tags: "通用, cross-disability, statistics, China"
+            annotations:
+              kind: "dataset"
+              region: "CN"
+              status: "active"
+              source: "https://www.cdpf.org.cn/zwgk/zccx/tjgb/"
+        - name: "中国信息通信研究院《数字技术适老化发展报告》 CAICT"
+          homepage_url: "http://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
+          description: "中国信通院 2024 年 12 月报告：截至 2024 年 9 月 2,836 家网站和 App 通过适老化评测；另发布《信息无障碍白皮书》。/ CAICT report (Dec 2024): 2,836 websites and apps had passed ageing-friendly evaluation by Sept 2024; CAICT also publishes an accessibility white paper."
+          extra:
+            summary_tags: "老年 aging, 通用 cross-disability, apps, statistics, China"
+            annotations:
+              kind: "dataset"
+              region: "CN"
+              status: "active"
+              source: "http://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
+    - name: "研究机构 Research Labs"
+      items:
+        - name: "Trace Research & Development Center (University of Maryland)"
+          homepage_url: "https://trace.umd.edu/"
+          description: "马里兰大学信息学院的研究中心（TRACE RERC），由 NIDILRR 资助，致力于让技术人人可用。/ Research center in the University of Maryland's College of Information (TRACE RERC), NIDILRR-funded, making technologies accessible for all."
+          extra:
+            summary_tags: "通用, cross-disability, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://trace.umd.edu/"
+        - name: "Inclusive Design Research Centre (IDRC), OCAD University"
+          homepage_url: "https://idrc.ocadu.ca/"
+          description: "1993 年成立于多伦多 OCAD 大学的包容性设计研究中心，由开源开发者、设计师与研究者组成。/ Inclusive design research centre at OCAD University (founded 1993), a community of open-source developers, designers and researchers."
+          extra:
+            summary_tags: "通用, cross-disability, inclusive design, open source, Canada"
+            annotations:
+              kind: "org"
+              region: "CA"
+              status: "active"
+              source: "https://idrc.ocadu.ca/"
+        - name: "Smith-Kettlewell Eye Research Institute"
+          homepage_url: "https://www.ski.org/"
+          description: "旧金山的独立非营利视觉研究所（1960 年起），设有面向盲、低视力与聋盲者的康复工程研究中心。/ Independent non-profit vision research institute in San Francisco since 1960, with a Rehabilitation Engineering Research Center for blind, low-vision and deafblind people."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, deafblind, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.ski.org/"
+        - name: "Global Disability Innovation Hub (GDI Hub)"
+          homepage_url: "https://www.disabilityinnovation.com/"
+          description: "伦敦大学学院（UCL）承办的残障创新研究与实践中心，WHO 辅助技术全球合作中心，牵头 AT2030。/ Research and practice centre hosted by UCL, designated WHO Global Collaborating Centre on Assistive Technology; leads AT2030."
+          second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
+          extra:
+            summary_tags: "通用, cross-disability, assistive technology, research, UK, global"
+            annotations:
+              kind: "org"
+              region: "UK"
+              status: "active"
+              source: "https://www.disabilityinnovation.com/"
+        - name: "UW CREATE (Center for Research and Education on Accessible Technology and Experiences)"
+          homepage_url: "https://create.uw.edu/"
+          description: "华盛顿大学跨院系的无障碍技术研究与教育中心。/ University of Washington multi-department center for research and education on accessible technology and experiences."
+          extra:
+            summary_tags: "通用, cross-disability, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://create.uw.edu/"
+        - name: "Microsoft Research Ability"
+          homepage_url: "https://www.microsoft.com/en-us/research/group/ability/"
+          description: "微软雷德蒙研究院团队，以 HCI 与计算研究赋能长期、临时或情境性残障者；页面未显示近期动态。/ Microsoft Research Redmond team combining HCI and computing to empower people with disabilities; its page shows no recent dated activity."
+          extra:
+            summary_tags: "通用, cross-disability, HCI, research, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "unknown"
+              source: "https://www.microsoft.com/en-us/research/group/ability/"
+        - name: "Gallaudet University"
+          homepage_url: "https://gallaudet.edu/"
+          description: "美国华盛顿特区面向聋人与重听学生的大学，以美国手语与英语双语教学，开展聋人相关研究。/ University in Washington, DC for deaf and hard of hearing students, with bilingual ASL–English education and Deaf-related research."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "听障, deaf, ASL, higher education, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://en.wikipedia.org/wiki/Gallaudet_University"
+        - name: "National Technical Institute for the Deaf (NTID), RIT"
+          homepage_url: "https://www.rit.edu/ntid/"
+          description: "罗切斯特理工学院下属学院，全球首个且规模最大的聋人与重听者技术学院，在校生逾 1,100 人。/ College of RIT and the first and largest technological college for deaf and hard-of-hearing students, with 1,100+ enrolled."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "听障, deaf, higher education, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://www.rit.edu/ntid/"
+        - name: "清华大学无障碍发展研究院"
+          homepage_url: "https://www.adi.tsinghua.edu.cn/"
+          description: "清华大学与中国残联共建的研究机构，从事无障碍国情、政策、标准与技术研究，参与北京冬奥无障碍指南等项目。/ Institute co-founded by Tsinghua University and the CDPF researching accessibility policy, standards and technology; worked on the Beijing 2022 accessibility guide."
+          extra:
+            summary_tags: "通用, cross-disability, policy, standards, research, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://www.adi.tsinghua.edu.cn/info/xwdt_sxdt/21116"
+        - name: "Center for Inclusive Design and Innovation (CIDI), Georgia Tech"
+          homepage_url: "https://cidi.gatech.edu/"
+          description: "佐治亚理工学院设计学院下的中心，提供盲文、字幕、文档修复与辅具支持服务，并开展残障研究。/ Georgia Tech College of Design center providing braille, captioning, document remediation and AT support, and researching disability."
+          second_path: ["合规与服务市场 Compliance & Services / 平台与咨询 Platforms & Consulting"]
+          extra:
+            summary_tags: "通用, cross-disability, research, services, US"
+            annotations:
+              kind: "org"
+              region: "US"
+              status: "active"
+              source: "https://cidi.gatech.edu/"
+        - name: "ACCESS@KIT"
+          homepage_url: "https://www.access.kit.edu/"
+          description: "卡尔斯鲁厄理工学院数字无障碍与辅助技术中心（原视障学习中心），支持视障学生并开展无障碍研究与教学。/ KIT's Center for Digital Accessibility and Assistive Technology (formerly Study Centre for the Visually Impaired), supporting blind students and doing research."
+          extra:
+            summary_tags: "视障, blind, 低视力 low vision, higher education, research, Germany"
+            annotations:
+              kind: "org"
+              region: "DE"
+              status: "active"
+              source: "https://www.access.kit.edu/"
+        - name: "Inclusive Design Toolkit (University of Cambridge)"
+          homepage_url: "https://www.inclusivedesigntoolkit.com/"
+          description: "剑桥大学出品的包容性设计资源，提供用户能力数据、设计流程模型与能力损失模拟工具。/ University of Cambridge resource on inclusive design with user capability data, a design process model and simulation tools."
+          second_path: ["设计与开发 Design & Development / 设计工具 Design Tools"]
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, inclusive design, UK"
+            annotations:
+              kind: "project"
+              region: "UK"
+              status: "active"
+              source: "https://www.inclusivedesigntoolkit.com/"
+        - name: "北京联合大学特殊教育学院"
+          homepage_url: "https://sec.buu.edu.cn/"
+          description: "面向残障学生的高等特殊教育学院，设信息无障碍辅助技术方向硕士，研发盲文无障碍键盘，多次承办 TADC。/ Higher special-education college for disabled students with an information-accessibility AT master's track; developed a braille keyboard and has hosted TADC."
+          second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
+          extra:
+            summary_tags: "视障, blind, 听障, deaf, higher education, research, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://sec.buu.edu.cn/"
+    - name: "教育与认证 Education & Certification"
+      items:
+        - name: "IAAP Certifications (CPACC, WAS, CPWA, ADS)"
+          homepage_url: "https://www.accessibilityassociation.org/certification"
+          description: "IAAP 的无障碍专业认证：CPACC、WAS、ADS 三项考试，同时持有 CPACC 与 WAS 即获 CPWA；建成环境认证 CPABE 已于 2024 年停办。/ IAAP certifications: CPACC, WAS and ADS exams; holding CPACC plus WAS earns CPWA. The built-environment CPABE was discontinued in 2024."
+          extra:
+            summary_tags: "通用, cross-disability, certification, professionals, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.accessibilityassociation.org/sfsites/c/resource/CertHandbook2025"
+        - name: "W3C WAI Introduction to Web Accessibility (edX)"
+          homepage_url: "https://www.w3.org/WAI/courses/foundations-course/"
+          description: "W3C WAI 与 UNESCO IITE 合作的 edX 自学课程，可免费旁听，认证证书需付费。/ Self-paced edX course by W3C WAI with UNESCO IITE; free to audit, with an optional paid verified certificate."
+          extra:
+            summary_tags: "通用, cross-disability, Web, online course"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/courses/foundations-course/"
+        - name: "Deque University"
+          homepage_url: "https://dequeuniversity.com/"
+          description: "Deque Systems 的数字无障碍培训平台，提供自学课程、讲师授课与 IAAP 认证备考。/ Deque Systems' digital accessibility training platform with self-paced courses, live instruction and IAAP certification prep."
+          extra:
+            summary_tags: "通用, cross-disability, training, commercial"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://dequeuniversity.com/"
+        - name: "DHS Trusted Tester"
+          homepage_url: "https://www.dhs.gov/trusted-tester"
+          description: "美国国土安全部制定的 Section 508 统一代码检查测试方法与测试员认证。/ US DHS common code-inspection testing approach for Section 508 conformance, with tester training and certification."
+          second_path: ["测试与评估 Testing & Evaluation / 评估方法 Evaluation Methods"]
+          extra:
+            summary_tags: "通用, cross-disability, Section 508, certification, US"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.dhs.gov/trusted-tester"
+        - name: "Section508.gov Training"
+          homepage_url: "https://www.section508.gov/training/"
+          description: "美国 GSA 提供的免费在线课程与视频，涵盖无障碍采购、文档、会议及 ANDI 等工具。/ Free US GSA online courses and videos on accessible procurement, documents, meetings and tools such as ANDI."
+          extra:
+            summary_tags: "通用, cross-disability, Section 508, government, US"
+            annotations:
+              kind: "program"
+              region: "US"
+              status: "active"
+              source: "https://www.section508.gov/training/"
+        - name: "Learn Accessibility (web.dev)"
+          homepage_url: "https://web.dev/learn/accessibility"
+          description: "web.dev 上的免费无障碍课程，讲解如何构建残障者可平等使用的网站与应用及其法律与商业影响。/ Free course on web.dev teaching how to build sites and apps people with disabilities can use equivalently, and the legal and business impact."
+          extra:
+            summary_tags: "通用, cross-disability, Web, online course"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://web.dev/learn/accessibility"
+        - name: "Microsoft Learn: Accessibility fundamentals"
+          homepage_url: "https://learn.microsoft.com/en-us/training/paths/accessibility-fundamental/"
+          description: "微软的免费入门学习路径（7 个模块），涵盖无障碍概念、Web 原则、Microsoft 365 无障碍内容与 AI 体验。/ Free 7-module Microsoft learning path on accessibility concepts, web principles, accessible Microsoft 365 content and AI experiences."
+          extra:
+            summary_tags: "通用, cross-disability, online course, Microsoft 365"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://learn.microsoft.com/en-us/training/paths/accessibility-fundamental/"
+        - name: "Web Accessibility (Udacity ud891)"
+          homepage_url: "https://www.udacity.com/course/web-accessibility--ud891"
+          description: "Udacity 上的免费 Web 无障碍课程，页面显示最后更新于 2022 年 3 月。/ Free web accessibility course on Udacity; the page shows it was last updated in March 2022."
+          extra:
+            summary_tags: "通用, cross-disability, Web, online course"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.udacity.com/course/web-accessibility--ud891"
+        - name: "MDN Web Docs: Accessibility"
+          homepage_url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility"
+          description: "MDN 的 Web 无障碍文档中心，含入门教程、WCAG 指南与完整的 ARIA 参考。/ MDN's web accessibility hub with beginner tutorials, in-depth WCAG guides and a full ARIA reference."
+          extra:
+            summary_tags: "通用, cross-disability, Web, ARIA, documentation"
+            annotations:
+              kind: "project"
+              region: "global"
+              status: "active"
+              source: "https://developer.mozilla.org/en-US/docs/Web/Accessibility"
+        - name: "ITU Digital Inclusion Accessibility Trainings"
+          homepage_url: "https://www.itu.int/itu-d/sites/digital-inclusion-accessibility-for-all/resources/trainings/"
+          description: "ITU 学院提供的免费 ICT 无障碍在线课程（Web 无障碍、无障碍采购、应急沟通等），通过测试可获证书。/ Free ITU Academy online courses on web accessibility, accessible ICT procurement, emergency communication and more, with certificates."
+          extra:
+            summary_tags: "通用, cross-disability, online course, ICT, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.itu.int/itu-d/sites/digital-inclusion-accessibility-for-all/resources/trainings/"
+        - name: "天津理工大学聋人工学院"
+          homepage_url: "https://ylr.tjut.edu.cn/"
+          description: "1991 年起办学、中国首所聋人高等工科院校，开设计算机、设计等本科专业及听障硕士项目。/ China's first engineering college for deaf students (since 1991), offering computing and design degrees and master's programs for deaf students."
+          extra:
+            summary_tags: "听障, deaf, higher education, China"
+            annotations:
+              kind: "org"
+              region: "CN"
+              status: "active"
+              source: "https://ylr.tjut.edu.cn/"
+- name: "资助与投资 Funding & Investment"
+  subcategories:
+    - name: "公共与开源资助 Public & Open-source Funding"
+      items:
+        - name: "NLnet NGI Zero Entrust"
+          homepage_url: "https://nlnet.nl/entrust/"
+          project: "archived"
+          description: "NLnet 运营的欧盟 NGI 资助计划，2022-08 至 2026-01 资助 242 个开源项目与 366 项支持服务；已于 2026 年 1 月结束。/ EU-funded NLnet programme that supported 242 open-source projects and 366 support services (Aug 2022–Jan 2026); ended January 2026."
+          extra:
+            summary_tags: "通用, open source, EU, grants"
+            annotations:
+              kind: "fund"
+              region: "EU"
+              status: "archived"
+              source: "https://nlnet.nl/entrust/"
+        - name: "NLnet NGI Zero Commons Fund"
+          homepage_url: "https://nlnet.nl/commonsfund/"
+          description: "NLnet 的欧盟 NGI 互联网公共资源资助（单项 5,000–50,000 欧元）；最后一次征集于 2026-06-01 截止，项目执行至 2027。/ NLnet's EU NGI fund for internet commons (€5k–50k grants); its 13th and final call closed June 1, 2026, with funded work running into 2027."
+          extra:
+            summary_tags: "通用, open source, EU, grants"
+            annotations:
+              kind: "fund"
+              region: "EU"
+              status: "ending"
+              source: "https://nlnet.nl/commonsfund/"
+        - name: "NLnet NGI Zero Review"
+          homepage_url: "https://nlnet.nl/NGI0/review/"
+          project: "archived"
+          description: "为 NGI 资助项目提供安全、无障碍（HAN 应用科技大学 WCAG 审计）等专家服务的计划，2026-07-31 结束。/ Programme giving NGI-funded projects expert services incl. accessibility (WCAG audits by HAN University of Applied Sciences); ended July 31, 2026."
+          extra:
+            summary_tags: "通用, open source, WCAG audit, EU"
+            annotations:
+              kind: "program"
+              region: "EU"
+              status: "archived"
+              source: "https://nlnet.nl/NGI0/review/"
+        - name: "Sovereign Tech Agency"
+          homepage_url: "https://www.sovereign.tech/"
+          description: "德国联邦数字部与 SPRIND 支持的机构（前身 Sovereign Tech Fund），投资开源数字基础设施；非无障碍专项。/ German agency (formerly Sovereign Tech Fund) backed by the digital ministry and SPRIND, funding open digital infrastructure; not accessibility-specific."
+          extra:
+            summary_tags: "open source, infrastructure, Germany"
+            annotations:
+              kind: "fund"
+              region: "DE"
+              status: "active"
+              source: "https://www.sovereign.tech/"
+        - name: "NIDILRR (National Institute on Disability, Independent Living, and Rehabilitation Research)"
+          homepage_url: "https://acl.gov/about-acl/about-national-institute-disability-independent-living-and-rehabilitation-research"
+          description: "美国 ACL 下属的联邦主要残障研究机构，资助康复工程研究中心（RERC）等，如 Trace Center。/ The US federal government's primary disability research organization within ACL, funding Rehabilitation Engineering Research Centers such as Trace."
+          extra:
+            summary_tags: "通用, cross-disability, research funding, government, US"
+            annotations:
+              kind: "fund"
+              region: "US"
+              status: "active"
+              source: "https://acl.gov/about-acl/about-national-institute-disability-independent-living-and-rehabilitation-research"
+        - name: "Microsoft AI for Accessibility"
+          homepage_url: "https://www.microsoft.com/en-us/ai/ai-for-accessibility"
+          description: "微软 2018 年推出的 AI 无障碍资助计划；截至 2026-12，该网址仅展示一般 AI 无障碍资源，未见资助申请信息。/ Microsoft grant program for AI and accessibility launched in 2018; as of Dec 2026 its URL shows only general AI accessibility resources, with no grant information."
+          extra:
+            summary_tags: "通用, cross-disability, AI, grants, corporate"
+            annotations:
+              kind: "fund"
+              region: "global"
+              status: "unknown"
+              source: "https://www.microsoft.com/en-us/ai/ai-for-accessibility"
+        - name: "中国残疾人福利基金会 China Foundation for Disabled Persons (CFDP)"
+          homepage_url: "https://www.cfdp.org.cn/"
+          description: "1984 年成立的全国性公募基金会，开展助残公益项目，设有无障碍建设类项目。/ National public foundation founded in 1984 that runs charitable programs for disabled people, including accessibility construction projects."
+          extra:
+            summary_tags: "通用, cross-disability, philanthropy, China"
+            annotations:
+              kind: "fund"
+              region: "CN"
+              status: "active"
+              source: "https://www.cfdp.org.cn/gywuzhangailei.html"
+        - name: "Disability Rights Fund"
+          homepage_url: "https://disabilityrightsfund.org/"
+          description: "总部在波士顿的资助机构，与姊妹基金累计向 62 国 636 个残障权利团体资助 6,080 万美元。/ Boston-based grantmaker that, with its sister fund, has granted $60.8M to 636 disability rights groups in 62 countries."
+          extra:
+            summary_tags: "通用, cross-disability, DPO grants, global"
+            annotations:
+              kind: "fund"
+              region: "global"
+              status: "active"
+              source: "https://disabilityrightsfund.org/"
+        - name: "UN Partnership on the Rights of Persons with Disabilities (UNPRPD)"
+          homepage_url: "https://unprpd.org/"
+          description: "联合国多机构合作基金，由各国政府与欧盟出资，已开展 94 个国家与多国残障权利项目；官网内容停留在 2025 年初。/ Multi-agency UN partnership funded by governments and the EU that has run 94 national and multi-country disability rights programmes; site content dates from early 2025."
+          extra:
+            summary_tags: "通用, cross-disability, CRPD, UN, global"
+            annotations:
+              kind: "fund"
+              region: "global"
+              status: "unknown"
+              source: "https://unprpd.org/"
+        - name: "Mobility Unlimited Challenge (Toyota Mobility Foundation)"
+          homepage_url: "https://www.mobilityunlimited.org/"
+          project: "archived"
+          description: "丰田出行基金会与 Nesta Challenges 发起的 400 万美元奖金赛，面向下肢瘫痪者的智能辅具，2020 年 9 月颁发 100 万美元大奖后结束。/ $4M challenge by the Toyota Mobility Foundation and Nesta Challenges for smarter AT for lower-limb paralysis; concluded Sept 2020 with a $1M prize."
+          second_path: ["辅助器具 Assistive Products / 移动辅具 Mobility"]
+          extra:
+            summary_tags: "肢体, mobility, prize, global"
+            annotations:
+              kind: "fund"
+              region: "global"
+              status: "archived"
+              source: "https://www.mobilityunlimited.org/"
+        - name: "Enabling Accessibility Fund (Canada)"
+          homepage_url: "https://www.canada.ca/en/employment-social-development/programs/enabling-accessibility-fund.html"
+          description: "加拿大联邦资助计划，为提升社区与工作场所无障碍的项目提供最高 20 万加元赠款或 300 万加元出资。/ Canadian federal program funding projects that make communities and workplaces accessible (grants up to C$200k, contributions up to C$3M)."
+          extra:
+            summary_tags: "通用, cross-disability, built environment, workplace, Canada"
+            annotations:
+              kind: "fund"
+              region: "CA"
+              status: "active"
+              source: "https://www.canada.ca/en/employment-social-development/programs/enabling-accessibility-fund.html"
+        - name: "Christopher & Dana Reeve Foundation"
+          homepage_url: "https://www.christopherreeve.org/"
+          description: "美国非营利基金会，资助脊髓损伤研究，并通过 Quality of Life 赠款资助服务瘫痪者的非营利组织。/ US non-profit funding spinal cord injury research and awarding Quality of Life grants to non-profits serving people living with paralysis."
+          extra:
+            summary_tags: "肢体, mobility, paralysis, grants, US"
+            annotations:
+              kind: "fund"
+              region: "US"
+              status: "active"
+              source: "https://www.christopherreeve.org/"
+    - name: "投资与加速器 Investors & Accelerators"
+      items:
+        - name: "Remarkable"
+          homepage_url: "https://remarkable.org/"
+          description: "2016 年创立的残障科技创业中心，运营 Launcher、Scaler 与旗舰加速器项目，与 Cerebral Palsy Alliance 关联。/ Disability-tech hub founded in 2016 running Launcher, Scaler and a flagship Accelerator; associated with Cerebral Palsy Alliance."
+          extra:
+            summary_tags: "通用, cross-disability, startups, accelerator, Australia"
+            annotations:
+              kind: "program"
+              region: "AU"
+              status: "active"
+              source: "https://remarkable.org/"
+        - name: "Innovate Now"
+          homepage_url: "https://www.atinnovatenow.com/"
+          description: "非洲首个辅助技术加速器，由 GDI Hub 在 AT2030 下创立，现由 Kilimanjaro Blind Trust Africa 与 AT4D 运营、Norad 资助。/ Africa's first AT accelerator, created by GDI Hub under AT2030; now run by Kilimanjaro Blind Trust Africa and AT4D with Norad funding."
+          extra:
+            summary_tags: "通用, cross-disability, startups, accelerator, Africa"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "active"
+              source: "https://www.atinnovatenow.com/"
+        - name: "AT Impact Fund"
+          homepage_url: "https://www.atimpactfund.com/"
+          description: "以催化资本结合创业孵化支持非洲辅助技术企业的基金，种子资金来自英国援助 AT2030；当前运营状态不明。/ Fund pairing catalytic capital with venture-building for African AT ventures, seeded by UK Aid via AT2030; current status unclear."
+          extra:
+            summary_tags: "通用, cross-disability, impact investment, Africa"
+            annotations:
+              kind: "fund"
+              region: "global"
+              status: "unknown"
+              source: "https://www.atimpactfund.com/"
+        - name: "Disability Opportunity Fund (DOF)"
+          homepage_url: "https://www.thedof.org/"
+          description: "美国全国认证的非营利社区发展金融机构（CDFI），为残障者的住房、教育与社区项目提供融资。/ US nationally certified non-profit CDFI financing housing, education and community projects for people with disabilities."
+          extra:
+            summary_tags: "通用, cross-disability, impact finance, housing, US"
+            annotations:
+              kind: "fund"
+              region: "US"
+              status: "active"
+              source: "https://www.thedof.org/"
+        - name: "Zero Project Scaling Solutions"
+          homepage_url: "https://zeroproject.org/initiatives/zero-project-scaling-solutions"
+          project: "archived"
+          description: "Zero Project 的加速器式项目，以 8 个月框架帮助残障创新跨地区推广；已不再独立运行。/ Zero Project's accelerator-style programme guiding fellows through an 8-month framework to scale disability innovations; partners incl. GIZ. No longer run stand-alone."
+          extra:
+            summary_tags: "通用, cross-disability, scaling, accelerator, global"
+            annotations:
+              kind: "program"
+              region: "global"
+              status: "archived"
+              source: "https://zeroproject.org/initiatives/zero-project-scaling-solutions"

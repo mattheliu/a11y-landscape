@@ -1,0 +1,141 @@
+# 无障碍全景图 Accessibility Landscape — category guide (scope and key gaps per category)
+# Sources for every figure: research/无障碍生态全景与缺口-深度调研_2026-12.md (checked 2026-12-13).
+categories:
+  - category: "介绍 Introduction"
+    content: |
+      无障碍领域里，投资人、采购方、辅具采购和开发者各有一张图，但没有一张图把整个领域串起来，数据也大多不开放。这张全景图把标准法规、系统平台、辅助技术、辅具、环境出行、组织、研究和资助放在一起，并把生态里**缺的东西**也画出来。
+
+      Investors, buyers, AT procurers and developers each have their own map of accessibility, but none spans the whole field and most data is closed. This landscape puts standards, platforms, assistive technology, products, the built environment, organisations, research and funding in one open dataset — and marks what is **missing**.
+    subcategories:
+      - subcategory: "收录规则 Inclusion rules"
+        content: |
+          - 只收真实存在、有官方主页的机构、项目、产品、标准、法律、数据集、活动和资助计划；不收个人。/ Real organisations, projects, products, standards, laws, datasets, events and funds with an official homepage. No individuals.
+          - 描述保持中立：有争议的产品（如 overlay 插件）会写明争议与出处。/ Neutral descriptions; contested products state the controversy with a source.
+          - 收录不代表背书。/ Listing is not endorsement.
+      - subcategory: "参与贡献 Contributing"
+        content: |
+          数据在 `data.yml`，以 CC BY 4.0 发布。新增或纠错：改 `data.yml`，运行 `./build.sh` 重新生成页面。描述先写中文，再写英文，保持中立。详见仓库 README。
+
+          Data lives in `data.yml` under CC BY 4.0. To add or fix an entry, edit `data.yml` and run `./build.sh`. Write the Chinese description first, then the English one, and keep it neutral. See the README.
+
+  - category: "标准与法规 Standards & Law"
+    content: |
+      数字标准（WCAG、ARIA、EN 301 549、GB/T 37668 等）、各国法律，以及建筑和辅具产品标准。
+
+      **主要缺口 Key gaps**
+      - **标准更新慢**：WCAG 3 仍是工作草案（最新 2026-09），预计 2027 年第四季度进入候选推荐；对比度算法至今“待定”。ARIA 1.3 错过了 2026 年第三季度的目标。/ WCAG 3 is still a Working Draft; ARIA 1.3 missed its target.
+      - **移动应用与认知无障碍缺少约束性条款**：WCAG2ICT 明言“不是标准”；COGA 指南只是参考性文档。/ WCAG2ICT is "not a standard"; COGA is non-normative.
+      - **执法偏软**：美国 ADA Title II 截止日推迟到 2027/2028 年；欧盟 EAA 公开罚款极少；中国《无障碍环境建设法》对商业领域只是“鼓励”，相关国标均为推荐性。/ Enforcement is soft in the US, EU and China.
+      - **窗口期**：GB/T 37668—2026（参考 WCAG 2.2，覆盖网页与移动应用）2027-02-01 实施。/ China's GB/T 37668—2026 takes effect 2027-02-01.
+
+  - category: "平台与框架 Platforms & Frameworks"
+    content: |
+      操作系统无障碍接口、跨平台界面框架和游戏引擎。读屏软件能不能“看见”界面，就取决于这一层，可现有图谱都没覆盖到它。
+
+      **主要缺口 Key gaps**
+      - **Canvas 与自绘界面没有通路**：Flutter web 默认不开无障碍；AccessKit 的 Web 适配器还在计划中。/ Canvas UIs have no path to assistive tech.
+      - **各浏览器的无障碍树不一致，目前也没法测**（Interop 2026 只把无障碍列为调研方向）。/ Browser accessibility trees aren't interoperable or testable yet.
+      - **Linux/Wayland**：Newton 仍是原型。**游戏引擎**：Godot 和 Unreal 的读屏支持仍是实验性的。/ Newton is a prototype; engine support is experimental.
+
+  - category: "辅助技术软件 Assistive Software"
+    content: |
+      读屏、放大、盲文、替代输入、字幕与语音、辅助沟通（AAC）、认知辅助和手语技术。
+
+      **主要缺口 Key gaps**
+      - **核心开源项目靠一两个人撑**：Orca 81% 的提交来自一人，eSpeak NG 约 53%，NVDA 靠捐赠维持。/ Core open-source AT rests on one or two people.
+      - **价格**：JAWS 家用永久版 $1,572；只有 74.6% 的读屏用户认为免费读屏够用。/ Price remains a barrier.
+      - **语言**：系统实时字幕只支持 8–15 种语言；Cboard 的 46 种语言是机器翻译；300 多种手语只有 35 种有数据集。/ Language coverage is thin.
+      - **中国**：国产读屏全部闭源，语音多依赖科大讯飞。/ Chinese screen readers are all closed source.
+
+  - category: "AI 与视觉助手 AI & Visual Assistance"
+    content: |
+      AI 视觉描述助手，以及智能体与无障碍树的交汇。
+
+      **主要缺口 Key gaps**
+      - **可靠性**：EgoBlind 上最好的模型约 60%，人类 87.4%；Whisper 约 1% 的转写有编造内容，其中 38% 含有害内容。/ Reliability is not there yet.
+      - **公司难以持续**：Envision 若无人接手，2026-12-31 停止开发。/ Envision ends development unless acquired.
+      - **智能体与读屏共用无障碍树**：W3C 讨论稿强调“人优先”，不应为智能体改写 ARIA。/ People first; don't bend ARIA for agents.
+
+  - category: "设计与开发 Design & Development"
+    content: |
+      设计工具、无障碍组件库和静态检查。
+
+      **主要缺口 Key gaps**
+      - **离开 React，组件库就变薄**；React 生态内部也在洗牌（shadcn 的默认底层组件已改为 Base UI）。/ Outside React, accessible component libraries are thin.
+      - **小程序、鸿蒙等平台的组件问题开发者修不了**。/ Platform components in mini-programs etc. can't be fixed by app developers.
+      - **AI 编码默认产出不可访问的界面**：90 个编码代理生成的网站没有一个完全无障碍。/ AI coding produces inaccessible UIs by default.
+
+  - category: "测试与评估 Testing & Evaluation"
+    content: |
+      自动化检测、读屏互操作测试、移动与原生测试、真人测试和评估方法。
+
+      **主要缺口 Key gaps**
+      - **天花板**：英国 GDS 的实验中，29% 的障碍所有工具都没查出来；“57%”是 Deque 统计的问题数量占比，不是 WCAG 覆盖率。/ 29% of barriers evade every tool.
+      - **检测引擎几乎只有 axe-core 一家**：它针对 WCAG 2.2 只有一条规则，还默认关闭。/ axe-core near-monoculture.
+      - **读屏输出没法自动验证**：AT Driver 仍是编辑草案，ARIA-AT 的活跃度大幅下降。/ No automated screen-reader output testing.
+      - **残障者真人测试是付费的小众服务**。/ Testing with disabled people is a paid niche.
+
+  - category: "内容与出版 Content & Publishing"
+    content: |
+      PDF 与 Office 文档、无障碍出版、数学与图表、音视频。
+
+      **主要缺口 Key gaps**
+      - **PDF 是用户评价最差的格式**：85.6% 的读屏用户认为 PDF 很可能出严重问题；学术论文中 74.9% 一项无障碍标准都不满足。/ PDFs are the worst-rated format.
+      - **图表与音频描述**：图表无障碍被锁在各自工具里；不到 1% 的网页用 `<track>` 字幕。/ Charts and audio description lack tooling.
+      - **数学在变好**：MathML Core 已跨浏览器可用，NVDA 内置了 MathCAT。/ Math is improving.
+
+  - category: "合规与服务市场 Compliance & Services"
+    content: |
+      商业平台与咨询、overlay 插件和合规文档。
+
+      **主要缺口 Key gaps**
+      - **合规声明无法验证**：VPAT/ACR 都是自我声明，OpenACR 自 2024-03 以后没有新提交。/ Conformance claims can't be verified.
+      - **Overlay 争议**：FTC 2025-04 对 accessiBe 罚款 $100 万；1,048 人联署了 Overlay Fact Sheet。/ Overlay controversy.
+      - **市场在私募主导下整合**，中小企业买不起，诉讼主要落在小电商身上。/ Consolidation; SMEs priced out.
+
+  - category: "辅助器具 Assistive Products"
+    content: |
+      轮椅与移动辅具、假肢矫形与外骨骼、助听器与人工耳蜗、视觉辅具、沟通与控制硬件、生活与康复设备。
+
+      **主要缺口 Key gaps**
+      - **可及性**：全球超过 25 亿人需要辅助产品，近 10 亿人得不到；部分低收入国家覆盖率低至 3%；助听器产量不到全球需求的 10%。/ 1 billion people are denied the AT they need.
+      - **价格**：多行盲文显示器 Monarch 售价 $15,500；专用沟通设备约 $6,000–8,500。开源硬件（如 Canute、e-NABLE）是重要的补充。/ Price; open hardware helps.
+
+  - category: "环境与出行 Built Environment & Travel"
+    content: |
+      无障碍地图与评价、导航寻路、交通出行，以及认证与通用设计。
+
+      **主要缺口 Key gaps**
+      - **数据稀疏**：Wheelmap 约 2,100 万个地点中，94.5% 没有轮椅可达性评级（2021）。/ Accessibility data on places is sparse.
+      - **服务会消失**：Microsoft Soundscape 2023 年关停，由社区开源延续。/ Services disappear.
+
+  - category: "组织与社群 Organizations & Community"
+    content: |
+      标准与专业组织、残障者组织、社区与会议，以及辅具获取与服务。
+
+      **主要缺口 Key gaps**
+      - **基础设施在退化**：AbleData 2020 年关闭；EASTIN 半停滞；中文 awesome 清单 2021 年停更。/ Shared infrastructure is eroding.
+      - **“没有我们的参与，就不要做关于我们的决定”**：手语数字人因缺少聋人参与而被批评。/ Nothing about us without us.
+
+  - category: "研究数据与教育 Research, Data & Education"
+    content: |
+      数据集与测量、研究机构、教育与认证。
+
+      **主要缺口 Key gaps**
+      - **原生 App 没有大规模测量**；也没有一个公开数据集收录辅助技术用户自己报告的障碍。/ No app-scale measurement; no open dataset of user-reported barriers.
+      - **非典型语音数据被锁住**：Speech Accessibility Project 只在美国和加拿大招募，Project Relate 不再接收新用户。/ Atypical-speech data is siloed.
+      - **教育**：美国工程与计算机课程描述中提到无障碍的不到 3%，最新数据还停在 2018–2020 年。/ Accessibility is rarely taught.
+
+  - category: "资助与投资 Funding & Investment"
+    content: |
+      公共与开源资助、投资人与加速器。
+
+      **主要缺口 Key gaps**
+      - **开源资助断档**：NLnet 的 NGI0 系列计划 2026 年陆续结束，后继计划没有提到无障碍。/ Open-source funding cliff.
+      - **投资集中在少数方向**：视障方向的公司最多，认知障碍和低收入地区较少。/ Investment is concentrated.
+
+  - category: "缺口与空位 Gaps"
+    content: |
+      这一板块的条目不是产品，而是**生态里还没人做好的事**。每个条目都链接到最强的那条公开证据，按“影响面 × 证据强度”挑选。想动手的话，可以从这里找题目。
+
+      Items here are not products but **missing pieces** of the ecosystem, each linked to its strongest public evidence and chosen by impact × strength of evidence. If you want to build something, start here.
