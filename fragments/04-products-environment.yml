@@ -1322,7 +1322,7 @@
               region: "US"
               status: "active"
               source: "https://waymo.com/blog/2022/10/launching-waymo-accessibility-network/"
-        - name: "12306 特殊重点旅客服务"
+        - name: "12306 特殊重点旅客服务 China Railway 12306 assistance for passengers with special needs"
           homepage_url: "https://kyfw.12306.cn/otn/gonggao/specialKeyPassengers.html"
           description: "中国铁路为视听障、轮椅/担架、携导盲犬等旅客提供的预约协助服务，可通过 12306 App、热线或车站申请，2024 年 9 月起放宽预约时限。/ China Railway booking service for blind, deaf, wheelchair and guide-dog travelers via the 12306 app, hotline or station; rules relaxed Sept 2024."
           extra:

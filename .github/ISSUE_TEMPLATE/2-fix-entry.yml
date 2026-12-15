@@ -1,0 +1,48 @@
+name: 纠错 Fix an entry
+description: 名称、链接、说明、状态或分类有误，或者条目已经停止 / A name, link, description, status or category is wrong, or the entry has ended
+title: "纠错 Fix: "
+labels: ["data-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢指出错误。用中文或英文填写都可以。
+
+        Thank you for pointing it out. Write in Chinese or English, whichever you prefer.
+  - type: input
+    id: entry
+    attributes:
+      label: 条目名称或链接 Entry name or link
+      description: 在页面上打开条目时，地址里的 #e-… 就是它的链接 / When an entry is open on the page, the address with #e-… links to it
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: 哪一项有误 What is wrong
+      multiple: true
+      options:
+        - 名称 Name
+        - 主页链接 Homepage link
+        - 说明 Description
+        - 英文翻译 English translation
+        - 中文翻译 Chinese translation
+        - 状态（已停止、即将停止） Status (ended, ending soon)
+        - 分类 Category
+        - 图标 Icon
+        - 其他 Other
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 现在写的是什么，应该是什么 What it says now, and what it should say
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 出处 Sources
+      description: 能证明正确信息的链接，一行一个 / Links that support the correction, one per line
+    validations:
+      required: true

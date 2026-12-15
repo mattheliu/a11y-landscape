@@ -1,0 +1,73 @@
+name: 页面无障碍问题 Accessibility problem on the page
+description: 页面上有哪里用不了、读不出、看不清或者很难操作 / Something on the page cannot be used, is not read out, is hard to see or hard to operate
+title: "无障碍 Accessibility: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这类问题我们优先处理。不需要截图，用文字说清楚就够了；不知道某一项怎么填，可以不填。用中文或英文都可以。
+
+        We handle these first. No screenshot is needed: words are enough, and you can skip any question you are unsure about. Write in Chinese or English, whichever you prefer.
+  - type: textarea
+    id: doing
+    attributes:
+      label: 你在做什么 What you were trying to do
+      description: 例如“想用键盘打开一个条目的详情” / For example "open an entry's details with the keyboard"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: 遇到了什么 What happened
+      description: 读屏读了什么、焦点去了哪里、哪里看不清，越具体越好 / What the screen reader said, where focus went, what was hard to see; the more specific the better
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望怎样（可选） What you expected (optional)
+  - type: dropdown
+    id: at
+    attributes:
+      label: 你用的辅助技术或设置（可选） Assistive technology or settings you use (optional)
+      multiple: true
+      options:
+        - 读屏 Screen reader
+        - 屏幕放大 Screen magnifier
+        - 只用键盘 Keyboard only
+        - 语音控制 Voice control
+        - 开关控制 Switch access
+        - 高对比度或强制颜色 High contrast or forced colours
+        - 浏览器放大或大字体 Browser zoom or large text
+        - 减少动态效果 Reduced motion
+        - 都不用 None
+        - 其他 Other
+  - type: input
+    id: at-version
+    attributes:
+      label: 辅助技术名称和版本（可选） Assistive technology name and version (optional)
+      description: 例如 NVDA 2026.3、VoiceOver iOS 26、争渡读屏 / For example NVDA 2026.3, VoiceOver on iOS 26, Zhengdu
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器和系统（可选） Browser and operating system (optional)
+  - type: dropdown
+    id: view
+    attributes:
+      label: 在页面的哪一部分（可选） Which part of the page (optional)
+      multiple: true
+      options:
+        - 图谱 Map
+        - 覆盖图 Coverage grid
+        - 列表 List
+        - 详情侧栏 Side panel
+        - 筛选 Filters
+        - 图标大小、一屏总览、放大大类 Icon size, Fit to screen, category zoom
+        - 关于 About
+        - 其他 Other
+  - type: input
+    id: link
+    attributes:
+      label: 页面地址（可选） Page address (optional)
+      description: 地址里记着当时的视图和筛选条件 / The address keeps the view and filters you had

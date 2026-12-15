@@ -139,7 +139,7 @@
           extra:
             summary_tags: "通用, cross-disability, 中国, China, data"
             annotations: {kind: "gap", region: "CN", status: "open", source: "https://www.aar.org.cn/knowledge/accessibility-survey-2023"}
-        - name: "空位：平台层障碍（小程序、验证码、安全键盘） Gap: platform-level barriers in China"
+        - name: "空位：平台层障碍（小程序、验证码、安全键盘） Gap: platform-level barriers in China (mini-programs, CAPTCHAs, secure keyboards)"
           homepage_url: "https://www.cdpf.org.cn/ztzl/lhycwqzt/qglhjytafw/2025nlhjytablfwgk/qgrdjyblfw2025/e3a788f133194e959a7e8ea2aee93c41.htm"
           description: "滑块验证码、安全键盘、小程序框架组件的障碍要靠平台或验证码服务商来修，应用开发者只能绕开；小程序国标 GB/T 45395—2025 是推荐性的，也没有达标测量；《无障碍环境建设法》对商业服务以“鼓励”为主，检察公益诉讼目前多针对公共服务。/ Barriers in slider CAPTCHAs, secure keypads and mini-program components must be fixed by platforms or CAPTCHA vendors, so app developers can only work around them; the mini-program standard GB/T 45395-2025 is voluntary and unmeasured; the law mostly \"encourages\" commercial services."
           extra:

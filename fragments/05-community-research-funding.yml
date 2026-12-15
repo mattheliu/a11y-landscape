@@ -122,9 +122,9 @@
               region: "US"
               status: "active"
               source: "https://webaim.org/"
-        - name: "信息无障碍研究会"
-          homepage_url: "https://www.siaa.org.cn/"
-          description: "深圳 5A 级社会组织，自 2005 年起专注信息无障碍，团队发起成立信息无障碍研究院并联合企业发起信息无障碍联席会议。/ Shenzhen-based social organization (5A rated) working on information accessibility since 2005; its team founded the AAR and co-founded CAPA."
+        - name: "信息无障碍研究会 Accessibility Research Association (ARA)"
+          homepage_url: "https://github.com/InformationAccessibilityAssociation"
+          description: "深圳 5A 级社会组织，自 2005 年起专注信息无障碍，团队发起成立信息无障碍研究院并联合企业发起信息无障碍联席会议；原官网 siaa.org.cn 现跳转到研究院网站，这里链接研究会自己的 GitHub 主页。/ Shenzhen-based social organization (5A rated) working on information accessibility since 2005; its team founded the AAR and co-founded CAPA. Its former website, siaa.org.cn, now redirects to the AAR's site, so this links the association's own GitHub page."
           extra:
             summary_tags: "通用, cross-disability, 视障 blind, information accessibility, China"
             annotations:
@@ -153,7 +153,7 @@
               region: "CN"
               status: "active"
               source: "https://www.capa.run/introduction"
-        - name: "中国互联网应用适老化及无障碍公共服务平台（中国互联网协会）"
+        - name: "中国互联网应用适老化及无障碍公共服务平台（中国互联网协会） Public service platform for age-friendly and accessible internet apps (Internet Society of China)"
           homepage_url: "http://wza.isc.org.cn/"
           description: "工信部授权中国互联网协会运营的平台，提供标准解读与改造指导，按评测体系对网站开展适老化及无障碍评测并授予标识。/ MIIT-authorized platform run by the Internet Society of China; guides retrofits and evaluates websites for ageing-friendly and accessible design, awarding a mark."
           second_path: ["测试与评估 Testing & Evaluation / 评估方法 Evaluation Methods"]
@@ -460,7 +460,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/"
-        - name: "中国盲人协会"
+        - name: "中国盲人协会 China Association of Persons with Visual Disabilities (CAPVD)"
           homepage_url: "https://www.zgmx.org.cn/"
           description: "1953 年成立、由中国残联主管的全国盲人组织，官网按无障碍设计要求建设。/ National organization of blind people under the CDPF, founded in 1953; its website follows accessible design requirements."
           extra:
@@ -470,7 +470,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
-        - name: "中国聋人协会"
+        - name: "中国聋人协会 China Association of Persons with Hearing Disabilities (CAPHD)"
           homepage_url: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/0f90c754f81c48d4a272f124a2e4d4f3.htm"
           description: "中国残联专门协会之一，代表聋人与听力言语残疾人，2012 年完成法人登记；中国残联所链接的独立网站 zglx.org.cn 于 2026-12 显示已暂停。/ CDPF association of deaf people, registered 2012; its linked standalone site appeared suspended in Dec 2026."
           extra:
@@ -480,7 +480,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
-        - name: "中国肢残人协会"
+        - name: "中国肢残人协会 China Association of Persons with Physical Disabilities (CAPPD)"
           homepage_url: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/38fa46573d774b0c9597c3d65e10ccbe.htm"
           description: "1988 年成立、由中国残联主管的全国肢体残疾人组织（链接为中国残联发布的协会章程页）。/ National organization of persons with physical disabilities under the CDPF, founded in 1988 (link is its charter page on the CDPF site)."
           extra:
@@ -490,7 +490,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/index.htm"
-        - name: "中国智力残疾人及亲友协会"
+        - name: "中国智力残疾人及亲友协会 China Association of Persons with Intellectual Disabilities and Their Relatives (CAPIDR)"
           homepage_url: "https://www.capidr.org.cn/"
           description: "由中国残联主管的智力残疾人及其亲友组织（中国智协），1989 年起步，官网 2012 年开通。/ CDPF association of persons with intellectual disabilities and their relatives, with roots in 1989; website launched in 2012."
           extra:
@@ -510,7 +510,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/zzjg/jggk/zgclzmxh/3ab856be430e4401a9d4d8ad283f3aa0.htm"
-        - name: "一加一残障公益集团"
+        - name: "一加一残障公益集团 One Plus One Disability Group"
           homepage_url: "http://www.yijiayi.org.cn/"
           description: "2006 年创办、由残障人自行管理的民间残障人自助组织（DPO），下设社会服务、就业与教育机构；官网可见内容多停留在 2016 年前后。/ Disabled-led Chinese DPO founded in 2006 with service, employment and education units; most site content dates from around 2016."
           extra:
@@ -1158,7 +1158,7 @@
               region: "global"
               status: "active"
               source: "https://www.who.int/publications/i/item/9789240063600"
-        - name: "中国残联《残疾人事业发展统计公报》"
+        - name: "中国残联《残疾人事业发展统计公报》 CDPF Statistical Communique on the Development of the Work for Persons with Disabilities"
           homepage_url: "https://www.cdpf.org.cn/zwgk/zccx/tjgb/"
           description: "中国残联每年发布的残疾人事业发展统计数据，2025 年公报于 2026 年 4 月发布。/ CDPF's annual statistical bulletin on disability services and programs in China; the 2025 edition was published in April 2026."
           extra:
@@ -1168,7 +1168,7 @@
               region: "CN"
               status: "active"
               source: "https://www.cdpf.org.cn/zwgk/zccx/tjgb/"
-        - name: "中国信息通信研究院《数字技术适老化发展报告》 CAICT"
+        - name: "中国信息通信研究院《数字技术适老化发展报告》 CAICT Report on the Development of Age-Friendly Digital Technology"
           homepage_url: "http://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
           description: "中国信通院 2024 年 12 月报告：截至 2024 年 9 月 2,836 家网站和 App 通过适老化评测；另发布《信息无障碍白皮书》。/ CAICT report (Dec 2024): 2,836 websites and apps had passed ageing-friendly evaluation by Sept 2024; CAICT also publishes an accessibility white paper."
           extra:
@@ -1263,7 +1263,7 @@
               region: "US"
               status: "active"
               source: "https://www.rit.edu/ntid/"
-        - name: "清华大学无障碍发展研究院"
+        - name: "清华大学无障碍发展研究院 Institute for Accessibility Development, Tsinghua University"
           homepage_url: "https://www.adi.tsinghua.edu.cn/"
           description: "清华大学与中国残联共建的研究机构，从事无障碍国情、政策、标准与技术研究，参与北京冬奥无障碍指南等项目。/ Institute co-founded by Tsinghua University and the CDPF researching accessibility policy, standards and technology; worked on the Beijing 2022 accessibility guide."
           extra:
@@ -1305,7 +1305,7 @@
               region: "UK"
               status: "active"
               source: "https://www.inclusivedesigntoolkit.com/"
-        - name: "北京联合大学特殊教育学院"
+        - name: "北京联合大学特殊教育学院 College of Special Education, Beijing Union University"
           homepage_url: "https://sec.buu.edu.cn/"
           description: "面向残障学生的高等特殊教育学院，设信息无障碍辅助技术方向硕士，研发盲文无障碍键盘，多次承办 TADC。/ Higher special-education college for disabled students with an information-accessibility AT master's track; developed a braille keyboard and has hosted TADC."
           second_path: ["研究数据与教育 Research, Data & Education / 教育与认证 Education & Certification"]
@@ -1419,7 +1419,7 @@
               region: "global"
               status: "active"
               source: "https://www.itu.int/itu-d/sites/digital-inclusion-accessibility-for-all/resources/trainings/"
-        - name: "天津理工大学聋人工学院"
+        - name: "天津理工大学聋人工学院 Technical College for the Deaf, Tianjin University of Technology"
           homepage_url: "https://ylr.tjut.edu.cn/"
           description: "1991 年起办学、中国首所聋人高等工科院校，开设计算机、设计等本科专业及听障硕士项目。/ China's first engineering college for deaf students (since 1991), offering computing and design degrees and master's programs for deaf students."
           extra:

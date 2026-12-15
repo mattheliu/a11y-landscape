@@ -93,6 +93,12 @@ def name_two(name):
 CJK_RE = re.compile(r"[㐀-鿿가-힯぀-ヿ]")
 
 
+def two_attrs(label):
+    """data-zh / data-en attributes for a "中文 English" label."""
+    zh, en = split_name(label)
+    return f'data-zh="{esc(zh)}" data-en="{esc(en)}"'
+
+
 def split_guide(content):
     """Guide category text -> (scope markdown, key-gaps markdown)."""
     parts = re.split(r"\*\*主要缺口 Key gaps\*\*", content or "", maxsplit=1)
@@ -424,7 +430,7 @@ def main():
                 open_band = band_of[cid]
                 sec.append(f'<div class="mrow" style="--h:{band_h[open_band]}">')
             czh, cen = split_name(c["name"])
-            opts.append(f'<option value="{cid}">{esc(czh)} {esc(cen)}</option>')
+            opts.append(f'<option value="{cid}" data-zh="{esc(czh)}" data-en="{esc(cen)}">{esc(czh)} {esc(cen)}</option>')
             n_cat = sum(len(by_place.get((c["name"], s["name"]), [])) for s in c["subcategories"])
             nxt = flat_ids.index(cid) + 1
             skip_to = flat_ids[nxt] if nxt < len(flat_ids) else "map-end"
@@ -434,7 +440,8 @@ def main():
             sec.append(f'<div class="cat-head"><h4 id="{cid}" tabindex="-1">{name_two(c["name"])}</h4>'
                        f'<p class="cat-count" data-n="{n_cat}">{n_cat}<span class="vh"> 个条目 <span lang="en">entries</span></span></p>'
                        f'<button type="button" class="zoom" data-cat="{cid}" hidden><span class="zoom-in">放大</span>'
-                       f'<span class="zoom-out">缩小</span><span class="vh">：{esc(czh)}</span></button>'
+                       f'<span class="zoom-out">缩小</span><span class="vh">：{esc(czh)} <span lang="en">'
+                       f'<span class="zoom-in">Zoom into</span><span class="zoom-out">Zoom out of</span> {esc(cen)}</span></span></button>'
                        f'<a class="skipcat" href="#{skip_to}">跳过本类 <span lang="en">Skip this category</span></a></div>')
             if scope or keygaps:
                 sec.append('<details class="guide"><summary>范围与主要缺口 <span lang="en">Scope and key gaps</span></summary>'
@@ -487,12 +494,13 @@ def main():
                                f'<span class="vh"> 个条目 <span lang="en">entries</span></span></td>')
                     continue
                 marks = "".join(f'<i class="d{" " + cls if cls else ""}" data-e="{esc(e)}"></i>' for e, cls in dots)
-                gap_txt = (f'<span class="vh">，另有 {n_g} 处缺口 <span lang="en">plus {n_g} '
-                           f'{"gap" if n_g == 1 else "gaps"}</span></span>') if n_g else ""
+                gap_zh = f'，另有 {n_g} 处缺口' if n_g else ""
+                gap_en = f', plus {n_g} {"gap" if n_g == 1 else "gaps"}' if n_g else ""
                 tds.append(
                     f'<td><span class="cell" data-layer="{cid}" data-who="{k}">'
                     f'<span class="vh">{esc(czh)}，{wzh}：</span>'
-                    f'<span class="cnt">{n_e}</span><span class="vh"> 个条目 <span lang="en">entries</span></span>{gap_txt}'
+                    f'<span class="cnt">{n_e}</span><span class="vh"> 个条目{gap_zh}。'
+                    f'<span lang="en">{esc(cen)}, {wen}: {n_e} {"entry" if n_e == 1 else "entries"}{gap_en}.</span></span>'
                     f'<span class="dots" aria-hidden="true">{marks}</span></span></td>')
             rows.append(f'<tr><th scope="row"><span class="rz">{esc(czh)}</span> '
                         f'<span class="re" lang="en">{esc(cen)}</span></th>{"".join(tds)}'
@@ -529,9 +537,9 @@ def main():
     intro = (guide_by_cat.get("介绍 Introduction") or {})
     intro_subs = {s["subcategory"]: s["content"] for s in intro.get("subcategories", [])}
     region_opts = "".join(
-        f'<option value="{esc(r)}">{esc(REGIONS.get(r, r))}（{n}）</option>'
+        f'<option value="{esc(r)}" {two_attrs(REGIONS.get(r, r))}>{esc(REGIONS.get(r, r))}（{n}）</option>'
         for r, n in sorted(regions_seen.items(), key=lambda kv: -kv[1]))
-    who_opts = "".join(f'<option value="{k}">{esc(lbl)}</option>' for k, lbl, _ in WHO)
+    who_opts = "".join(f'<option value="{k}" {two_attrs(lbl)}>{esc(lbl)}</option>' for k, lbl, _ in WHO)
 
     page = TEMPLATE.format(
         total=total, n_listed=n_listed, n_cats=len(data["categories"]), n_subs=n_subs, n_gaps=n_gaps,
@@ -692,7 +700,7 @@ TEMPLATE = """<!doctype html>
 <p class="howto" id="howto"><span class="vh">点图标看详情。</span><kbd>+</kbd> <kbd>−</kbd> 调整图标大小，<kbd>0</kbd> 恢复默认 <span lang="en"><span class="vh">Choose an icon for details. </span>+ − change the icon size, 0 resets it</span></p>
 </div>
 </section>
-<p class="asof">数据核对至 {checked}，GitHub 数据读取于 {stats_date}；共 {n_cats} 个大类、{n_subs} 个子类。<a href="data/entries.csv" download>下载 CSV</a> <a href="data/entries.json" download>下载 JSON</a> <span lang="en">Data checked up to {checked}; GitHub figures read on {stats_date}. Download as CSV or JSON.</span></p>
+<p class="asof">数据核对至 {checked}，GitHub 数据读取于 {stats_date}；共 {n_cats} 个大类、{n_subs} 个子类。<span lang="en">Data checked up to {checked}; GitHub figures read on {stats_date}.</span> <a href="data/entries.csv" download>下载 CSV <span lang="en">Download CSV</span></a> <a href="data/entries.json" download>下载 JSON <span lang="en">Download JSON</span></a></p>
 
 <section id="about" class="about" aria-labelledby="about-h">
 <h2 id="about-h">关于这张图 <span lang="en">About this map</span></h2>

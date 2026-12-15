@@ -4,6 +4,7 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (t) => String(t).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
   const root = document.documentElement;
   const form = $('#filters');
   const status = $('#status');
@@ -427,7 +428,6 @@
 
   // ---- zoom into one category -----------------------------------------------------------
   let mapScroll = 0;
-  const catName = (cat) => cat.querySelector('h4').innerHTML;
   function drill(cat, focus = true) {
     if (!cat || cat === drilled) return;
     if (!drilled) mapScroll = scrollY;
@@ -437,7 +437,10 @@
     cat.classList.add('is-zoomed');
     cat.closest('.zone').classList.add('is-zoomed');
     const i = cats.indexOf(cat);
-    $('#drill-where').innerHTML = `放大：${catName(cat)}`;
+    const h4 = cat.querySelector('h4');
+    const en = h4.querySelector('.n2');
+    $('#drill-where').innerHTML = `放大：${esc(h4.querySelector('.n1').textContent)}`
+      + (en ? ` <span lang="en">Zoomed into ${esc(en.textContent)}</span>` : '');
     $('#drill-prev').disabled = i === 0;
     $('#drill-next').disabled = i === cats.length - 1;
     if (view() !== 'map') setView('map'); else onView();
@@ -584,9 +587,9 @@
     else { opener = t; closeDrawer(); }
   }
 
-  const label = (sel, value) => {
+  const label = (sel, value) => { // an option's name in each language
     const o = [...form.elements[sel].options].find((x) => x.value === value);
-    return o ? o.textContent.replace(/\s*[（(]\d+[）)]$/, '') : '';
+    return o ? { zh: o.dataset.zh || o.textContent, en: o.dataset.en || '' } : { zh: '', en: '' };
   };
   function showCell(cell, focusId) {
     opener = cell;
@@ -596,7 +599,9 @@
     dIc.replaceChildren();
     const layer = label('layer', cell.dataset.layer);
     const who = label('who', cell.dataset.who);
-    dTitle.textContent = `${layer} × ${who}`;
+    const zhTitle = `${esc(layer.zh)} × ${esc(who.zh)}`;
+    const enTitle = `${esc(layer.en)} × ${esc(who.en)}`;
+    dTitle.innerHTML = `${zhTitle} <span lang="en">${enTitle}</span>`;
     const items = tiles.filter((li) => li.dataset.layer === cell.dataset.layer
       && li.dataset.who.split(' ').includes(cell.dataset.who) && li.dataset.base !== '0');
     const nGap = items.filter((li) => li.classList.contains('is-gap')).length;
@@ -618,7 +623,7 @@
       const st = li.querySelector('.state');
       if (st) b.append(st.cloneNode(true));
       b.addEventListener('click', () => showEntry(li, null, {
-        label: `← 返回 ${dTitle.textContent}`,
+        label: `← 返回 ${zhTitle} <span lang="en">Back to ${enTitle}</span>`,
         go: () => showCell(cell, li.id),
       }));
       item.append(b);
@@ -738,12 +743,14 @@
     fitOK = new Map();
     if (ready && view() === 'map' && !drilled && (canvas.scrollWidth > viewport.clientWidth + 1 || (mode === 'fit' && canvas.offsetHeight > availH()))) refit();
     if (say) {
-      const where = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean).join('／');
+      const parts = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean);
+      const where = parts.map((x) => esc(x.zh)).join('／');
+      const whereEn = parts.map((x) => esc(x.en)).join(', ');
       const scope = where ? `${where}：` : '';
       status.innerHTML = shown === 0
         ? '没有符合条件的条目，可以清除条件再试。<span lang="en">No entries match. Clear the filters to try again.</span>'
         : (shown !== total
-          ? `${scope}亮着 ${shown} / ${total} 个条目。<span lang="en">Showing ${shown} of ${total} entries.</span>`
+          ? `${scope}亮着 ${shown} / ${total} 个条目。<span lang="en">${whereEn ? `${whereEn}: s` : 'S'}howing ${shown} of ${total} entries.</span>`
           : `共 ${total} 个条目。<span lang="en">${total} entries.</span>`);
     }
     sync();

@@ -1,0 +1,77 @@
+<div lang="zh-CN">
+
+简体中文 | <a href="CONTRIBUTING.en.md" lang="en" hreflang="en">English</a>
+
+# 贡献指南
+
+谢谢你愿意帮忙。这张全景图靠大家补全和纠错，页面本身也要对每个人可用。
+
+## 可以怎么参与
+
+- **新增条目、纠错**：在 [issue 页面](https://github.com/mattheliu/a11y-landscape/issues/new/choose)选“新增条目”或“纠错”表单，或者直接改 `data.yml` 提 PR。
+- **报告页面上的无障碍问题**：选“页面无障碍问题”表单。不需要截图，用文字说清楚你在做什么、用什么辅助技术、遇到了什么就够了。
+- **改页面或脚本**：直接提 PR，按下面“改页面”一节检查一遍。
+
+不熟悉 GitHub 也没关系：表单里每一项都有说明，填文字就行。
+
+## 改数据
+
+数据在 `data.yml`（CC BY 4.0）。在对应的子类下新增或修改条目：
+
+```yaml
+- name: "NVDA"
+  homepage_url: "https://www.nvaccess.org/"
+  logo: "nvda.svg"                 # <slug>.svg；<slug> 同时是图标文件名 icons/<slug>.png
+  repo_url: "https://github.com/nvaccess/nvda"   # 只有公开源码时才写
+  project: "open-source"           # 只有开源时才写；已停止写 "archived"
+  description: "Windows 上免费开源的读屏软件，由非营利组织 NV Access 维护。/ Free, open-source screen reader for Windows, maintained by the non-profit NV Access."
+  extra:
+    summary_tags: "视障, blind, Windows"
+    annotations:
+      kind: "project"              # project | product | org | standard | law | dataset | event | fund | service | program
+      region: "global"             # global | CN | US | EU | UK | JP | ……
+      status: "active"             # active | archived | ending | unknown
+      source: "https://..."        # 用来核实的链接
+```
+
+写法：
+
+- **只收真实存在、有官方主页的**机构、项目、产品、标准、法律、数据集、活动和资助计划。不收个人，描述里也不点名个人；收录不代表背书。
+- **名称两种语言都要有**：中国的机构和产品写成“中文名 English name”，用对方自己用的英文名；没有官方英文名的，写一个平实的英文意译，让英文读者也能看懂每个图标。
+- **描述先写中文，再写 ` / ` 和英文**，合计约 220 字符以内，事实为主、保持中立，不写宣传语。有争议的产品（例如叠加插件）要写明争议和出处。
+- 已停止的条目也欢迎收录（它们说明生态有多脆弱）：`project` 和 `status` 都写 `archived`，并在描述里写明何时停止。
+- 一个条目明显同时属于另一个子类时，加 `second_path: ["大类名 / 子类名"]`。
+- 图标（可选）：`python3 -I scripts/fetch_icons.py <单独的下载目录>` 抓取条目自己的网站图标或 GitHub 组织头像，存到 `icons/`。共用域名上的子页面、托管平台、个人 GitHub 账号、政府与政府间机构、法律、标准和缺口都不取图标。抓完要人工看一遍，不合适的写进 `icons/OVERRIDES.tsv`（`slug<TAB>skip<TAB>原因`，或 `slug<TAB>图标网址<TAB>原因`）。图标归各自所有者所有，不在 CC BY 4.0 范围内。
+
+## 改页面
+
+页面由 `scripts/make_atlas.py` 生成，样式和交互在 `web/`。页面的目标是 WCAG 2.2 AA，改动不能让它退步：
+
+- **两种语言**：用户看得到或读屏读得到的每一段文字都要有中文和英文。中文在前，英文放进 `<span lang="en">` 或 `<p lang="en">`；脚本里的播报用 `announce(中文, 英文)`。
+- **键盘**：每个控件都能用 <kbd>Tab</kbd> 到达、用 <kbd>Enter</kbd> 或 <kbd>Space</kbd> 操作，焦点轮廓看得见，焦点顺序跟视觉顺序一致。
+- **名称**：每个按钮和链接都有名称，并且以看得到的文字开头（WCAG 2.5.3），链接文字说清楚去哪里。
+- **对比度**：正文至少 4.5:1，图形和控件边框至少 3:1；状态不能只靠颜色表达。
+- **缩放与重排**：320px 宽、浏览器放大到 400% 时不需要左右滚动；控件至少 24×24px。
+- **动效**：遵守 `prefers-reduced-motion`。
+
+有条件的话，用键盘走一遍，再用一个读屏软件（VoiceOver、NVDA 或手机读屏）听一遍改动的地方，并在 PR 里写明测了什么、没测什么。
+
+## 构建与检查
+
+```sh
+./build.sh                          # 生成 site/
+python3 -m http.server -d site 8000 # 本地预览
+python3 -I scripts/check_urls.py    # 可选：检查链接
+```
+
+只需要 Python 3 和 Ruby，不需要 npm。推送到 `main` 后，GitHub Actions 会用同一个 `./build.sh` 重新发布页面。
+
+## 文档的语言
+
+`README.md` 和 `CONTRIBUTING.md` 是中文版，`README.en.md` 和 `CONTRIBUTING.en.md` 是英文版，改一边时请同步另一边。`research/` 里的调研报告和交叉验证记录以中文为原文，`research/en/` 是英文译文；两者不一致时以中文原文为准。
+
+## 提交 PR
+
+PR 模板里有一张检查清单：数据有出处、描述双语、页面改动做过的无障碍检查。数据改动请写明来源；页面改动请写明在哪些浏览器、屏幕宽度和辅助技术上看过。
+
+</div>

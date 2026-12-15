@@ -22,6 +22,8 @@ categories:
     content: |
       数字标准（WCAG、ARIA、EN 301 549、GB/T 37668 等）、各国法律，以及建筑和辅具产品标准。
 
+      Digital standards (WCAG, ARIA, EN 301 549, GB/T 37668 and others), national laws, and standards for buildings and assistive products.
+
       **主要缺口 Key gaps**
       - **标准更新慢**：WCAG 3 仍是工作草案（最新 2026-09），预计 2027 年第四季度进入候选推荐；对比度算法至今“待定”。ARIA 1.3 错过了 2026 年第三季度的目标。/ WCAG 3 is still a Working Draft; ARIA 1.3 missed its target.
       - **移动应用与认知无障碍缺少规范的判定方法**：法律已要求 App 达到 WCAG，但 W3C 的移动指引（WCAG2ICT、WCAG2Mobile 草案）只是参考；清晰语言在 WCAG 2.2 里只有 AAA 级。/ Apps must meet WCAG by law, but W3C's mobile guidance is informative; plain language is AAA only.
@@ -32,6 +34,8 @@ categories:
     content: |
       操作系统无障碍接口、跨平台界面框架和游戏引擎。读屏软件能不能“看见”界面，就取决于这一层，可现有图谱都没覆盖到它。
 
+      Operating system accessibility APIs, cross-platform UI frameworks and game engines. Whether a screen reader can "see" an interface depends on this layer, yet no existing landscape covers it.
+
       **主要缺口 Key gaps**
       - **Canvas 与自绘界面没有跨引擎通路**：Flutter web 的语义默认关闭；AccessKit 的 Web 适配器还在计划中；Chrome 157 的 HTML-in-Canvas 只覆盖画进 canvas 的 DOM。/ No cross-engine path for canvas UIs.
       - **各浏览器的无障碍树不一致，目前也没法测**（Interop 2026 只把无障碍列为调研方向）。/ Browser accessibility trees aren't interoperable or testable yet.
@@ -40,6 +44,8 @@ categories:
   - category: "辅助技术软件 Assistive Software"
     content: |
       读屏、放大、盲文、替代输入、字幕与语音、辅助沟通（AAC）、认知辅助和手语技术。
+
+      Screen readers, magnification, braille, alternative input, captions and speech, augmentative and alternative communication (AAC), cognitive aids and sign language technology.
 
       **主要缺口 Key gaps**
       - **核心开源项目靠一两个人撑**：Orca 自 2025 年起 81% 的提交来自一人；eSpeak NG 2026 年过半提交来自一人，新版本自 2024-12 起未发。/ Core open-source AT rests on one or two people.
@@ -51,6 +57,8 @@ categories:
     content: |
       AI 视觉描述助手，以及智能体与无障碍树的交汇。
 
+      AI visual interpreters, and where AI agents meet the accessibility tree.
+
       **主要缺口 Key gaps**
       - **可靠性**：EgoBlind 上最好的模型（GPT-4o）59.3%，人类 87.4%；Whisper 约 1% 的转写有编造内容，其中 38% 含有害内容。/ Reliability is not there yet.
       - **公司难以持续**：Envision 若无人接手，2026-12-31 停止开发。/ Envision ends development unless acquired.
@@ -60,6 +68,8 @@ categories:
     content: |
       设计工具、无障碍组件库和静态检查。
 
+      Design tools, accessible component libraries and linters.
+
       **主要缺口 Key gaps**
       - **离开 React，组件库就变薄**；React 生态内部也在洗牌（shadcn 的默认底层组件已改为 Base UI）。/ Outside React, accessible component libraries are thin.
       - **验证码、安全键盘、小程序框架组件的障碍要靠平台修**，应用开发者只能绕开。/ CAPTCHA, keypad and mini-program component barriers need platform fixes.
@@ -68,6 +78,8 @@ categories:
   - category: "测试与评估 Testing & Evaluation"
     content: |
       自动化检测、读屏互操作测试、移动与原生测试、真人测试和评估方法。
+
+      Automated checking, screen reader interoperability testing, mobile and native testing, testing with disabled people, and evaluation methods.
 
       **主要缺口 Key gaps**
       - **天花板**：2025 年的研究发现自动检测工具只覆盖约六分之一的 WCAG 成功准则（GDS 2017 年的实验中 29% 的障碍所有工具都没查出来）；“57%”是 Deque 统计的问题数量占比，不是 WCAG 覆盖率。/ Checkers cover about one sixth of WCAG.
@@ -79,6 +91,8 @@ categories:
     content: |
       PDF 与 Office 文档、无障碍出版、数学与图表、音视频。
 
+      PDF and Office documents, accessible publishing, math and charts, audio and video.
+
       **主要缺口 Key gaps**
       - **PDF 是用户评价最差的格式**：85.6% 的读屏用户认为 PDF 很可能或比较可能造成障碍；学术论文中 74.9% 一项无障碍标准都不满足；美国司法部承认 AI 还不能可靠地批量修复。/ PDFs are the worst-rated format.
       - **图表与音频描述**：跨库的图表方案仍是研究项目、用的人很少；AI 音频描述已商用，但质量不及专业描述。/ Charts and audio description lack mature tooling.
@@ -87,6 +101,8 @@ categories:
   - category: "合规与服务市场 Compliance & Services"
     content: |
       商业平台与咨询、overlay 插件和合规文档。
+
+      Commercial platforms and consulting, overlay plugins and conformance reports.
 
       **主要缺口 Key gaps**
       - **合规声明无法验证**：美欧的 VPAT/ACR 与无障碍声明都是自我声明，美国只有 26% 的联邦机构几乎总会核实交付物；OpenACR 自 2024-03 以后没有新提交。/ Conformance claims are self-declared and rarely checked.
@@ -97,6 +113,8 @@ categories:
     content: |
       轮椅与移动辅具、假肢矫形与外骨骼、助听器与人工耳蜗、视觉辅具、沟通与控制硬件、生活与康复设备。
 
+      Wheelchairs and mobility aids, prosthetics, orthotics and exoskeletons, hearing aids and cochlear implants, vision devices, communication and control hardware, and daily living and rehabilitation equipment.
+
       **主要缺口 Key gaps**
       - **可及性**：全球超过 25 亿人需要辅助产品，近 10 亿人得不到；部分低收入国家覆盖率低至 3%；助听器产量不到全球需求的 10%。/ 1 billion people are denied the AT they need.
       - **价格**：多行盲文显示器 Monarch 售价 $15,500；专用沟通设备约 $6,000–8,500。开源硬件（如 Canute、e-NABLE）是重要的补充。/ Price; open hardware helps.
@@ -104,6 +122,8 @@ categories:
   - category: "环境与出行 Built Environment & Travel"
     content: |
       无障碍地图与评价、导航寻路、交通出行，以及认证与通用设计。
+
+      Accessibility maps and reviews, navigation and wayfinding, transport, and certification and universal design.
 
       **主要缺口 Key gaps**
       - **数据稀疏**：Wheelmap 约 2,100 万个地点中，94.5% 没有轮椅可达性评级（2021）。/ Accessibility data on places is sparse.
@@ -113,6 +133,8 @@ categories:
     content: |
       标准与专业组织、残障者组织、社区与会议，以及辅具获取与服务。
 
+      Standards and professional bodies, disabled people's organizations, communities and events, and access to assistive technology and services.
+
       **主要缺口 Key gaps**
       - **基础设施在退化**：AbleData 2020 年关闭；EASTIN 半停滞；中文 awesome 清单 2021 年停更。/ Shared infrastructure is eroding.
       - **“没有我们的参与，就不要做关于我们的决定”**：聋人组织要求由聋人主导手语数据采集，并反对用数字人取代翻译员。/ Nothing about us without us.
@@ -120,6 +142,8 @@ categories:
   - category: "研究数据与教育 Research, Data & Education"
     content: |
       数据集与测量、研究机构、教育与认证。
+
+      Datasets and measurement, research labs, and education and certification.
 
       **主要缺口 Key gaps**
       - **原生 App 没有持续的大规模测量**（只有一次性的学术扫描）；也没有一个公开数据集收录用户自己报告的障碍。/ No recurring app-scale measurement; no open dataset of user-reported barriers.
@@ -129,6 +153,8 @@ categories:
   - category: "资助与投资 Funding & Investment"
     content: |
       公共与开源资助、投资人与加速器。
+
+      Public and open-source funding, investors and accelerators.
 
       **主要缺口 Key gaps**
       - **开源辅助技术缺少长期资助**：NLnet 的 NGI0 系列计划 2026 年结束，后继的 Restack 资助更少，无障碍只作为审计服务；其他投入多是单项目、一两年期。/ No long-term funding for open-source AT.

@@ -234,7 +234,7 @@
               region: "BR"
               status: "active"
               source: "https://emag.governoeletronico.gov.br/"
-        - name: "GB/T 37668—2026 信息技术 互联网内容无障碍可访问性技术要求与测试方法"
+        - name: "GB/T 37668—2026 信息技术 互联网内容无障碍可访问性技术要求与测试方法 Information technology—Internet content accessibility technical requirements and testing"
           homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=39A3CD79F531D324E06397BE0A0AF648"
           description: "互联网内容无障碍国家标准修订版，2026-10-30 发布、2027-02-01 实施，参照 WCAG 2.2，覆盖网页与移动应用，分基础、强化、拓展三级。/ Revised Chinese standard for web and app content accessibility; issued 30 Oct 2026, effective 1 Feb 2027, based on WCAG 2.2 with three conformance levels."
           extra:
@@ -245,7 +245,7 @@
               region: "CN"
               status: "active"
               source: "https://www.aar.org.cn/news_content?id=1060"
-        - name: "GB/T 36353—2026 读屏软件技术要求"
+        - name: "GB/T 36353—2026 读屏软件技术要求 Technical requirements for screen reader software"
           homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=39A3CD79F532D324E06397BE0A0AF648"
           description: "读屏软件技术要求国家标准，2026-10-30 发布、2027-02-01 实施，代替 2018 版，规定读屏基本功能、快捷键与兼容性。/ Chinese national standard for screen reader software; issued 30 Oct 2026, effective 1 Feb 2027, replacing the 2018 edition; covers core functions, shortcuts and compatibility."
           second_path: ["辅助技术软件 Assistive Software / 读屏 Screen Readers"]
@@ -257,7 +257,7 @@
               region: "CN"
               status: "active"
               source: "https://www.aar.org.cn/news_content?id=1060"
-        - name: "GB/T 46070-2025 移动智能终端信息无障碍通用规范"
+        - name: "GB/T 46070-2025 移动智能终端信息无障碍通用规范 General specification of mobile intelligent terminal information accessibility"
           homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=02DDB38F5864AFABE06397BE0A0A503D"
           description: "移动智能终端信息无障碍国家标准，2025-08-29 发布、2026-03-01 实施，覆盖读屏、文本编辑、语音助手等 15 方面要求。/ Chinese national standard for accessible mobile smart terminals; issued 29 Aug 2025, effective 1 Mar 2026, covering screen readers, text editing, voice assistants and more."
           extra:
@@ -268,7 +268,7 @@
               region: "CN"
               status: "active"
               source: "https://std.samr.gov.cn/gb/search/gbDetailed?id=02DDB38F5864AFABE06397BE0A0A503D"
-        - name: "GB/T 48554—2026 无障碍出版 声频视频通用技术规范"
+        - name: "GB/T 48554—2026 无障碍出版 声频视频通用技术规范 Accessible publishing—General technical specifications for audio and video"
           homepage_url: "https://std.samr.gov.cn/gb/search/gbDetailed?id=28F53BF2941CA8D3E06397BE0A0AF10B"
           description: "面向视听障碍者的无障碍音视频出版物国家标准，规定解说脚本、解说录制、字幕制作与音画合成要求，2027-02-01 实施。/ Chinese national standard for accessible audio/video publications (description scripts, narration, captions, mixing) for blind and deaf audiences; effective 1 Feb 2027."
           second_path: ["内容与出版 Content & Publishing / 音视频无障碍 Audio & Video"]
@@ -280,7 +280,7 @@
               region: "CN"
               status: "active"
               source: "https://www.chinanews.com.cn/sh/2026/11-24/10736977.shtml"
-        - name: "互联网网站/移动互联网应用（APP）适老化通用设计规范"
+        - name: "互联网网站/移动互联网应用（APP）适老化通用设计规范 General design specifications for age-friendly websites and mobile apps (MIIT)"
           homepage_url: "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html"
           description: "工信部 2021-04 随通知发布的网站与 APP 适老化通用设计规范及适老化无障碍水平评测体系，用于专项行动的改造与评测。/ MIIT's April 2021 age-friendly design specifications for websites and mobile apps, issued with an assessment framework used to retrofit and evaluate apps in its campaign."
           extra:
@@ -614,7 +614,7 @@
               region: "US"
               status: "active"
               source: "https://www.iccsafe.org/products-and-services/standards/a117-1/"
-        - name: "GB 55019-2021 建筑与市政工程无障碍通用规范"
+        - name: "GB 55019-2021 建筑与市政工程无障碍通用规范 General codes for accessibility of buildings and municipal engineering projects"
           homepage_url: "https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID=149433"
           description: "中国强制性工程建设规范，2021-09-08 发布、2022-04-01 实施，全文强制，并废止 GB 50763-2012《无障碍设计规范》部分强制条文。/ Mandatory Chinese code for accessible buildings and municipal works; issued 8 Sep 2021, effective 1 Apr 2022, replacing some mandatory clauses of GB 50763-2012."
           extra:

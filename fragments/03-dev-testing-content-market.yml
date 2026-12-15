@@ -1641,7 +1641,7 @@
               region: "US"
               status: "active"
               source: "https://www.wgbh.org/foundation/what-we-do/ncam"
-        - name: "光明影院（中国传媒大学）"
+        - name: "光明影院（中国传媒大学） Guangming Cinema (Communication University of China)"
           homepage_url: "https://www.bjwmb.gov.cn/yw/10118902.html"
           description: "中国传媒大学师生 2017 年发起的无障碍电影公益项目，在对白间隙插入画面讲述，已制作 800 余部；2026-12 在联合国总部放映 / Accessible film project started in 2017 at Communication University of China, adding narration between dialogue; 800+ films made, screened at UN HQ in Dec 2026."
           extra:

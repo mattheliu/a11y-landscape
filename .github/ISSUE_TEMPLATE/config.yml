@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 贡献指南 Contributing guide
+    url: https://github.com/mattheliu/a11y-landscape/blob/main/CONTRIBUTING.md
+    about: 怎么改数据、怎么写说明、页面改动要做哪些无障碍检查 / How to change the data, how to write descriptions, and the accessibility checks for page changes
+  - name: 在线浏览全景图 Browse the landscape
+    url: https://mattheliu.github.io/a11y-landscape/
+    about: 先在页面上搜一下，确认还没收录 / Search the page first to check it is not listed yet

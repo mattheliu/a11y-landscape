@@ -1,0 +1,91 @@
+name: 新增条目 Add an entry
+description: 推荐一个还没收录的机构、项目、产品、标准、法律、数据集、活动或资助计划 / Suggest an organisation, project, product, standard, law, dataset, event or funding programme that is not listed yet
+title: "新增 Add: "
+labels: ["new-entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只收真实存在、有官方主页的条目，不收个人。写法见[贡献指南](https://github.com/mattheliu/a11y-landscape/blob/main/CONTRIBUTING.md)。用中文或英文填写都可以。
+
+        Only real entries with an official homepage, never individuals. See the [contributing guide](https://github.com/mattheliu/a11y-landscape/blob/main/CONTRIBUTING.en.md). Write in Chinese or English, whichever you prefer.
+  - type: input
+    id: name
+    attributes:
+      label: 名称 Name
+      description: 中国的机构和产品请写“中文名 English name”，用对方自己用的英文名 / For Chinese organisations and products, give "中文名 English name", using the English name they use themselves
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: 官方主页 Official homepage
+      description: 条目自己的网站，不是新闻报道 / The entry's own site, not a news story
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 大类 Category
+      options:
+        - 标准与法规 Standards & Law
+        - 平台与框架 Platforms & Frameworks
+        - 辅助技术软件 Assistive Software
+        - AI 与视觉助手 AI & Visual Assistance
+        - 设计与开发 Design & Development
+        - 测试与评估 Testing & Evaluation
+        - 内容与出版 Content & Publishing
+        - 合规与服务市场 Compliance & Services
+        - 辅助器具 Assistive Products
+        - 环境与出行 Built Environment & Travel
+        - 组织与社群 Organizations & Community
+        - 研究数据与教育 Research, Data & Education
+        - 资助与投资 Funding & Investment
+        - 缺口与空位 Gaps
+        - 不确定 Not sure
+    validations:
+      required: true
+  - type: input
+    id: subcategory
+    attributes:
+      label: 子类（可选） Subcategory (optional)
+      description: 例如“读屏 Screen Readers”；不确定可以不填 / For example "读屏 Screen Readers"; leave it empty if unsure
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话说明 One-line description
+      description: 它是什么、为谁服务；事实为主、保持中立，不写宣传语。有中英两种语言更好 / What it is and who it serves; factual and neutral, no marketing. Both languages are welcome
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: 状态 Status
+      options:
+        - 运营中 Active
+        - 即将停止 Ending soon
+        - 已停止 Ended
+        - 不确定 Not sure
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: 源码仓库（可选） Source repository (optional)
+      description: 只有公开源码时才填 / Only if the source code is public
+  - type: textarea
+    id: sources
+    attributes:
+      label: 出处 Sources
+      description: 能核实它存在和现状的链接，一行一个 / Links that confirm it exists and its current state, one per line
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 Confirm
+      options:
+        - label: 这不是个人，也不是个人账号 / This is not an individual or a personal account
+          required: true
+        - label: 我在页面上搜过，还没有收录 / I searched the page and it is not listed yet
+          required: true
