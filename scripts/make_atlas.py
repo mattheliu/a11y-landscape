@@ -550,6 +550,7 @@ def main():
         rules=md_block(intro_subs.get("收录规则 Inclusion rules", "")),
         contrib=md_block(intro_subs.get("参与贡献 Contributing", "")),
         issues=esc(REPO + "/issues"),
+        repo=esc(REPO),
     )
 
     # ---- write output ----------------------------------------------------------------------
@@ -612,12 +613,13 @@ TEMPLATE = """<!doctype html>
 <header class="top">
 <a class="brand" href="#main"><svg class="mark" viewBox="0 0 30 30" width="26" height="26" aria-hidden="true" focusable="false"><rect x="1" y="1" width="13" height="13" rx="2"/><rect x="17" y="1" width="5.5" height="5.5" rx="1"/><rect x="24.5" y="1" width="5.5" height="5.5" rx="1"/><rect x="17" y="8.5" width="5.5" height="5.5" rx="1"/><rect x="1" y="17" width="5.5" height="5.5" rx="1"/><rect x="8.5" y="17" width="5.5" height="5.5" rx="1"/><rect x="1" y="24.5" width="5.5" height="5.5" rx="1"/><rect class="mark-gap" x="17.6" y="17.6" width="11.8" height="11.8" rx="2"/></svg>
 <span>无障碍全景图 <span lang="en">Accessibility Landscape</span></span></a>
-<nav aria-label="站内导航 Site">
+<nav aria-label="主要 Main">
 <ul>
 <li><a href="#map">全景图 <span lang="en">Map</span></a></li>
 <li><a href="?view=cover#map">覆盖图 <span lang="en">Coverage</span></a></li>
 <li><a href="?gaps=1#map">缺口 <span lang="en">Gaps</span></a></li>
 <li><a href="#about">关于 <span lang="en">About</span></a></li>
+<li><a class="btn btn-quiet repo" href="{repo}">GitHub <span class="repo-more">仓库 <span lang="en">Repository</span></span></a></li>
 </ul>
 </nav>
 </header>

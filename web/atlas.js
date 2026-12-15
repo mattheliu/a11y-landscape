@@ -48,12 +48,17 @@
   const VIEW_KEY = 'a11y-landscape-view';
   const radios = $$('input[name=view]');
   const view = () => (radios.find((r) => r.checked) || radios[0]).value;
+  const FRAME = { map: '全景图画布 Map canvas', cover: '覆盖图 Coverage grid', list: '列表 List' };
   const setView = (v) => { radios.forEach((r) => { r.checked = r.value === v; }); onView(); };
   function onView() {
     const v = view();
     zoomer.hidden = v !== 'map' || !!drilled;
     drillbar.hidden = v !== 'map' || !drilled;
     howto.hidden = v !== 'map';
+    // only the coverage grid scrolls inside the frame, so only there does the frame take focus (arrow keys scroll it)
+    if (v === 'cover') viewport.tabIndex = 0; else viewport.removeAttribute('tabindex');
+    viewport.setAttribute('aria-label', FRAME[v] || FRAME.map);
+    if (v === 'map') viewport.setAttribute('aria-describedby', 'howto'); else viewport.removeAttribute('aria-describedby');
     if (v === 'map' && !drilled && stale) refit(); else applyZoom();
     try { localStorage.setItem(VIEW_KEY, v); } catch (e) { /* storage blocked */ }
     sync();

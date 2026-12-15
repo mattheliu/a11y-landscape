@@ -73,6 +73,17 @@ main:focus, section:focus { outline: none; }
 .top nav a { display: inline-flex; align-items: center; gap: .3em; min-height: 44px; text-decoration: none; }
 .top nav a:hover { text-decoration: underline; }
 .top nav span { color: var(--muted); }
+.top nav ul { align-items: center; }
+/* the way to the source, the data and feedback: a button, set apart from the links within the page */
+.top nav .repo { gap: .3em; white-space: nowrap; }
+.top nav .repo:hover { text-decoration: none; }
+.top nav .repo-more { color: inherit; }
+.top nav .repo span[lang] { font-weight: 400; color: var(--muted); }
+/* where the full label would not fit beside the brand and the links, it says just GitHub; the rest is still read out */
+@media (max-width: 68em) {
+  .repo-more { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden;
+    clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+}
 
 /* ---------- intro ---------- */
 .intro {
@@ -193,6 +204,10 @@ kbd { font: inherit; font-weight: 600; color: var(--ink); padding: 0 .3em; borde
 }
 /* with it, the map is packed to the width at every icon size and is as tall as it needs to be: the page scrolls */
 .js .viewport { height: auto; overflow: visible; overscroll-behavior: auto; scrollbar-gutter: auto; }
+/* the coverage grid is wider than a phone, and than the page beside the side panel: it scrolls inside its frame
+   both ways, at most a window tall, with its column and row headers held in place, so the page never scrolls
+   sideways and no column hides under the panel */
+.js:has(#v-cover:checked) .viewport { max-height: max(24rem, calc(100svh - 4rem)); overflow: auto; }
 /* used for a moment while the script measures how wide each label is on one line */
 .canvas.is-measure h5, .canvas.is-measure .cat-head { width: max-content; flex-wrap: nowrap; white-space: nowrap; }
 .canvas.is-measure .zone-h { align-self: flex-start; }
@@ -589,6 +604,6 @@ button.cell:hover { background: var(--hover); }
 /* ---------- print: the map as it is on screen, and the about notes ---------- */
 @media print {
   .top nav, .skips, .stage-bar .zoomer, .filters-wrap, .status-row, .drillbar, .skipcat, .zoom, .drawer, .tip { display: none; }
-  .viewport { height: auto; overflow: visible; border: 0; }
+  .viewport, .js:has(#v-cover:checked) .viewport { height: auto; max-height: none; overflow: visible; border: 0; }
   .canvas { width: auto; }
 }
