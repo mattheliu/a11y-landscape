@@ -748,6 +748,7 @@
     fitOK = new Map();
     if (ready && view() === 'map' && !drilled && (canvas.scrollWidth > viewport.clientWidth + 1 || (mode === 'fit' && canvas.offsetHeight > availH()))) refit();
     if (say) {
+      // a long layer or group is cut short in its own box, so it is named in full here
       const parts = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean);
       const where = parts.map((x) => esc(x.zh)).join('／');
       const whereEn = parts.map((x) => esc(x.en)).join(', ');

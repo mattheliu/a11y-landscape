@@ -656,7 +656,7 @@ TEMPLATE = """<!doctype html>
 <div><label for="region">地区 <span lang="en">Region</span></label>
 <select id="region" name="region"><option value="">全部 All</option>{region_opts}</select></div>
 <div><label for="who">服务人群 <span lang="en">Serves</span></label>
-<select id="who" name="who"><option value="">全部 Everyone</option>{who_opts}</select></div>
+<select id="who" name="who"><option value="">全部 All</option>{who_opts}</select></div>
 <div><label for="layer">生态层 <span lang="en">Layer</span></label>
 <select id="layer" name="layer"><option value="">全部 All</option>{layer_opts}</select></div>
 <fieldset class="f-checks"><legend class="vh">只看 <span lang="en">Only show</span></legend>
