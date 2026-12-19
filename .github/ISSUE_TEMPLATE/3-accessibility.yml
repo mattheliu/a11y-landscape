@@ -8,7 +8,11 @@ body:
       value: |
         这类问题我们优先处理。不需要截图，用文字说清楚就够了；不知道某一项怎么填，可以不填。用中文或英文都可以。
 
+        issue 是公开的，会被搜索引擎收录。不必说明自己的残障情况，下面关于辅助技术的问题都可以不填。
+
         We handle these first. No screenshot is needed: words are enough, and you can skip any question you are unsure about. Write in Chinese or English, whichever you prefer.
+
+        Issues are public and search engines index them. You do not need to say anything about a disability, and every question about assistive technology below is optional.
   - type: textarea
     id: doing
     attributes:

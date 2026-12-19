@@ -515,9 +515,11 @@
   let back = null;
   let selected = null;
   const select = (el) => {
-    if (selected) selected.classList.remove('is-sel');
+    // the state goes on the control itself (a tile's button), so it is read out when that control has focus
+    const ctl = (x) => (x.matches('li.t') && x.querySelector('button')) || x;
+    if (selected) { selected.classList.remove('is-sel'); ctl(selected).removeAttribute('aria-current'); }
     selected = el;
-    if (el) el.classList.add('is-sel');
+    if (el) { el.classList.add('is-sel'); ctl(el).setAttribute('aria-current', 'true'); }
   };
   function showDrawer() {
     if (!drawer.open) {
@@ -613,7 +615,7 @@
     const note = document.createElement('p');
     note.className = 'dw-note';
     note.innerHTML = `${items.length - nGap} 个条目${nGap ? `，另有 ${nGap} 处缺口` : ''}。选一个看详情。`
-      + `<span lang="en">${items.length - nGap} entries${nGap ? `, plus ${nGap} ${nGap === 1 ? 'gap' : 'gaps'}` : ''}. Choose one for details.</span>`;
+      + `<span lang="en">${items.length - nGap} ${items.length - nGap === 1 ? 'entry' : 'entries'}${nGap ? `, plus ${nGap} ${nGap === 1 ? 'gap' : 'gaps'}` : ''}. Choose one for details.</span>`;
     const ul = document.createElement('ul');
     ul.className = 'dw-list';
     items.forEach((li) => {
@@ -735,9 +737,28 @@
       if (base) live.add(li.id);
       (dotsOf.get(li.id) || []).forEach((d) => d.classList.toggle('dim', !base));
     });
+    // the grid ignores its own two axes (layer, who) but follows every other filter; each cell's sentence,
+    // both languages, and the totals are rebuilt from the same set, so nothing is read out twice with two numbers
+    const colSum = {};
     cells.forEach((b) => {
-      b.querySelector('.cnt').textContent = [...b.querySelectorAll('.d:not(.g)')].filter((d) => live.has(d.dataset.e)).length;
+      const n = [...b.querySelectorAll('.d:not(.g)')].filter((d) => live.has(d.dataset.e)).length;
+      const g = [...b.querySelectorAll('.d.g')].filter((d) => live.has(d.dataset.e)).length;
+      colSum[b.dataset.who] = (colSum[b.dataset.who] || 0) + n;
+      b.querySelector('.cnt').textContent = n;
+      b.querySelector('.rest').innerHTML = ` 个条目${g ? `，另有 ${g} 处缺口` : ''}。`
+        + `<span lang="en">${esc(b.dataset.en)}: ${n} ${n === 1 ? 'entry' : 'entries'}`
+        + `${g ? `, plus ${g} ${g === 1 ? 'gap' : 'gaps'}` : ''}.</span>`;
     });
+    const perLayer = {};
+    let nListed = 0;
+    tiles.forEach((li) => {
+      if (li.dataset.base !== '1' || li.classList.contains('is-gap')) return;
+      nListed++;
+      perLayer[li.dataset.layer] = (perLayer[li.dataset.layer] || 0) + 1;
+    });
+    $$('.matrix td.tot[data-layer]').forEach((td) => { td.textContent = perLayer[td.dataset.layer] || 0; });
+    $$('.matrix tfoot td[data-who]').forEach((td) => { td.textContent = colSum[td.dataset.who] || 0; });
+    $$('.matrix tfoot td[data-all]').forEach((td) => { td.textContent = nListed; });
     $$('.canvas .sub').forEach((s) => counted(s, '.sub-count'));
     cats.forEach((s) => counted(s, '.cat-count'));
     $$('.canvas .zone').forEach((z) => z.classList.toggle('is-empty', !z.querySelector('li.t:not(.is-out)')));
@@ -800,6 +821,7 @@
   onView();
   apply(filtered);
   ready = true;
+  root.classList.add('laid'); // icons may load now, by where they really are
   const zc = params.get('zoom') && cats.find((c) => c.dataset.cat === params.get('zoom'));
   if (zc) drill(zc, false);
   sync();

@@ -497,22 +497,22 @@ def main():
                 gap_zh = f'，另有 {n_g} 处缺口' if n_g else ""
                 gap_en = f', plus {n_g} {"gap" if n_g == 1 else "gaps"}' if n_g else ""
                 tds.append(
-                    f'<td><span class="cell" data-layer="{cid}" data-who="{k}">'
+                    f'<td><span class="cell" data-layer="{cid}" data-who="{k}" data-en="{esc(cen)}, {wen}">'
                     f'<span class="vh">{esc(czh)}，{wzh}：</span>'
-                    f'<span class="cnt">{n_e}</span><span class="vh"> 个条目{gap_zh}。'
+                    f'<span class="cnt">{n_e}</span><span class="vh rest"> 个条目{gap_zh}。'
                     f'<span lang="en">{esc(cen)}, {wen}: {n_e} {"entry" if n_e == 1 else "entries"}{gap_en}.</span></span>'
                     f'<span class="dots" aria-hidden="true">{marks}</span></span></td>')
             rows.append(f'<tr><th scope="row"><span class="rz">{esc(czh)}</span> '
                         f'<span class="re" lang="en">{esc(cen)}</span></th>{"".join(tds)}'
-                        f'<td class="tot">{n}</td></tr>')
+                        f'<td class="tot" data-layer="{cid}">{n}</td></tr>')
         tbodies.append(f'<tbody class="b-{alias}">{"".join(rows)}</tbody>')
-    foot = "".join(f'<td>{col_total[k]}</td>' for k in COL_KEYS)
+    foot = "".join(f'<td data-who="{k}">{col_total[k]}</td>' for k in COL_KEYS)
     n_listed = total - n_gaps
     grid = (f'<table class="matrix"><caption class="vh">按生态层和服务人群排列的 {n_listed} 个条目和 {n_gaps} 处缺口 '
             f'<span lang="en">{n_listed} entries and {n_gaps} gaps by layer and by who they serve</span></caption>'
             f'<thead><tr><td class="corner"></td>{head}<th scope="col" class="tot">合计 <span lang="en">Total</span></th></tr></thead>'
             f'{"".join(tbodies)}'
-            f'<tfoot><tr><th scope="row">按人群合计 <span lang="en">By group</span></th>{foot}<td class="tot">{n_listed}</td></tr></tfoot>'
+            f'<tfoot><tr><th scope="row">按人群合计 <span lang="en">By group</span></th>{foot}<td class="tot" data-all="">{n_listed}</td></tr></tfoot>'
             f'</table>')
 
     # one sentence read straight off the grid
@@ -550,6 +550,7 @@ def main():
         rules=md_block(intro_subs.get("收录规则 Inclusion rules", "")),
         contrib=md_block(intro_subs.get("参与贡献 Contributing", "")),
         issues=esc(REPO + "/issues"),
+        a11y_form=esc(REPO + "/issues/new?template=3-accessibility.yml"),
         repo=esc(REPO),
     )
 
@@ -603,7 +604,7 @@ TEMPLATE = """<!doctype html>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/atlas.css">
-<script>document.documentElement.classList.replace('no-js','js');</script>
+<script>document.documentElement.classList.replace('no-js','js');setTimeout(function(){{document.documentElement.classList.add('laid')}},4000);</script>
 </head>
 <body>
 <ul class="skips">
@@ -652,7 +653,7 @@ TEMPLATE = """<!doctype html>
 <summary>筛选 <span lang="en">Filters</span></summary>
 <form id="filters" class="filters" role="search" aria-label="筛选条目 Filter entries">
 <div class="f-q"><label for="q">关键词 <span lang="en">Keyword</span></label>
-<input id="q" name="q" type="search" autocomplete="off" placeholder="名称、描述或标签 Name, description, tags"></div>
+<input id="q" name="q" type="search" autocomplete="off" placeholder="名称或标签 Name, tag"></div>
 <div><label for="region">地区 <span lang="en">Region</span></label>
 <select id="region" name="region"><option value="">全部 All</option>{region_opts}</select></div>
 <div><label for="who">服务人群 <span lang="en">Serves</span></label>
@@ -727,15 +728,17 @@ TEMPLATE = """<!doctype html>
 <h3>参与 <span lang="en">Contribute</span></h3>
 {contrib}
 <h3 id="about-a11y">无障碍说明 <span lang="en">Accessibility</span></h3>
-<p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面支持深色模式、Windows 高对比度和减少动态效果。关闭 JavaScript 时，图谱和列表照样可读。</p>
-<p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page supports dark mode, Windows high contrast and reduced motion. Without JavaScript the map and the list are still readable.</p>
-<p>如果哪里用起来有障碍，请<a href="{issues}">在 GitHub 上提 issue</a> 告诉我们。<span lang="en">If anything here is hard to use, please <a href="{issues}">open an issue on GitHub</a>.</span></p>
+<p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面为深色模式、Windows 高对比度和减少动态效果写了样式，后两项还没在真机上测过。关闭 JavaScript 时，图谱和列表照样可读。</p>
+<p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page has styles for dark mode, Windows high contrast and reduced motion; the last two have not yet been tested on real devices. Without JavaScript the map and the list are still readable.</p>
+<p>测过什么：目前的检查都是 2026 年 12 月在 Chromium 里用脚本做的，包括颜色对比度、页面结构和各种窗口宽度下的布局。还没有用 NVDA、JAWS、VoiceOver、TalkBack 等读屏软件实际测过，所以现在只能说部分符合。已知的限制：“一屏总览”时图标小于 24 像素，同样的条目在列表里有更大的点按区域；覆盖图在窄屏上要在自己的框里左右滚动。</p>
+<p lang="en">What has been tested: so far every check was a script run in Chromium in December 2026, covering colour contrast, page structure and layout at many window widths. Nothing has been tested yet with a screen reader such as NVDA, JAWS, VoiceOver or TalkBack, so for now the page only partly conforms. Known limits: in Fit to screen the icons are smaller than 24 px, and the List view has the same entries with larger targets; on narrow screens the coverage grid scrolls sideways inside its own frame.</p>
+<p>如果哪里用起来有障碍，请用<a href="{a11y_form}">无障碍问题表单</a>告诉我们（需要 GitHub 账号），也可以先看看<a href="{issues}">已有的 issue</a>。issue 是公开的：不必说明自己的残障情况，写清遇到了什么、用的什么设备就够了。<span lang="en">If anything here is hard to use, tell us with the <a href="{a11y_form}">accessibility issue form</a> (needs a GitHub account), or look at the <a href="{issues}">existing issues</a> first. Issues are public: you do not need to say anything about a disability, only what happened and what you were using.</span></p>
 </div>
 </div>
 </section>
 </main>
 <footer class="foot">
-<p>数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<span lang="en">Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement.</span></p>
+<p>数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<a href="#about-a11y">无障碍说明</a>。<span lang="en">Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement. <a href="#about-a11y">Accessibility statement</a>.</span></p>
 </footer>
 
 <dialog id="drawer" class="drawer" aria-labelledby="dw-title">

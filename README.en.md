@@ -69,7 +69,7 @@ The map has to work for screen reader, keyboard, magnifier and high-contrast use
 - Filters: keyword, region, people served, layer, open source only, still active, gaps only. Entries that do not match fade and become `inert` (skipped by keyboard and screen readers); results are announced with `role="status"`; the view, zoom, zoomed category and filters are kept in the address, so they can be shared.
 - Without JavaScript the map is drawn at reading size with names, and icons link to the entries' sites; the three views still switch (pure CSS), the list has every description, and the CSV download works.
 - States (open source, ended, gap) are shown with text labels and shapes, not colour alone. Entry icons are decorative (`alt=""`).
-- Keyboard focus has a 3px outline. Controls are at least 36px tall (the filter bar on wide screens) or 44px (phones); the category "Zoom" button has a 20px frame and a 24px hit area; checkboxes are 24px. The page supports `prefers-color-scheme`, `prefers-reduced-motion`, `forced-colors` (Windows high contrast) and print.
+- Keyboard focus has a 3px outline. Controls are at least 36px tall (the filter bar on wide screens) or 44px (phones); the category "Zoom" button has a 20px frame and a 24px hit area; checkboxes are 24px. The page has styles for `prefers-color-scheme`, `prefers-reduced-motion`, `forced-colors` (Windows high contrast) and print; the real effect of reduced motion and high contrast is not yet verified (see below).
 - The page states the collection's own bias (global, US and Chinese entries make up about four fifths); an empty area does not mean nothing exists.
 
 ### Checks run (2026-12-14, Chromium)
