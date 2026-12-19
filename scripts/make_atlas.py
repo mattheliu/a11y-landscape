@@ -567,6 +567,7 @@ def main():
         contrib=md_block(intro_subs.get("参与贡献 Contributing", "")),
         issues=esc(REPO + "/issues"),
         a11y_form=esc(REPO + "/issues/new?template=3-accessibility.yml"),
+        fix_form=esc(REPO + "/issues/new?template=2-fix-entry.yml"),
         repo=esc(REPO),
         site=esc(SITE),
         desc=esc(desc),
@@ -759,6 +760,9 @@ TEMPLATE = """<!doctype html>
 <p lang="en">Icons are each entry's own site icon or GitHub organisation avatar, owned by their owners and used only to identify them; see SOURCES.tsv. Entries without one show their initial or acronym. Gaps, laws, standards and government bodies have no icon.</p>
 <h3>收录规则 <span lang="en">What gets listed</span></h3>
 {rules}
+<h3 id="about-method">数据怎么来的 <span lang="en">How the data was made</span></h3>
+<p>条目的检索和整理、中英文说明和缺口调研，是在 AI 助手（Claude）的辅助下完成的：多个 AI 代理分头检索，22 处缺口另由两组代理做了红蓝队交叉验证，依据和裁定都公开在仓库里。每个条目都附了出处，但没有逐条人工复核，难免有错漏，欢迎<a href="{fix_form}">纠错</a>。</p>
+<p lang="en">Finding and organising the entries, writing the Chinese and English descriptions and researching the gaps were done with an AI assistant (Claude): several AI agents searched in parallel, and two more groups of agents cross-checked the 22 gaps as red and blue teams; the evidence and the verdicts are public in the repository. Every entry cites a source, but not every entry has been checked by a person, so there will be mistakes: please <a href="{fix_form}">report them</a>.</p>
 </div>
 <div>
 <h3>参与 <span lang="en">Contribute</span></h3>
