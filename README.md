@@ -93,9 +93,9 @@ python3 -m http.server -d site 8000
 ## 已知问题
 
 - 收集时搜索额度不足，个别条目只核实了主页能否访问；`status: unknown` 的条目尤其需要人工复核。`fragments/url-report.txt` 是最近一次链接检查的结果（`python3 -I scripts/check_urls.py > fragments/url-report.txt`）。
-- 2026-12-13 的链接检查：910 个网址中，逐条复查后有 12 个打不开，都保留在图里：证书问题（VizWiz、中国残疾人福利基金会）、服务器错误（GAATES 525；Liftware 商店 402）、从本机网络连不上（阳光读屏、中国智力残疾人及亲友协会、清华大学无障碍发展研究院）、拦截脚本访问（NFB、Gallaudet、Uber WAV、caict、加拿大 Enabling Accessibility Fund）。另有 26 个网址返回 403/429，多半是反爬拦截，还需要人工用浏览器确认。详见 `fragments/url-report.txt` 末尾。
+- 链接检查：`fragments/url-report.txt` 是 2026-12-13 的结果，报了 60 个打不开，但多数是误报：本机的 Python 3.9（LibreSSL 2.8.3）不支持 TLS 1.3，脚本并发多、失败不重试。2026-12-16 用 curl 逐个复查，仍有问题的都保留在图里：真打不开的 4 个（中国残疾人福利基金会证书过期、GAATES 525、Liftware 商店 402、阳光读屏无响应）；从复查所用网络连不上的 2 个（中国智力残疾人及亲友协会、清华大学无障碍发展研究院）；拦截脚本访问的 8 个（NFB、Gallaudet、WASLI、WFDB、Smith-Kettlewell、Uber WAV、工信部适老化评测、加拿大 Enabling Accessibility Fund）。另有 24 个网址仍返回 403/429，多半是反爬，需要人工用浏览器确认。Rico、IAAP 认证两条已改用新地址。
 - 未收录：Enable Ventures（官网没能核实）、AbleData（已于 2020 年关闭，原站无法访问），以及各分片报告中列出的其他未核实条目。
-- GitHub 星数只在 `fragments/github-stats.tsv` 抓取当天准确；168 个仓库里有 25 个超过一年没有提交、5 个已归档。
+- GitHub 星数只在 `fragments/github-stats.tsv` 抓取当天准确；166 个仓库里有 26 个超过一年没有推送、5 个已归档。
 - 一屏总览的图标只有 16–30px，细节看不清，适合看整体分布；小于 24px 的这一级依靠 WCAG 2.5.8 的“等效控件”例外，这是我们的判断，审核方可能有不同看法。没有图标的条目显示缩写，长缩写（如 WCAG2ICT、A11yJSON）在默认大小下只有 5–8px，要放大或看名称提示。
 - 版面由脚本按窗口计算：换图标大小约 0.1–0.4 秒，第一次打开一屏总览约 1–1.5 秒（在一台普通笔记本上测；同一窗口尺寸之后有缓存）；侧栏打开、关闭和改变窗口大小时图谱会重排。
 

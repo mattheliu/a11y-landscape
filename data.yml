@@ -4234,11 +4234,10 @@ categories:
                 source: "https://openinclusion.com/"
       - name: "评估方法 Evaluation Methods"
         items:
-          - name: "ACT Rules (Accessibility Conformance Testing)"
-            homepage_url: "https://www.w3.org/WAI/standards-guidelines/act/"
+          - name: "ACT 规则格式 ACT Rules Format 1.1"
+            homepage_url: "https://www.w3.org/TR/act-rules-format/"
             logo: "act-rules-accessibility-conformance-testing.svg"
-            repo_url: "https://github.com/act-rules/act-rules.github.io"
-            description: "W3C 的无障碍一致性测试（ACT）规则格式及社区组编写的测试规则，W3C 公布各检测工具的一致实现数量 / W3C Accessibility Conformance Testing (ACT) rules format and community-written test rules; W3C publishes how consistently each tool implements them."
+            description: "W3C 推荐标准（1.1 版，2026-02-05），规定无障碍一致性测试规则怎么写：适用范围、期望结果、测试用例。ACT 规则都按这个格式写，W3C 还公布各检测工具对这些规则的一致实现情况。/ W3C Recommendation (version 1.1, 2026-02-05) that defines how accessibility conformance test rules are written: applicability, expectations and test cases. ACT Rules follow it, and W3C publishes how consistently each tool implements them."
             extra:
               specification: true
               summary_tags: "通用, cross-disability, WCAG, testing rules"
@@ -8054,7 +8053,7 @@ categories:
                 status: "active"
                 source: "https://sites.research.google/euphonia/about/"
           - name: "Rico"
-            homepage_url: "http://www.interactionmining.org/rico"
+            homepage_url: "https://www.interactionmining.org/archive/rico"
             logo: "rico.svg"
             description: "2017 年发布的移动 UI 数据集，含 9,300 多个安卓应用的 6.6 万多个界面截图与视图层级；页面位于存档路径但仍可下载。/ 2017 mobile UI dataset with 66k+ screens and view hierarchies from 9.3k+ Android apps; page sits under an archive path but remains downloadable."
             second_path:
@@ -8065,7 +8064,7 @@ categories:
                 kind: "dataset"
                 region: "global"
                 status: "active"
-                source: "http://www.interactionmining.org/rico"
+                source: "https://www.interactionmining.org/archive/rico"
           - name: "Section 508 Governmentwide Assessment"
             homepage_url: "https://www.section508.gov/manage/section-508-assessment/"
             logo: "section-508-governmentwide-assessment.svg"
@@ -8360,7 +8359,7 @@ categories:
                 status: "active"
                 source: "https://dequeuniversity.com/"
           - name: "IAAP Certifications (CPACC, WAS, CPWA, ADS)"
-            homepage_url: "https://www.accessibilityassociation.org/certification"
+            homepage_url: "https://www.accessibilityassociation.org/certification-overview"
             logo: "iaap-certifications-cpacc-was-cpwa-ads.svg"
             description: "IAAP 的无障碍专业认证：CPACC、WAS、ADS 三项考试，同时持有 CPACC 与 WAS 即获 CPWA；建成环境认证 CPABE 已于 2024 年停办。/ IAAP certifications: CPACC, WAS and ADS exams; holding CPACC plus WAS earns CPWA. The built-environment CPABE was discontinued in 2024."
             extra:

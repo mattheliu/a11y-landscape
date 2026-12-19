@@ -48,7 +48,7 @@ acm-sigaccess-assets-conference	ACM SIGACCESS & ASSETS Conference	https://sigacc
 acquia-web-governance-formerly-monsido	Acquia Web Governance (formerly Monsido)	https://www.acquia.com/themes/custom/juice/favicon.ico	ico	48x48	site
 act-for-eliminating-discrimination-against-persons-with-disa	障害者差別解消法 Act for Eliminating Discrimination against Persons with Disabilities (Japan)				kind law
 act-rules	ACT Rules				kind standard
-act-rules-accessibility-conformance-testing	ACT Rules (Accessibility Conformance Testing)				kind standard
+act-rules-accessibility-conformance-testing	ACT 规则格式 ACT Rules Format 1.1				kind standard
 ada-title-ii-web-and-mobile-accessibility-rule	ADA Title II Web and Mobile Accessibility Rule				kind law
 adaptation-ventures	Adaptation Ventures	https://adaptation.vc/favicon.png	png	64x64	site
 adobe-acrobat-pro-adobe-acrobat-pro-accessibility-tools	Adobe Acrobat Pro 无障碍工具 Adobe Acrobat Pro accessibility tools				override: skip (company logo, not the product's own icon)

@@ -1095,10 +1095,9 @@
               region: "DE"
               status: "active"
               source: "https://www.bitvtest.de/"
-        - name: "ACT Rules (Accessibility Conformance Testing)"
-          homepage_url: "https://www.w3.org/WAI/standards-guidelines/act/"
-          repo_url: "https://github.com/act-rules/act-rules.github.io"
-          description: "W3C 的无障碍一致性测试（ACT）规则格式及社区组编写的测试规则，W3C 公布各检测工具的一致实现数量 / W3C Accessibility Conformance Testing (ACT) rules format and community-written test rules; W3C publishes how consistently each tool implements them."
+        - name: "ACT 规则格式 ACT Rules Format 1.1"
+          homepage_url: "https://www.w3.org/TR/act-rules-format/"
+          description: "W3C 推荐标准（1.1 版，2026-02-05），规定无障碍一致性测试规则怎么写：适用范围、期望结果、测试用例。ACT 规则都按这个格式写，W3C 还公布各检测工具对这些规则的一致实现情况。/ W3C Recommendation (version 1.1, 2026-02-05) that defines how accessibility conformance test rules are written: applicability, expectations and test cases. ACT Rules follow it, and W3C publishes how consistently each tool implements them."
           extra:
             specification: true
             summary_tags: "通用, cross-disability, WCAG, testing rules"
