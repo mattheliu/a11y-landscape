@@ -8686,7 +8686,7 @@ categories:
           - name: "空位：读屏输出自动验证 Gap: automated screen-reader output testing"
             homepage_url: "https://w3c.github.io/at-driver/"
             logo: "gap-automated-screen-reader-output-testing.svg"
-            description: "没有标准化、由读屏厂商实现的办法在 CI 里断言读屏实际读出了什么：AT Driver 仍是编辑草案（2026-11），ARIA-AT 主应用的提交从 2025 年的 251 次降到 2026 年的 20 次，项目失去了主要资助方。/ No standard, vendor-implemented way to assert in CI what screen readers announce: AT Driver is still an Editor's Draft (2026-11), ARIA-AT app commits fell from 251 (2025) to 20 (2026), and the project lost its main funder."
+            description: "没有标准化、由读屏厂商实现的办法在 CI 里断言读屏实际读出了什么：AT Driver 仍是编辑草案（2026-11），2026 年获得 Sovereign Tech Agency 资助；ARIA-AT 主应用的提交从 2025 年的 251 次降到 2026 年的 20 次，项目失去了主要资助方。/ No standard, vendor-implemented way to assert in CI what screen readers announce: AT Driver is still an Editor's Draft (2026-11), though the Sovereign Tech Agency funded its development in 2026; ARIA-AT app commits fell from 251 (2025) to 20 (2026), and the project lost its main funder."
             second_path:
               - "测试与评估 Testing & Evaluation / 读屏互操作测试 AT Interoperability Testing"
             extra:
@@ -8699,7 +8699,7 @@ categories:
           - name: "空位：超越单一引擎的检测与基准 Gap: checkers beyond one engine, with ground truth"
             homepage_url: "https://doi.org/10.1007/s10209-025-01263-x"
             logo: "gap-checkers-beyond-one-engine-with-ground-truth.svg"
-            description: "2025 年的研究发现自动检测工具只覆盖约六分之一的 WCAG 成功准则，并呼吁建立基准；最常用的免费工具（Lighthouse、Accessibility Insights）都基于 axe-core，其 WCAG 2.2 规则只有一条且默认关闭；尚无持续维护、覆盖整个 WCAG 的独立基准。/ A 2025 study found automated checkers cover about one sixth of WCAG success criteria and called for a benchmark; the most-used free tools (Lighthouse, Accessibility Insights) run on axe-core, whose only WCAG 2.2 rule is off by default; no maintained, WCAG-wide independent benchmark exists."
+            description: "2025 年的研究发现自动检测工具只覆盖约六分之一的 WCAG 成功准则，并呼吁建立基准；最常用的免费工具（Lighthouse、Accessibility Insights）都基于 axe-core，其 WCAG 2.2 规则只有一条且默认关闭；我们没有找到持续维护、覆盖整个 WCAG 的独立基准。/ A 2025 study found automated checkers cover about one sixth of WCAG success criteria and called for a benchmark; the most-used free tools (Lighthouse, Accessibility Insights) run on axe-core, whose only WCAG 2.2 rule is off by default; we found no maintained, WCAG-wide independent benchmark."
             second_path:
               - "测试与评估 Testing & Evaluation / 自动化检测引擎 Automated Checkers"
             extra:
@@ -8740,7 +8740,7 @@ categories:
           - name: "空位：默认无障碍的 AI 编码 Gap: accessible-by-default AI coding"
             homepage_url: "https://arxiv.org/abs/2611.29822"
             logo: "ai-gap-accessible-by-default-ai-coding.svg"
-            description: "编码代理默认都不做无障碍检查；2026 年一篇预印本里，90 个代理生成的网站没有一个通过三款自动检测工具；WebAIM Million 2026 六年来首次变差，WebAIM 认为 AI 生成代码可能是原因之一。/ Coding agents don't run accessibility checks by default; in a 2026 preprint none of 90 agent-built sites passed three automated checkers; the WebAIM Million got worse in 2026 for the first time in six years, with AI-written code named as a likely factor."
+            description: "2026 年一篇预印本测试了 3 种编码代理，基线运行中没有一次主动做无障碍检查，90 个代理生成的网站没有一个通过三款自动检测工具；WebAIM Million 2026 六年来首次变差，WebAIM 认为 AI 生成代码可能是原因之一。/ In a 2026 preprint, three coding agents never ran an accessibility check unprompted, and none of 90 agent-built sites passed three automated checkers; the WebAIM Million got worse in 2026 for the first time in six years, and WebAIM suggested AI-written code as a possible factor."
             second_path:
               - "设计与开发 Design & Development / 静态检查 Linters"
             extra:
@@ -8768,7 +8768,7 @@ categories:
           - name: "空位：Linux/Wayland 无障碍栈 Gap: Linux & Wayland accessibility stack"
             homepage_url: "https://codeberg.org/WaylandNewton/orca"
             logo: "linux-wayland-gap-linux-wayland-accessibility-stack.svg"
-            description: "Orca 目前靠 AT-SPI 和 KeyboardMonitor 在 Wayland 上工作，但面向沙盒的新架构 Newton 仍在树外：社区原型要装 GTK、wayland-protocols、Mutter 三个 fork，这些 fork 停在 2024 年中；GTK 2026 年黑客松称 AccessKit 实现没有进展；Newton 没有具名资助。/ Orca works on Wayland through AT-SPI and KeyboardMonitor, but Newton, the new sandbox-ready stack, is still out of tree: the community prototype needs three forks last updated in mid-2024; GTK's 2026 hackfest saw no AccessKit progress; Newton has no named funding."
+            description: "Orca 目前靠 AT-SPI 和 KeyboardMonitor 在 Wayland 上工作，但面向沙盒的新架构 Newton 仍在树外：社区原型要装 GTK、wayland-protocols、Mutter 三个 fork，这些 fork 停在 2024 年中；GTK 2026 年黑客松纪要称 GTK 的 AccessKit 实现没有进展；我们没有找到 Newton 的具名资助。/ Orca works on Wayland through AT-SPI and KeyboardMonitor, but Newton, the new sandbox-ready stack, is still out of tree: the community prototype needs three forks last updated in mid-2024; GTK's 2026 hackfest notes saw no movement on GTK's own AccessKit backend; we found no named funding for Newton."
             second_path:
               - "平台与框架 Platforms & Frameworks / 系统无障碍接口 OS Accessibility APIs"
             extra:
@@ -8796,7 +8796,7 @@ categories:
           - name: "空位：开源辅助技术的长期资助 Gap: long-term funding for open-source AT"
             homepage_url: "https://nlnet.nl/restack/"
             logo: "gap-open-source-a11y-funding-cliff.svg"
-            description: "NGI0 Entrust、Commons Fund、Review 已在 2026 年结束或截止最后一轮征集；后继的 Restack 资助更少（至 2030 年共 700 万欧元），无障碍只作为审计服务，没有辅助技术专项；其他投入多是单个项目、一两年期（如 STA 2026–27 年资助 Orca），NVDA 靠资助和捐赠维持。/ NGI0 Entrust, Commons Fund and Review closed in 2026; the successor Restack is smaller (€7M to 2030) and offers accessibility only as an audit service, with no grant line for assistive technology; other money is per-project and short (e.g. STA's 2026–27 Orca grant); NVDA relies on grants and donations."
+            description: "NGI0 Entrust、Commons Fund、Review 已在 2026 年结束或截止最后一轮征集（已批的 Commons Fund 资助发放到 2027 年）；后继的 Restack 至 2030 年共 700 万欧元，时间跨度和前几轮不同，不能直接比大小；无障碍只作为审计服务出现，我们没有找到辅助技术专项；其他投入多是单个项目、一两年期（如 STA 2026–27 年资助 Orca），NVDA 靠资助和捐赠维持。/ NGI0 Entrust, Commons Fund and Review ended or took their last call in 2026 (Commons Fund grants already awarded run into 2027); the successor Restack has €7M to 2030, over a different span, so the two cannot simply be compared; accessibility appears only as an audit service, and we found no grant line for assistive technology; other money is per-project and short (e.g. STA's 2026–27 Orca grant); NVDA relies on grants and donations."
             second_path:
               - "资助与投资 Funding & Investment / 公共与开源资助 Public & Open-source Funding"
             extra:
@@ -8824,7 +8824,7 @@ categories:
           - name: "空位：可验证的合规声明 Gap: verifiable conformance reports"
             homepage_url: "https://www.section508.gov/manage/section-508-assessment/2026/reading/"
             logo: "gap-verifiable-conformance-reports.svg"
-            description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015、2020 年的准确性研究都发现声明与实测不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); accuracy studies (2015, 2020) found claims that testing contradicted."
+            description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015 年的一项研究发现 17 份 VPAT 里有 16 份与扫描结果不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); a 2015 study found 16 of 17 VPATs contradicted by scans."
             second_path:
               - "合规与服务市场 Compliance & Services / 合规文档 Conformance Reports"
             extra:
@@ -8852,7 +8852,7 @@ categories:
           - name: "空位：PDF 与学术文档自动修复 Gap: PDF & scholarly document remediation"
             homepage_url: "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web"
             logo: "pdf-gap-pdf-scholarly-document-remediation.svg"
-            description: "美国司法部 2026-04 指出生成式 AI 尚不能可靠地批量修复不无障碍的内容；学术论文 PDF 满足全部六项标准的不到 3.2%；自动加标签工具不保证标签正确，PAC 对 PDF/UA-2 仍只是“尽力支持”。/ The US DOJ said in 2026-04 that generative AI \"does not yet reliably automate the remediation\" of inaccessible content at scale; under 3.2% of scholarly PDFs meet all six criteria; auto-taggers don't guarantee correct tags."
+            description: "美国司法部 2026-04 指出生成式 AI 尚不能可靠地批量修复不无障碍的内容；学术论文 PDF 满足全部六项标准的不到 3.2%；自动加标签工具不保证标签正确，PAC 对 PDF 2.0 只是“尽力支持”，PDF/UA-2 校验还在计划中。/ The US DOJ said in 2026-04 that generative AI \"does not yet reliably automate the remediation\" of inaccessible content at scale; under 3.2% of scholarly PDFs meet all six criteria; auto-taggers don't guarantee correct tags."
             second_path:
               - "内容与出版 Content & Publishing / 文档无障碍 Documents"
             extra:
@@ -8893,7 +8893,7 @@ categories:
           - name: "空位：手语数据与聋人主导的治理 Gap: sign-language data with Deaf-led governance"
             homepage_url: "https://arxiv.org/abs/2606.19352"
             logo: "gap-sign-language-data-with-deaf-led-governance.svg"
-            description: "最大的公开索引（2026）收录 35 种手语的 120 项资源，集中在 ASL、DGS、CSL；聋人组织（WFD、EUD）要求有偿、可撤回同意、由聋人主导的数据采集，并反对用手语数字人取代翻译员。/ The largest public index (2026) lists 120 resources in 35 sign languages, mostly ASL, DGS and CSL; Deaf organisations (WFD, EUD) call for paid, revocable-consent, Deaf-led data collection and oppose avatars replacing interpreters."
+            description: "一份 2026 年综述收录了 35 种手语的 120 项资源，集中在 ASL、DGS、CSL；欧洲聋人联合会（EUD，2026）要求有偿、可撤回同意、由聋人主导的数据采集，世界聋人联合会与国际手语译员协会（WFD–WASLI，2018）反对用手语数字人取代真人译员。/ A 2026 survey lists 120 resources in 35 sign languages, mostly ASL, DGS and CSL; the European Union of the Deaf (EUD, 2026) calls for paid, revocable-consent, Deaf-led data collection, and WFD and WASLI (2018) oppose avatars replacing human interpreters."
             second_path:
               - "研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"
             extra:

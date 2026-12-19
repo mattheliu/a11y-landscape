@@ -267,3 +267,17 @@ A few other points that were outdated or overstated (canvas, charts, audio descr
 - Whether third-party screen readers can run on HarmonyOS NEXT is still unverified.
 - The W3C Agentic Web Working Group charter and the positions on WebMCP are changing quickly; entry 5 should be rechecked in the first half of 2027.
 - The items marked "snippet" (Live Transcribe's African languages, DAPT's stage, the EqualOcean (<span lang="zh-CN">亿欧</span>) 2025 map, the full text of the 2020 VPAT studies) should be opened in the original before being formally cited.
+
+## 7. Addendum, 2026-12-16: page wording changed to match the verdicts
+
+After launch the gap sentences on the page were checked once more, and every one that said more than its verdict was changed, in `data.yml`, `fragments/00-gaps.yml` and `guide.yml` alike.
+
+- Entry 1: a new fact. The AT Driver specification was funded by the Sovereign Tech Agency in 2026 (w3c/aria#2915, 2026-09-24). That money is for the specification and does not mean ARIA-AT testing itself is funded, so the gap stands.
+- Entry 2: "no independent benchmark exists" became "we found no", because the evidence is a search that found nothing.
+- Entry 3: "coding agents don't run accessibility checks by default" became what the preprint actually tested: three coding agents never ran a check unprompted in their baseline runs. "Likely" became "possible", matching WebAIM's own tentative wording.
+- Entry 8: the GTK hackfest notes speak of GTK's own AccessKit backend not moving, while upstream AccessKit is maintained; "Newton has no named funding" became "we found no".
+- Entry 10: "Restack is smaller" was removed, since the two sums cover different spans and cannot simply be compared; "no grant line for assistive technology" became "we found no"; awarded Commons Fund grants run into 2027. This is still the weakest of the 22 entries; see section 6.
+- Entry 11: the two 2020 studies were only seen second-hand, so only the 2015 study, read in full, is cited.
+- Entry 13: PAC's "best effort" applies to PDF 2.0; PDF/UA-2 validation is planned.
+- Entry 16: "the largest public index" became "a 2026 survey". The call for paid, revocable-consent data collection comes from the European Union of the Deaf (2026), and the position against avatars replacing human interpreters from WFD and WASLI (2018); the two are now attributed separately.
+- Category notes: the sentences on sign language, screen-reader testing, funding and investment were changed to match; "most companies work on vision" now adds that the data source itself leans towards vision.

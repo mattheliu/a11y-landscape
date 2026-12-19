@@ -50,7 +50,7 @@ categories:
       **主要缺口 Key gaps**
       - **核心开源项目靠一两个人撑**：Orca 自 2025 年起 81% 的提交来自一人；eSpeak NG 2026 年过半提交来自一人，新版本自 2024-12 起未发。/ Core open-source AT rests on one or two people.
       - **价格**：JAWS 家用永久版 $1,572；只有 74.6% 的读屏用户认为免费读屏够用。/ Price remains a barrier.
-      - **语言**：系统自带的同语种实时字幕只支持 8–15 种语言，没有非洲语言；Cboard 的 46 种语言是机器翻译；最大的手语资源索引只覆盖 35 种手语。/ Language coverage is thin.
+      - **语言**：系统自带的同语种实时字幕只支持 8–15 种语言，没有非洲语言；Cboard 的 46 种语言是机器翻译；一份 2026 年综述收录的手语资源只覆盖 35 种手语。/ Language coverage is thin.
       - **中国**：主流国产读屏均闭源，开源路线主要靠 NVDA 中文社区，还没有面向读屏的开源中文语音。/ Mainstream Chinese screen readers are closed source.
 
   - category: "AI 与视觉助手 AI & Visual Assistance"
@@ -84,7 +84,7 @@ categories:
       **主要缺口 Key gaps**
       - **天花板**：2025 年的研究发现自动检测工具只覆盖约六分之一的 WCAG 成功准则（GDS 2017 年的实验中 29% 的障碍所有工具都没查出来）；“57%”是 Deque 统计的问题数量占比，不是 WCAG 覆盖率。/ Checkers cover about one sixth of WCAG.
       - **最常用的免费工具都基于 axe-core**：它针对 WCAG 2.2 只有一条规则，还默认关闭；也没有持续维护的独立基准。/ The most-used free tools share one engine.
-      - **读屏输出没有标准的自动验证办法**：AT Driver 仍是编辑草案，ARIA-AT 失去主要资助方、活跃度大幅下降。/ No standard automated screen-reader output testing.
+      - **读屏输出没有标准的自动验证办法**：AT Driver 仍是编辑草案（2026 年获得 Sovereign Tech Agency 资助），ARIA-AT 失去主要资助方、活跃度大幅下降。/ No standard automated screen-reader output testing.
       - **残障者真人测试是付费的小众服务**。/ Testing with disabled people is a paid niche.
 
   - category: "内容与出版 Content & Publishing"
@@ -157,8 +157,8 @@ categories:
       Public and open-source funding, investors and accelerators.
 
       **主要缺口 Key gaps**
-      - **开源辅助技术缺少长期资助**：NLnet 的 NGI0 系列计划 2026 年结束，后继的 Restack 资助更少，无障碍只作为审计服务；其他投入多是单项目、一两年期。/ No long-term funding for open-source AT.
-      - **投资集中在少数方向**：视障方向的公司最多，认知障碍和低收入地区较少。/ Investment is concentrated.
+      - **开源辅助技术缺少长期资助**：NLnet 的 NGI0 系列在 2026 年结束或截止最后一轮征集，后继的 Restack 至 2030 年共 700 万欧元，无障碍只作为审计服务出现，我们没有找到辅助技术专项；其他投入多是单项目、一两年期。/ Little long-term funding found for open-source AT.
+      - **投资集中在少数方向**：视障方向的公司最多（这份数据本身偏重视障），认知障碍和低收入地区较少。/ Investment is concentrated.
 
   - category: "缺口与空位 Gaps"
     content: |
