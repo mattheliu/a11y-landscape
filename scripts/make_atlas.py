@@ -28,6 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CHECKED = "2026-12-13"  # date the entries were last verified by hand; update after a review pass
 REPO = "https://github.com/mattheliu/a11y-landscape"  # where feedback goes (its issues page)
+SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published page, for share cards and the Dataset record
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
 from merge_fragments import GAPS_CATEGORY, read_taxonomy  # noqa: E402
@@ -508,6 +509,21 @@ def main():
         tbodies.append(f'<tbody class="b-{alias}">{"".join(rows)}</tbody>')
     foot = "".join(f'<td data-who="{k}">{col_total[k]}</td>' for k in COL_KEYS)
     n_listed = total - n_gaps
+    desc = (f"无障碍领域全景图：{n_listed} 个条目，外加 {n_gaps} 处有公开证据的生态缺口；一个图标一个条目，数据开放（CC BY 4.0）。"
+            f"An open map of the accessibility field: {n_listed} entries plus {n_gaps} documented gaps, one icon each, with open data (CC BY 4.0).")
+    jsonld = json.dumps({
+        "@context": "https://schema.org", "@type": "Dataset",
+        "name": "无障碍全景图 Accessibility Landscape", "alternateName": ["无障碍全景图", "Accessibility Landscape"],
+        "description": desc, "url": SITE, "sameAs": REPO,
+        "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+        "inLanguage": ["zh-CN", "en"], "dateModified": CHECKED,
+        "keywords": ["accessibility", "a11y", "assistive technology", "disability", "WCAG", "无障碍", "信息无障碍"],
+        "creator": {"@type": "Organization", "name": "无障碍全景图贡献者 Accessibility Landscape contributors", "url": REPO},
+        "distribution": [
+            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/entries.csv"},
+            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "data/entries.json"},
+        ],
+    }, ensure_ascii=False).replace("</", "<\\/")
     grid = (f'<table class="matrix"><caption class="vh">按生态层和服务人群排列的 {n_listed} 个条目和 {n_gaps} 处缺口 '
             f'<span lang="en">{n_listed} entries and {n_gaps} gaps by layer and by who they serve</span></caption>'
             f'<thead><tr><td class="corner"></td>{head}<th scope="col" class="tot">合计 <span lang="en">Total</span></th></tr></thead>'
@@ -552,6 +568,11 @@ def main():
         issues=esc(REPO + "/issues"),
         a11y_form=esc(REPO + "/issues/new?template=3-accessibility.yml"),
         repo=esc(REPO),
+        site=esc(SITE),
+        desc=esc(desc),
+        og_alt=esc("无障碍全景图的标志和标题：标准、平台、辅助技术、组织与研究，以及还缺的东西。"
+                   "Logo and title of the Accessibility Landscape: an open map of the accessibility field and its gaps."),
+        jsonld=jsonld,
     )
 
     # ---- write output ----------------------------------------------------------------------
@@ -564,7 +585,7 @@ def main():
             os.remove(p)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
-    assets = ("atlas.css", "atlas.js", "mark.svg")
+    assets = ("atlas.css", "atlas.js", "mark.svg", "og.png")
     for f in os.listdir(os.path.join(out_dir, "assets")):
         if f not in assets:
             os.remove(os.path.join(out_dir, "assets", f))
@@ -600,7 +621,22 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>无障碍全景图 Accessibility Landscape</title>
-<meta name="description" content="无障碍领域全景图：{total} 个条目，一个图标一个条目，基石和活跃的大型开源项目画得更大，含 {n_gaps} 处缺口。An open map of the accessibility field: {total} entries, one icon each, with cornerstones and large active open-source projects drawn bigger and {n_gaps} gaps marked.">
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{site}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="无障碍全景图 Accessibility Landscape">
+<meta property="og:title" content="无障碍全景图 Accessibility Landscape">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{site}">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="{site}assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{og_alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="{og_alt}">
+<script type="application/ld+json">{jsonld}</script>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/atlas.css">

@@ -32,7 +32,7 @@
 | `data.yml` | 条目数据，**以后直接改这个文件** |
 | `guide.yml` | 导读：每个大类的范围与主要缺口，以及收录规则和参与方式 |
 | `icons/` | 条目自己的图标（PNG，≤128px），来源见 `icons/SOURCES.tsv`，不在 CC BY 4.0 范围内；`OVERRIDES.tsv` 可跳过或指定图标 |
-| `web/` | 页面的样式、脚本和标志 |
+| `web/` | 页面的样式、脚本和标志；`og.png` 是分享卡片图（由 `og-card.html` 截图生成，只用本项目的标志和文字） |
 | `site/` | 生成的页面（不进仓库，由 `./build.sh` 生成） |
 | `research/` | 调研报告和缺口的交叉验证记录；英文版在 `research/en/` |
 | `fragments/` | 首次收集时的分片和分类表，保留作出处；`github-stats.tsv` 是开源条目的 GitHub 星数和最近提交 |
