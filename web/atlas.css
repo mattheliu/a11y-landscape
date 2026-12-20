@@ -155,7 +155,16 @@ h2 span[lang] { font-style: italic; color: var(--muted); font-size: .8em; }
   .f-checks label { font-size: .875rem; margin: 0; }
   .f-actions .btn { min-height: 36px; padding-block: .25rem; }
 }
-.stage-bar .status { margin-left: auto; font-size: .9375rem; line-height: 1.25; }
+/* the count takes the room that is left and wraps inside it, so naming a long layer never pushes the bar onto a new row */
+.stage-bar .status { flex: 1 1 14rem; min-width: 0; text-align: end; font-size: .9375rem; line-height: 1.25; }
+/* beside the view switch a count that also names gaps runs to a third line; the room for it is kept, so the map
+   does not move down and back up as someone types */
+@container stage (min-width: 62em) {
+  .stage-bar .status {
+    min-height: calc(1.25 * (.9375rem + 2 * .8125rem));
+    display: flex; flex-direction: column; justify-content: center;
+  }
+}
 .stage-bar .status span[lang] { display: block; font-size: .8125rem; } /* stacked, so a longer count never wraps the bar */
 .canvas:not([data-z=l]) .of { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .stage-bar .status + .zoomer { margin-left: 0; }

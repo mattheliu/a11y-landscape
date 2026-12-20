@@ -17,6 +17,8 @@
   const howto = $('#howto');
   const tiles = $$('li.t');
   const total = tiles.length;
+  const nGaps = tiles.filter((li) => li.classList.contains('is-gap')).length;
+  const nEntries = total - nGaps;
   const cats = $$('.canvas section.cat');
   const wide = matchMedia('(min-width: 48em)');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -514,9 +516,9 @@
   let opener = null;
   let back = null;
   let selected = null;
+  const ctl = (x) => (x.matches('li.t') && x.querySelector('button')) || x; // a tile's control is its button
   const select = (el) => {
-    // the state goes on the control itself (a tile's button), so it is read out when that control has focus
-    const ctl = (x) => (x.matches('li.t') && x.querySelector('button')) || x;
+    // the state goes on the control itself, so it is read out when that control has focus
     if (selected) { selected.classList.remove('is-sel'); ctl(selected).removeAttribute('aria-current'); }
     selected = el;
     if (el) { el.classList.add('is-sel'); ctl(el).setAttribute('aria-current', 'true'); }
@@ -554,6 +556,24 @@
     if (e.key !== 'Escape') return;
     if (!tip.hidden) { hideTip(); return; }
     if (drawer.open && !drawer.matches(':modal')) { e.preventDefault(); closeDrawer(); }
+  });
+  // On wide screens the panel is not modal and comes after the footer, so Tab from its last control would leave
+  // the page and Shift+Tab from its first would land in the footer. Instead it behaves as if it sat right after
+  // the control that opened it: Shift+Tab goes back to that control, Tab goes on to the one after it.
+  const FOCUSABLE = 'a[href], button, input, select, textarea, [tabindex]';
+  const canTab = (x) => x.tabIndex >= 0 && !x.disabled && !x.closest('[inert]') && x.getClientRects().length > 0;
+  drawer.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab' || e.altKey || e.ctrlKey || e.metaKey || drawer.matches(':modal')) return;
+    const a = document.activeElement;
+    const ahead = e.shiftKey ? Node.DOCUMENT_POSITION_PRECEDING : Node.DOCUMENT_POSITION_FOLLOWING;
+    if ([...drawer.querySelectorAll(FOCUSABLE)].some((x) => (a.compareDocumentPosition(x) & ahead) && canTab(x))) return;
+    const from = [opener, selected && ctl(selected)].find((x) => x && x.isConnected && canTab(x));
+    if (!from) return;
+    const to = e.shiftKey ? from : [...document.querySelectorAll(FOCUSABLE)].find((x) => !drawer.contains(x)
+      && (from.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING) && !from.contains(x) && canTab(x));
+    if (!to) return;
+    e.preventDefault();
+    to.focus();
   });
   wide.addEventListener('change', closeDrawer);
   // the filters fold away on phones; wide screens have no toggle for them, so open them again
@@ -774,11 +794,16 @@
       const where = parts.map((x) => esc(x.zh)).join('／');
       const whereEn = parts.map((x) => esc(x.en)).join(', ');
       const scope = where ? `${where}：` : '';
+      // entries and gaps are counted apart, as in the introduction and the grid (715 entries plus 22 gaps)
+      const sg = tiles.filter((li) => li.classList.contains('is-gap') && !li.classList.contains('is-out')).length;
+      const se = shown - sg;
+      const zh = [se && `${se} / ${nEntries} 个条目`, sg && `${sg} / ${nGaps} 处缺口`].filter(Boolean).join('，');
+      const en = [se && `${se} of ${nEntries} entries`, sg && `${sg} of ${nGaps} gaps`].filter(Boolean).join(' and ');
       status.innerHTML = shown === 0
         ? '没有符合条件的条目，可以清除条件再试。<span lang="en">No entries match. Clear the filters to try again.</span>'
         : (shown !== total
-          ? `${scope}亮着 ${shown} / ${total} 个条目。<span lang="en">${whereEn ? `${whereEn}: s` : 'S'}howing ${shown} of ${total} entries.</span>`
-          : `共 ${total} 个条目。<span lang="en">${total} entries.</span>`);
+          ? `${scope}亮着 ${zh}。<span lang="en">${whereEn ? `${whereEn}: s` : 'S'}howing ${en}.</span>`
+          : `共 ${nEntries} 个条目，另有 ${nGaps} 处缺口。<span lang="en">${nEntries} entries, plus ${nGaps} gaps.</span>`);
     }
     sync();
   }

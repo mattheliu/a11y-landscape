@@ -582,10 +582,15 @@ def main():
         os.makedirs(os.path.join(out_dir, sub), exist_ok=True)
     for f in os.listdir(out_dir):
         p = os.path.join(out_dir, f)
-        if f not in {"index.html", "assets", "icons", "data"} and os.path.isfile(p):
+        if f not in {"index.html", "sitemap.xml", "assets", "icons", "data"} and os.path.isfile(p):
             os.remove(p)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
+    # one page, so one address: it lets search consoles find the page without waiting for a link to it
+    with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                f"<url><loc>{esc(SITE)}</loc></url>\n</urlset>\n")
     assets = ("atlas.css", "atlas.js", "mark.svg", "og.png")
     for f in os.listdir(os.path.join(out_dir, "assets")):
         if f not in assets:
@@ -678,7 +683,7 @@ TEMPLATE = """<!doctype html>
 <div><input id="v-cover" name="view" type="radio" value="cover"><label for="v-cover">覆盖图 <span lang="en">Coverage</span></label></div>
 <div><input id="v-list" name="view" type="radio" value="list"><label for="v-list">列表 <span lang="en">List</span></label></div>
 </fieldset>
-<p id="status" class="status" role="status" aria-live="polite">共 {total} 个条目。<span lang="en">{total} entries.</span></p>
+<p id="status" class="status" role="status" aria-live="polite">共 {n_listed} 个条目，另有 {n_gaps} 处缺口。<span lang="en">{n_listed} entries, plus {n_gaps} gaps.</span></p>
 <div class="zoomer" role="group" aria-label="图标大小 Icon size" hidden>
 <button type="button" class="zbtn" id="z-out" aria-label="图标变小 Smaller icons"><span aria-hidden="true">−</span></button>
 <button type="button" class="zbtn zfit" id="z-fit">一屏总览 <span lang="en">Fit to screen</span></button>
