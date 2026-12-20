@@ -1208,7 +1208,7 @@
               source: "https://opendyslexic.org/"
         - name: "Lexend"
           homepage_url: "https://www.lexend.com/"
-          description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading."
+          description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升；源仓库已归档，最后一次推送在 2023-12。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading. Its source repo is archived, last pushed in Dec 2023."
           repo_url: "https://github.com/googlefonts/lexend"
           extra:
             summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"

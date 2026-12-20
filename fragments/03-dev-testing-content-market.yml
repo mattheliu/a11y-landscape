@@ -1001,7 +1001,7 @@
           second_path: ["合规与服务市场 Compliance & Services / 平台与咨询 Platforms & Consulting"]
         - name: "AccessWorks (Knowbility)"
           homepage_url: "https://knowbility.org/services/accessworks"
-          description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；其官网称须在年底前筹款 15 万美元才能维持至 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; the nonprofit says it must raise $150k by 31 Dec to continue into 2027."
+          description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把这项工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry the work into 2027."
           extra:
             summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, 认知, cognitive"
             annotations:

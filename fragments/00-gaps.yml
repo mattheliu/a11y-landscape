@@ -33,7 +33,7 @@
             annotations: {kind: "gap", region: "global", status: "open", source: "https://arxiv.org/abs/2607.14660"}
         - name: "空位：智能体与读屏共用无障碍树的规则 Gap: rules for agents sharing the accessibility tree"
           homepage_url: "https://www.w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html"
-          description: "W3C 讨论稿写明“Accessibility for people comes first”，并呼吁制定防范经 ARIA 提示注入的指引；WebMCP 声明式 API 已直接拿 label 和 aria-description 当工具说明，APA 反对其现有形式，Agentic Web 工作组章程仍在评审（至 2027-01-15）；反爬对辅助技术用户的误伤已被指出，但没人测量过。/ The W3C paper says \"Accessibility for people comes first\" and calls for \"guidance against prompt injection via ARIA\"; WebMCP's declarative API already reuses labels and aria-description as tool descriptions, APA opposes it in its current form, and the Agentic Web WG charter is still in review; bot detection's harm to AT users is flagged but unmeasured."
+          description: "W3C 讨论稿写明“Accessibility for people comes first”，并呼吁制定防范经 ARIA 提示注入的指引；WebMCP 声明式 API 已直接拿 label 和 aria-description 当工具说明，APA 反对其现有形式，Agentic Web 工作组章程仍在评审（至 2027-01-15）；反爬对辅助技术用户的误伤已被指出，但没人测量过。/ The W3C paper says \"Accessibility for people comes first\" and calls for \"guidance against prompt injection via ARIA\"; WebMCP's declarative API already reuses labels and aria-description as tool descriptions, APA opposes it in its current form, and the Agentic Web WG charter is still in review (until 15 Jan 2027); bot detection's harm to AT users is flagged but unmeasured."
           extra:
             summary_tags: "通用, cross-disability, AI agents, CAPTCHA"
             annotations: {kind: "gap", region: "global", status: "open", source: "https://github.com/webmachinelearning/webmcp/issues/286"}
@@ -75,7 +75,7 @@
       items:
         - name: "空位：可验证的合规声明 Gap: verifiable conformance reports"
           homepage_url: "https://www.section508.gov/manage/section-508-assessment/2026/reading/"
-          description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015 年的一项研究发现 17 份 VPAT 里有 16 份与扫描结果不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); a 2015 study found 16 of 17 VPATs contradicted by scans."
+          description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015 年的一项研究发现 17 份 VPAT 里有 16 份与扫描结果不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); a 2015 study found 16 of 17 VPATs contradicted by scans; the OpenACR format repo has had no commits since March 2024."
           extra:
             summary_tags: "通用, cross-disability, compliance, procurement"
             annotations: {kind: "gap", region: "global", status: "open", source: "https://www.itic.org/policy/accessibility/vpat"}

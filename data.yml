@@ -2559,7 +2559,7 @@ categories:
             homepage_url: "https://www.lexend.com/"
             logo: "lexend.svg"
             repo_url: "https://github.com/googlefonts/lexend"
-            description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading."
+            description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升；源仓库已归档，最后一次推送在 2023-12。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading. Its source repo is archived, last pushed in Dec 2023."
             extra:
               summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"
               annotations:
@@ -4178,7 +4178,7 @@ categories:
           - name: "AccessWorks (Knowbility)"
             homepage_url: "https://knowbility.org/services/accessworks"
             logo: "accessworks-knowbility.svg"
-            description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；其官网称须在年底前筹款 15 万美元才能维持至 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; the nonprofit says it must raise $150k by 31 Dec to continue into 2027."
+            description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把这项工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry the work into 2027."
             extra:
               summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, 认知, cognitive"
               annotations:
@@ -8726,7 +8726,7 @@ categories:
           - name: "空位：智能体与读屏共用无障碍树的规则 Gap: rules for agents sharing the accessibility tree"
             homepage_url: "https://www.w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html"
             logo: "gap-rules-for-agents-sharing-the-accessibility-tree.svg"
-            description: "W3C 讨论稿写明“Accessibility for people comes first”，并呼吁制定防范经 ARIA 提示注入的指引；WebMCP 声明式 API 已直接拿 label 和 aria-description 当工具说明，APA 反对其现有形式，Agentic Web 工作组章程仍在评审（至 2027-01-15）；反爬对辅助技术用户的误伤已被指出，但没人测量过。/ The W3C paper says \"Accessibility for people comes first\" and calls for \"guidance against prompt injection via ARIA\"; WebMCP's declarative API already reuses labels and aria-description as tool descriptions, APA opposes it in its current form, and the Agentic Web WG charter is still in review; bot detection's harm to AT users is flagged but unmeasured."
+            description: "W3C 讨论稿写明“Accessibility for people comes first”，并呼吁制定防范经 ARIA 提示注入的指引；WebMCP 声明式 API 已直接拿 label 和 aria-description 当工具说明，APA 反对其现有形式，Agentic Web 工作组章程仍在评审（至 2027-01-15）；反爬对辅助技术用户的误伤已被指出，但没人测量过。/ The W3C paper says \"Accessibility for people comes first\" and calls for \"guidance against prompt injection via ARIA\"; WebMCP's declarative API already reuses labels and aria-description as tool descriptions, APA opposes it in its current form, and the Agentic Web WG charter is still in review (until 15 Jan 2027); bot detection's harm to AT users is flagged but unmeasured."
             second_path:
               - "AI 与视觉助手 AI & Visual Assistance / 智能体与无障碍树 Agents & Accessibility Tree"
             extra:
@@ -8823,7 +8823,7 @@ categories:
           - name: "空位：可验证的合规声明 Gap: verifiable conformance reports"
             homepage_url: "https://www.section508.gov/manage/section-508-assessment/2026/reading/"
             logo: "gap-verifiable-conformance-reports.svg"
-            description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015 年的一项研究发现 17 份 VPAT 里有 16 份与扫描结果不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); a 2015 study found 16 of 17 VPATs contradicted by scans."
+            description: "美欧的 VPAT/ACR 与欧盟无障碍声明都是自我声明，VPAT 模板方 ITI 明言不审核、不认证；美国联邦机构只有 26% 几乎总会核实交付物是否达标（2026 年评估）；2015 年的一项研究发现 17 份 VPAT 里有 16 份与扫描结果不符；OpenACR 格式仓库自 2024-03 无提交。/ In the US and EU, VPATs/ACRs and accessibility statements are self-declared, and ITI, which maintains the VPAT, \"does not review, approve or certify\" them; only 26% of US agencies almost always verify deliverables (2026 assessment); a 2015 study found 16 of 17 VPATs contradicted by scans; the OpenACR format repo has had no commits since March 2024."
             second_path:
               - "合规与服务市场 Compliance & Services / 合规文档 Conformance Reports"
             extra:
