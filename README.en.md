@@ -31,7 +31,7 @@ An open-data landscape of the whole accessibility field — standards and law, p
 | `data.yml` | The entries. **Edit this file.** |
 | `guide.yml` | The guide: scope and key gaps of each category, the inclusion rules and how to contribute |
 | `icons/` | The entries' own icons (PNG, ≤128px), sources in `icons/SOURCES.tsv`; not covered by CC BY 4.0. `OVERRIDES.tsv` skips or sets an icon |
-| `web/` | The page's styles, script and mark; `og.png` is the share card, rendered from `og-card.html` with only the project's own mark and words |
+| `web/` | The page's styles, script and mark; `og.png` is the share card, rendered from `og-card.html` with only the project's own mark and words; `google…html` is the Google Search Console ownership file, copied as is next to the page |
 | `site/` | The generated page (not in the repository; built by `./build.sh`) |
 | `research/` | The research report and the gaps' cross-check record (in Chinese); English translations in `research/en/` |
 | `fragments/` | The fragments and taxonomy from the first collection, kept as provenance; `github-stats.tsv` holds stars and last commit dates for open-source entries |

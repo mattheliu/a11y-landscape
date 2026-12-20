@@ -29,6 +29,7 @@ ROOT = os.path.dirname(HERE)
 CHECKED = "2026-12-13"  # date the entries were last verified by hand; update after a review pass
 REPO = "https://github.com/mattheliu/a11y-landscape"  # where feedback goes (its issues page)
 SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published page, for share cards and the Dataset record
+VERIFY = ("google84f4074c4d6baba2.html",)  # Google Search Console ownership file for SITE, copied byte for byte
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
 from merge_fragments import GAPS_CATEGORY, read_taxonomy  # noqa: E402
@@ -582,7 +583,7 @@ def main():
         os.makedirs(os.path.join(out_dir, sub), exist_ok=True)
     for f in os.listdir(out_dir):
         p = os.path.join(out_dir, f)
-        if f not in {"index.html", "sitemap.xml", "assets", "icons", "data"} and os.path.isfile(p):
+        if f not in {"index.html", "sitemap.xml", "assets", "icons", "data", *VERIFY} and os.path.isfile(p):
             os.remove(p)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
@@ -591,6 +592,8 @@ def main():
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 f"<url><loc>{esc(SITE)}</loc></url>\n</urlset>\n")
+    for f in VERIFY:  # served from the page's own folder, as the search console asked
+        shutil.copy(os.path.join(WEB, f), os.path.join(out_dir, f))
     assets = ("atlas.css", "atlas.js", "mark.svg", "og.png")
     for f in os.listdir(os.path.join(out_dir, "assets")):
         if f not in assets:
