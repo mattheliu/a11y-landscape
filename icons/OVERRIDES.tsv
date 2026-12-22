@@ -1,40 +1,103 @@
-# slug<TAB>skip|https://icon-url<TAB>reason — reviewed by eye 2026-12-13
+# slug<TAB>skip|https://icon-url<TAB>reason — reviewed by eye 2026-12-13; second pass 2026-12-22 (app stores, extensions, own repos)
 a11y-dialog	skip	site icon is a person's photo
+a11ytalks	https://a11ytalks.com/themes/a11ytalks/logo.png	site logo image
 aaate-association-for-the-advancement-of-assistive-technolog	skip	WordPress default icon
-accesslint	skip	too small to read
+accessibility-insights-for-android	https://accessibilityinsights.io/img/accessibilityinsights.png	shared Accessibility Insights product icon, as for Web and Windows
+accessibility-scanner-android	https://play-lh.googleusercontent.com/HhKvOI8vvac6H2dyVmhZ4VIHVjrG7nGhvpBxJ14XIvOWLvHIMnlebsDtIOesaTzYd8i9FwWl2uoRnTEcwfWS=s256	Google Play icon (Accessibility Scanner - Apps on Google Play (com.google.android.apps.accessibility.auditor))
+accessiway	https://static.wixstatic.com/media/e035f0_11631452f9264788aa52de01b76d7a44%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/e035f0_11631452f9264788aa52de01b76d7a44%7Emv2.png	site icon
+accesslint	https://avatars.githubusercontent.com/AccessLint?s=256	github org avatar (AccessLint)
+accessnow	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/14/cb/9114cb16-e186-40d6-f254-405f6c9e3c8d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg	App Store search (AccessNow — 2490196 Ontario Inc.)
 adobe-acrobat-pro-adobe-acrobat-pro-accessibility-tools	skip	company logo, not the product's own icon
-aegisub	skip	too small to read
-ariakit	skip	blank on light background
-base-ui	skip	blank on light background
-bits-ui	skip	blank on light background
+aegisub	https://aegisub.org/android-chrome-512x512.png	site icon
+alfa	https://raw.githubusercontent.com/Siteimprove/alfa/main/media/icon.svg	repo file (Siteimprove/alfa: media/icon.svg)
+ampetronic	https://www.ampetronic.com/wp-content/uploads/Ampetronic-Web-Logo-200.png	site logo image
+app-national-common-sign-language-dictionary	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/c7/28/86c728af-890b-da73-1f99-bca7ba10d8ab/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg	App Store icon of the app itself (id1447603697)
+arc-toolkit	https://lh3.googleusercontent.com/r3zMXizZm65hxkQTn_yeOTHEl3oo6zP2-TwU8o5frmyczVAlrs8x5aXiu2bHaMStPScn5EfsaRas85zsMt6BJ8es=s128-rj-sc0x00ffffff	Chrome Web Store icon (ARC Toolkit - Chrome Web Store)
+ariakit	https://ariakit.com/apple-touch-icon.png	site icon
+at-spi2-at-spi2-core-incl-atk	https://raw.githubusercontent.com/GNOME/at-spi2-core/main/doc/logo.png	repo file (GNOME/at-spi2-core: doc/logo.png)
+axe-devtools	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	Chrome Web Store icon (axe DevTools - Web Accessibility Testing - Chrome Web Store)
+axe-devtools-linter	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	Chrome Web Store icon (axe DevTools - Web Accessibility Testing - Chrome Web Store)
+axe-devtools-mobile	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	Chrome Web Store icon (axe DevTools - Web Accessibility Testing - Chrome Web Store)
+axe-mcp-server	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	Chrome Web Store icon (axe DevTools - Web Accessibility Testing - Chrome Web Store)
+base-ui	https://base-ui.com/static/apple-touch-icon.png	site icon
+bits-ui	https://raw.githubusercontent.com/huntabyte/bits-ui/main/docs/static/logo.svg	repo file (huntabyte/bits-ui: docs/static/logo.svg)
 blackrock-neurotech	skip	WordPress default icon
 bookshare	skip	blank on light background
 brain-in-hand	skip	blank on light background
+clew	https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/32/bc/01/32bc0162-d8c1-ce2b-0173-fb302cde1f9e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg	App Store icon of the Clew app
+cnib-foundation	https://www.cnib.ca/sites/default/files/cnib-logo-2025_maple_leaf.svg	site logo image
+colour-contrast-analyser-cca	https://raw.githubusercontent.com/ThePacielloGroup/CCAe/main/build/icon.png	repo file (ThePacielloGroup/CCAe: build/icon.png)
 compose-multiplatform-accessibility	skip	too small to read
 deque-systems	skip	blank on light background
-fluent-ui	skip	blank on light background
+dragon-professional-anywhere	https://dragon.nuance.com/shared/images/dragon16-pro-logo.png	site logo image
+egui	https://raw.githubusercontent.com/emilk/egui/main/crates/eframe/data/icon.png	repo file (emilk/egui: crates/eframe/data/icon.png)
+enable-viacam-eviacam	https://eviacam.crea-si.com/images/viacam_cam2.png	site logo image
+eslint-plugin-vuejs-accessibility	https://avatars.githubusercontent.com/vue-a11y?s=256	github org avatar (vue-a11y)
+eva-facial-mouse	https://play-lh.googleusercontent.com/A2UQjReyTQT_T5d4-NtHxfuj1DCaK2VvSLT8zx8fhG57XpOdD3CxZmxdsCW_01Irgqb49ZiSRUNvrvtQNC-4yNY=s256	Google Play icon (EVA Facial Mouse PRO - Apps on Google Play (com.crea_si.eva_facial_mouse))
+fluent-ui	https://storybooks.fluentui.dev/react/favicon-192.ico	site icon
+flutter-accessibility-semantics	https://raw.githubusercontent.com/flutter/flutter/master/dev/benchmarks/macrobenchmarks/assets/Icon-192.png	repo file (flutter/flutter: dev/benchmarks/macrobenchmarks/assets/Icon-192.png)
+flutter-api-flutter-accessibility-guideline-api	https://raw.githubusercontent.com/flutter/flutter/master/dev/benchmarks/macrobenchmarks/assets/Icon-192.png	repo file (flutter/flutter: dev/benchmarks/macrobenchmarks/assets/Icon-192.png)
+gallaudet-university	https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ef/18/e0ef1860-324a-90d3-b4ad-f8f1118a0cba/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg	App Store search (Gallaudet University Guides — Gallaudet University)
+google-lookout	https://play-lh.googleusercontent.com/lYcqGYV-XKIKtj951eD0UzXn5aWSVtOn8kvT1WniPQ3E4V0799AB46dUbJSQDJ8xV5lkcOl0GJlJARIRc6YwuA=s256	Google Play icon (Lookout - Assisted vision - Apps on Google Play (com.google.android.apps.accessibility.reveal))
+google-voice-access	https://play-lh.googleusercontent.com/QuX3iglvEMZEyDVWhU7ZnAe20ICoewciOZ3OR3zLxDgKssNJ_6bmTlJ0EuBWUyHXydZvg0dKS2U4qBRac39Q=s256	Google Play icon (Voice Access - Apps on Google Play (com.google.android.apps.accessibility.voiceaccess))
 harmonyos-screen-reader	skip	company logo, not the product's own icon
 hearing-loss-association-of-america-hlaa	skip	blank on light background
+how2sign	https://how2sign.github.io/images/logo/h2s_logo_small.png	site logo image
 huawei-storysign	skip	company logo, not the product's own icon
-ibm-equal-access-accessibility-checker	skip	company logo, not the product's own icon
-inclusive-design-research-centre-idrc	skip	blank on light background
+ibm-equal-access-accessibility-checker	https://avatars.githubusercontent.com/IBMa?s=256	github org avatar (IBMa)
+inclusive-design-research-centre-idrc	https://idrc.ocadu.ca/assets/images/icon-512.png	site icon
+international-council-on-english-braille-iceb	https://iceb.org/wp-content/uploads/2025/06/cropped-ICEB-Logo-2025-scaled-1.jpg	site logo image
 item-11	skip	too small to read
-lighthouse	skip	browser/publisher logo, not the tool's own icon
-look-to-speak	skip	publisher logo, not the app's own icon
+item-4	https://www.zgmx.org.cn/templates/main/images/logo.png	site logo image
+jellow-communicator	https://play-lh.googleusercontent.com/Uc0-J4QgXtBdfPBJs_h-gyH22HxsiemKkjTyha7BCRoH1nGbQs366zBlUZDJeeIyJKlTMtuCFVfdJyKONgfjwA=s256	Google Play icon (Jellow Basic AAC Communicator - Apps on Google Play (com.dsource.idc.jellowintl))
+kurzweil-3000	skip	company logo (Kurzweil Education), not the product's own icon
+lamp-words-for-life	https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/ed/42/7aed429b-d243-d4c7-47a4-6b717b97fc58/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg	App Store search (LAMP Words For Life — Prentke Romich Company)
+leonardo	https://raw.githubusercontent.com/adobe/leonardo/main/docs/ui/src/favicons/favicon-32x32.png	repo file (adobe/leonardo: docs/ui/src/favicons/favicon-32x32.png)
+lighthouse	https://lh3.googleusercontent.com/JsGtt7BHEbHhQl5OzJikROL49WGoN0fBNcU_mvLRjWqx7nm7r7rzdG0DpET4qcK1FhNkFpcKf600G-Eoxx-_q3D4iA=s128-rj-sc0x00ffffff	Chrome Web Store icon (Lighthouse - Chrome Web Store)
+live-captions-linux	https://raw.githubusercontent.com/abb128/LiveCaptions/main/icon.png	repo file (abb128/LiveCaptions: icon.png)
+live-transcribe	https://play-lh.googleusercontent.com/OkB5HBj3Tc30dUzYkSTVDjM61lnnIHj8nqc92so2sB7YV7rN2PuDndbL2R_T20ANZj4aw1WV0h6j1W9WpS30=s256	Google Play icon (Live Transcribe & Notification - Apps on Google Play (com.google.audio.hearing.visualization.accessibility.scribe))
+look-to-speak	https://play-lh.googleusercontent.com/FwWJt59M4KOnq-jVSoQLyhQ-Zgke8GKG2TZJcyyiU0SSQgcpM-wWAe9CNM8hgK5fLZQvwryePYZ2pvP92y9edRo=s256	Google Play icon (Look to Speak - Apps on Google Play (com.androidexperiments.looktospeak))
 material-web	skip	too small to read
+mathcat	https://raw.githubusercontent.com/daisy/MathCAT/main/logo.png	repo file (daisy/MathCAT: logo.png)
 microsoft-inclusive-design	skip	company logo
+microsoft-soundscape	https://raw.githubusercontent.com/microsoft/soundscape/main/apps/ios/GuideDogs/Assets/Images/Images.xcassets/AppIcon.appiconset/Icon-76.png	repo file (microsoft/soundscape: apps/ios/GuideDogs/Assets/Images/Images.xcassets/AppIcon.appiconset/Icon-76.png)
+microsoft-ufo	https://raw.githubusercontent.com/microsoft/UFO/main/documents/docs/img/logo3.png	repo file (microsoft/UFO: documents/docs/img/logo3.png)
+milebot	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/5a/7d/615a7dac-4018-a1b9-7ce5-a9db5c202127/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg	App Store search (MileBot — Shenzhen MileBot Robotics Co., Ltd.)
+naturalreader	https://lh3.googleusercontent.com/RFFmmxqC6J54cBntSbZ9wq6w1eLgzZ8KGPAYsaOIFjYrdNJcCg35xZ5wFnOa9tMRIkDHBXYlCa8bWtDqlElEh312DpE=s128-rj-sc0x00ffffff	Chrome Web Store icon (NaturalReader - AI Text to Speech - Chrome Web Store)
+net-maui-semantic-properties	https://raw.githubusercontent.com/dotnet/maui/main/Assets/icon.png	repo file (dotnet/maui: Assets/icon.png)
 openhandaid	skip	icon shows a person
 openharmony-openharmony-accessibility	skip	code-hosting platform icon
-orcam-myeye	skip	blank on light background
-passenger-assistance-national-rail	skip	blank on light background
-radix-primitives	skip	blank on light background
-storybook-accessibility-addon	skip	too small to read
-the-a11y-project	skip	blank on light background
+orcam-myeye	https://www.orcam.com/favicon.ico	site icon
+passenger-assistance-national-rail	https://play-lh.googleusercontent.com/kWCbLjNR6uSMHqcygboKvrUAWbOz9XMJZsM8-ErgKAEFV5RcuJARXxcRXCfzatsZn4G7WQIr61GhK4nLbJ5qWKo=s256	Google Play icon (Passenger Assistance - Apps on Google Play (uk.co.transreport.pa))
+piper	https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/etc/logo.png	repo file (OHF-Voice/piper1-gpl: etc/logo.png)
+project-gameface	https://raw.githubusercontent.com/google/project-gameface/main/Android/app/src/main/res/drawable/icon.png	repo file (google/project-gameface: Android/app/src/main/res/drawable/icon.png)
+radix-primitives	https://www.radix-ui.com/favicon.png	site icon
+react-native-ama	https://raw.githubusercontent.com/FormidableLabs/react-native-ama/main/website/static/img/logo.svg	repo file (FormidableLabs/react-native-ama: website/static/img/logo.svg)
+read-write	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/db/5f/09db5f18-1fd5-3b16-304c-71222ddc669b/AppIconRW-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg	App Store search (Read&Write — Everway Opco Ltd.)
+remap	https://remap.org.uk/wp-content/themes/remap/images/remap-logo.jpg	site logo image
+remarkable	https://cdn.prod.website-files.com/65c15bf580386c80736fbb06/6b0e0044d3744f4737da1f64_Remarkable%20Logo_Icon_RGB-Main.png	site icon
+roboct	https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/71/a7/9971a7f8-e90b-b559-94f9-44e5d4cd62a2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg	App Store search (Roboct — Hangzhou RoboCT Technology Development Co., Ltd.)
+sas-graphics-accelerator	https://lh3.googleusercontent.com/FKV8dX5bn-S_XdEd83pO4uN5AaNNnVjWhtPRu3YMquaXqnc84PM6IwXex_FbvjbZhFAXQ_SAV2KqgAhYmUUrVs4f=s128-rj-sc0x00ffffff	Chrome Web Store icon (SAS Graphics Accelerator - Chrome Web Store)
+seeing-ai	https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/a6/66/bea6661d-294b-f35d-34e1-3128b7b12006/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg	App Store icon (Seeing AI — Microsoft Corporation)
+signwriting	https://www.signwriting.org/images/SignWriting_Logo_Small_With_Name.jpg	site logo image
+speakup	http://www.linux-speakup.org/spk_logo.gif	site logo image
+spread-the-sign	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/e9/6d/ffe96de4-919a-7b34-488b-9055feada1f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg	App Store search (Spread the Sign ASL Dictionary — Europeiskt Teckensprak center)
+storybook-accessibility-addon	https://avatars.githubusercontent.com/storybookjs?s=256	github org avatar (storybookjs)
+sunrise-medical	https://www.sunrisemedical.com/getmedia/ec8986a0-bdd9-414e-853a-dc3917a83efc/logo-sunrise-medical.svg?ext=.svg	site logo image
+talkback	https://play-lh.googleusercontent.com/__M2xXbFt3-lVoh4CzC9wy-wbLjrmDBJlnRFfpqy5T_eRqw6WwN14beqoN7o3qrP1qAewDL07HY-Kw6ca-1B=s256	Google Play icon of Android Accessibility Suite, the app TalkBack ships in
+tenon	https://cdn-ileifnf.nitrocdn.com/qnYhyygsAysFuGkRrxJtNxivHvhkDvyh/assets/images/optimized/rev-fdf6dd3/www.levelaccess.com/wp-content/uploads/2025/07/2025-LevelAccess_FavIcon_Midnight-RGB_512x512-new-180x180.png	site icon
+the-a11y-project	https://raw.githubusercontent.com/a11yproject/a11yproject.com/main/src/logo-512x512.png	repo file (a11yproject/a11yproject.com: src/logo-512x512.png)
+tom-tikkun-olam-makers	https://tom-prod-new.s3.eu-west-1.amazonaws.com/tom-logo-color.jpeg	share image
 toyota-welcab	skip	company logo, not the product line's own icon
 trace-research-development-center-university-of-maryland	skip	blank on light background
 un-partnership-on-the-rights-of-persons-with-disabilities-un	skip	may contain UN emblem (restricted use)
 unreal-engine-screen-reader-support	skip	publisher logo, not the engine's
+virtual-screen-reader	https://avatars.githubusercontent.com/guidepup?s=256	github org avatar (guidepup)
+voicevista	https://play-lh.googleusercontent.com/pcsb/AEecphZjMr1hmqTg_h0jZ3pPj8NPiFpCWnPLb06lHRMl3DqHqo_mBTWp_Vli-xXj_JQSYvdt_iRru48kmwzlf-2ndXi9Cm0gOEA=s256	Google Play icon (VoiceVista: Blind Navigation - Apps on Google Play (com.wjf.vvt))
 web-accessibility-udacity-ud891	skip	course platform logo
+wewalk-smart-cane	https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/b8/3f/bcb83f1e-69d6-7532-0d63-41096dc4f43f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg	App Store icon (WeWALK Navigation & Assistance — WEWALK TEKNOLOJI ANONIM SIRKETI)
+widgit-symbols	https://www.widgit.com/images/menu/widgit-logo.png	site logo image
 window-eyes	skip	current owner's logo, not the product's
+windows-mcp	https://raw.githubusercontent.com/CursorTouch/Windows-MCP/main/assets/logo.png	repo file (CursorTouch/Windows-MCP: assets/logo.png)
 ws-audiology	skip	blank on light background
 youdescribe	skip	React default icon

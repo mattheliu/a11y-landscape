@@ -18,9 +18,12 @@ Rules (conservative on purpose):
 - Icons used by 3+ unrelated sites are dropped as platform defaults.
 - Everything is rasterised to PNG (max 128 px); no third-party SVG is served.
 - icons/OVERRIDES.tsv: `slug<TAB>skip<TAB>reason` or `slug<TAB>https://...<TAB>reason`.
+  URL overrides are the item's own icon found elsewhere: its app's icon in an app store, its
+  extension's icon, or a logo file in its own repository.
 
-Usage: python3 -I scripts/fetch_icons.py <download_dir>
+Usage: python3 -I scripts/fetch_icons.py <download_dir> [--only slugs.txt]
        (download_dir must be a separate directory for untrusted downloads)
+       --only refreshes just the listed slugs and keeps every other icon and SOURCES row as it is.
 """
 import concurrent.futures as cf
 import hashlib
@@ -314,6 +317,10 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     dl = os.path.abspath(sys.argv[1])
+    only = None
+    if "--only" in sys.argv:
+        with open(sys.argv[sys.argv.index("--only") + 1], encoding="utf-8") as f:
+            only = {line.strip() for line in f if line.strip() and not line.startswith("#")}
     os.makedirs(dl, exist_ok=True)
     icons_dir = os.path.join(ROOT, "icons")
     os.makedirs(icons_dir, exist_ok=True)
@@ -350,6 +357,11 @@ def main():
             got = fetch_github(strategy.split(":", 1)[1], slug, dl)
         return slug, it, got, reason
 
+    if only is not None:
+        missing = only - {it["logo"][:-4] for _, it in items}
+        if missing:
+            sys.exit(f"--only lists unknown slugs: {sorted(missing)}")
+        items = [(c, it) for c, it in items if it["logo"][:-4] in only]
     results = []
     with cf.ThreadPoolExecutor(max_workers=8) as ex:
         for r in ex.map(work, items):
@@ -374,15 +386,32 @@ def main():
             rows.append([slug, it["name"], got["url"], got["kind"], got["size"], reason])
         else:
             rows.append([slug, it["name"], "", "", "", reason])
-    for f in os.listdir(icons_dir):
-        if f.endswith(".png") and f not in kept:
-            os.remove(os.path.join(icons_dir, f))
+    if only is not None:  # keep everything outside the list exactly as it was
+        done = {r[0] for r in rows}
+        with open(os.path.join(icons_dir, "SOURCES.tsv"), encoding="utf-8") as f:
+            old = [line.rstrip("\n").split("\t") for line in f if not line.startswith("#")][1:]
+        rows += [r for r in old if r[0] not in done]
+        kept |= {r[0] + ".png" for r in old if r[0] not in done and r[2]}
+        for slug in only - {k[:-4] for k in kept}:
+            p = os.path.join(icons_dir, slug + ".png")
+            if os.path.exists(p):
+                os.remove(p)
+    else:
+        for f in os.listdir(icons_dir):
+            if f.endswith(".png") and f not in kept:
+                os.remove(os.path.join(icons_dir, f))
     with open(os.path.join(icons_dir, "SOURCES.tsv"), "w", encoding="utf-8") as f:
         f.write("# Icons are trademarks of their owners, used only to identify the item; not covered by CC BY 4.0.\n")
         f.write("slug\tname\ticon_source\tformat\toriginal_px\tnote\n")
         for r in sorted(rows):
             f.write("\t".join(str(x).replace("\t", " ") for x in r) + "\n")
-    print(f"icons: {len(kept)} of {len(items)} items; dropped as platform defaults: {len(dropped)}")
+    if only is not None:
+        mine = [r for r in rows if r[0] in only]
+        failed = sorted(r[0] for r in mine if not r[2] and r[5] != "override: skip")
+        print(f"icons: {sum(1 for r in mine if r[2])} of {len(only)} listed fetched, {len(kept)} in total"
+              + (f"; failed (network hiccups are common, run again): {failed}" if failed else ""))
+    else:
+        print(f"icons: {len(kept)} of {len(items)} items; dropped as platform defaults: {len(dropped)}")
 
 
 if __name__ == "__main__":
