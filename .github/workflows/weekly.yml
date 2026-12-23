@@ -1,0 +1,49 @@
+# Every Monday: list entries whose wording depends on a date that has now passed, and check
+# every link. The run fails (and GitHub notifies the maintainer) only when an entry is due for
+# review; link results go to the run summary and an artifact, because many sites block scripts
+# and a red run every week would soon be ignored.
+name: Weekly review
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"  # Mondays 02:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Summary of entries due
+        run: python3 -I scripts/review_due.py --markdown >> "$GITHUB_STEP_SUMMARY"
+      - name: Fail if any entry is due
+        run: python3 -I scripts/review_due.py --fail
+
+  links:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check links
+        run: python3 -I scripts/check_urls.py > url-report.txt || true
+      - name: Summary
+        run: |
+          {
+            echo "### Links ($(head -1 url-report.txt))"
+            echo
+            echo "BLOCKED usually means the site turns scripts away (403/429); open those in a browser before changing anything."
+            echo
+            echo '```'
+            tail -n +2 url-report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: url-report
+          path: url-report.txt

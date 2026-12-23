@@ -44,12 +44,21 @@ An open-data landscape of the whole accessibility field — standards and law, p
 You need only Python 3 and Ruby (both ship with macOS; Ruby parses the YAML, with no extra libraries). No npm.
 
 ```sh
-python3 -I scripts/fetch_github_stats.py   # optional: refresh GitHub stars
+python3 -I scripts/validate_data.py        # check data.yml
 ./build.sh
 python3 -m http.server -d site 8000
+python3 -I scripts/review_due.py           # list entries whose review date (review_by) has come
+python3 -I scripts/fetch_github_stats.py   # optional: refresh GitHub stars and last-commit dates
 ```
 
-On every push to `main`, `.github/workflows/pages.yml` runs the same `./build.sh` on GitHub and publishes `site/` to GitHub Pages. The page's feedback links point to the repository's issues (`REPO` in `make_atlas.py`). After checking the data by hand, update the `CHECKED` date in that script.
+There are four workflows on GitHub Actions (`.github/workflows/`):
+
+- `pages.yml`: on every push to `main`, checks `data.yml`, runs the same `./build.sh` and publishes `site/` to GitHub Pages.
+- `checks.yml`: on every pull request and push, checks `data.yml` and the page script's syntax, and does a trial build.
+- `weekly.yml`: every Monday, lists the entries whose `review_by` date has come and fails the run if there are any, so GitHub notifies the maintainer; it also checks every link and puts the results in the run summary and an artifact. Many sites block scripts, so link problems do not fail the run.
+- `stats.yml`: on the 1st of each month, refreshes GitHub stars and the date of the last commit on each default branch, commits the file to `main` and publishes the page again. GitHub pauses scheduled workflows in a public repository after 60 days without commits; this monthly commit keeps them running.
+
+The page's feedback links point to the repository's issues (`REPO` in `make_atlas.py`). After checking the data by hand, update the `CHECKED` date in that script.
 
 ## Contributing
 
@@ -94,10 +103,10 @@ Real screen readers (VoiceOver, NVDA, Chinese screen reader apps), Firefox and S
 
 ## Known issues
 
-- Search quota ran short during collection, so some entries were only checked for a reachable homepage; entries with `status: unknown` especially need a human check. `fragments/url-report.txt` holds the latest link check (`python3 -I scripts/check_urls.py > fragments/url-report.txt`).
+- Search quota ran short during collection, so some entries were only checked for a reachable homepage; entries with `status: unknown` especially need a human check. The weekly link check results are in the run summary of Weekly review on GitHub Actions.
 - Link check: `fragments/url-report.txt` is the run of 2026-12-13. It reported 60 failures, but most were false: the local Python 3.9 (LibreSSL 2.8.3) has no TLS 1.3, and the script runs many requests at once without retrying. A one-by-one recheck with curl on 2026-12-16 left these, all still on the map: 4 really unreachable (<span lang="zh-CN">中国残疾人福利基金会</span> China Foundation for Disabled Persons with an expired certificate, GAATES 525, the Liftware shop 402, <span lang="zh-CN">阳光读屏</span> not answering); 2 unreachable from the network used for the recheck (<span lang="zh-CN">中国智力残疾人及亲友协会</span>, <span lang="zh-CN">清华大学无障碍发展研究院</span>); 8 blocking scripted requests (NFB, Gallaudet, WASLI, WFDB, Smith-Kettlewell, Uber WAV, the MIIT age-friendly evaluation, Canada's Enabling Accessibility Fund). Another 24 URLs still return 403/429, most likely bot blocking, and need a check in a browser. Rico and the IAAP certifications now use their new addresses.
 - Not listed: Enable Ventures (official site could not be verified), AbleData (closed in 2020; the original site is gone), and the other unverified entries named in the fragment reports.
-- GitHub stars are accurate only as of the day `fragments/github-stats.tsv` was fetched; of 166 repositories, 26 have had no push for over a year and 5 are archived.
+- GitHub stars are accurate only as of the day `fragments/github-stats.tsv` was fetched; of 166 repositories, 30 have had no new commit on their default branch for over a year and 5 are archived (2026-12-23); the file is refreshed on the 1st of each month.
 - The overview's icons are only 16–30px, too small for detail; it is for seeing the overall distribution. Relying on the WCAG 2.5.8 "equivalent" exception for that step is our judgement, and an auditor may disagree. Entries without an icon show an acronym; long ones (such as WCAG2ICT or A11yJSON) are only 5–8px at the default size, so zoom in or use the name tooltip.
 - The layout is computed by the script for each window: changing the icon size takes about 0.1–0.4 seconds and the first overview about 1–1.5 seconds (measured on an ordinary laptop; cached per window size after that). The map repacks when the side panel opens or closes and when the window is resized.
 

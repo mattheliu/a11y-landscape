@@ -175,7 +175,7 @@
           homepage_url: "https://headlessui.com/"
           repo_url: "https://github.com/tailwindlabs/headlessui"
           project: "open-source"
-          description: "Tailwind Labs 开源的无样式无障碍组件（React 与 Vue），配合 Tailwind CSS 使用；最近推送为 2026-04 / Unstyled, accessible UI components for React and Vue from Tailwind Labs, designed for Tailwind CSS; last push April 2026."
+          description: "Tailwind Labs 开源的无样式无障碍组件（React 与 Vue），配合 Tailwind CSS 使用 / Unstyled, accessible UI components for React and Vue from Tailwind Labs, designed for Tailwind CSS."
           extra:
             summary_tags: "视障, blind, 肢体, mobility, React, Vue, web"
             annotations:
@@ -218,12 +218,13 @@
               kind: "project"
               region: "US"
               status: "active"
+              review_by: "2027-06-30"
               source: "https://blog.angular.dev/announcing-angular-v21-57946c34f14b"
         - name: "Reach UI"
           homepage_url: "https://reacttraining.com/reach-ui/"
           repo_url: "https://github.com/reach/reach-ui"
           project: "archived"
-          description: "早期以无障碍为核心的 React 组件库；README 声明已不再维护，最后推送为 2025-02 / Early accessibility-first React component library; its README states it is no longer maintained (last push February 2025)."
+          description: "早期以无障碍为核心的 React 组件库；README 声明已不再维护 / Early accessibility-first React component library; its README states it is no longer maintained."
           extra:
             summary_tags: "视障, blind, 肢体, mobility, React, web"
             annotations:
@@ -389,7 +390,7 @@
           homepage_url: "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y"
           repo_url: "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y"
           project: "open-source"
-          description: "对 JSX 元素做静态无障碍检查的 ESLint 插件，React 项目中常用；最近推送为 2026-01 / ESLint plugin for static accessibility checks on JSX elements, widely used in React projects; last push January 2026."
+          description: "对 JSX 元素做静态无障碍检查的 ESLint 插件，React 项目中常用 / ESLint plugin for static accessibility checks on JSX elements, widely used in React projects."
           extra:
             summary_tags: "通用, cross-disability, React, JSX, lint"
             annotations:
@@ -445,7 +446,7 @@
           homepage_url: "https://github.com/YozhikM/stylelint-a11y"
           repo_url: "https://github.com/YozhikM/stylelint-a11y"
           project: "open-source"
-          description: "检查 CSS 无障碍问题的 Stylelint 插件，如缺少 reduced-motion 查询或移除焦点轮廓；最近推送为 2023-10 / Stylelint plugin for CSS accessibility issues such as missing reduced-motion queries or removed focus outlines; last push October 2023."
+          description: "检查 CSS 无障碍问题的 Stylelint 插件，如缺少 reduced-motion 查询或移除焦点轮廓 / Stylelint plugin for CSS accessibility issues such as missing reduced-motion queries or removed focus outlines."
           extra:
             summary_tags: "低视力, low vision, 认知, cognitive, CSS, lint"
             annotations:
@@ -457,7 +458,7 @@
           homepage_url: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
           repo_url: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
           project: "open-source"
-          description: "检查 React Native 组件无障碍属性的 ESLint 插件；最近推送为 2024-11 / ESLint plugin that checks accessibility props in React Native components; last push November 2024."
+          description: "检查 React Native 组件无障碍属性的 ESLint 插件 / ESLint plugin that checks accessibility props in React Native components."
           extra:
             summary_tags: "视障, blind, React Native, iOS, Android, lint"
             annotations:
@@ -613,7 +614,7 @@
           homepage_url: "https://squizlabs.github.io/HTML_CodeSniffer/"
           repo_url: "https://github.com/squizlabs/HTML_CodeSniffer"
           project: "open-source"
-          description: "Squiz 开源的 JavaScript 无障碍检查脚本与书签工具，也是 Pa11y 的运行器之一；最近推送为 2024-01 / Squiz's open-source JavaScript accessibility checker and bookmarklet, also one of Pa11y's runners; last push January 2024."
+          description: "Squiz 开源的 JavaScript 无障碍检查脚本与书签工具，也是 Pa11y 的运行器之一 / Squiz's open-source JavaScript accessibility checker and bookmarklet, also one of Pa11y's runners."
           extra:
             summary_tags: "通用, cross-disability, web, bookmarklet"
             annotations:
@@ -746,6 +747,7 @@
               kind: "project"
               region: "US"
               status: "active"
+              review_by: "2027-03-31"
               source: "https://github.com/github/accessibility-scanner"
         - name: "Storybook Accessibility addon"
           homepage_url: "https://storybook.js.org/docs/writing-tests/accessibility-testing"
@@ -795,6 +797,7 @@
               kind: "standard"
               region: "global"
               status: "active"
+              review_by: "2027-03-31"
               source: "https://w3c.github.io/at-driver/"
         - name: "Guidepup"
           homepage_url: "https://www.guidepup.dev/"
@@ -866,7 +869,7 @@
           homepage_url: "https://github.com/google/Accessibility-Test-Framework-for-Android"
           repo_url: "https://github.com/google/Accessibility-Test-Framework-for-Android"
           project: "open-source"
-          description: "Google 开源的 Android 无障碍检查库，Accessibility Scanner、Espresso 检查与 Play 预发布报告均基于它；最近推送 2024-04 / Google's open-source Android check library behind Accessibility Scanner, Espresso checks and Play pre-launch reports; last push April 2024."
+          description: "Google 开源的 Android 无障碍检查库，Accessibility Scanner、Espresso 检查与 Play 预发布报告均基于它 / Google's open-source Android check library behind Accessibility Scanner, Espresso checks and Play pre-launch reports."
           extra:
             summary_tags: "视障, blind, 低视力, low vision, Android"
             annotations:
@@ -908,7 +911,7 @@
           homepage_url: "https://github.com/google/GTXiLib"
           repo_url: "https://github.com/google/GTXiLib"
           project: "archived"
-          description: "Google 的 iOS 无障碍测试工具包（Google Toolbox for Accessibility），可在 XCTest 中运行检查；仓库已归档，最后推送 2024-04 / Google Toolbox for Accessibility for iOS, running accessibility checks in XCTest; the repository is archived, last pushed April 2024."
+          description: "Google 的 iOS 无障碍测试工具包（Google Toolbox for Accessibility），可在 XCTest 中运行检查；仓库已归档 / Google Toolbox for Accessibility for iOS, running accessibility checks in XCTest; the repository is archived."
           extra:
             summary_tags: "视障, blind, iOS, UI test"
             annotations:
@@ -1008,6 +1011,7 @@
               kind: "service"
               region: "US"
               status: "active"
+              review_by: "2027-03-01"
               source: "https://knowbility.org/"
         - name: "Applause 无障碍测试 Applause Accessibility Testing"
           homepage_url: "https://www.applause.com/accessibility-testing/"
@@ -1083,6 +1087,7 @@
               kind: "standard"
               region: "FR"
               status: "active"
+              review_by: "2027-03-31"
               source: "https://accessibilite.numerique.gouv.fr/"
           second_path: ["标准与法规 Standards & Law / 数字标准 Digital Standards"]
         - name: "BIK BITV-Test"
@@ -1948,7 +1953,7 @@
         - name: "OpenACR"
           homepage_url: "https://gsa.github.io/openacr/"
           repo_url: "https://github.com/GSA/openacr"
-          description: "美国 GSA 维护的机器可读无障碍符合性报告格式与编辑器；主分支最近一次提交为 2024-03-12 / Machine-readable Accessibility Conformance Report format and editor maintained by U.S. GSA; the latest commit on its main branch dates from 12 March 2024."
+          description: "美国 GSA 维护的机器可读无障碍符合性报告格式与编辑器 / Machine-readable Accessibility Conformance Report format and editor maintained by U.S. GSA."
           extra:
             specification: true
             summary_tags: "通用, cross-disability, procurement, machine-readable"

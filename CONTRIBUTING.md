@@ -32,6 +32,7 @@
       region: "global"             # global | CN | US | EU | UK | JP | ……
       status: "active"             # active | archived | ending | unknown
       source: "https://..."        # 用来核实的链接
+      review_by: "2027-03-31"      # 可选：说明里写了会过期的事时，该回来复核的日期
 ```
 
 写法：
@@ -40,6 +41,7 @@
 - **名称两种语言都要有**：中国的机构和产品写成“中文名 English name”，用对方自己用的英文名；没有官方英文名的，写一个平实的英文意译，让英文读者也能看懂每个图标。
 - **描述先写中文，再写 ` / ` 和英文**，合计约 220 字符以内，事实为主、保持中立，不写宣传语。有争议的产品（例如叠加插件）要写明争议和出处。
 - 已停止的条目也欢迎收录（它们说明生态有多脆弱）：`project` 和 `status` 都写 `archived`，并在描述里写明何时停止。
+- 说明里写了还没发生的事（“预计 2027 年初正式通过”“2027 年 1 月 22–24 日举行”），就加 `review_by`：事情发生之后、该回来改说明的那一天。每周一的自动检查会列出到期的条目；改完说明后，把日期往后挪，或者在说明不再依赖日期时删掉它。
 - 一个条目明显同时属于另一个子类时，加 `second_path: ["大类名 / 子类名"]`。
 - 图标（可选）：`python3 -I scripts/fetch_icons.py <单独的下载目录>` 抓取条目自己的网站图标或 GitHub 组织头像，存到 `icons/`。共用域名上的子页面、托管平台、个人 GitHub 账号、政府与政府间机构、法律、标准和缺口都不取图标。抓完要人工看一遍，不合适的写进 `icons/OVERRIDES.tsv`（`slug<TAB>skip<TAB>原因`，或 `slug<TAB>图标网址<TAB>原因`）。图标归各自所有者所有，不在 CC BY 4.0 范围内。
 
@@ -59,12 +61,14 @@
 ## 构建与检查
 
 ```sh
+python3 -I scripts/validate_data.py # 检查 data.yml：必填项、取值、两种语言、日期
 ./build.sh                          # 生成 site/
 python3 -m http.server -d site 8000 # 本地预览
+python3 -I scripts/review_due.py    # 列出到了 review_by 日期的条目
 python3 -I scripts/check_urls.py    # 可选：检查链接
 ```
 
-只需要 Python 3 和 Ruby，不需要 npm。推送到 `main` 后，GitHub Actions 会用同一个 `./build.sh` 重新发布页面。
+只需要 Python 3 和 Ruby，不需要 npm。每个 PR 都会在 GitHub Actions 上自动跑 `validate_data.py`、页面脚本的语法检查和 `./build.sh`，不通过时 PR 上会显示原因。推送到 `main` 后，GitHub Actions 会用同一个 `./build.sh` 重新发布页面。
 
 ## 文档的语言
 

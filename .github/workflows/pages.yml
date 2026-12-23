@@ -24,6 +24,7 @@ jobs:
         run: |
           python3 --version
           ruby --version
+          python3 -I scripts/validate_data.py
           ./build.sh
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

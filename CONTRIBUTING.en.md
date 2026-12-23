@@ -30,6 +30,7 @@ The data is in `data.yml` (CC BY 4.0). Add or edit entries under the right subca
       region: "global"             # global | CN | US | EU | UK | JP | ...
       status: "active"             # active | archived | ending | unknown
       source: "https://..."        # the link you used to verify it
+      review_by: "2027-03-31"      # optional: when to check again, if the description mentions something that will date
 ```
 
 How to write an entry:
@@ -38,6 +39,7 @@ How to write an entry:
 - **Names in both languages**: write Chinese organisations and products as "中文名 English name", using the English name they use themselves. If there is no official English name, add a plain descriptive English rendering, so English readers can read every tile.
 - **Descriptions: Chinese first, then ` / `, then English**, under about 220 characters in total, factual and neutral, with no marketing. For contested products (overlays, for example), state the controversy neutrally with a source.
 - Discontinued entries are welcome (they show how fragile the ecosystem is): set both `project` and `status` to `archived`, and say in the description when it ended.
+- If the description mentions something that has not happened yet ("due to become official in early 2027", "runs 22–24 Jan 2027"), add `review_by`: the day after it happens, when the description should be updated. A check every Monday lists the entries that are due; after updating the description, move the date on, or remove it once the wording no longer depends on a date.
 - If an entry clearly belongs in another subcategory too, add `second_path: ["Category name / Subcategory name"]`.
 - Icons (optional): `python3 -I scripts/fetch_icons.py <a separate download folder>` fetches an entry's own site icon or GitHub organisation avatar into `icons/`. Pages on shared domains, hosting platforms, personal GitHub accounts, government and intergovernmental bodies, laws, standards and gaps get no icon. Check the results by eye and record unsuitable ones in `icons/OVERRIDES.tsv` (`slug<TAB>skip<TAB>reason`, or `slug<TAB>icon URL<TAB>reason`). Icons belong to their owners and are not covered by CC BY 4.0.
 
@@ -57,12 +59,14 @@ If you can, go through the change with the keyboard, then listen to it with a sc
 ## Build and check
 
 ```sh
+python3 -I scripts/validate_data.py # checks data.yml: required fields, values, both languages, dates
 ./build.sh                          # builds site/
 python3 -m http.server -d site 8000 # local preview
+python3 -I scripts/review_due.py    # lists entries whose review_by date has come
 python3 -I scripts/check_urls.py    # optional: check links
 ```
 
-You need only Python 3 and Ruby; no npm. After a push to `main`, GitHub Actions republishes the page with the same `./build.sh`.
+You need only Python 3 and Ruby; no npm. Every pull request runs `validate_data.py`, a syntax check of the page script and `./build.sh` on GitHub Actions, and the pull request shows why if one fails. After a push to `main`, GitHub Actions republishes the page with the same `./build.sh`.
 
 ## Languages of the documents
 

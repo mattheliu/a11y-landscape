@@ -1,0 +1,45 @@
+# On the 1st of each month: refresh GitHub stars and last-commit dates
+# (fragments/github-stats.tsv), commit the file to main, and publish the page again.
+# A push made with the workflow's own token does not start other workflows, so this one
+# starts the Pages workflow itself.
+name: Monthly GitHub stats
+
+on:
+  schedule:
+    - cron: "23 3 1 * *"  # 1st of the month, 03:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write  # commit fragments/github-stats.tsv
+  actions: write   # start the Pages workflow
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch stats
+        run: python3 -I scripts/fetch_github_stats.py
+      - name: Check data and build
+        run: |
+          python3 -I scripts/validate_data.py
+          ./build.sh
+      - name: Commit and publish
+        run: |
+          if git diff --quiet -- fragments/github-stats.tsv; then
+            echo "No change." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fragments/github-stats.tsv
+          git commit -m "Monthly GitHub stats: stars and last-commit dates ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main
+          echo "Committed fragments/github-stats.tsv and started the Pages workflow." >> "$GITHUB_STEP_SUMMARY"

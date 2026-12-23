@@ -164,7 +164,7 @@ def load_github_stats():
 
 def oss_size(slug, stat, today):
     """Big only if the entry is the repository itself (not one feature of a bigger project),
-    the repository says it is about accessibility, it was pushed to in the last 12 months
+    the repository says it is about accessibility, its default branch had a commit in the last 12 months
     and it has at least BIG_STARS stars."""
     if not stat:
         return False
@@ -172,8 +172,8 @@ def oss_size(slug, stat, today):
     repo = stat["repo"].split("/")[1]
     same = norm(repo) in norm(slug) and len(norm(slug)) <= len(norm(repo)) + 3
     about = bool(A11Y_RE.search(stat.get("topics", "") + " " + stat.get("description", "")))
-    pushed = stat.get("pushed_at") or ""
-    active = bool(pushed) and (today - datetime.date.fromisoformat(pushed)).days <= 365
+    last = stat.get("last_commit") or ""
+    active = bool(last) and (today - datetime.date.fromisoformat(last)).days <= 365
     return same and about and active and int(stat["stars"]) >= BIG_STARS
 
 
@@ -252,8 +252,8 @@ def main():
     _, group_of = read_taxonomy()
     group_of[GAPS_CATEGORY] = GAPS_CATEGORY
     stats = load_github_stats()
-    today = datetime.date.fromisoformat(CHECKED)
     stats_date = max((r.get("fetched") or "" for r in stats.values()), default="")
+    today = datetime.date.fromisoformat(stats_date or CHECKED)  # "last 12 months" counts back from when the stats were read
 
     zones = []  # [(zone_name, [category dicts])]
     for c in data["categories"]:
@@ -350,8 +350,8 @@ def main():
                         czh, cen = CORNER[corner]
                         facts.append(("基石 <span lang=\"en\">Cornerstone</span>", f'{esc(czh)} <span lang="en">{esc(cen)}</span>'))
                     if stat:
-                        pushed = stat.get("pushed_at") or "?"
-                        facts.append(("GitHub", f'<span lang="en">{int(stat["stars"]):,} stars, last push {esc(pushed)}'
+                        last = stat.get("last_commit") or "?"
+                        facts.append(("GitHub", f'<span lang="en">{int(stat["stars"]):,} stars, last commit {esc(last)}'
                                                 f'{", archived" if stat.get("archived") else ""} (checked {esc(stat["fetched"])})</span>'))
                     links = [f'<a class="btn" href="{esc(it["homepage_url"])}">'
                              f'{"查看证据" if gap_cat else "官网"} <span lang="en">{"Evidence" if gap_cat else "Website"}</span>'
@@ -391,6 +391,7 @@ def main():
                         "open_source": "yes" if "open-source" in st else "", "status": a.get("status", ""),
                         "kind": a.get("kind", ""), "region": region, "serves": " ".join(who),
                         "description_zh": zh, "description_en": en, "evidence": a.get("source", ""),
+                        "review_by": a.get("review_by", ""),  # wording depends on an event; re-check after this date
                     })
 
     # ---- the map: zone > band > category > subcategory > tiles -----------------------------
@@ -622,6 +623,11 @@ def main():
                    "entries": rows_csv}, f, ensure_ascii=False, indent=1)
     print(f"site: {total} entries ({n_big['corner']} cornerstone + {n_big['oss']} open-source big tiles), "
           f"{empty_cells} empty cells, {len(icons_used)} icons -> {out_dir}")
+    due = sorted((r["review_by"], r["name"]) for r in rows_csv if r["review_by"] and r["review_by"] <= datetime.date.today().isoformat())
+    if due:
+        print(f"note: {len(due)} entries are due to be checked again (python3 -I scripts/review_due.py):")
+        for when, name in due:
+            print(f"  {when}  {name}")
 
 
 TEMPLATE = """<!doctype html>

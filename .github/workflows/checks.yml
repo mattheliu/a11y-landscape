@@ -1,0 +1,28 @@
+# On every pull request and every push to main: check data.yml, check the page script's syntax
+# and build the page with the same ./build.sh used locally. Nothing is published here.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check data.yml
+        run: python3 -I scripts/validate_data.py
+      - name: Check the page script's syntax
+        run: node --check web/atlas.js
+      - name: Build site/
+        run: ./build.sh
+      - name: Entries due to be checked again (information only)
+        run: python3 -I scripts/review_due.py --markdown >> "$GITHUB_STEP_SUMMARY"
