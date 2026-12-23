@@ -60,7 +60,6 @@
     // only the coverage grid scrolls inside the frame, so only there does the frame take focus (arrow keys scroll it)
     if (v === 'cover') viewport.tabIndex = 0; else viewport.removeAttribute('tabindex');
     viewport.setAttribute('aria-label', FRAME[v] || FRAME.map);
-    if (v === 'map') viewport.setAttribute('aria-describedby', 'howto'); else viewport.removeAttribute('aria-describedby');
     if (v === 'map' && !drilled && stale) refit(); else applyZoom();
     try { localStorage.setItem(VIEW_KEY, v); } catch (e) { /* storage blocked */ }
     sync();

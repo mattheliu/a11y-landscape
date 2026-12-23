@@ -217,9 +217,9 @@ kbd { font: inherit; font-weight: 600; color: var(--ink); padding: 0 .3em; borde
 /* the coverage grid is wider than a phone, and than the page beside the side panel: it scrolls inside its frame
    both ways, at most a window tall, with its column and row headers held in place, so the page never scrolls
    sideways and no column hides under the panel */
-.js:has(#v-cover:checked) .viewport { max-height: max(24rem, calc(100svh - 4rem)); overflow: auto; }
+.js:has(#v-cover:checked) .viewport { max-height: max(10rem, calc(100svh - 2rem)); overflow: auto; }
 /* keep a focused cell clear of the sticky column headers and row names (WCAG 2.4.11) */
-.js:has(#v-cover:checked) .viewport { scroll-padding: 3.75rem 0 0 12.75rem; }
+.js:has(#v-cover:checked) .viewport { scroll-padding: 3.75rem 0 0 12.75rem; scroll-padding: 3.75rem 0 0 calc(clamp(7.5rem, 30cqi, 12.5rem) + .25rem); }
 /* used for a moment while the script measures how wide each label is on one line */
 .canvas.is-measure h5, .canvas.is-measure .cat-head { width: max-content; flex-wrap: nowrap; white-space: nowrap; }
 .canvas.is-measure .zone-h { align-self: flex-start; }
@@ -482,7 +482,7 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
   padding: .6rem .5rem .5rem; text-align: start; vertical-align: bottom; font-weight: 600;
   border-bottom: 2px solid var(--ink); line-height: 1.25;
 }
-.matrix .corner { width: 12.5rem; left: 0; z-index: 3; }
+.matrix .corner { width: 12.5rem; width: clamp(7.5rem, 30cqi, 12.5rem); left: 0; z-index: 3; }
 .matrix thead th.tot, .matrix td.tot { width: 4.25rem; text-align: end; }
 .cz { display: block; font-size: .9375rem; }
 .ce { display: block; font-weight: 400; font-size: .75rem; color: var(--muted); }
@@ -552,7 +552,11 @@ button.cell:hover { background: var(--hover); }
 @media (max-width: 47.99em) {
   .drawer { inset: auto 0 0 0; width: 100vw; height: auto; max-height: 88svh; border-left: 0; border-top: 1px solid var(--ink); border-radius: 10px 10px 0 0; }
 }
+@media (max-width: 47.99em) and (max-height: 30em) {
+  .drawer { max-height: 100svh; border-radius: 0; }
+}
 .dw-bar { position: sticky; top: 0; z-index: 1; display: flex; gap: .5rem; padding: .6rem .9rem; background: var(--board); border-bottom: 1px solid var(--rule); }
+@media (max-height: 30em) { .dw-bar { padding-block: .25rem; } }
 .dw-close { margin-left: auto; }
 .dw-back { min-width: 0; }
 .dw-head { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; padding: 1rem 1.1rem .75rem; }
@@ -598,6 +602,13 @@ button.cell:hover { background: var(--hover); }
 }
 
 /* ---------- Windows high contrast and other forced colours ---------- */
+/* asked for more contrast: dividers and hatching reach 3:1 against the board (light 3.4 / 3.0, dark 3.7 / 3.4) */
+@media (prefers-contrast: more) {
+  :root { --rule: #7D8D99; --hatch: #8796A1; }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root { --rule: #667986; --hatch: #5F7280; }
+}
 @media (forced-colors: active) {
   .d, .legend .sw, .k { forced-color-adjust: none; }
   .d { background: CanvasText; }
@@ -609,6 +620,7 @@ button.cell:hover { background: var(--hover); }
   .k-g, .k-o { background: Canvas; }
   .cell.is-sel, .t.is-sel .tile { forced-color-adjust: none; background: Highlight; color: HighlightText; }
   .cell.is-sel .d { background: HighlightText; }
+  .t.is-sel .tile :is(.n2, .state, .why) { color: HighlightText; border-color: HighlightText; }
   .ic-img { forced-color-adjust: none; }
   .tile { border-color: CanvasText; }
   .ic-gap::before, .tag, .state, .is-gap .tile { border-color: CanvasText; }

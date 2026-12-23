@@ -421,7 +421,7 @@ def main():
         if alias == "gaps":
             continue
         zid = f"z-{alias}"
-        sec = [f'<section class="zone zone-{alias}" aria-labelledby="{zid}" data-zone="{alias}">',
+        sec = [f'<section class="zone zone-{alias}" data-zone="{alias}">',  # no name: 66 named sections flooded the landmark list
                f'<h3 id="{zid}" class="zone-h">{esc(zzh)} <span lang="en">{esc(zen)}</span></h3><div class="bands">']
         opts, open_band = [], None
         for c in cats:
@@ -438,7 +438,7 @@ def main():
             skip_to = flat_ids[nxt] if nxt < len(flat_ids) else "map-end"
             scope, keygaps = split_guide((guide_by_cat.get(c["name"]) or {}).get("content", ""))
             cw = sum(sub_w[(c["name"], s["name"])] for s in c["subcategories"])
-            sec.append(f'<section class="cat" aria-labelledby="{cid}" data-cat="{cid}" style="--w:{cw}">')
+            sec.append(f'<section class="cat" data-cat="{cid}" style="--w:{cw}">')
             sec.append(f'<div class="cat-head"><h4 id="{cid}" tabindex="-1">{name_two(c["name"])}</h4>'
                        f'<p class="cat-count" data-n="{n_cat}">{n_cat}<span class="vh"> 个条目 <span lang="en">entries</span></span></p>'
                        f'<button type="button" class="zoom" data-cat="{cid}" hidden><span class="zoom-in">放大</span>'
@@ -460,7 +460,7 @@ def main():
                 tiles = sorted(by_place.get((c["name"], s["name"]), []), key=lambda x: (x[0], not x[1]))  # big first, gaps last
                 area = sum(4 if big else 1 for _, big, _ in tiles)
                 cols = max(2, min(12, round((area * 1.4) ** .5)))  # width hint when a category is zoomed in
-                sec.append(f'<section class="sub" aria-labelledby="{sid}" '
+                sec.append(f'<section class="sub" '
                            f'style="--w:{sub_w[(c["name"], s["name"])]};--c:{cols}">')
                 sec.append(f'<h5 id="{sid}">{name_two(s["name"])} <span class="sub-count" data-n="{len(tiles)}">{len(tiles)}</span></h5>')
                 sec.append('<ul class="tiles" role="list">' + "".join(h for _, _, h in tiles) + "</ul></section>")
@@ -687,10 +687,10 @@ TEMPLATE = """<!doctype html>
 <div><input id="v-list" name="view" type="radio" value="list"><label for="v-list">列表 <span lang="en">List</span></label></div>
 </fieldset>
 <p id="status" class="status" role="status" aria-live="polite">共 {n_listed} 个条目，另有 {n_gaps} 处缺口。<span lang="en">{n_listed} entries, plus {n_gaps} gaps.</span></p>
-<div class="zoomer" role="group" aria-label="图标大小 Icon size" hidden>
-<button type="button" class="zbtn" id="z-out" aria-label="图标变小 Smaller icons"><span aria-hidden="true">−</span></button>
+<div class="zoomer" role="group" aria-label="图标大小 Icon size" aria-describedby="howto" hidden>
+<button type="button" class="zbtn" id="z-out"><span aria-hidden="true">−</span><span class="vh">图标变小 <span lang="en">Smaller icons</span></span></button>
 <button type="button" class="zbtn zfit" id="z-fit">一屏总览 <span lang="en">Fit to screen</span></button>
-<button type="button" class="zbtn" id="z-in" aria-label="图标变大 Bigger icons"><span aria-hidden="true">+</span></button>
+<button type="button" class="zbtn" id="z-in"><span aria-hidden="true">+</span><span class="vh">图标变大 <span lang="en">Bigger icons</span></span></button>
 </div>
 </div>
 <p class="nojs-note">筛选、缩放和详情需要 JavaScript。现在每个图标链接到条目的官网；选“列表”可以看到每个条目的说明，也可以下载 <a href="data/entries.csv" download>CSV</a>。<span lang="en">Filtering, zoom and details need JavaScript. Each icon links to the entry's website; choose List to read every description, or download the CSV.</span></p>
@@ -719,7 +719,7 @@ TEMPLATE = """<!doctype html>
 <div class="drill-step"><button type="button" class="btn btn-quiet" id="drill-prev">上一类 <span lang="en">Previous</span></button>
 <button type="button" class="btn btn-quiet" id="drill-next">下一类 <span lang="en">Next</span></button></div>
 </div>
-<div class="viewport" id="viewport" role="region" aria-label="全景图画布 Map canvas" aria-describedby="howto" tabindex="0">
+<div class="viewport" id="viewport" role="region" aria-label="全景图画布 Map canvas" tabindex="0">
 <div class="canvas" id="canvas" data-z="l" data-units="{map_units}" style="--u:96px">
 {wall}
 </div>
