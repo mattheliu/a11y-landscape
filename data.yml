@@ -1469,9 +1469,9 @@ categories:
                 status: "active"
                 source: "https://jieshuo.ltd/"
           - name: "阳光读屏 Sunshine Screen Reader"
-            homepage_url: "http://www.mwyg123.com/"
+            homepage_url: "https://www.cbp.org.cn/"
             logo: "sunshine-screen-reader.svg"
-            description: "中国盲文出版社开发的 Windows 读屏软件；其专业版是盲文编辑器，用于残联、盲校等印制盲文文件。/ Windows screen reader developed by China Braille Press; its Professional edition is a braille editor used by disability federations and schools for the blind."
+            description: "中国盲文出版社开发的 Windows 读屏软件；其专业版是盲文编辑器，用于残联、盲校等印制盲文文件；产品网站 mwyg123.com 的域名 2026-12 已过期，现状待核。/ Windows screen reader developed by China Braille Press; its Professional edition is a braille editor used by disability federations and schools for the blind. Its product site's domain (mwyg123.com) had expired by Dec 2026; its current state is unclear."
             second_path:
               - "辅助技术软件 Assistive Software / 盲文软件 Braille Software"
             extra:
@@ -1479,7 +1479,8 @@ categories:
               annotations:
                 kind: "product"
                 region: "CN"
-                status: "active"
+                status: "unknown"
+                review_by: "2027-01-31"
                 source: "http://www.downcc.com/soft/113429.html"
       - name: "放大与低视力 Magnification & Low Vision"
         items:
@@ -6370,9 +6371,9 @@ categories:
                 status: "active"
                 source: "https://www.kinovarobotics.com/product/jaco"
           - name: "Liftware"
-            homepage_url: "https://store.liftware.com/"
+            homepage_url: "https://en.wikipedia.org/wiki/Liftware"
             logo: "liftware.svg"
-            description: "Verily（Alphabet）的防抖勺与自平衡餐具；Verily 2025 年关闭医疗器械项目后，2026 年套装售罄、加拿大停售，未正式宣布停产。/ Tremor-stabilizing utensils from Verily (Alphabet); after Verily shut its device program in 2025, kits sold out in 2026; no formal end notice."
+            description: "Verily（Alphabet）的防抖勺与自平衡餐具；Verily 2025 年关闭医疗器械项目后，2026 年套装售罄、加拿大停售，官网和网店到 2026-12 已打不开；未正式宣布停产。/ Tremor-stabilizing utensils from Verily (Alphabet); after Verily shut its device program in 2025, kits sold out in 2026 and its website and shop stopped loading by Dec 2026; no formal end notice."
             extra:
               summary_tags: "肢体, 老年, tremor, Parkinson's, feeding"
               annotations:
@@ -7067,17 +7068,16 @@ categories:
                 status: "active"
                 source: "https://g3ict.org/"
           - name: "GAATES (Global Alliance on Accessible Technologies and Environments)"
-            homepage_url: "https://gaates.org/"
+            homepage_url: "https://en.wikipedia.org/wiki/Global_Alliance_on_Accessible_Technologies_and_Environments"
             logo: "gaates-global-alliance-on-accessible-technologies-and-enviro.svg"
-            description: "2007 年在加拿大注册的国际非营利组织，推动建成环境与 ICT 无障碍；2026-12 官网返回 SSL 错误，状态待核。/ Canada-registered international non-profit (2007) promoting accessible built environments and ICT; site returned an SSL error in Dec 2026."
+            description: "2007 年在加拿大注册的国际非营利组织，推动建成环境与 ICT 无障碍；2019 年 4 月起活动转到 G3ict 名下，原官网 gaates.org 已打不开。/ Canada-registered international non-profit (2007) promoting accessible built environments and ICT; since April 2019 its work has run under G3ict, and its own site, gaates.org, no longer loads."
             extra:
               summary_tags: "通用, cross-disability, built environment, ICT, Canada, global"
               annotations:
                 kind: "org"
                 region: "global"
                 status: "unknown"
-                review_by: "2027-01-31"
-                source: "https://en.wikipedia.org/wiki/Global_Alliance_on_Accessible_Technologies_and_Environments"
+                source: "https://g3ict.org/about-us/our-story"
           - name: "Global Alliance of Assistive Technology Organizations (GAATO)"
             homepage_url: "https://www.gaato.org/"
             logo: "global-alliance-of-assistive-technology-organizations-gaato.svg"
@@ -8365,14 +8365,15 @@ categories:
           - name: "清华大学无障碍发展研究院 Institute for Accessibility Development, Tsinghua University"
             homepage_url: "https://www.adi.tsinghua.edu.cn/"
             logo: "item-10.svg"
-            description: "清华大学与中国残联共建的研究机构，从事无障碍国情、政策、标准与技术研究，参与北京冬奥无障碍指南等项目。/ Institute co-founded by Tsinghua University and the CDPF researching accessibility policy, standards and technology; worked on the Beijing 2022 accessibility guide."
+            description: "清华大学与中国残联共建的研究机构，从事无障碍国情、政策、标准与技术研究，参与北京冬奥无障碍指南等项目；2026-12 起官网域名无法解析。/ Institute co-founded by Tsinghua University and the CDPF researching accessibility policy, standards and technology; worked on the Beijing 2022 accessibility guide. Its website's domain stopped resolving in Dec 2026."
             extra:
               summary_tags: "通用, cross-disability, policy, standards, research, China"
               annotations:
                 kind: "org"
                 region: "CN"
                 status: "active"
-                source: "https://www.adi.tsinghua.edu.cn/info/xwdt_sxdt/21116"
+                review_by: "2027-01-31"
+                source: "https://www.tsinghua.edu.cn/info/1764/71877.htm"
       - name: "教育与认证 Education & Certification"
         items:
           - name: "Deque University"
@@ -8618,7 +8619,7 @@ categories:
                 status: "unknown"
                 source: "https://unprpd.org/"
           - name: "中国残疾人福利基金会 China Foundation for Disabled Persons (CFDP)"
-            homepage_url: "https://www.cfdp.org.cn/"
+            homepage_url: "https://www.cfdp.org/"
             logo: "china-foundation-for-disabled-persons-cfdp.svg"
             description: "1984 年成立的全国性公募基金会，开展助残公益项目，设有无障碍建设类项目。/ National public foundation founded in 1984 that runs charitable programs for disabled people, including accessibility construction projects."
             extra:
@@ -8627,7 +8628,7 @@ categories:
                 kind: "fund"
                 region: "CN"
                 status: "active"
-                source: "https://www.cfdp.org.cn/gywuzhangailei.html"
+                source: "https://www.cfdp.org/gywuzhangailei.html"
       - name: "投资与加速器 Investors & Accelerators"
         items:
           - name: "Adaptation Ventures"

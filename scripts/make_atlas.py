@@ -353,8 +353,11 @@ def main():
                         last = stat.get("last_commit") or "?"
                         facts.append(("GitHub", f'<span lang="en">{int(stat["stars"]):,} stars, last commit {esc(last)}'
                                                 f'{", archived" if stat.get("archived") else ""} (checked {esc(stat["fetched"])})</span>'))
+                    # entries whose own site is gone link to their Wikipedia article; say so on the button
+                    lzh, len_ = (("查看证据", "Evidence") if gap_cat else
+                                 ("维基百科", "Wikipedia") if ".wikipedia.org/" in it["homepage_url"] else ("官网", "Website"))
                     links = [f'<a class="btn" href="{esc(it["homepage_url"])}">'
-                             f'{"查看证据" if gap_cat else "官网"} <span lang="en">{"Evidence" if gap_cat else "Website"}</span>'
+                             f'{lzh} <span lang="en">{len_}</span>'
                              f'<span class="vh">：{esc(it["name"])}</span></a>']
                     if it.get("repo_url") and it["repo_url"] != it["homepage_url"]:
                         links.append(f'<a class="btn btn-quiet" href="{esc(it["repo_url"])}">源代码 <span lang="en">Source code</span>'

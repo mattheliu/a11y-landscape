@@ -189,15 +189,16 @@
               status: "active"
               source: "http://www.bjbyhd.com/"
         - name: "阳光读屏 Sunshine Screen Reader"
-          homepage_url: "http://www.mwyg123.com/"
-          description: "中国盲文出版社开发的 Windows 读屏软件；其专业版是盲文编辑器，用于残联、盲校等印制盲文文件。/ Windows screen reader developed by China Braille Press; its Professional edition is a braille editor used by disability federations and schools for the blind."
+          homepage_url: "https://www.cbp.org.cn/"
+          description: "中国盲文出版社开发的 Windows 读屏软件；其专业版是盲文编辑器，用于残联、盲校等印制盲文文件；产品网站 mwyg123.com 的域名 2026-12 已过期，现状待核。/ Windows screen reader developed by China Braille Press; its Professional edition is a braille editor used by disability federations and schools for the blind. Its product site's domain (mwyg123.com) had expired by Dec 2026; its current state is unclear."
           second_path: ["辅助技术软件 Assistive Software / 盲文软件 Braille Software"]
           extra:
             summary_tags: "视障, blind, Windows, 盲文, 中国"
             annotations:
               kind: "product"
               region: "CN"
-              status: "active"
+              status: "unknown"
+              review_by: "2027-01-31"
               source: "http://www.downcc.com/soft/113429.html"
         - name: "心智无障碍助手 Xinzhi Accessibility Assistant"
           homepage_url: "https://sj.qq.com/appdetail/com.aaa.xzhd.xzreader.voiceback"

@@ -37,7 +37,7 @@ jobs:
           {
             echo "### Links ($(head -1 url-report.txt))"
             echo
-            echo "BLOCKED usually means the site turns scripts away (403/429); open those in a browser before changing anything."
+            echo "BROKEN needs a fix in data.yml. UNREACHABLE means no answer in time: the site may be down, or only unreachable from GitHub's US servers (common for sites in China); look at it if it stays for weeks. BLOCKED means the site turned the script away; open it in a browser before changing anything."
             echo
             echo '```'
             tail -n +2 url-report.txt

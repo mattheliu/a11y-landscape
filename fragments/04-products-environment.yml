@@ -978,8 +978,8 @@
               status: "active"
               source: "https://www.siyizn.com/zh-cn/about-siyi.html"
         - name: "Liftware"
-          homepage_url: "https://store.liftware.com/"
-          description: "Verily（Alphabet）的防抖勺与自平衡餐具；Verily 2025 年关闭医疗器械项目后，2026 年套装售罄、加拿大停售，未正式宣布停产。/ Tremor-stabilizing utensils from Verily (Alphabet); after Verily shut its device program in 2025, kits sold out in 2026; no formal end notice."
+          homepage_url: "https://en.wikipedia.org/wiki/Liftware"
+          description: "Verily（Alphabet）的防抖勺与自平衡餐具；Verily 2025 年关闭医疗器械项目后，2026 年套装售罄、加拿大停售，官网和网店到 2026-12 已打不开；未正式宣布停产。/ Tremor-stabilizing utensils from Verily (Alphabet); after Verily shut its device program in 2025, kits sold out in 2026 and its website and shop stopped loading by Dec 2026; no formal end notice."
           extra:
             summary_tags: "肢体, 老年, tremor, Parkinson's, feeding"
             annotations:

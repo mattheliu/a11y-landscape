@@ -1,7 +1,13 @@
 """Check that every homepage_url / repo_url in data.yml responds.
 
-Prints a report of failures. 401/403/429/503 are reported as "blocked" (often bot
-protection, needs a manual look) rather than broken.
+Prints a report of failures in three groups:
+- BROKEN: the server answered and the page is gone or wrong (404, 410, 402, 5xx), the name
+  does not resolve, or the certificate is invalid. These need a fix in data.yml.
+- UNREACHABLE: no answer in time (timeouts, resets, refused connections). The site may be
+  down, or only unreachable from where the check runs: sites in China often time out from
+  GitHub's US servers. A link that stays here for weeks is worth a look.
+- BLOCKED: the server turned the script away (401, 403, 406, 412, 418, 429, 503, 567, 999),
+  usually bot protection. Open these in a browser before changing anything.
 
 Python's bundled TLS fails on some servers (e.g. TLSV1_ALERT_PROTOCOL_VERSION), so any
 connection-level error is retried once with the system curl before it counts as broken.
@@ -60,6 +66,17 @@ def curl_status(url):
     return (code, url) if code else None
 
 
+BLOCKED_CODES = {401, 403, 406, 412, 418, 429, 503, 567, 999}
+NO_ANSWER = ("timed out", "timeout", "connection reset", "connection refused", "remote end closed",
+             "eof occurred", "connection aborted", "network is unreachable")
+
+
+def group(status):
+    if isinstance(status, int):
+        return "ok" if status < 400 else "blocked" if status in BLOCKED_CODES else "broken"
+    return "unreachable" if any(k in str(status).lower() for k in NO_ANSWER) else "broken"
+
+
 def main():
     data = yamlio.load(os.path.join(ROOT, "data.yml"))
     targets = []
@@ -76,13 +93,11 @@ def main():
             n, f, u = futs[fut]
             status, final = fut.result()
             results.append((n, f, u, status, final))
-    ok = [r for r in results if isinstance(r[3], int) and r[3] < 400]
-    blocked = [r for r in results if r[3] in (401, 403, 429, 503)]
-    broken = [r for r in results if r not in ok and r not in blocked]
-    print(f"checked {len(results)} urls: ok {len(ok)}, blocked {len(blocked)}, broken {len(broken)}")
-    for label, rows in (("BROKEN", broken), ("BLOCKED", blocked)):
-        for n, f, u, st, _ in sorted(rows):
-            print(f"{label}\t{st}\t{f}\t{n}\t{u}")
+    groups = {g: [r for r in results if group(r[3]) == g] for g in ("ok", "broken", "unreachable", "blocked")}
+    print(f"checked {len(results)} urls: " + ", ".join(f"{g} {len(rows)}" for g, rows in groups.items()))
+    for g in ("broken", "unreachable", "blocked"):
+        for n, f, u, st, _ in sorted(groups[g], key=lambda r: (r[0], r[1])):
+            print(f"{g.upper()}\t{st}\t{f}\t{n}\t{u}")
 
 
 if __name__ == "__main__":
