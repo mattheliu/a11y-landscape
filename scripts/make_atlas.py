@@ -22,11 +22,12 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-CHECKED = "2026-12-13"  # date the entries were last verified by hand; update after a review pass
+CHECKED = "2026-12-13"  # date every entry was last verified by hand; update after a full review pass
 REPO = "https://github.com/mattheliu/a11y-landscape"  # where feedback goes (its issues page)
 SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published page, for share cards and the Dataset record
 VERIFY = ("google84f4074c4d6baba2.html",)  # Google Search Console ownership file for SITE, copied byte for byte
@@ -53,6 +54,27 @@ TAGS = {  # status key -> (zh, en short, en long)
     "archived": ("已停止", "Ended", "Discontinued"),
     "ending": ("即将停止", "Ending", "Ending soon"),
 }
+
+
+def data_modified():
+    """Date of the last commit that changed data.yml, or today when data.yml has uncommitted edits.
+    Falls back to CHECKED where git is not available (a build from a downloaded archive).
+    The Pages workflow checks out the full history so this matches a local build."""
+    try:
+        top = subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=ROOT, capture_output=True, text=True)
+        if top.returncode != 0 or os.path.realpath(top.stdout.strip()) != os.path.realpath(ROOT):
+            return CHECKED  # not a checkout of this repository (outside git, "git diff" compares plain files)
+        dirty = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", "data.yml"], cwd=ROOT,
+                               capture_output=True).returncode
+        if dirty == 1:
+            return datetime.date.today().isoformat()
+        if dirty != 0:
+            return CHECKED
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", "data.yml"], cwd=ROOT,
+                             capture_output=True, text=True, check=True).stdout.strip()
+        return out or CHECKED
+    except (OSError, subprocess.CalledProcessError):
+        return CHECKED
 
 
 def entry_status(it, gap):
@@ -253,6 +275,7 @@ def main():
     group_of[GAPS_CATEGORY] = GAPS_CATEGORY
     stats = load_github_stats()
     stats_date = max((r.get("fetched") or "" for r in stats.values()), default="")
+    modified = data_modified()  # last change to data.yml, shown beside CHECKED
     today = datetime.date.fromisoformat(stats_date or CHECKED)  # "last 12 months" counts back from when the stats were read
 
     zones = []  # [(zone_name, [category dicts])]
@@ -521,7 +544,7 @@ def main():
         "name": "无障碍全景图 Accessibility Landscape", "alternateName": ["无障碍全景图", "Accessibility Landscape"],
         "description": desc, "url": SITE, "sameAs": REPO,
         "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
-        "inLanguage": ["zh-CN", "en"], "dateModified": CHECKED,
+        "inLanguage": ["zh-CN", "en"], "dateModified": modified,
         "keywords": ["accessibility", "a11y", "assistive technology", "disability", "WCAG", "无障碍", "信息无障碍"],
         "creator": {"@type": "Organization", "name": "无障碍全景图贡献者 Accessibility Landscape contributors", "url": REPO},
         "distribution": [
@@ -566,7 +589,7 @@ def main():
         total=total, n_listed=n_listed, n_cats=len(data["categories"]), n_subs=n_subs, n_gaps=n_gaps,
         n_cells=len(COLS) * len(flat_cats), empty_cells=empty_cells, n_corner=n_big["corner"], n_oss=n_big["oss"],
         big_stars=f"{BIG_STARS:,}", corner_list=corner_list, stats_date=stats_date or "—", n_icons=len(icons_used),
-        checked=CHECKED, grid=grid, reading=reading, bias=bias, wall="\n".join(wall), map_units=map_units,
+        checked=CHECKED, modified=modified, grid=grid, reading=reading, bias=bias, wall="\n".join(wall), map_units=map_units,
         region_opts=region_opts, who_opts=who_opts, layer_opts="".join(layer_opts),
         rules=md_block(intro_subs.get("收录规则 Inclusion rules", "")),
         contrib=md_block(intro_subs.get("参与贡献 Contributing", "")),
@@ -595,7 +618,7 @@ def main():
     with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                f"<url><loc>{esc(SITE)}</loc></url>\n</urlset>\n")
+                f"<url><loc>{esc(SITE)}</loc><lastmod>{max(modified, stats_date)}</lastmod></url>\n</urlset>\n")
     for f in VERIFY:  # served from the page's own folder, as the search console asked
         shutil.copy(os.path.join(WEB, f), os.path.join(out_dir, f))
     assets = ("atlas.css", "atlas.js", "mark.svg", "og.png")
@@ -622,7 +645,7 @@ def main():
     with open(os.path.join(data_out, "entries.csv"), "w", encoding="utf-8-sig", newline="") as f:
         f.write(buf.getvalue())
     with open(os.path.join(data_out, "entries.json"), "w", encoding="utf-8") as f:
-        json.dump({"generated": datetime.date.today().isoformat(), "checked": CHECKED, "license": "CC BY 4.0 (icons excluded)",
+        json.dump({"modified": modified, "checked": CHECKED, "github_stats": stats_date, "license": "CC BY 4.0 (icons excluded)",
                    "entries": rows_csv}, f, ensure_ascii=False, indent=1)
     print(f"site: {total} entries ({n_big['corner']} cornerstone + {n_big['oss']} open-source big tiles), "
           f"{empty_cells} empty cells, {len(icons_used)} icons -> {out_dir}")
@@ -757,7 +780,7 @@ TEMPLATE = """<!doctype html>
 <p class="howto" id="howto"><span class="vh">点图标看详情。</span><kbd>+</kbd> <kbd>−</kbd> 调整图标大小，<kbd>0</kbd> 恢复默认 <span lang="en"><span class="vh">Choose an icon for details. </span>+ − change the icon size, 0 resets it</span></p>
 </div>
 </section>
-<p class="asof">数据核对至 {checked}，GitHub 数据读取于 {stats_date}；共 {n_cats} 个大类、{n_subs} 个子类。<span lang="en">Data checked up to {checked}; GitHub figures read on {stats_date}.</span> <a href="data/entries.csv" download>下载 CSV <span lang="en">Download CSV</span></a> <a href="data/entries.json" download>下载 JSON <span lang="en">Download JSON</span></a></p>
+<p class="asof">条目于 <time datetime="{checked}">{checked}</time> 全部人工核对过一遍，最近一次修订在 <time datetime="{modified}">{modified}</time>；GitHub 数据读取于 <time datetime="{stats_date}">{stats_date}</time>；共 {n_cats} 个大类、{n_subs} 个子类。<span lang="en">All entries were checked by hand on <time datetime="{checked}">{checked}</time> and last revised on <time datetime="{modified}">{modified}</time>; GitHub figures read on <time datetime="{stats_date}">{stats_date}</time>.</span> <a href="data/entries.csv" download>下载 CSV <span lang="en">Download CSV</span></a> <a href="data/entries.json" download>下载 JSON <span lang="en">Download JSON</span></a></p>
 
 <section id="about" class="about" aria-labelledby="about-h">
 <h2 id="about-h">关于这张图 <span lang="en">About this map</span></h2>

@@ -237,6 +237,7 @@ kbd { font: inherit; font-weight: 600; color: var(--ink); padding: 0 .3em; borde
 .k-o { width: .7rem; height: .7rem; background: var(--hatch); border-color: var(--muted); }
 .asof { max-width: var(--max); margin: 0 auto; padding: .4rem var(--pad) 1.5rem; color: var(--muted); font-size: .875rem; }
 .asof a { color: var(--ink); margin-right: .5rem; }
+.asof time { white-space: nowrap; }
 
 /* ---------- the map canvas, drawn in tile units (--u = one tile, set by the zoom) ---------- */
 .canvas {

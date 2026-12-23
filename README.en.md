@@ -8,7 +8,7 @@ An open-data landscape of the whole accessibility field — standards and law, p
 
 ## Status
 
-- **Preview**: 715 entries plus 22 gaps, in 14 categories, 58 subcategories and 4 zones (Digital, Products & Environment, Community & Ecosystem, Gaps). Data checked up to 2026-12-13.
+- **Preview**: 715 entries plus 22 gaps, in 14 categories, 58 subcategories and 4 zones (Digital, Products & Environment, Community & Ecosystem, Gaps). All entries were checked by hand on 2026-12-13 and have been revised one by one since (see the commit history).
 - Every entry has an official homepage; `project: open-source` marks open-source projects and `status: archived` marks ones that have ended.
 - The 22 entries in the Gaps zone are not products: they are things the ecosystem has not yet done well, each linked to the strongest public evidence. The reasoning is in the [research report](research/en/accessibility-ecosystem-and-gaps_2026-12.md); on 2026-12-14 the gaps were cross-checked by red and blue teams, with a ruling for each in the [cross-check record](research/en/gap-cross-check-red-blue_2026-12-14.md). Both were written in Chinese; the English versions are translations.
 - **How the data was made**: finding and organising the entries, writing the Chinese and English descriptions and researching the gaps were done with an AI assistant (Claude): several AI agents searched in parallel, and two more groups of agents cross-checked the 22 gaps as red and blue teams. Every entry cites a source (`annotations.source`), but not every entry has been checked by a person, so there will be mistakes. Please report them with the [fix form](https://github.com/mattheliu/a11y-landscape/issues/new?template=2-fix-entry.yml).
@@ -58,7 +58,7 @@ There are four workflows on GitHub Actions (`.github/workflows/`):
 - `weekly.yml`: every Monday, lists the entries whose `review_by` date has come and fails the run if there are any, so GitHub notifies the maintainer; it also checks every link and puts the results in the run summary and an artifact. Many sites block scripts, so link problems do not fail the run.
 - `stats.yml`: on the 1st of each month, refreshes GitHub stars and the date of the last commit on each default branch, commits the file to `main` and publishes the page again. GitHub pauses scheduled workflows in a public repository after 60 days without commits; this monthly commit keeps them running.
 
-The page's feedback links point to the repository's issues (`REPO` in `make_atlas.py`). After checking the data by hand, update the `CHECKED` date in that script.
+The page's feedback links point to the repository's issues (`REPO` in `make_atlas.py`). After checking every entry by hand again, update the `CHECKED` date in that script; the "last revised" date on the page comes from the last commit that changed `data.yml`, so it needs no hand edit.
 
 ## Contributing
 

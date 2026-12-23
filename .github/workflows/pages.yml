@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # full history: the page shows the date of the last commit that changed data.yml
       - name: Build site/
         run: |
           python3 --version
