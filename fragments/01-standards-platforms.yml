@@ -203,7 +203,7 @@
         - name: "RGAA (Référentiel général d'amélioration de l'accessibilité)"
           homepage_url: "https://accessibilite.numerique.gouv.fr/"
           repo_url: "https://github.com/DISIC/accessibilite.numerique.gouv.fr"
-          description: "法国数字无障碍通用改进参考框架，由 DINUM 维护；现行 4.1.2 版，RGAA 5 正在编写，预计 2026 年底发布。/ France's general accessibility improvement framework maintained by DINUM; version 4.1.2 in force, RGAA 5 in preparation (expected late 2026)."
+          description: "法国数字无障碍通用改进参考框架，由 DINUM 维护，2027-01-01 起移交 DITP（届时更名 DITSP）；现行 4.1.2 版，RGAA 5 测试版已于 2026-12-17 发布、尚不适用，计划 2027 年初正式通过。/ France's general accessibility improvement framework, maintained by DINUM and moving to DITP (renamed DITSP) on 1 Jan 2027; version 4.1.2 is in force, and the RGAA 5 beta, published 17 Dec 2026 and not yet applicable, is due to become official in early 2027."
           extra:
             specification: true
             summary_tags: "通用 cross-disability, Web, 法国 France"
@@ -211,7 +211,7 @@
               kind: "standard"
               region: "FR"
               status: "active"
-              source: "https://accessibilite.numerique.gouv.fr/"
+              source: "https://rgaa5.accessibilite.numerique.gouv.fr/"
         - name: "GIGW 3.0 (Guidelines for Indian Government Websites and Apps)"
           homepage_url: "https://guidelines.india.gov.in/"
           description: "印度政府网站与应用指南第 3 版，由国家信息中心（NIC）托管，包含无障碍要求，STQC 提供合规认证。/ Guidelines for Indian Government Websites and Apps v3.0, hosted by NIC under MeitY, including accessibility requirements, with STQC compliance certification."
@@ -605,7 +605,7 @@
               source: "https://www.access-board.gov/prowag/"
         - name: "ICC A117.1"
           homepage_url: "https://www.iccsafe.org/products-and-services/standards/a117-1/"
-          description: "国际规范委员会的无障碍建筑与设施标准，被美国建筑规范引用并与 ADA 标准协调；2026 版计划于 2026 年秋发布。/ ICC standard for accessible and usable buildings and facilities, referenced by U.S. building codes and aligned with the ADA Standards; 2026 edition scheduled for fall 2026."
+          description: "国际规范委员会的无障碍建筑与设施标准，被美国建筑规范引用并与 ADA 标准协调；2026 版于 2026-03-16 获 ANSI 批准，2026 年 7 月出版。/ ICC standard for accessible and usable buildings and facilities, referenced by U.S. building codes and aligned with the ADA Standards; the 2026 edition was approved by ANSI on 16 Mar 2026 and published in July 2026."
           extra:
             specification: true
             summary_tags: "肢体 mobility, 通用 cross-disability, 建筑 buildings, US"
@@ -613,7 +613,7 @@
               kind: "standard"
               region: "US"
               status: "active"
-              source: "https://www.iccsafe.org/products-and-services/standards/a117-1/"
+              source: "https://shop.iccsafe.org/icc-a117-1-2026-standard-for-accessible-and-usable-buildings-and-facilities.html"
         - name: "GB 55019-2021 建筑与市政工程无障碍通用规范 General codes for accessibility of buildings and municipal engineering projects"
           homepage_url: "https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID=149433"
           description: "中国强制性工程建设规范，2021-09-08 发布、2022-04-01 实施，全文强制，并废止 GB 50763-2012《无障碍设计规范》部分强制条文。/ Mandatory Chinese code for accessible buildings and municipal works; issued 8 Sep 2021, effective 1 Apr 2022, replacing some mandatory clauses of GB 50763-2012."
