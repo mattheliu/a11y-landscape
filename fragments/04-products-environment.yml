@@ -1022,6 +1022,16 @@
   subcategories:
     - name: "无障碍地图与评价 Access Maps & Reviews"
       items:
+        - name: "AXS Map"
+          homepage_url: "https://www.axsmap.com/"
+          description: "AXS Lab 的众包无障碍地图，基于 Google 地点数据为入口、室内和卫生间打分，并在多个城市组织标注活动（Mapathon）；有网页和手机应用。/ AXS Lab's crowd-sourced accessibility map that rates the entrances, interiors and restrooms of places from Google's database, with mapathons in many cities; on the web and in mobile apps."
+          extra:
+            summary_tags: "肢体, mobility, maps, reviews, crowdsourcing"
+            annotations:
+              kind: "service"
+              region: "global"
+              status: "active"
+              source: "https://www.axsmap.com/faq"
         - name: "Google 地图无障碍信息 Google Maps Accessible Places"
           homepage_url: "https://support.google.com/accessibility/answer/6396990"
           description: "Google 地图显示商户入口、卫生间、座位、停车等轮椅无障碍属性，并提供轮椅可达公交路线，用户可补充修正。/ Google Maps shows wheelchair-access attributes (entrance, restroom, seating, parking) and wheelchair-accessible transit routes; users can suggest edits."

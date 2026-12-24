@@ -101,3 +101,4 @@ window-eyes	skip	current owner's logo, not the product's
 windows-mcp	https://raw.githubusercontent.com/CursorTouch/Windows-MCP/main/assets/logo.png	repo file (CursorTouch/Windows-MCP: assets/logo.png)
 ws-audiology	skip	blank on light background
 youdescribe	skip	React default icon
+axs-map	skip	its favicon is a 32 px generic wheelchair figure, too small and not distinctive enough to identify the item

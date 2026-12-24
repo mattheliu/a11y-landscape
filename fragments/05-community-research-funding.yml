@@ -738,6 +738,101 @@
               source: "https://ablegamers.org/"
     - name: "辅具获取与服务 AT Access & Services"
       items:
+        - name: "a11yhood"
+          homepage_url: "https://a11yhood.org/"
+          repo_url: "https://github.com/a11yhood/a11yhood.github.io"
+          description: "开源辅助技术的社区目录：自动收录 GitHub、Thingiverse、Ravelry 上标注无障碍的项目，供人评分、评论和整理清单；由华盛顿大学 CREATE 中心在 NIDILRR 资助下开发。/ Community directory of open-source assistive technology that gathers accessibility-tagged projects from GitHub, Thingiverse and Ravelry for people to rate, review and collect; developed by UW CREATE with NIDILRR funding."
+          extra:
+            summary_tags: "通用, cross-disability, open source, directory, reviews"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://github.com/a11yhood/.github/blob/main/profile/README.md"
+        - name: "AbleData"
+          homepage_url: "https://web.archive.org/web/20200911104858/https://abledata.acl.gov/"
+          description: "美国 NIDILRR 资助的辅具信息数据库，收录产品、厂商和指南；因 NIDILRR 调整重点，于 2020 年 9 月 27 日停止，出版物和指南由 NARIC 保存。/ US assistive technology information database funded by NIDILRR, listing products, makers and guides; discontinued on 27 Sept 2020 after NIDILRR changed its priorities, with its publications and guides kept by NARIC."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, database, US"
+            annotations:
+              kind: "dataset"
+              region: "US"
+              status: "archived"
+              source: "https://web.archive.org/web/20200911104858/https://abledata.acl.gov/"
+        - name: "ETHOS Assistive Tech Library"
+          homepage_url: "https://ethos.itu.dk/assistivetech/"
+          description: "哥本哈根 IT 大学 ETHOS 实验室的辅具借阅库：按 Thingiverse 上的开源设计 3D 打印辅助工具，供残障者和照护者体验、测试、借用，也可以提出需求一起改做。/ Lending library at the ETHOS Lab of the IT University of Copenhagen: 3D-printed assistive tools adapted from open designs on Thingiverse for disabled people and carers to try, test and borrow, or to request and adapt together."
+          extra:
+            summary_tags: "通用, cross-disability, 3D printing, lending, open hardware"
+            annotations:
+              kind: "service"
+              region: "DK"
+              status: "active"
+              source: "https://ethos.itu.dk/assistivetech/"
+        - name: "GARI (Global Accessibility Reporting Initiative)"
+          homepage_url: "https://www.gari.info/"
+          description: "移动与无线论坛（MWF）运营的数据库，列出手机、平板、可穿戴设备、智能电视和应用的无障碍功能，供消费者比较，数据可下载。/ Database run by the Mobile & Wireless Forum listing the accessibility features of phones, tablets, wearables, smart TVs and apps so consumers can compare them; the data can be downloaded."
+          second_path:
+            - "研究数据与教育 Research, Data & Education / 数据与测量 Data & Measurement"
+          extra:
+            summary_tags: "通用, cross-disability, mobile, devices, database"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.gari.info/"
+        - name: "Handicat"
+          homepage_url: "https://handicat.com/"
+          description: "法国辅具数据库，收录 1 万多件辅助产品和 600 多家厂商，可按 ISO 9999 分类检索，由 Hacavie 运营。/ French assistive product database with over 10,000 products and 600 manufacturers, searchable by ISO 9999 class, run by Hacavie."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, database, France"
+            annotations:
+              kind: "service"
+              region: "FR"
+              status: "active"
+              source: "https://handicat.com/"
+        - name: "Hjælpemiddelbasen"
+          homepage_url: "https://hmi-basen.dk/"
+          description: "丹麦国家辅具数据库，由社会与住房局（Social- og Boligstyrelsen）运营，收录产品说明、技术参数、价格和经销商；2018 年 9 月起数据免费开放。/ Denmark's national assistive product database, run by the Social and Housing Authority, with descriptions, specifications, prices and dealers; its data has been free and open since Sept 2018."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, open data, Denmark"
+            annotations:
+              kind: "dataset"
+              region: "DK"
+              status: "active"
+              source: "https://www.sbst.dk/nyheder/2018/aabne-offentlige-data-fra-hjaelpemiddelbasen"
+        - name: "Morphic"
+          homepage_url: "https://morphic.org/"
+          repo_url: "https://github.com/raisingthefloor/morphic-windows"
+          project: "open-source"
+          description: "Raising the Floor 的免费 Windows/macOS 工具：用一条工具栏发现和使用系统自带的无障碍功能，AT-on-Demand 让人在任何装了 Morphic 的电脑上用自己的辅助软件；代码以 New BSD 许可开源。/ Free Windows and macOS tool from Raising the Floor: a toolbar for finding and using the accessibility features built into the computer, and AT-on-Demand so people can use their own assistive software on any computer with Morphic; open source under the New BSD licence."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, Windows, macOS"
+            annotations:
+              kind: "project"
+              region: "US"
+              status: "active"
+              source: "https://morphic.org/"
+        - name: "Portale SIVA (SIVA Portal)"
+          homepage_url: "https://portale.siva.it/"
+          description: "意大利辅助技术门户，由 Don Carlo Gnocchi 基金会运营，提供辅具、厂商和服务中心数据库，以及选择辅具的指导。/ Italian assistive technology portal run by the Don Carlo Gnocchi Foundation, with databases of products, companies and centres, and guidance on choosing assistive technology."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, database, Italy"
+            annotations:
+              kind: "service"
+              region: "IT"
+              status: "active"
+              source: "https://portale.siva.it/"
+        - name: "VAPH Hulpmiddelendatabank (Vlibank)"
+          homepage_url: "https://www.vaph.be/hulpmiddelen/databank"
+          description: "比利时弗拉芒地区的辅具数据库，原名 Vlibank，现已并入弗拉芒残障者署（VAPH）网站，与可报销辅具参考清单放在一起。/ Flemish assistive product database, formerly Vlibank, now part of the website of VAPH, the Flemish Agency for Persons with Disabilities, next to its list of reimbursable aids."
+          extra:
+            summary_tags: "通用, cross-disability, assistive products, database, Belgium"
+            annotations:
+              kind: "service"
+              region: "BE"
+              status: "active"
+              source: "https://www.vlibank.be/"
         - name: "WHO Global Cooperation on Assistive Technology (GATE)"
           homepage_url: "https://www.who.int/initiatives/global-cooperation-on-assistive-technology-(gate)"
           description: "世界卫生组织的辅助技术全球合作倡议，汇集 135 国 2,500 多名成员，推动人人可获得辅助技术。/ WHO initiative uniting 2,500+ members in 135 countries toward universal access to assistive technology."
@@ -936,6 +1031,16 @@
               region: "CA"
               status: "active"
               source: "https://www.cnib.ca/"
+        - name: "无障碍产品库 Accessible Product Library"
+          homepage_url: "https://www.bfp-lib.com/"
+          description: "无障碍产品中心的产品库，另设人才库和环境库；中心由中国房地产业协会、中国轻工企业投资发展协会等单位共建，2025 年 4 月在北京揭牌，也在制定无障碍产品团体标准。/ Product library of China's Accessibility Product Centre, with talent and environment libraries; the centre, set up by the China Real Estate Association, the China Light Industry Enterprise Investment and Development Association and others, opened in Beijing in April 2025 and also drafts product standards."
+          extra:
+            summary_tags: "通用, cross-disability, 老年 aging, products, China"
+            annotations:
+              kind: "service"
+              region: "CN"
+              status: "active"
+              source: "http://www.fangchan.com/prefecture/41/2025-04-29/7322824124689354841.html"
 - name: "研究数据与教育 Research, Data & Education"
   subcategories:
     - name: "数据与测量 Data & Measurement"

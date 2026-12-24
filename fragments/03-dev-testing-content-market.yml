@@ -1045,6 +1045,18 @@
               source: "https://openinclusion.com/"
     - name: "评估方法 Evaluation Methods"
       items:
+        - name: "W3C Web Accessibility Evaluation Tools List"
+          homepage_url: "https://www.w3.org/WAI/test-evaluate/tools/list/"
+          description: "W3C WAI 维护的网页无障碍评测工具列表，可按用途、工具类型、标准、语言和价格筛选；条目由工具方提交，W3C 不认可具体产品。/ W3C WAI's list of web accessibility evaluation tools, filterable by purpose, tool type, standard, language and price; providers submit the entries and W3C does not endorse specific products."
+          second_path:
+            - "测试与评估 Testing & Evaluation / 自动化检测引擎 Automated Checkers"
+          extra:
+            summary_tags: "通用, cross-disability, web, evaluation tools, directory"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/test-evaluate/tools/list/"
         - name: "WCAG-EM (WCAG Evaluation Methodology)"
           homepage_url: "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/"
           description: "W3C 的 WCAG 符合性评估方法（工作组笔记）；第 2 版于 2026-07-23 发布，范围从网站扩展到应用等数字产品 / W3C's WCAG conformance evaluation methodology (Group Note); version 2, published 23 July 2026, extends scope from websites to apps and other digital products."
@@ -1669,6 +1681,16 @@
               region: "US"
               status: "active"
               source: "https://www.deque.com/"
+        - name: "InclusionHub"
+          homepage_url: "https://www.inclusionhub.com/"
+          description: "2020 年 12 月上线的数字无障碍服务目录，按从业者的众包评分比较工具、平台和服务商；由纽约的 Morey Creative Studios 与 Be My Eyes 等创始伙伴发起，靠赞助运营。/ Directory of digital accessibility services, launched in Dec 2020, comparing tools, platforms and vendors through practitioners' crowd-sourced ratings; started by New York agency Morey Creative Studios with founding partners such as Be My Eyes, and funded by sponsors."
+          extra:
+            summary_tags: "通用, cross-disability, web, directory, vendors"
+            annotations:
+              kind: "service"
+              region: "US"
+              status: "active"
+              source: "https://www.inclusionhub.com/articles/salesforce-signs-on-as-founding-partner"
         - name: "Level Access"
           homepage_url: "https://www.levelaccess.com/"
           description: "美国无障碍平台与服务商，曾与 eSSENTIAL Accessibility 合并，2024-03-20 完成对 UserWay 的收购 / U.S. accessibility platform and services firm, formerly merged with eSSENTIAL Accessibility, which completed its acquisition of UserWay on 20 March 2024."

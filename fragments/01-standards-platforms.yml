@@ -451,6 +451,16 @@
               region: "CA"
               status: "active"
               source: "https://www.cbc.ca/news/canada/toronto/aoda-ontario-accessibility-2025-1.7053136"
+        - name: "W3C Web Accessibility Laws & Policies"
+          homepage_url: "https://www.w3.org/WAI/policies/"
+          description: "W3C WAI 整理的各国和地区网页无障碍法律政策表，列出颁布年份、类型、适用范围和所依据的 WCAG 版本；W3C 说明它并不完整、不是法律意见，欢迎补充。/ W3C WAI's table of national and regional web accessibility laws and policies, giving each one's date, type, scope and the WCAG version it is based on; W3C says it is not complete and not legal advice, and invites additions."
+          extra:
+            summary_tags: "通用, cross-disability, web, law, directory"
+            annotations:
+              kind: "dataset"
+              region: "global"
+              status: "active"
+              source: "https://www.w3.org/WAI/policies/"
         - name: "障害者差別解消法 Act for Eliminating Discrimination against Persons with Disabilities (Japan)"
           homepage_url: "https://www8.cao.go.jp/shougai/suishin/sabekai.html"
           description: "日本消除残障歧视法，2016 年施行；2024-04-01 起修正案要求民营事业者也须提供合理便利。/ Japan's disability anti-discrimination law, in force since 2016; an amendment effective 1 Apr 2024 made reasonable accommodation mandatory for private businesses."

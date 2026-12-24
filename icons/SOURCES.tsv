@@ -7,6 +7,7 @@ slug	name	icon_source	format	original_px	note
 7invensun	七鑫易维 7invensun				site
 a11y-dialog	a11y-dialog				override: skip (site icon is a person's photo)
 a11y-mcp	A11y MCP				platform host
+a11yhood	a11yhood	https://a11yhood.org/favicon.ico	ico	148x144	site+github:a11yhood
 a11yjson	A11yJSON				kind standard
 a11ytalks	A11yTalks	https://a11ytalks.com/themes/a11ytalks/logo.png	png	280x280	override url
 a11yto	#a11yTO				site
@@ -36,6 +37,7 @@ accessible-canada-act	Accessible Canada Act				kind law
 accessible-design-foundation-of-japan	共用品推進機構 Accessible Design Foundation of Japan	https://www.kyoyohin.org/favicon.ico	ico	32x32	site
 accessible-games-initiative	Accessible Games Initiative	https://accessiblegames.com/wp-content/uploads/2025/02/favicon-512-252x252.png	png	252x252	site
 accessible-palette	Accessible Palette	https://accessiblepalette.com/favicon.png	png	32x32	site
+accessible-product-library	无障碍产品库 Accessible Product Library				site
 accessibleeu-centre	AccessibleEU Centre				government / intergovernmental / restricted-logo host
 accessiway	AccessiWay	https://static.wixstatic.com/media/e035f0_11631452f9264788aa52de01b76d7a44%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/e035f0_11631452f9264788aa52de01b76d7a44%7Emv2.png	png	192x192	override url
 accesskit	AccessKit	https://github.com/AccessKit (organisation avatar)	jpg	128x128	site+github:AccessKit
@@ -130,6 +132,7 @@ axe-devtools-linter	axe DevTools Linter	https://lh3.googleusercontent.com/FAeHtq
 axe-devtools-mobile	axe DevTools Mobile	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	jpg	128x128	override url
 axe-mcp-server	Axe MCP Server	https://lh3.googleusercontent.com/FAeHtqMDT3qrN6zuknas1KzOzMuJwo3OVzGsGPPVJMfcUz0iP7OpG8tjAB1uZ7IbP7_EkePpQbC7jZ8zbK_jBdIfzvY=s128-rj-sc0x00ffffff	jpg	128x128	override url
 axes4-axespdf-axesword	axes4 (axesPDF / axesWord)	https://www.axes4.com/favicon.svg	svg	128x128	site
+axs-map	AXS Map				override: skip
 baoyi-yueting	保益悦听 Baoyi Yueting				site
 barrier-free-act-japan	バリアフリー法 Barrier-Free Act (Japan)				kind law
 barrier-free-environment-construction-law-of-the-prc	中华人民共和国无障碍环境建设法 Barrier-Free Environment Construction Law of the PRC				kind law
@@ -294,6 +297,7 @@ gap-sign-language-data-with-deaf-led-governance	空位：手语数据与聋人�
 gap-single-maintainer-core-at	空位：核心开源辅助技术的维护者单点 Gap: single-maintainer core AT				kind gap
 gap-standards-measurement-for-native-apps	空位：移动与原生应用的标准与测量 Gap: standards & measurement for native apps				kind gap
 gap-verifiable-conformance-reports	空位：可验证的合规声明 Gap: verifiable conformance reports				kind gap
+gari-global-accessibility-reporting-initiative	GARI (Global Accessibility Reporting Initiative)				site
 gb-55019-2021	GB 55019-2021 建筑与市政工程无障碍通用规范				kind standard
 gb-t-363532026	GB/T 36353—2026 读屏软件技术要求				kind standard
 gb-t-376682026	GB/T 37668—2026 信息技术 互联网内容无障碍可访问性技术要求与测试方法				kind standard
@@ -323,6 +327,7 @@ gtxilib	GTXiLib				platform host
 guidepup	Guidepup	https://www.guidepup.dev/img/favicon.ico	ico	48x48	site+github:guidepup
 gyenno	臻络科技 GYENNO	https://www.gyenno.com/favicon.ico	png	32x32	site
 hand-talk	Hand Talk	https://www.handtalk.me/en/wp-content/uploads/sites/3/2021/10/favicon1.png	png	179x179	site
+handicat	Handicat	https://handicat.com/favicon.ico	ico	256x256	site
 harmonyos-screen-reader	HarmonyOS 屏幕朗读 Screen Reader				override: skip (company logo, not the product's own icon)
 headless-ui	Headless UI	https://headlessui.com/apple-touch-icon.png	png	180x180	site
 hearing-loss-association-of-america-hlaa	Hearing Loss Association of America (HLAA)				override: skip (blank on light background)
@@ -351,6 +356,7 @@ iflyrec	讯飞听见 iFlyrec	https://www.iflyrec.com/static/imgs/favicon.ico	ico
 igda-game-accessibility-sig	IGDA Game Accessibility SIG	https://igda-gasig.org/wp-content/uploads/2018/12/igdaicon.png	png	146x138	site
 inclusion-europe-easy-to-read	Inclusion Europe Easy-to-read 易读标准				kind standard
 inclusion-international	Inclusion International	https://s38312.pcdn.co/wp-content/uploads/cropped-Favicon-192x192.png	png	192x192	site
+inclusionhub	InclusionHub	https://www.inclusionhub.com/hubfs/apple-touch-icon.png	png	180x180	site
 inclusive-components	Inclusive Components				site
 inclusive-design-24-id24	Inclusive Design 24 (#id24)	https://inclusivedesign24.org/2026/images/id24_logo_color_square.svg	svg	128x128	site
 inclusive-design-research-centre-idrc	Inclusive Design Research Centre (IDRC)	https://idrc.ocadu.ca/assets/images/icon-512.png	png	512x512	override url
@@ -465,6 +471,7 @@ mobile-internet-products-accessibility-check-suggestions	移动互联网产品�
 mobile-mcp	Mobile MCP	https://github.com/mobile-next (organisation avatar)	png	128x128	github org
 mobility-unlimited-challenge-toyota-mobility-foundation	Mobility Unlimited Challenge (Toyota Mobility Foundation)				site
 monarch	Monarch				shared host, not the item's own site
+morphic	Morphic	https://morphic.org/wp-content/uploads/2020/08/cropped-favicon-192x192.png	png	192x192	site
 motivation	Motivation	https://motivationafrica.org/wp-content/uploads/2025/05/cropped-Screenshot-2025-05-26-102128-192x192.png	png	192x192	site
 mulberry-symbols	Mulberry Symbols				site
 myomo-myopro	Myomo MyoPro	https://myomo.com/wp-content/uploads/2025/01/cropped-Untitled-design-25-192x192.png	png	192x192	site
@@ -529,6 +536,7 @@ playstation-accessibility	PlayStation Accessibility				shared host, not the item
 playwright-mcp	Playwright MCP				platform host
 pope-tech	Pope Tech	https://www.pope.tech/web/image/website/1/favicon?unique=3add550	ico	32x32	site
 popsign	PopSign	https://cdn.prod.website-files.com/645a52ad4967027ba3094d19/645a923999a063c5114d2c02_Popsign-logo-256.png	png	256x256	site
+portale-siva-siva-portal	Portale SIVA (SIVA Portal)				site
 powermapper-screen-reader-compatibility	PowerMapper 读屏兼容性测试 Screen Reader Compatibility	https://www.powermapper.com/favicon.ico	ico	48x48	site
 prc-saltillo	PRC-Saltillo	https://prc-saltillo.com/favicon.ico	ico	48x48	site
 pride-mobility	Pride Mobility	https://www.pridemobility.com/favicon.png	png	64x64	site
