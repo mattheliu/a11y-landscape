@@ -441,6 +441,16 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
 :root:has(#v-list:checked) .zoom { display: none; }
 :root:has(#v-list:checked) .guide { display: block; }
 :root:has(#v-list:checked) .subs { display: block; }
+/* The list is laid out a category at a time as it comes near the window (content-visibility), so it opens at
+   once instead of laying out all the descriptions first. Until then a category keeps a guessed height: its
+   number of entries (--n, from make_atlas.py) times about how tall one entry is at that width (measured
+   2026-12-24: 477px at 375px wide, 361 at 768, 222 at 1024, 171 at 1280, 126 at 1920). Once drawn, the
+   real height is kept (auto). */
+:root:has(#v-list:checked) .subs { --per: 30rem; content-visibility: auto; contain-intrinsic-height: auto calc(var(--n, 20) * var(--per)); }
+@media (min-width: 40em) { :root:has(#v-list:checked) .subs { --per: 22.5rem; } }
+@media (min-width: 60em) { :root:has(#v-list:checked) .subs { --per: 14rem; } }
+@media (min-width: 75em) { :root:has(#v-list:checked) .subs { --per: 10.5rem; } }
+@media (min-width: 100em) { :root:has(#v-list:checked) .subs { --per: 8rem; } }
 :root:has(#v-list:checked) .sub { width: auto; box-sizing: border-box; border: 0; padding: .4rem 0 .6rem; }
 :root:has(#v-list:checked) .sub + .sub { border-left: 0; }
 :root:has(#v-list:checked) h5 { font-size: 1rem; margin-bottom: .4rem; }

@@ -483,7 +483,7 @@ def main():
                     sec.append(f'<div class="keygaps"><p class="kg-title">主要缺口 <span lang="en">Key gaps</span></p>'
                                f'{md_block(keygaps)}</div>')
                 sec.append("</div></details>")
-            sec.append('<div class="subs">')
+            sec.append(f'<div class="subs" style="--n:{n_cat}">')  # --n: the list guesses its height from it
             for s in c["subcategories"]:
                 sid = anchor("s", c["name"] + " " + s["name"])
                 tiles = sorted(by_place.get((c["name"], s["name"]), []), key=lambda x: (x[0], not x[1]))  # big first, gaps last

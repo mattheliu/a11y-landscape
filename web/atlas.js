@@ -360,9 +360,15 @@
     if (!fitOK.has(key)) { const h = pack(FIT_MIN, W, 99); fitOK.set(key, !!h && h <= H); } // the estimate: no layout needed
     return fitOK.get(key);
   }
+  // What the packing depends on: the width of the window and, on wide screens, the width of the map (the side
+  // panel takes some of it) and the height (whether the overview fits). Narrow screens open the panel over the
+  // page, so there the window's width is enough, and reading it does not wait for a layout.
+  let seen = '';
+  const sizeKey = () => (wide.matches ? `${viewport.clientWidth}x${root.clientWidth}x${innerHeight}` : `${root.clientWidth}`);
   function refit() {
     if (view() !== 'map' || drilled) { stale = true; return; }
     stale = false;
+    seen = sizeKey(); // packed for this size, so the resize observer's first report (on page load) has nothing to do
     const b = baseU();
     modes = [...(canFit() ? ['fit'] : []), 'base', ...BIG.filter((z) => z > b * 1.15)];
     if (!modes.includes(mode)) mode = 'base';
@@ -402,10 +408,9 @@
   // a resize, a rotated phone or the side panel docking change the width: pack the map again.
   // Only the width matters, and on wide screens the height (whether the overview fits);
   // the map's own height changes with every packing. (A phone's height changes as its address bar hides.)
-  let seen = '';
   let raf = 0;
   const resized = () => {
-    const size = `${viewport.clientWidth}x${root.clientWidth}x${wide.matches}x${wide.matches ? innerHeight : ''}`;
+    const size = sizeKey();
     if (size === seen) return;
     seen = size;
     stale = true;
@@ -486,7 +491,7 @@
     b.type = 'button';
     b.className = cls;
     for (const [k, v] of Object.entries(el.dataset)) b.dataset[k] = v;
-    b.innerHTML = el.innerHTML;
+    b.append(...el.childNodes); // moved, not copied: copying 751 tiles' markup made the page build them twice
     el.replaceWith(b);
     return b;
   };
@@ -601,7 +606,8 @@
     select(li);
     showDrawer();
     history.replaceState(null, '', `${location.pathname}${location.search}#${li.id}`);
-    if (view() === 'map' && wide.matches) li.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: motion() });
+    // on wide screens the panel narrows the page and the map or list reflows: keep the entry in sight
+    if (wide.matches && view() !== 'cover') li.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: view() === 'map' ? motion() : 'auto' });
   }
   function locate(li) { // show an entry in place on the whole map
     if (drilled) undrill(false, true);
@@ -782,11 +788,12 @@
     cats.forEach((s) => counted(s, '.cat-count'));
     $$('.canvas .zone').forEach((z) => z.classList.toggle('is-empty', !z.querySelector('li.t:not(.is-out)')));
     // the counts in the labels changed width: forget what was measured, and pack again only if the map now
-    // overflows (moving tiles while someone types would lose their place)
+    // overflows (moving tiles while someone types would lose their place). A flowing map wraps instead of
+    // overflowing, so it is not checked: the check makes the browser lay the whole map out at once.
     labelCache = new Map();
     fitCache = new Map();
     fitOK = new Map();
-    if (ready && view() === 'map' && !drilled && (canvas.scrollWidth > viewport.clientWidth + 1 || (mode === 'fit' && canvas.offsetHeight > availH()))) refit();
+    if (ready && view() === 'map' && !drilled && !canvas.classList.contains('is-flow') && (canvas.scrollWidth > viewport.clientWidth + 1 || (mode === 'fit' && canvas.offsetHeight > availH()))) refit();
     if (say) {
       // a long layer or group is cut short in its own box, so it is named in full here
       const parts = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean);
