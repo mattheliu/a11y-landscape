@@ -319,7 +319,7 @@ categories:
             homepage_url: "https://www.w3.org/TR/wcag-3.0/"
             logo: "wcag-3-0.svg"
             repo_url: "https://github.com/w3c/wcag3"
-            description: "W3C 下一代无障碍指南，草案 draft（工作草案 2026-09-10），结构与符合性模型不同于 WCAG 2。/ Next-generation W3C accessibility guidelines; draft (Working Draft, 10 Sep 2026) with a structure and conformance model different from WCAG 2."
+            description: "W3C 下一代无障碍指南，草案 draft（工作草案 2026-09-10），结构与符合性模型不同于 WCAG 2。新的工作组章程征求意见至 2027-01-15，章程草案把预计完成时间定在 2027 年第四季度。/ Next-generation W3C accessibility guidelines; draft (Working Draft, 10 Sep 2026) with a structure and conformance model different from WCAG 2. A new working group charter is open for review until 15 Jan 2027; the draft charter expects completion in Q4 2027."
             extra:
               specification: true
               summary_tags: "通用 cross-disability, Web, W3C, draft"
@@ -327,8 +327,8 @@ categories:
                 kind: "standard"
                 region: "global"
                 status: "active"
-                review_by: "2027-03-31"
-                source: "https://www.w3.org/TR/wcag-3.0/"
+                review_by: "2027-01-16"
+                source: "https://lists.w3.org/Archives/Public/public-new-work/2026Dec/0015.html"
           - name: "互联网网站/移动互联网应用（APP）适老化通用设计规范 General design specifications for age-friendly websites and mobile apps (MIIT)"
             homepage_url: "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2021/art_81e8b738d6b24ad6a04f7ecb3f4e0702.html"
             logo: "app.svg"
