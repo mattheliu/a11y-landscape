@@ -260,6 +260,11 @@ kbd { font: inherit; font-weight: 600; color: var(--ink); padding: 0 .3em; borde
   background: var(--board); border: 1px solid var(--rule); border-top: 2px solid var(--ink); border-radius: 0 0 4px 4px;
 }
 .cat-head { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .5rem; padding: .1rem .4rem .05rem; }
+/* packed by the script, a category is as wide as its columns, and where room is short its heading wraps inside
+   that width, as the packing planned. Without this the heading's one-line width would widen the category and
+   push the map past its frame (with the side panel open at 1280px it did, by 50px). width 0 adds nothing to the
+   category's own width; min-width 100% then fills it. Not while measuring (atlas.js wants the one-line width). */
+.js .canvas:not(.is-flow, .is-drill, .is-measure) .cat-head { box-sizing: border-box; width: 0; min-width: 100%; }
 h4 { font-size: var(--h4); line-height: 1.25; margin: 0; font-weight: 700; }
 h4:focus { outline: none; }
 h4:focus-visible { outline: 3px solid var(--focus); }
