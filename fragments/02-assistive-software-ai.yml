@@ -179,7 +179,7 @@
               status: "active"
               source: "https://www.zdsr.com/purchase/"
         - name: "保益悦听 Baoyi Yueting"
-          homepage_url: "http://www.bjbyhd.com/"
+          homepage_url: "https://www.bjbyhd.com/"
           description: "北京保益互动科技出品的安卓与电脑读屏，付费解锁完整设置；电脑版 2026 年 11 月升级至 v12.2。/ Android and Windows screen readers from Beijing Baoyi Interactive; full settings require payment; the PC version reached v12.2 in Nov 2026."
           extra:
             summary_tags: "视障, blind, Android, Windows, 中国"
@@ -306,7 +306,7 @@
               status: "active"
               source: "https://www.apple.com/accessibility/vision/"
         - name: "Apple Magnifier 放大器"
-          homepage_url: "https://www.apple.com/accessibility/vision/"
+          homepage_url: "https://support.apple.com/guide/iphone/magnify-information-iphe867dc99c/ios"
           description: "苹果相机放大器应用，含滤镜与冻结画面，以及检测模式（人、门）、文字检测、指读朗读与阅读模式。/ Apple's camera magnifier app with filters and freeze-frame, plus Detection Mode (people, doors), Text Detection, Point and Speak and Reader Mode."
           second_path: ["AI 与视觉助手 AI & Visual Assistance / 视觉描述 Visual Interpreters"]
           extra:
@@ -459,7 +459,7 @@
               status: "active"
               source: "https://github.com/daisy/MathCAT"
         - name: "Apple Braille Access & Braille Screen Input"
-          homepage_url: "https://www.apple.com/accessibility/vision/"
+          homepage_url: "https://support.apple.com/guide/iphone/use-braille-access-with-a-braille-display-iph5953d3c7a/ios"
           description: "苹果系统盲文功能：触屏盲文输入、盲文显示器支持，以及把设备变为盲文笔记本的 Braille Access。/ Apple's braille features: touchscreen Braille Screen Input, braille display support and Braille Access, a built-in braille notetaker with BRF and math codes."
           extra:
             summary_tags: "视障, blind, 盲文, braille, iOS, macOS"
@@ -491,7 +491,7 @@
               status: "active"
               source: "https://support.apple.com/en-us/111778"
         - name: "Apple Switch Control 切换控制"
-          homepage_url: "https://www.apple.com/accessibility/mobility/"
+          homepage_url: "https://support.apple.com/guide/iphone/intro-to-switch-control-iphc9d32b862/ios"
           description: "苹果设备内置开关扫描访问，可用外接开关、游戏手柄、头部动作或口腔声音操作。/ Apple's built-in switch scanning access, operated with adaptive switches, game controllers, head gestures or mouth sounds."
           extra:
             summary_tags: "肢体, mobility, iOS, macOS, built-in, switch"
@@ -501,7 +501,7 @@
               status: "active"
               source: "https://www.apple.com/accessibility/mobility/"
         - name: "Apple Eye Tracking & Head Tracking"
-          homepage_url: "https://www.apple.com/accessibility/mobility/"
+          homepage_url: "https://support.apple.com/guide/iphone/control-iphone-with-the-movement-of-your-eyes-iph66057d0f6/ios"
           description: "iPhone/iPad 内置眼动追踪与头部追踪，用前置摄像头移动指针并以面部动作或停留触发操作，无需额外硬件。/ Built-in eye tracking and head tracking on iPhone and iPad, using the front camera to move a pointer and trigger actions via facial gestures or dwell, without extra hardware."
           extra:
             summary_tags: "肢体, mobility, iOS, built-in, eye gaze"
@@ -1037,7 +1037,7 @@
               status: "active"
               source: "https://experiments.withgoogle.com/looktospeak"
         - name: "Apple Live Speech 实时语音"
-          homepage_url: "https://www.apple.com/accessibility/speech/"
+          homepage_url: "https://support.apple.com/guide/iphone/type-to-speak-iphcf92d2d9b/ios"
           description: "苹果设备内置的「打字代说」功能，可在通话或面对面交流中朗读输入文字并保存常用短语。/ Apple's built-in type-to-speak feature that speaks typed text during calls or in person, with saved phrases."
           extra:
             summary_tags: "言语, speech, iOS, macOS, built-in"
@@ -1047,7 +1047,7 @@
               status: "active"
               source: "https://www.apple.com/accessibility/speech/"
         - name: "Apple Personal Voice 个人声音"
-          homepage_url: "https://www.apple.com/accessibility/speech/"
+          homepage_url: "https://support.apple.com/guide/iphone/record-your-personal-voice-iph51936468d/ios"
           description: "苹果端侧声音银行功能，录制 10 句短语即可生成近似本人的合成语音，可用于实时语音与第三方 AAC 应用。/ Apple's on-device voice banking: record 10 phrases to create a synthesized voice resembling your own, usable in Live Speech and third-party AAC apps."
           extra:
             summary_tags: "言语, speech, ALS, voice banking, iOS"
@@ -1214,6 +1214,7 @@
           homepage_url: "https://www.lexend.com/"
           description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升；源仓库已归档。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading. Its source repo is archived."
           repo_url: "https://github.com/googlefonts/lexend"
+          project: "open-source"
           extra:
             summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"
             annotations:
@@ -1274,7 +1275,7 @@
               status: "active"
               source: "https://www.apple.com/accessibility/cognitive/"
         - name: "Apple Accessibility Reader 辅助功能阅读器"
-          homepage_url: "https://www.apple.com/accessibility/vision/"
+          homepage_url: "https://support.apple.com/guide/iphone/read-listen-text-apps-accessibility-reader-iph406a46ab8/ios"
           description: "苹果系统级阅读视图，可在任意应用中自定义字体、颜色与间距，并提供朗读、摘要与翻译。/ Apple's system-wide reading view, available from any app, with custom font, colour and spacing plus read-aloud, summaries and translation."
           second_path: ["辅助技术软件 Assistive Software / 放大与低视力 Magnification & Low Vision"]
           extra:
@@ -1516,15 +1517,15 @@
               source: "https://support.google.com/accessibility/android/answer/9031274"
         - name: "Envision"
           homepage_url: "https://www.letsenvision.com/"
-          description: "荷兰 AI 视觉辅助应用与智能眼镜；2026 年 10 月宣布若年底无合作方接手，将于 12 月 31 日停止开发，并留下免费离线终版。/ Dutch AI visual-assistance apps and smart glasses; said in Oct 2026 that without a partner, development stops on 31 Dec 2026, leaving a free offline final version."
+          description: "荷兰 AI 视觉辅助应用与智能眼镜；2026 年 10 月曾宣布将于年底停止开发，12 月 24 日又宣布已找到可延续其工作的合作方，正在安排交接，应用与眼镜在 12 月 31 日后继续可用。/ Dutch AI visual-assistance apps and smart glasses; said in Oct 2026 it would wind down at year end, then announced on 24 Dec 2026 that it has found a partner to continue its work, with the handover under way; the apps and glasses keep working past 31 Dec."
           extra:
             summary_tags: "视障, blind, 低视力, low vision, smart glasses, AI"
             annotations:
               kind: "product"
               region: "EU"
-              status: "ending"
-              review_by: "2027-01-02"
-              source: "https://www.letsenvision.com/blog/all-we-had-as-far-as-we-could"
+              status: "active"
+              review_by: "2027-03-31"
+              source: "https://www.letsenvision.com/blog/good-news-envision-continues"
         - name: "Aira"
           homepage_url: "https://aira.io/"
           description: "美国按需视觉口译服务，受训真人口译员通过视频为盲人描述环境，合作场所免费；另有 ASL 视频口译与 AI 功能。/ US on-demand visual interpreting: trained human agents describe surroundings by video, free at partner sites; also ASL video interpreting and AI features."
@@ -1537,7 +1538,7 @@
               status: "active"
               source: "https://aira.io/"
         - name: "TapTapSee"
-          homepage_url: "http://taptapseeapp.com/"
+          homepage_url: "https://taptapseeapp.com/"
           description: "CloudSight 2012 年推出的拍照识物应用，通过云端图像识别以语音播报照片或短视频内容；近年更新情况不明。/ Photo-identification app launched by CloudSight in 2012 that speaks cloud-recognised descriptions of photos and short videos; recent update activity unclear."
           extra:
             summary_tags: "视障, blind, iOS, Android, image recognition"

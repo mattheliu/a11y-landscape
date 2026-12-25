@@ -211,7 +211,7 @@
           homepage_url: "https://angular.dev/guide/aria/overview"
           repo_url: "https://github.com/angular/components"
           project: "open-source"
-          description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令（开发者预览） / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives (developer preview since v21)."
+          description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令，v22 起为稳定版 / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives, added in v21 and stable since v22."
           extra:
             summary_tags: "视障, blind, 肢体, mobility, Angular, web"
             annotations:
@@ -219,7 +219,7 @@
               region: "US"
               status: "active"
               review_by: "2027-06-30"
-              source: "https://blog.angular.dev/announcing-angular-v21-57946c34f14b"
+              source: "https://angular.dev/roadmap"
         - name: "Reach UI"
           homepage_url: "https://reacttraining.com/reach-ui/"
           repo_url: "https://github.com/reach/reach-ui"
@@ -433,7 +433,7 @@
               status: "active"
               source: "https://www.deque.com/axe/devtools/linter/"
         - name: "Android Lint 无障碍检查 Android Lint accessibility checks"
-          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views#lint"
           description: "Android Studio 内置 Lint 对布局做无障碍检查，例如提示图片缺少 contentDescription / Android Studio's built-in Lint flags accessibility issues in layouts, such as images missing a contentDescription."
           extra:
             summary_tags: "视障, blind, Android, lint"
@@ -563,7 +563,7 @@
               status: "active"
               source: "https://wave.webaim.org/"
         - name: "Accessibility Insights for Web"
-          homepage_url: "https://accessibilityinsights.io/"
+          homepage_url: "https://accessibilityinsights.io/docs/web/overview/"
           repo_url: "https://github.com/microsoft/accessibility-insights-web"
           project: "open-source"
           description: "微软开源的浏览器扩展，提供基于 axe-core 的 FastPass 自动检查与引导式人工评估 / Microsoft's open-source browser extension offering axe-core-based FastPass checks and guided manual assessments."
@@ -878,7 +878,7 @@
               status: "unknown"
               source: "https://developer.android.com/guide/topics/ui/accessibility/testing"
         - name: "Espresso AccessibilityChecks"
-          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+          homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views#espresso"
           description: "AndroidX Espresso 的无障碍检查 API，在 UI 测试执行视图操作时自动运行 ATF 检查，可按规则抑制已知问题 / AndroidX Espresso API that automatically runs ATF accessibility checks on view actions in UI tests, with matchers to suppress known issues."
           extra:
             summary_tags: "视障, blind, 低视力, low vision, Android, UI test"
@@ -944,7 +944,7 @@
               status: "archived"
               source: "https://github.com/microsoft/accessibility-insights-web/issues/6744"
         - name: "Accessibility Insights for Windows"
-          homepage_url: "https://accessibilityinsights.io/"
+          homepage_url: "https://accessibilityinsights.io/docs/windows/overview/"
           repo_url: "https://github.com/microsoft/accessibility-insights-windows"
           project: "open-source"
           description: "微软开源的 Windows 桌面应用无障碍检测工具，可查看 UI Automation 树并运行自动检查 / Microsoft's open-source tool for testing Windows desktop app accessibility: inspect the UI Automation tree and run automated checks."
@@ -1004,7 +1004,7 @@
           second_path: ["合规与服务市场 Compliance & Services / 平台与咨询 Platforms & Consulting"]
         - name: "AccessWorks (Knowbility)"
           homepage_url: "https://knowbility.org/services/accessworks"
-          description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把这项工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry the work into 2027."
+          description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把其培训与社区工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry its training and community work into 2027."
           extra:
             summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, 认知, cognitive"
             annotations:
@@ -1134,7 +1134,7 @@
               status: "active"
               source: "https://www.w3.org/WAI/test-evaluate/preliminary/"
         - name: "互联网应用适老化及无障碍水平评测 MIIT Age-friendly & Accessibility Evaluation"
-          homepage_url: "http://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
+          homepage_url: "https://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
           description: "工信部 2021 年起专项行动中的评测，中国信通院负责 App 评测与标识授予；2022-01 首批 51 款 App 通过 / Evaluation under MIIT's 2021 age-friendly and accessibility campaign; CAICT assesses apps and grants the mark, with 51 apps passing in the first batch (Jan 2022)."
           extra:
             summary_tags: "老年, aging, 视障, blind, 中国, China, App, website"
@@ -1192,7 +1192,7 @@
               status: "active"
               source: "https://www.adobe.com/accessibility/pdf/pdf-accessibility-overview.html"
         - name: "CommonLook"
-          homepage_url: "https://www.allyant.com/"
+          homepage_url: "https://allyant.com/commonlook-accessibility-suite/"
           description: "PDF 与 Office 文档无障碍检查与修复软件，现为 Allyant 旗下产品，commonlook.com 已跳转至 Allyant / PDF and Office document accessibility validation and remediation software, now an Allyant product; commonlook.com redirects to Allyant."
           extra:
             summary_tags: "视障, blind, PDF, Office"
@@ -1496,7 +1496,7 @@
               status: "active"
               source: "https://github.com/xability/maidr"
         - name: "Data Navigator"
-          homepage_url: "http://dig.cmu.edu/data-navigator/"
+          homepage_url: "https://dig.cmu.edu/data-navigator/"
           repo_url: "https://github.com/cmudig/data-navigator"
           project: "open-source"
           description: "卡内基梅隆大学数据交互组开源的工具包，为图表与图形构建可用键盘、读屏等多种输入导航的结构 / Open-source toolkit from CMU's Data Interaction Group for building navigable structures over charts and graphics for keyboard, screen reader and other inputs."

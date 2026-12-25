@@ -556,6 +556,7 @@
         - name: "Bristol Braille Canute"
           homepage_url: "https://bristolbraille.org/"
           repo_url: "https://github.com/Bristol-Braille/canute-ui"
+          project: "open-source"
           description: "英国社会企业 Bristol Braille 的多行盲文电子阅读器 Canute 360；阅读软件以 GPL-3.0 开源，新款 Canute Scientific 承诺开放硬件。/ Multi-line braille e-reader from UK social enterprise Bristol Braille; GPL-3.0 reader software; open hardware promised for Canute Scientific."
           extra:
             summary_tags: "视障, blind, braille, multi-line, UK"

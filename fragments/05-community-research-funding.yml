@@ -1286,7 +1286,7 @@
               status: "active"
               source: "https://www.cdpf.org.cn/zwgk/zccx/tjgb/"
         - name: "中国信息通信研究院《数字技术适老化发展报告》 CAICT Report on the Development of Age-Friendly Digital Technology"
-          homepage_url: "http://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
+          homepage_url: "https://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
           description: "中国信通院 2024 年 12 月报告：截至 2024 年 9 月 2,836 家网站和 App 通过适老化评测；另发布《信息无障碍白皮书》。/ CAICT report (Dec 2024): 2,836 websites and apps had passed ageing-friendly evaluation by Sept 2024; CAICT also publishes an accessibility white paper."
           extra:
             summary_tags: "老年 aging, 通用 cross-disability, apps, statistics, China"

@@ -37,7 +37,7 @@ categories:
           - name: "Core Accessibility API Mappings (Core-AAM)"
             homepage_url: "https://www.w3.org/TR/core-aam-1.2/"
             logo: "core-accessibility-api-mappings-core-aam.svg"
-            description: "规定 ARIA 角色与状态如何映射到 UIA、IA2、AX API、AT-SPI 等平台接口的 W3C 规范；1.2 为候选推荐草案（2026-12-03）。/ W3C spec mapping ARIA roles and states to platform APIs such as UIA, IA2, AX API and AT-SPI; 1.2 is a Candidate Recommendation Draft (3 Dec 2026)."
+            description: "规定 ARIA 角色与状态如何映射到 UIA、IA2、AX API、AT-SPI 等平台接口的 W3C 规范；1.2 为候选推荐草案（2026-12-16）。/ W3C spec mapping ARIA roles and states to platform APIs such as UIA, IA2, AX API and AT-SPI; 1.2 is a Candidate Recommendation Draft (16 Dec 2026)."
             second_path:
               - "平台与框架 Platforms & Frameworks / 系统无障碍接口 OS Accessibility APIs"
             extra:
@@ -206,7 +206,7 @@ categories:
             homepage_url: "https://www.w3.org/TR/mathml4/"
             logo: "mathml-4.svg"
             repo_url: "https://github.com/w3c/mathml"
-            description: "数学标记语言 4.0，为网页数学公式提供可被读屏等辅助技术理解的结构与语义；草案 draft（工作草案 2026-12-10）。/ Mathematical Markup Language 4.0, giving web math structure and semantics usable by screen readers and other AT; draft (Working Draft, 10 Dec 2026)."
+            description: "数学标记语言 4.0，为网页数学公式提供可被读屏等辅助技术理解的结构与语义；草案 draft（工作草案 2026-12-22）。/ Mathematical Markup Language 4.0, giving web math structure and semantics usable by screen readers and other AT; draft (Working Draft, 22 Dec 2026)."
             second_path:
               - "内容与出版 Content & Publishing / 数学图表与科学 Math, Charts & STEM"
             extra:
@@ -379,7 +379,7 @@ categories:
           - name: "ADA Title II Web and Mobile Accessibility Rule"
             homepage_url: "https://www.ada.gov/resources/2024-03-08-web-rule/"
             logo: "ada-title-ii-web-and-mobile-accessibility-rule.svg"
-            description: "美国司法部 2024 年规则，要求州及地方政府网站与移动应用达到 WCAG 2.1 AA；2026-04 的临时最终规则将合规期限推迟至 2027、2028 年 4 月。/ 2024 DOJ rule requiring state and local government web content and apps to meet WCAG 2.1 AA; an April 2026 interim final rule pushed deadlines to April 2027/2028."
+            description: "美国司法部 2024 年规则，要求州及地方政府网站与移动应用达到 WCAG 2.1 AA；2026-04 的临时最终规则将合规期限推迟至 2027-04-26（人口 5 万以上）和 2028-04-26（其余）。/ 2024 DOJ rule requiring state and local government web content and apps to meet WCAG 2.1 AA; an April 2026 interim final rule pushed the deadlines to 26 April 2027 (population 50,000 or more) and 26 April 2028 (the rest)."
             extra:
               summary_tags: "通用 cross-disability, Web, App, 政府 government, US"
               annotations:
@@ -1425,7 +1425,7 @@ categories:
                 status: "active"
                 source: "https://www.zdsr.com/purchase/"
           - name: "保益悦听 Baoyi Yueting"
-            homepage_url: "http://www.bjbyhd.com/"
+            homepage_url: "https://www.bjbyhd.com/"
             logo: "baoyi-yueting.svg"
             description: "北京保益互动科技出品的安卓与电脑读屏，付费解锁完整设置；电脑版 2026 年 11 月升级至 v12.2。/ Android and Windows screen readers from Beijing Baoyi Interactive; full settings require payment; the PC version reached v12.2 in Nov 2026."
             extra:
@@ -1507,7 +1507,7 @@ categories:
                 status: "active"
                 source: "https://support.google.com/accessibility/android/answer/6006949"
           - name: "Apple Magnifier 放大器"
-            homepage_url: "https://www.apple.com/accessibility/vision/"
+            homepage_url: "https://support.apple.com/guide/iphone/magnify-information-iphe867dc99c/ios"
             logo: "apple-magnifier.svg"
             description: "苹果相机放大器应用，含滤镜与冻结画面，以及检测模式（人、门）、文字检测、指读朗读与阅读模式。/ Apple's camera magnifier app with filters and freeze-frame, plus Detection Mode (people, doors), Text Detection, Point and Speak and Reader Mode."
             second_path:
@@ -1616,7 +1616,7 @@ categories:
       - name: "盲文软件 Braille Software"
         items:
           - name: "Apple Braille Access & Braille Screen Input"
-            homepage_url: "https://www.apple.com/accessibility/vision/"
+            homepage_url: "https://support.apple.com/guide/iphone/use-braille-access-with-a-braille-display-iph5953d3c7a/ios"
             logo: "apple-braille-access-braille-screen-input.svg"
             description: "苹果系统盲文功能：触屏盲文输入、盲文显示器支持，以及把设备变为盲文笔记本的 Braille Access。/ Apple's braille features: touchscreen Braille Screen Input, braille display support and Braille Access, a built-in braille notetaker with BRF and math codes."
             extra:
@@ -1758,7 +1758,7 @@ categories:
                 status: "active"
                 source: "https://support.google.com/accessibility/android/answer/6122836"
           - name: "Apple Eye Tracking & Head Tracking"
-            homepage_url: "https://www.apple.com/accessibility/mobility/"
+            homepage_url: "https://support.apple.com/guide/iphone/control-iphone-with-the-movement-of-your-eyes-iph66057d0f6/ios"
             logo: "apple-eye-tracking-head-tracking.svg"
             description: "iPhone/iPad 内置眼动追踪与头部追踪，用前置摄像头移动指针并以面部动作或停留触发操作，无需额外硬件。/ Built-in eye tracking and head tracking on iPhone and iPad, using the front camera to move a pointer and trigger actions via facial gestures or dwell, without extra hardware."
             extra:
@@ -1769,7 +1769,7 @@ categories:
                 status: "active"
                 source: "https://www.apple.com/accessibility/mobility/"
           - name: "Apple Switch Control 切换控制"
-            homepage_url: "https://www.apple.com/accessibility/mobility/"
+            homepage_url: "https://support.apple.com/guide/iphone/intro-to-switch-control-iphc9d32b862/ios"
             logo: "apple-switch-control.svg"
             description: "苹果设备内置开关扫描访问，可用外接开关、游戏手柄、头部动作或口腔声音操作。/ Apple's built-in switch scanning access, operated with adaptive switches, game controllers, head gestures or mouth sounds."
             extra:
@@ -2220,7 +2220,7 @@ categories:
       - name: "辅助沟通 AAC"
         items:
           - name: "Apple Live Speech 实时语音"
-            homepage_url: "https://www.apple.com/accessibility/speech/"
+            homepage_url: "https://support.apple.com/guide/iphone/type-to-speak-iphcf92d2d9b/ios"
             logo: "apple-live-speech.svg"
             description: "苹果设备内置的「打字代说」功能，可在通话或面对面交流中朗读输入文字并保存常用短语。/ Apple's built-in type-to-speak feature that speaks typed text during calls or in person, with saved phrases."
             extra:
@@ -2231,7 +2231,7 @@ categories:
                 status: "active"
                 source: "https://www.apple.com/accessibility/speech/"
           - name: "Apple Personal Voice 个人声音"
-            homepage_url: "https://www.apple.com/accessibility/speech/"
+            homepage_url: "https://support.apple.com/guide/iphone/record-your-personal-voice-iph51936468d/ios"
             logo: "apple-personal-voice.svg"
             description: "苹果端侧声音银行功能，录制 10 句短语即可生成近似本人的合成语音，可用于实时语音与第三方 AAC 应用。/ Apple's on-device voice banking: record 10 phrases to create a synthesized voice resembling your own, usable in Live Speech and third-party AAC apps."
             extra:
@@ -2475,7 +2475,7 @@ categories:
       - name: "认知与阅读辅助 Cognitive & Reading Aids"
         items:
           - name: "Apple Accessibility Reader 辅助功能阅读器"
-            homepage_url: "https://www.apple.com/accessibility/vision/"
+            homepage_url: "https://support.apple.com/guide/iphone/read-listen-text-apps-accessibility-reader-iph406a46ab8/ios"
             logo: "apple-accessibility-reader.svg"
             description: "苹果系统级阅读视图，可在任意应用中自定义字体、颜色与间距，并提供朗读、摘要与翻译。/ Apple's system-wide reading view, available from any app, with custom font, colour and spacing plus read-aloud, summaries and translation."
             second_path:
@@ -2582,6 +2582,7 @@ categories:
             homepage_url: "https://www.lexend.com/"
             logo: "lexend.svg"
             repo_url: "https://github.com/googlefonts/lexend"
+            project: "open-source"
             description: "旨在提升阅读流畅度的可变宽度字体家族，与 Google 合作开发并上架 Google Fonts；官网展示的小样本研究报告阅读速度提升；源仓库已归档。/ Variable-width font family aimed at reading fluency, developed with Google and available on Google Fonts; the site cites a small-sample study reporting faster reading. Its source repo is archived."
             extra:
               summary_tags: "认知, cognitive, 阅读障碍, dyslexia, font"
@@ -2894,7 +2895,7 @@ categories:
           - name: "Envision"
             homepage_url: "https://www.letsenvision.com/"
             logo: "envision.svg"
-            description: "荷兰 AI 视觉辅助应用与智能眼镜；2026 年 10 月宣布若年底无合作方接手，将于 12 月 31 日停止开发，并留下免费离线终版。/ Dutch AI visual-assistance apps and smart glasses; said in Oct 2026 that without a partner, development stops on 31 Dec 2026, leaving a free offline final version."
+            description: "荷兰 AI 视觉辅助应用与智能眼镜；2026 年 10 月曾宣布将于年底停止开发，12 月 24 日又宣布已找到可延续其工作的合作方，正在安排交接，应用与眼镜在 12 月 31 日后继续可用。/ Dutch AI visual-assistance apps and smart glasses; said in Oct 2026 it would wind down at year end, then announced on 24 Dec 2026 that it has found a partner to continue its work, with the handover under way; the apps and glasses keep working past 31 Dec."
             second_path:
               - "辅助器具 Assistive Products / 视觉辅具 Vision Devices"
             extra:
@@ -2902,9 +2903,9 @@ categories:
               annotations:
                 kind: "product"
                 region: "EU"
-                status: "ending"
-                review_by: "2027-01-02"
-                source: "https://www.letsenvision.com/blog/all-we-had-as-far-as-we-could"
+                status: "active"
+                review_by: "2027-03-31"
+                source: "https://www.letsenvision.com/blog/good-news-envision-continues"
           - name: "Google Lookout"
             homepage_url: "https://support.google.com/accessibility/android/answer/9031274"
             logo: "google-lookout.svg"
@@ -2962,7 +2963,7 @@ categories:
                 status: "unknown"
                 source: "https://www.supersense.app/"
           - name: "TapTapSee"
-            homepage_url: "http://taptapseeapp.com/"
+            homepage_url: "https://taptapseeapp.com/"
             logo: "taptapsee.svg"
             description: "CloudSight 2012 年推出的拍照识物应用，通过云端图像识别以语音播报照片或短视频内容；近年更新情况不明。/ Photo-identification app launched by CloudSight in 2012 that speaks cloud-recognised descriptions of photos and short videos; recent update activity unclear."
             extra:
@@ -3288,7 +3289,7 @@ categories:
             logo: "angular-cdk-a11y-angular-aria.svg"
             repo_url: "https://github.com/angular/components"
             project: "open-source"
-            description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令（开发者预览） / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives (developer preview since v21)."
+            description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令，v22 起为稳定版 / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives, added in v21 and stable since v22."
             extra:
               summary_tags: "视障, blind, 肢体, mobility, Angular, web"
               annotations:
@@ -3296,7 +3297,7 @@ categories:
                 region: "US"
                 status: "active"
                 review_by: "2027-06-30"
-                source: "https://blog.angular.dev/announcing-angular-v21-57946c34f14b"
+                source: "https://angular.dev/roadmap"
           - name: "Ariakit"
             homepage_url: "https://ariakit.com/"
             logo: "ariakit.svg"
@@ -3543,7 +3544,7 @@ categories:
       - name: "静态检查 Linters"
         items:
           - name: "Android Lint 无障碍检查 Android Lint accessibility checks"
-            homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+            homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views#lint"
             logo: "android-lint-android-lint-accessibility-checks.svg"
             description: "Android Studio 内置 Lint 对布局做无障碍检查，例如提示图片缺少 contentDescription / Android Studio's built-in Lint flags accessibility issues in layouts, such as images missing a contentDescription."
             extra:
@@ -3686,7 +3687,7 @@ categories:
       - name: "自动化检测引擎 Automated Checkers"
         items:
           - name: "Accessibility Insights for Web"
-            homepage_url: "https://accessibilityinsights.io/"
+            homepage_url: "https://accessibilityinsights.io/docs/web/overview/"
             logo: "accessibility-insights-for-web.svg"
             repo_url: "https://github.com/microsoft/accessibility-insights-web"
             project: "open-source"
@@ -4068,7 +4069,7 @@ categories:
                 status: "archived"
                 source: "https://github.com/microsoft/accessibility-insights-web/issues/6744"
           - name: "Accessibility Insights for Windows"
-            homepage_url: "https://accessibilityinsights.io/"
+            homepage_url: "https://accessibilityinsights.io/docs/windows/overview/"
             logo: "accessibility-insights-for-windows.svg"
             repo_url: "https://github.com/microsoft/accessibility-insights-windows"
             project: "open-source"
@@ -4129,7 +4130,7 @@ categories:
                 status: "active"
                 source: "https://www.deque.com/axe/devtools/mobile-accessibility/"
           - name: "Espresso AccessibilityChecks"
-            homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
+            homepage_url: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views#espresso"
             logo: "espresso-accessibilitychecks.svg"
             description: "AndroidX Espresso 的无障碍检查 API，在 UI 测试执行视图操作时自动运行 ATF 检查，可按规则抑制已知问题 / AndroidX Espresso API that automatically runs ATF accessibility checks on view actions in UI tests, with matchers to suppress known issues."
             extra:
@@ -4205,7 +4206,7 @@ categories:
           - name: "AccessWorks (Knowbility)"
             homepage_url: "https://knowbility.org/services/accessworks"
             logo: "accessworks-knowbility.svg"
-            description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把这项工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry the work into 2027."
+            description: "非营利组织 Knowbility 的残障测试者库，提供招募与主持测试；Knowbility 于 2026 年底发起 15 万美元筹款，以把其培训与社区工作延续到 2027 年 / Knowbility's panel of testers with disabilities for recruited, moderated studies; in late 2026 the nonprofit appealed for $150k to carry its training and community work into 2027."
             extra:
               summary_tags: "视障, blind, 低视力, low vision, 肢体, mobility, 认知, cognitive"
               annotations:
@@ -4347,7 +4348,7 @@ categories:
                 status: "active"
                 source: "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/"
           - name: "互联网应用适老化及无障碍水平评测 MIIT Age-friendly & Accessibility Evaluation"
-            homepage_url: "http://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
+            homepage_url: "https://www.caict.ac.cn/xwdt/ynxw/202201/t20220120_395876.htm"
             logo: "miit-age-friendly-accessibility-evaluation.svg"
             description: "工信部 2021 年起专项行动中的评测，中国信通院负责 App 评测与标识授予；2022-01 首批 51 款 App 通过 / Evaluation under MIIT's 2021 age-friendly and accessibility campaign; CAICT assesses apps and grants the mark, with 51 apps passing in the first batch (Jan 2022)."
             second_path:
@@ -4398,7 +4399,7 @@ categories:
                 status: "active"
                 source: "https://www.axes4.com/en"
           - name: "CommonLook"
-            homepage_url: "https://www.allyant.com/"
+            homepage_url: "https://allyant.com/commonlook-accessibility-suite/"
             logo: "commonlook.svg"
             description: "PDF 与 Office 文档无障碍检查与修复软件，现为 Allyant 旗下产品，commonlook.com 已跳转至 Allyant / PDF and Office document accessibility validation and remediation software, now an Allyant product; commonlook.com redirects to Allyant."
             extra:
@@ -4681,7 +4682,7 @@ categories:
                 status: "active"
                 source: "https://github.com/julianna-langston/chart2music"
           - name: "Data Navigator"
-            homepage_url: "http://dig.cmu.edu/data-navigator/"
+            homepage_url: "https://dig.cmu.edu/data-navigator/"
             logo: "data-navigator.svg"
             repo_url: "https://github.com/cmudig/data-navigator"
             project: "open-source"
@@ -5948,6 +5949,7 @@ categories:
             homepage_url: "https://bristolbraille.org/"
             logo: "bristol-braille-canute.svg"
             repo_url: "https://github.com/Bristol-Braille/canute-ui"
+            project: "open-source"
             description: "英国社会企业 Bristol Braille 的多行盲文电子阅读器 Canute 360；阅读软件以 GPL-3.0 开源，新款 Canute Scientific 承诺开放硬件。/ Multi-line braille e-reader from UK social enterprise Bristol Braille; GPL-3.0 reader software; open hardware promised for Canute Scientific."
             extra:
               summary_tags: "视障, blind, braille, multi-line, UK"
@@ -8368,7 +8370,7 @@ categories:
                 status: "active"
                 source: "https://huggingface.co/papers/2407.11144"
           - name: "中国信息通信研究院《数字技术适老化发展报告》 CAICT Report on the Development of Age-Friendly Digital Technology"
-            homepage_url: "http://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
+            homepage_url: "https://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241220643552000069.pdf"
             logo: "caict.svg"
             description: "中国信通院 2024 年 12 月报告：截至 2024 年 9 月 2,836 家网站和 App 通过适老化评测；另发布《信息无障碍白皮书》。/ CAICT report (Dec 2024): 2,836 websites and apps had passed ageing-friendly evaluation by Sept 2024; CAICT also publishes an accessibility white paper."
             extra:
@@ -8963,7 +8965,7 @@ categories:
           - name: "空位：Linux/Wayland 无障碍栈 Gap: Linux & Wayland accessibility stack"
             homepage_url: "https://codeberg.org/WaylandNewton/orca"
             logo: "linux-wayland-gap-linux-wayland-accessibility-stack.svg"
-            description: "Orca 目前靠 AT-SPI 和 KeyboardMonitor 在 Wayland 上工作，但面向沙盒的新架构 Newton 仍在树外：社区原型要装 GTK、wayland-protocols、Mutter 三个 fork，这些 fork 停在 2024 年中；GTK 2026 年黑客松纪要称 GTK 的 AccessKit 实现没有进展；我们没有找到 Newton 的具名资助。/ Orca works on Wayland through AT-SPI and KeyboardMonitor, but Newton, the new sandbox-ready stack, is still out of tree: the community prototype needs three forks last updated in mid-2024; GTK's 2026 hackfest notes saw no movement on GTK's own AccessKit backend; we found no named funding for Newton."
+            description: "Orca 目前靠 AT-SPI 和 KeyboardMonitor 在 Wayland 上工作，但面向沙盒的新架构 Newton 仍在树外：社区原型要装 GTK、wayland-protocols、Mutter 三个 fork，这些 fork 停在 2024 年中；GTK 2026 年黑客松纪要称 GTK 的 AccessKit 实现没有进展，此后只有零星合并（如 2026-09 把 GActions 暴露为自定义动作）；我们没有找到 Newton 的具名资助。/ Orca works on Wayland through AT-SPI and KeyboardMonitor, but Newton, the new sandbox-ready stack, is still out of tree: the community prototype needs three forks last updated in mid-2024; GTK's 2026 hackfest notes saw no movement on GTK's own AccessKit backend, and only scattered merges since (such as exposing GActions as custom actions in Sept 2026); we found no named funding for Newton."
             second_path:
               - "平台与框架 Platforms & Frameworks / 系统无障碍接口 OS Accessibility APIs"
             extra:
@@ -8992,7 +8994,7 @@ categories:
           - name: "空位：开源辅助技术的长期资助 Gap: long-term funding for open-source AT"
             homepage_url: "https://nlnet.nl/restack/"
             logo: "gap-open-source-a11y-funding-cliff.svg"
-            description: "NGI0 Entrust、Commons Fund、Review 已在 2026 年结束或截止最后一轮征集（已批的 Commons Fund 资助发放到 2027 年）；后继的 Restack 至 2030 年共 700 万欧元，时间跨度和前几轮不同，不能直接比大小；无障碍只作为审计服务出现，我们没有找到辅助技术专项；其他投入多是单个项目、一两年期（如 STA 2026–27 年资助 Orca），NVDA 靠资助和捐赠维持。/ NGI0 Entrust, Commons Fund and Review ended or took their last call in 2026 (Commons Fund grants already awarded run into 2027); the successor Restack has €7M to 2030, over a different span, so the two cannot simply be compared; accessibility appears only as an audit service, and we found no grant line for assistive technology; other money is per-project and short (e.g. STA's 2026–27 Orca grant); NVDA relies on grants and donations."
+            description: "NGI0 Entrust、Commons Fund、Review 已在 2026 年结束或截止最后一轮征集（已批的 Commons Fund 资助发放到 2027 年）；NLnet 新开的 Restack 至 2030 年共 700 万欧元，时间跨度和前几轮不同，不能直接比大小；无障碍只作为审计服务出现，我们没有找到辅助技术专项；其他投入多是单个项目、一两年期（如 STA 2026–27 年资助 Orca），NVDA 靠资助和捐赠维持。/ NGI0 Entrust, Commons Fund and Review ended or took their last call in 2026 (Commons Fund grants already awarded run into 2027); NLnet's new Restack fund has €7M to 2030, over a different span, so the two cannot simply be compared; accessibility appears only as an audit service, and we found no grant line for assistive technology; other money is per-project and short (e.g. STA's 2026–27 Orca grant); NVDA relies on grants and donations."
             second_path:
               - "资助与投资 Funding & Investment / 公共与开源资助 Public & Open-source Funding"
             extra:

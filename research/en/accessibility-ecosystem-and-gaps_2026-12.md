@@ -40,7 +40,7 @@
    - Orca, the Linux screen reader: 81% of commits since 2025 come from a single maintainer.
    - eSpeak NG, the speech synthesis engine: more than half of 2026 commits come from one person, and a new release has been pending since 2024-12 [Rechecked].
    - NVDA is sustained by donations and grants.
-   - Envision has announced that it will stop development on 2026-12-31 if no one takes it over.
+   - Envision has announced that it will stop development on 2026-12-31 if no one takes it over. (Update, 24 Dec 2026: Envision announced that it has found a partner and is arranging the handover; its apps and glasses keep working after 31 Dec. https://www.letsenvision.com/blog/good-news-envision-continues)
    - Google Project Relate no longer accepts new users.
    - NLnet's NGI0 family of grant programs (which included accessibility audits for open-source projects) came to an end one after another in 2026. The successor, Restack, still offers accessibility scanning and audit services, but its funding is smaller (€7 million through 2030) and it has no dedicated assistive technology track [Corrected on recheck: the first draft said "the successor program does not mention accessibility", which was wrong].
 6. **Conformance claims cannot be verified, and the channel for user feedback is broken.**
@@ -224,7 +224,7 @@ The table below is the layering I assembled from this research; the "Maturity" c
   - Euphonia's FAQ states that the data is "not available to external teams or companies", and it no longer collects new samples [Verified, Rechecked: the first draft marked this as Secondhand]. Google Project Relate is "not accepting new users for now" [Verified], but it is an app, not a dataset.
 - **Cognitive accessibility lacks shared evaluation.** ISO 23859 and ISO 24495-1 have been published, but there are no shared automated checks or benchmarks; Easy-to-Read text generation got a Spanish-language evaluation task only in 2025 (IberLEF CLEARS, 5 teams) [Verified, Rechecked: the first draft said "the first", which overstated the scope]. In WebAIM's survey, respondents with cognitive or learning disabilities make up only 3.0%.
 - **Travel data:** of Wheelmap's roughly 21 million places in 2021, 94.5% had no wheelchair accessibility rating [Secondhand].
-- **Company sustainability:** Envision (2026-10-05) announced that if it cannot find someone to take over by the end of the year, it will "stop active development of the product on 2026-12-31". The reasons: the glasses can only be sold once, with no recurring revenue, and only about one million users worldwide are willing to pay [Verified].
+- **Company sustainability:** Envision (2026-10-05) announced that if it cannot find someone to take over by the end of the year, it will "stop active development of the product on 2026-12-31". The reasons: the glasses can only be sold once, with no recurring revenue, and only about one million users worldwide are willing to pay [Verified]. (Update, 24 Dec 2026: Envision announced that it has found a partner and is arranging the handover; its apps and glasses keep working after 31 Dec. https://www.letsenvision.com/blog/good-news-envision-continues)
 
 ### 3.7 AI layer (L7)
 

@@ -61,7 +61,7 @@ categories:
 
       **主要缺口 Key gaps**
       - **可靠性**：EgoBlind 上最好的模型（GPT-4o）59.3%，人类 87.4%；Whisper 约 1% 的转写有编造内容，其中 38% 含有害内容。/ Reliability is not there yet.
-      - **公司难以持续**：Envision 若无人接手，2026-12-31 停止开发。/ Envision ends development unless acquired.
+      - **公司难以持续**：Envision 的眼镜只能一次性售出、没有持续收入，2026-10 宣布年底停止开发；12-24 宣布找到合作方，交接还没完成。/ Envision, selling hardware once with no recurring revenue, announced a year-end shutdown in Oct 2026; in Dec it found a partner, with the handover not yet complete.
       - **智能体与读屏共用无障碍树**：W3C 讨论稿写明“Accessibility for people comes first”；WebMCP 已直接复用 label 和 aria-description 当工具说明。/ People first; agents already reuse ARIA.
 
   - category: "设计与开发 Design & Development"
