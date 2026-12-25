@@ -96,10 +96,13 @@ The map has to work for screen reader, keyboard, magnifier and high-contrast use
 - Landmarks (2026-12-23): zones, categories and subcategories are no longer each a named region, so a screen reader's landmark list drops from about 69 to 8 (banner, main navigation, main, the map, filters, map canvas, about, footer); categories and subcategories are reached by their h3–h5 headings. The zoom buttons' names are now text on the page with the English marked `lang="en"`, and the <kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd> shortcut help is attached to the zoom button group.
 - Forced colours and more contrast (2026-12-23, emulated in Chromium, light and dark): on a selected icon the English name and the status tag follow the system highlight text colour; with more contrast requested, dividers and hatching reach at least 3:1 against the background.
 - 400% zoom (2026-12-23, 320×200 CSS px): the page does not scroll sideways; the coverage grid's frame is 168px tall, within the window; row names shrink from 200px to 120px, leaving nearly two data columns in view; in short, narrow windows the bottom panel may use the full height.
+- Reduced motion (2026-12-25, emulated in Chromium): opening the side panel, changing the icon size and filtering run no animations or transitions, and jumps within the page land at once instead of scrolling smoothly.
+- Text spacing (WCAG 1.4.12, 2026-12-25, 1280 and 390 wide): with line height 1.5, paragraph spacing 2, letter spacing 0.12 and word spacing 0.16, the page does not scroll sideways and the map stays in its frame. The acronyms shown for entries without an icon used to spill out of their tiles (the measurement left letter spacing out); it is now counted, and changing the spacing after the page has loaded measures them again.
+- Header links (2026-12-25): Map, Coverage and Gaps switch the view or turn on the gaps filter on the page itself, keep the other filters and move focus to the map heading; tested with the mouse and with <kbd>Enter</kbd>. Without JavaScript they are still plain links. A tap on an icon no longer shows the hover tip, so a single tap opens the details (Chromium touch emulation).
 
 ### Not yet verified
 
-Real screen readers (VoiceOver, NVDA, Chinese screen reader apps), Firefox and Safari, real use on touch phones, the actual effect of `prefers-reduced-motion`, and real Windows contrast themes (Chromium's emulated palette is not the same as each Windows theme). If you rely on a screen reader or keyboard, you can also download the CSV from the page. Please [open an issue](https://github.com/mattheliu/a11y-landscape/issues/new/choose) about anything that gets in your way.
+Real screen readers (VoiceOver, NVDA, Chinese screen reader apps), Firefox and Safari, real use on touch phones (including whether one tap opens the details on an iPhone), the reduced-motion setting on real devices, and real Windows contrast themes (Chromium's emulated palette is not the same as each Windows theme). If you rely on a screen reader or keyboard, you can also download the CSV from the page. Please [open an issue](https://github.com/mattheliu/a11y-landscape/issues/new/choose) about anything that gets in your way.
 
 ## Known issues
 
@@ -110,6 +113,10 @@ Real screen readers (VoiceOver, NVDA, Chinese screen reader apps), Firefox and S
 - The overview's icons are only 16–30px, too small for detail; it is for seeing the overall distribution. Relying on the WCAG 2.5.8 "equivalent" exception for that step is our judgement, and an auditor may disagree. Entries without an icon show an acronym; long ones (such as WCAG2ICT or A11yJSON) are only 5–8px at the default size, so zoom in or use the name tooltip.
 - The layout is computed by the script for each window: changing the icon size takes about 0.1–0.4 seconds and the first overview about 1–1.5 seconds (measured on an ordinary laptop; cached per window size after that). The map repacks when the side panel opens or closes and when the window is resized.
 - Page load (2026-12-24, headless Chrome on an ordinary laptop with the CPU slowed 4× and the window 375px wide, to stand in for a low-end phone): the longest main-thread task is about 0.3–0.35 seconds (0.48–0.57 before) and switching to the list about 0.2–0.4 seconds (1.3–1.4 before). The list lays out only the categories near the window (CSS `content-visibility`); the others hold a height guessed from their number of entries, so the scrollbar is only roughly right when the list first opens. The page still has about 32,000 elements, most of them descriptions that stay hidden until needed. Not measured on real phones.
+
+## Privacy
+
+The page uses no cookies and no analytics, and loads nothing from other sites (script, styles and icons are served from this site; fonts are the system's). It keeps one item in the browser's localStorage: the view last used. GitHub Pages logs visitors' IP addresses for security; see [GitHub's note](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
 ## License
 

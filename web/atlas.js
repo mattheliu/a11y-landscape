@@ -27,16 +27,32 @@
   // Entries without an icon show an acronym. System fonts differ in width, so measure each one in the
   // font in use and let atlas.css draw it as big as its box allows (--fit: the size, as a share of the box,
   // at which its widest line still fits, with a little room on each side).
+  // Letter and word spacing set by the reader (WCAG 1.4.12) widen the marks too, so they are counted in,
+  // as a share of the font size; the canvas measure leaves them out.
   const marks = $$('.ic-mono');
-  if (marks.length) {
-    const pen = document.createElement('canvas').getContext('2d');
+  const pen = document.createElement('canvas').getContext('2d');
+  function fitMarks() {
     const cs = getComputedStyle(marks[0]);
+    const fs = parseFloat(cs.fontSize) || 16;
+    const ls = (parseFloat(cs.letterSpacing) || 0) / fs, ws = (parseFloat(cs.wordSpacing) || 0) / fs;
     pen.font = `${cs.fontWeight} 100px ${cs.fontFamily}`;
     marks.forEach((m) => {
       const lines = m.children.length ? [...m.children].map((s) => s.textContent) : [m.textContent];
-      const em = Math.max(...lines.map((t) => pen.measureText(t).width)) / 100;
+      const em = Math.max(...lines.map((t) => pen.measureText(t).width / 100 + [...t].length * ls + (t.split(' ').length - 1) * ws));
       if (em > 0) m.style.setProperty('--fit', (0.82 / em).toFixed(3));
     });
+  }
+  if (marks.length) {
+    fitMarks();
+    // spacing can also arrive after the page has loaded (a bookmarklet, a user style): a hidden probe
+    // word changes width when it does, and the marks are measured again
+    const probe = document.createElement('span');
+    probe.className = 'mono-probe';
+    probe.setAttribute('aria-hidden', 'true');
+    probe.textContent = 'AB CD';
+    document.body.append(probe);
+    let pw = 0;
+    new ResizeObserver(([e]) => { const w = e.contentRect.width; if (pw && Math.abs(w - pw) > 0.5) fitMarks(); pw = w; }).observe(probe);
   }
 
   // a second, quiet live region for zoom and panel changes (the status line keeps the filter count)
@@ -705,6 +721,7 @@
   function hideTip() { clearTimeout(tipTimer); tip.hidden = true; tipFor = null; }
   const later = () => { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 150); };
   canvas.addEventListener('pointerover', (e) => {
+    if (e.pointerType === 'touch') return; // a finger has no hover, and a tip shown on touch can cost the tap that opens the entry
     const b = e.target.closest('button.tile');
     if (b && b !== tipFor) showTip(b); else if (b) clearTimeout(tipTimer);
   });
@@ -856,6 +873,28 @@
   const zc = params.get('zoom') && cats.find((c) => c.dataset.cat === params.get('zoom'));
   if (zc) drill(zc, false);
   sync();
+
+  // header links: here they switch the view or turn on the gaps filter and keep the other filters
+  // (followed as plain links they reload the page, which is what they still do without JavaScript)
+  const stageH = $('#map-h');
+  $$('.top nav a[href="#map"], .top nav a[href^="?"]').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab or window
+    e.preventDefault();
+    const p = new URLSearchParams(a.getAttribute('href').split('#')[0]); // not a.search: "#map" resolves to this address and its query
+    const v = p.get('view') || (p.has('gaps') ? view() : 'map');
+    const r = radios.find((x) => x.value === v);
+    if (r && !r.checked) r.click(); // the radio's own change handler does the rest
+    const g = form.elements.gaps;
+    if (p.has('gaps') && !g.checked) {
+      g.checked = true;
+      $('.filters-wrap').open = true; // the filter that is on stays in sight, as after a reload
+      g.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    history.replaceState(null, '', location.pathname + location.search + '#map');
+    stageH.focus({ preventScroll: true }); // as a followed link would: Tab goes on from the map
+    $('#map').scrollIntoView({ block: 'start', behavior: motion() });
+  }));
+
   const fromHash = () => {
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id.startsWith('e-')) return;

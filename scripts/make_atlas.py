@@ -714,7 +714,7 @@ TEMPLATE = """<!doctype html>
 
 <section id="map" class="stage" aria-labelledby="map-h">
 <div class="stage-bar">
-<h2 id="map-h">全景图 <span lang="en">The map</span></h2>
+<h2 id="map-h" tabindex="-1">全景图 <span lang="en">The map</span></h2>
 <fieldset class="viewsw"><legend class="vh">视图 <span lang="en">View</span></legend>
 <div><input id="v-map" name="view" type="radio" value="map" checked><label for="v-map">图谱 <span lang="en">Map</span></label></div>
 <div><input id="v-cover" name="view" type="radio" value="cover"><label for="v-cover">覆盖图 <span lang="en">Coverage</span></label></div>
@@ -815,12 +815,15 @@ TEMPLATE = """<!doctype html>
 <p>测过什么：目前的检查都是 2026 年 12 月在 Chromium 里用脚本做的，包括颜色对比度、页面结构和各种窗口宽度下的布局。还没有用 NVDA、JAWS、VoiceOver、TalkBack 等读屏软件实际测过，所以现在只能说部分符合。已知的限制：“一屏总览”时图标小于 24 像素，同样的条目在列表里有更大的点按区域；覆盖图在窄屏上要在自己的框里左右滚动。</p>
 <p lang="en">What has been tested: so far every check was a script run in Chromium in December 2026, covering colour contrast, page structure and layout at many window widths. Nothing has been tested yet with a screen reader such as NVDA, JAWS, VoiceOver or TalkBack, so for now the page only partly conforms. Known limits: in Fit to screen the icons are smaller than 24 px, and the List view has the same entries with larger targets; on narrow screens the coverage grid scrolls sideways inside its own frame.</p>
 <p>如果哪里用起来有障碍，请用<a href="{a11y_form}">无障碍问题表单</a>告诉我们（需要 GitHub 账号），也可以先看看<a href="{issues}">已有的 issue</a>。issue 是公开的：不必说明自己的残障情况，写清遇到了什么、用的什么设备就够了。<span lang="en">If anything here is hard to use, tell us with the <a href="{a11y_form}">accessibility issue form</a> (needs a GitHub account), or look at the <a href="{issues}">existing issues</a> first. Issues are public: you do not need to say anything about a disability, only what happened and what you were using.</span></p>
+<h3 id="about-privacy">隐私 <span lang="en">Privacy</span></h3>
+<p>这个页面不用 cookie，不做访问统计，也不从别的网站加载任何东西：脚本、样式和图标都放在这里，文字用你设备上的系统字体。只有一项设置存在你的浏览器里：上次用的视图（全景图、覆盖图或列表），不会发给任何人。页面托管在 GitHub Pages 上，GitHub 会为安全起见记录访问者的 IP 地址，见 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub 的说明</a>。点开条目的链接，就到了对方的网站，适用对方的规则。</p>
+<p lang="en">This page uses no cookies and no analytics, and loads nothing from other sites: its script, styles and icons are served from here, and the text uses your device's own fonts. One setting is kept in your browser: the view you last used (map, coverage or list), and it is not sent anywhere. The page is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security; see <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub's note</a>. Links to entries take you to their own sites, under their own rules.</p>
 </div>
 </div>
 </section>
 </main>
 <footer class="foot">
-<p>数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<a href="#about-a11y">无障碍说明</a>。<span lang="en">Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement. <a href="#about-a11y">Accessibility statement</a>.</span></p>
+<p>数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<a href="#about-a11y">无障碍说明</a>，<a href="#about-privacy">隐私</a>。<span lang="en">Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement. <a href="#about-a11y">Accessibility statement</a>, <a href="#about-privacy">privacy</a>.</span></p>
 </footer>
 
 <dialog id="drawer" class="drawer" aria-labelledby="dw-title">

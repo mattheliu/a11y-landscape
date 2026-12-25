@@ -324,6 +324,7 @@ h5 .n2 { font-weight: 400; color: var(--muted); }
 /* entries without an icon show their initial or acronym in the title face (no grey box: that reads as a missing image) */
 .ic-mono { --mf: .52; border: 1px solid var(--rule); background: var(--board); color: var(--muted);
   font: 400 calc(var(--ics) * min(var(--mf), var(--fit, 1)))/1 var(--display); white-space: nowrap; overflow: hidden; }
+.mono-probe { position: absolute; top: 0; left: 0; visibility: hidden; white-space: pre; pointer-events: none; }
 .ic-mono.two { align-content: center; } /* a long acronym with a natural break: WAI- over ARIA */
 .ic-mono.m2 { --mf: .4; }
 .ic-mono.m3 { --mf: .3; }
