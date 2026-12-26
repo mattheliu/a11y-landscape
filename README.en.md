@@ -35,7 +35,7 @@ An open-data landscape of the whole accessibility field — standards and law, p
 | `site/` | The generated page (not in the repository; built by `./build.sh`) |
 | `research/` | The research report and the gaps' cross-check record (in Chinese); English translations in `research/en/` |
 | `fragments/` | The fragments and taxonomy from the first collection, kept as provenance; `github-stats.tsv` holds stars and last commit dates for open-source entries |
-| `scripts/` | `make_atlas.py` builds the page (`BANDS` and `MAP_COLS` set the built-in layout used without JavaScript; with JavaScript, `web/atlas.js` repacks to the window; the cornerstone criteria are in `CORNER`); `fetch_github_stats.py` refreshes GitHub stars (needs a logged-in `gh`); `textkit.py` has text helpers; `fetch_icons.py` fetches entry icons; `check_urls.py` checks links; `merge_fragments.py` merges fragments |
+| `scripts/` | `make_atlas.py` builds the page (`BANDS` and `MAP_COLS` set the built-in layout used without JavaScript; with JavaScript, `web/atlas.js` repacks to the window; the cornerstone criteria are in `CORNER`); `fetch_github_stats.py` refreshes GitHub stars (needs a logged-in `gh`); `textkit.py` has text helpers; `fetch_icons.py` fetches entry icons; `check_urls.py` checks links; `merge_fragments.py` merges fragments (into the file named by `--out`; it will not overwrite the hand-edited `data.yml`) |
 | `.github/` | The workflow that publishes the page, the issue forms and the pull request template |
 | `build.sh` | Builds the page |
 

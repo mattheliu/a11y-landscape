@@ -37,7 +37,7 @@
 | `site/` | 生成的页面（不进仓库，由 `./build.sh` 生成） |
 | `research/` | 调研报告和缺口的交叉验证记录；英文版在 `research/en/` |
 | `fragments/` | 首次收集时的分片和分类表，保留作出处；`github-stats.tsv` 是开源条目的 GitHub 星数和最近提交 |
-| `scripts/` | `make_atlas.py` 生成页面（内置排布的行在 `BANDS`、宽度在 `MAP_COLS`，供不开脚本时用；开脚本时由 `web/atlas.js` 按窗口宽度重排；基石标准在 `CORNER`），`fetch_github_stats.py` 更新 GitHub 星数（需要已登录的 `gh`），`textkit.py` 是文本工具，`fetch_icons.py` 抓取条目图标，`check_urls.py` 检查链接，`merge_fragments.py` 合并分片 |
+| `scripts/` | `make_atlas.py` 生成页面（内置排布的行在 `BANDS`、宽度在 `MAP_COLS`，供不开脚本时用；开脚本时由 `web/atlas.js` 按窗口宽度重排；基石标准在 `CORNER`），`fetch_github_stats.py` 更新 GitHub 星数（需要已登录的 `gh`），`textkit.py` 是文本工具，`fetch_icons.py` 抓取条目图标，`check_urls.py` 检查链接，`merge_fragments.py` 合并分片（写到 `--out` 指定的文件，不会覆盖手改过的 `data.yml`） |
 | `.github/` | 发布页面的工作流、issue 表单和 PR 模板 |
 | `build.sh` | 生成页面 |
 
