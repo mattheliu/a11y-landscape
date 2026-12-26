@@ -33,6 +33,7 @@ SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published page, for 
 VERIFY = ("google84f4074c4d6baba2.html",)  # Google Search Console ownership file for SITE, copied byte for byte
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
+from fetch_github_stats import stats_repo  # noqa: E402
 from merge_fragments import GAPS_CATEGORY, read_taxonomy  # noqa: E402
 from textkit import (REGIONS, WHO, anchor, en_html, esc, lang_of, lang_span, md_block,  # noqa: E402
                      name_html, split_bilingual, who_keys)
@@ -326,7 +327,7 @@ def main():
                             col_total[w] += 1
 
                     # size: cornerstone list, or the open-source rule
-                    stat = stats.get(slug)
+                    stat = stats.get(slug) if stats_repo(it) else None  # a row left over from a removed repo_url is ignored
                     corner = a.get("cornerstone")
                     assert not corner or corner in CORNER, (slug, corner)
                     ended = "archived" in st  # grey and never enlarged; "ending" keeps its size, with a label

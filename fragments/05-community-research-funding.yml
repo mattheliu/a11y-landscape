@@ -1111,7 +1111,6 @@
               source: "https://sites.research.google/euphonia/about/"
         - name: "YouTube-SL-25"
           homepage_url: "https://github.com/google-research/google-research/tree/master/youtube_sl_25"
-          repo_url: "https://github.com/google-research/google-research"
           project: "open-source"
           description: "Google 发布的开放领域多语种手语平行语料，覆盖 25+ 种手语、逾 3,000 小时，以元数据形式提供（ICLR 2025）。/ Google's open-domain multilingual sign language corpus: 3,000+ hours across 25+ sign languages, released as metadata (ICLR 2025)."
           second_path: ["辅助技术软件 Assistive Software / 手语技术 Sign Language Tech"]

@@ -914,7 +914,6 @@ categories:
           - name: "Compose Multiplatform Accessibility"
             homepage_url: "https://kotlinlang.org/docs/multiplatform/compose-accessibility.html"
             logo: "compose-multiplatform-accessibility.svg"
-            repo_url: "https://github.com/JetBrains/compose-multiplatform"
             project: "open-source"
             description: "JetBrains Compose Multiplatform 的无障碍支持，基于语义树对接 iOS VoiceOver 及 Windows、macOS 桌面辅助技术。/ Accessibility support in JetBrains Compose Multiplatform, using the semantic tree to reach VoiceOver on iOS and assistive technology on Windows and macOS desktops."
             extra:
@@ -940,7 +939,6 @@ categories:
           - name: "Electron Accessibility"
             homepage_url: "https://www.electronjs.org/docs/latest/tutorial/accessibility"
             logo: "electron-accessibility.svg"
-            repo_url: "https://github.com/electron/electron"
             project: "open-source"
             description: "Electron 应用沿用 Chromium 网页无障碍，检测到辅助技术时自动启用，也可用 app.setAccessibilitySupportEnabled 开启。/ Electron apps inherit Chromium web accessibility, enabled when assistive technology is detected or via app.setAccessibilitySupportEnabled."
             extra:
@@ -953,7 +951,6 @@ categories:
           - name: "Flutter Accessibility (Semantics)"
             homepage_url: "https://docs.flutter.dev/ui/accessibility"
             logo: "flutter-accessibility-semantics.svg"
-            repo_url: "https://github.com/flutter/flutter"
             project: "open-source"
             description: "Flutter 通过 Semantics 树把自绘控件映射到 TalkBack、VoiceOver 与 Web 无障碍，并提供发布前无障碍检查清单。/ Flutter maps its self-drawn widgets through a Semantics tree to TalkBack, VoiceOver and web accessibility, and provides an accessibility release checklist."
             extra:
@@ -966,7 +963,6 @@ categories:
           - name: "GTK 4 Accessibility"
             homepage_url: "https://docs.gtk.org/gtk4/section-accessibility.html"
             logo: "gtk-4-accessibility.svg"
-            repo_url: "https://github.com/GNOME/gtk"
             project: "open-source"
             description: "GTK 4 基于 ARIA 模型的 GtkAccessible 接口，后端对接 Linux AT-SPI、macOS NSAccessibility 与 Windows Active Accessibility。/ GTK 4's ARIA-modelled GtkAccessible interface, with backends for AT-SPI (Linux), NSAccessibility (macOS) and Active Accessibility (Windows)."
             extra:
@@ -991,7 +987,6 @@ categories:
           - name: ".NET MAUI Semantic Properties"
             homepage_url: "https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/accessibility"
             logo: "net-maui-semantic-properties.svg"
-            repo_url: "https://github.com/dotnet/maui"
             project: "open-source"
             description: ".NET MAUI 的语义属性（Description、Hint、HeadingLevel）与 SemanticScreenReader，映射到各平台无障碍接口。/ .NET MAUI semantic properties (Description, Hint, HeadingLevel) and SemanticScreenReader, mapped to accessibility APIs on Android, iOS, macOS and Windows."
             extra:
@@ -1016,7 +1011,6 @@ categories:
           - name: "React Native Accessibility"
             homepage_url: "https://reactnative.dev/docs/accessibility"
             logo: "react-native-accessibility.svg"
-            repo_url: "https://github.com/facebook/react-native"
             project: "open-source"
             description: "React Native 的无障碍属性（accessibilityLabel、role、aria-* 等）与无障碍操作 API，对接 iOS VoiceOver 与 Android TalkBack。/ React Native accessibility props (accessibilityLabel, role, aria-*) and accessibility actions, bridging to VoiceOver on iOS and TalkBack on Android."
             extra:
@@ -1115,7 +1109,6 @@ categories:
           - name: "Godot Engine Accessibility (AccessKit)"
             homepage_url: "https://godotengine.org/releases/4.5/"
             logo: "godot-engine-accessibility-accesskit.svg"
-            repo_url: "https://github.com/godotengine/godot"
             project: "open-source"
             description: "开源游戏引擎 Godot 自 4.5 起通过 AccessKit 为 Control 节点提供读屏支持，并开放读屏绑定以自定义节点（实验性）。/ Since 4.5 the open-source Godot engine provides screen reader support for Control nodes via AccessKit, with screen reader bindings for custom nodes (experimental)."
             extra:
@@ -1152,7 +1145,6 @@ categories:
           - name: "Ren'Py Self-Voicing"
             homepage_url: "https://www.renpy.org/doc/html/self_voicing.html"
             logo: "ren-py-self-voicing.svg"
-            repo_url: "https://github.com/renpy/renpy"
             project: "open-source"
             description: "开源视觉小说引擎 Ren'Py 内置的自朗读功能，用语音合成朗读对话、菜单与界面，按 V 键开关。/ Built-in self-voicing in the open-source Ren'Py visual novel engine, reading dialogue, menus and UI aloud via text-to-speech; toggled with the V key."
             extra:
@@ -3287,7 +3279,6 @@ categories:
           - name: "Angular CDK a11y & Angular Aria"
             homepage_url: "https://angular.dev/guide/aria/overview"
             logo: "angular-cdk-a11y-angular-aria.svg"
-            repo_url: "https://github.com/angular/components"
             project: "open-source"
             description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令，v22 起为稳定版 / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives, added in v21 and stable since v22."
             extra:
@@ -3555,9 +3546,8 @@ categories:
                 status: "active"
                 source: "https://developer.android.com/guide/topics/ui/accessibility/views/testing-views"
           - name: "angular-eslint (template a11y rules)"
-            homepage_url: "https://github.com/angular-eslint/angular-eslint"
+            homepage_url: "https://github.com/angular-eslint/angular-eslint/blob/main/packages/eslint-plugin-template/README.md"
             logo: "angular-eslint-template-a11y-rules.svg"
-            repo_url: "https://github.com/angular-eslint/angular-eslint"
             project: "open-source"
             description: "Angular 的 ESLint 工具链，模板插件含 alt-text、valid-aria、label-has-associated-control 等约 12 条无障碍规则 / ESLint tooling for Angular whose template plugin ships about 12 accessibility rules such as alt-text, valid-aria and label-has-associated-control."
             extra:
@@ -3659,7 +3649,6 @@ categories:
           - name: "Svelte 编译器无障碍警告 Svelte a11y warnings"
             homepage_url: "https://svelte.dev/docs/svelte/compiler-warnings"
             logo: "svelte-svelte-a11y-warnings.svg"
-            repo_url: "https://github.com/sveltejs/svelte"
             project: "open-source"
             description: "Svelte 编译器在构建时给出约 42 条 a11y_ 前缀的无障碍警告，如缺少 alt、点击元素无键盘事件 / The Svelte compiler emits about 42 a11y_-prefixed accessibility warnings at build time, such as missing alt or click handlers without key events."
             extra:
@@ -3672,7 +3661,6 @@ categories:
           - name: "SwiftLint 无障碍规则 SwiftLint accessibility rules"
             homepage_url: "https://realm.github.io/SwiftLint/"
             logo: "swiftlint-swiftlint-accessibility-rules.svg"
-            repo_url: "https://github.com/realm/SwiftLint"
             project: "open-source"
             description: "Swift 代码检查工具，提供 accessibility_label_for_image 等可选规则，提示 SwiftUI 图片缺少无障碍标签 / Swift linter with opt-in rules such as accessibility_label_for_image that flag SwiftUI images lacking accessibility labels."
             extra:
@@ -3919,7 +3907,6 @@ categories:
           - name: "Storybook Accessibility addon"
             homepage_url: "https://storybook.js.org/docs/writing-tests/accessibility-testing"
             logo: "storybook-accessibility-addon.svg"
-            repo_url: "https://github.com/storybookjs/storybook"
             project: "open-source"
             description: "Storybook 的无障碍插件，在每个组件 story 渲染后运行 axe-core，并可在 Vitest 与 CI 中将问题设为失败 / Storybook's accessibility addon runs axe-core on each rendered story and can treat issues as failures in Vitest and CI."
             extra:
@@ -4143,7 +4130,6 @@ categories:
           - name: "Flutter 无障碍指南测试 API Flutter Accessibility Guideline API"
             homepage_url: "https://docs.flutter.dev/ui/accessibility/accessibility-testing"
             logo: "flutter-api-flutter-accessibility-guideline-api.svg"
-            repo_url: "https://github.com/flutter/flutter"
             project: "open-source"
             description: "flutter_test 中的 meetsGuideline API，可在组件测试里检查触控目标尺寸、标签与文字对比度 / The meetsGuideline API in flutter_test, checking tap target size, labels and text contrast in widget tests."
             extra:
@@ -4425,7 +4411,6 @@ categories:
           - name: "LibreOffice 无障碍检查 LibreOffice Accessibility Check"
             homepage_url: "https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html"
             logo: "libreoffice-libreoffice-accessibility-check.svg"
-            repo_url: "https://github.com/LibreOffice/core"
             project: "open-source"
             description: "LibreOffice Writer 的无障碍检查侧边栏，检测文档标题、替代文本、标题顺序、对比度等，并在 PDF/UA 导出时触发 / LibreOffice Writer's accessibility check sidebar flags document title, alt text, heading order, contrast and more, and runs on PDF/UA export."
             extra:
@@ -8357,7 +8342,6 @@ categories:
           - name: "YouTube-SL-25"
             homepage_url: "https://github.com/google-research/google-research/tree/master/youtube_sl_25"
             logo: "youtube-sl-25.svg"
-            repo_url: "https://github.com/google-research/google-research"
             project: "open-source"
             description: "Google 发布的开放领域多语种手语平行语料，覆盖 25+ 种手语、逾 3,000 小时，以元数据形式提供（ICLR 2025）。/ Google's open-domain multilingual sign language corpus: 3,000+ hours across 25+ sign languages, released as metadata (ICLR 2025)."
             second_path:

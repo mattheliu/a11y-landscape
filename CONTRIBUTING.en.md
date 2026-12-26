@@ -52,7 +52,7 @@ How to write an entry:
   - `place`: the largest open accessibility map.
 - **Standards and specifications** add `specification: true` under `extra`.
 - **Gaps** go in the "缺口与空位 Gaps" category with `kind: "gap"` and `status: "open"`; `homepage_url` points to the strongest public evidence, and `second_path` is required: the subcategory the gap is drawn in. A gap cannot be a cornerstone.
-- One homepage or repository per entry: two entries that share a repository show the same stars and last commit in their details. A module inside a big project (a browser's accessibility code, say) gets no `repo_url`, or it would show the whole project's stars.
+- One homepage or repository per entry: two entries that share a repository show the same stars and last commit in their details. A module inside a big project (a browser's accessibility code, say) gets no `repo_url`, or it would show the whole project's stars; for its homepage, link a folder or document inside that repository, not the repository's front page.
 - Icons (optional): `python3 -I scripts/fetch_icons.py <a separate download folder>` fetches an entry's own site icon or GitHub organisation avatar into `icons/`. Pages on shared domains, hosting platforms, personal GitHub accounts, government and intergovernmental bodies, laws, standards and gaps get no icon. Check the results by eye and record unsuitable ones in `icons/OVERRIDES.tsv` (`slug<TAB>skip<TAB>reason`, or `slug<TAB>icon URL<TAB>reason`). Icons belong to their owners and are not covered by CC BY 4.0.
 
 ## Changing the page

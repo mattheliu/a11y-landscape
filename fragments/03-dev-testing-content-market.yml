@@ -209,7 +209,6 @@
               source: "https://github.com/unovue/reka-ui"
         - name: "Angular CDK a11y & Angular Aria"
           homepage_url: "https://angular.dev/guide/aria/overview"
-          repo_url: "https://github.com/angular/components"
           project: "open-source"
           description: "Angular 官方无障碍工具：CDK a11y 提供焦点陷阱、实时播报等工具；v21 起新增无样式的 Angular Aria 指令，v22 起为稳定版 / Angular's official a11y tooling: CDK a11y utilities such as focus trap and live announcer, plus headless Angular Aria directives, added in v21 and stable since v22."
           extra:
@@ -411,8 +410,7 @@
               status: "active"
               source: "https://github.com/vue-a11y/eslint-plugin-vuejs-accessibility"
         - name: "angular-eslint (template a11y rules)"
-          homepage_url: "https://github.com/angular-eslint/angular-eslint"
-          repo_url: "https://github.com/angular-eslint/angular-eslint"
+          homepage_url: "https://github.com/angular-eslint/angular-eslint/blob/main/packages/eslint-plugin-template/README.md"
           project: "open-source"
           description: "Angular 的 ESLint 工具链，模板插件含 alt-text、valid-aria、label-has-associated-control 等约 12 条无障碍规则 / ESLint tooling for Angular whose template plugin ships about 12 accessibility rules such as alt-text, valid-aria and label-has-associated-control."
           extra:
@@ -468,7 +466,6 @@
               source: "https://github.com/FormidableLabs/eslint-plugin-react-native-a11y"
         - name: "SwiftLint 无障碍规则 SwiftLint accessibility rules"
           homepage_url: "https://realm.github.io/SwiftLint/"
-          repo_url: "https://github.com/realm/SwiftLint"
           project: "open-source"
           description: "Swift 代码检查工具，提供 accessibility_label_for_image 等可选规则，提示 SwiftUI 图片缺少无障碍标签 / Swift linter with opt-in rules such as accessibility_label_for_image that flag SwiftUI images lacking accessibility labels."
           extra:
@@ -504,7 +501,6 @@
               source: "https://github.com/markuplint/markuplint"
         - name: "Svelte 编译器无障碍警告 Svelte a11y warnings"
           homepage_url: "https://svelte.dev/docs/svelte/compiler-warnings"
-          repo_url: "https://github.com/sveltejs/svelte"
           project: "open-source"
           description: "Svelte 编译器在构建时给出约 42 条 a11y_ 前缀的无障碍警告，如缺少 alt、点击元素无键盘事件 / The Svelte compiler emits about 42 a11y_-prefixed accessibility warnings at build time, such as missing alt or click handlers without key events."
           extra:
@@ -751,7 +747,6 @@
               source: "https://github.com/github/accessibility-scanner"
         - name: "Storybook Accessibility addon"
           homepage_url: "https://storybook.js.org/docs/writing-tests/accessibility-testing"
-          repo_url: "https://github.com/storybookjs/storybook"
           project: "open-source"
           description: "Storybook 的无障碍插件，在每个组件 story 渲染后运行 axe-core，并可在 Vitest 与 CI 中将问题设为失败 / Storybook's accessibility addon runs axe-core on each rendered story and can treat issues as failures in Vitest and CI."
           extra:
@@ -979,7 +974,6 @@
               source: "https://github.com/FormidableLabs/react-native-ama"
         - name: "Flutter 无障碍指南测试 API Flutter Accessibility Guideline API"
           homepage_url: "https://docs.flutter.dev/ui/accessibility/accessibility-testing"
-          repo_url: "https://github.com/flutter/flutter"
           project: "open-source"
           description: "flutter_test 中的 meetsGuideline API，可在组件测试里检查触控目标尺寸、标签与文字对比度 / The meetsGuideline API in flutter_test, checking tap target size, labels and text contrast in widget tests."
           extra:
@@ -1258,7 +1252,6 @@
               source: "https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f"
         - name: "LibreOffice 无障碍检查 LibreOffice Accessibility Check"
           homepage_url: "https://help.libreoffice.org/latest/en-US/text/swriter/01/accessibility_check.html"
-          repo_url: "https://github.com/LibreOffice/core"
           project: "open-source"
           description: "LibreOffice Writer 的无障碍检查侧边栏，检测文档标题、替代文本、标题顺序、对比度等，并在 PDF/UA 导出时触发 / LibreOffice Writer's accessibility check sidebar flags document title, alt text, heading order, contrast and more, and runs on PDF/UA export."
           extra:

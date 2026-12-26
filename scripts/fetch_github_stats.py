@@ -1,4 +1,6 @@
-"""Fetch public GitHub stats (stars, last commit, archived, topics, description) for entries with a GitHub repo_url.
+"""Fetch public GitHub stats (stars, last commit, archived, topics, description) for entries with a GitHub repo_url
+(or, failing that, whose homepage is a GitHub repository). A link into a folder of a repository is not used:
+that entry is one part of a bigger project, and the whole project's stars would say nothing about it.
 
 Writes fragments/github-stats.tsv: slug, repo, stars, last_commit, archived, topics, description, fetched.
 `last_commit` is the date of the newest commit on the default branch (not the last push, which
@@ -36,6 +38,15 @@ def repo_of(url):
     if not m:
         return None
     return f"{m.group(1)}/{re.sub(r'[.]git$', '', m.group(2))}"
+
+
+def stats_repo(it):
+    """The repository whose stats an entry shows: its repo_url, else its homepage, if either is a
+    repository's own address (not a folder or file inside it)."""
+    for url in (it.get("repo_url"), it.get("homepage_url")):
+        if re.fullmatch(r"https?://github\.com/[^/#?]+/[^/#?]+/?", url or ""):
+            return repo_of(url)
+    return None
 
 
 def gh(*args):
@@ -82,7 +93,7 @@ def main():
     for c in data["categories"]:
         for s in c["subcategories"]:
             for it in s["items"]:
-                repo = repo_of(it.get("repo_url")) or repo_of(it.get("homepage_url"))
+                repo = stats_repo(it)
                 if repo:
                     wanted.append((it["logo"][:-4], repo))
     repos = sorted({r for _, r in wanted})

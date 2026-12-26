@@ -20,6 +20,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
 from make_atlas import CORNER  # noqa: E402  the cornerstone criteria the page knows
+from fetch_github_stats import repo_of, stats_repo  # noqa: E402
 from textkit import CJK, split_bilingual  # noqa: E402
 
 KINDS = {"project", "product", "org", "standard", "law", "dataset", "event", "fund", "service", "program", "gap"}
@@ -116,6 +117,8 @@ def main():
         if home.startswith("http://") and home not in HTTP_ONLY:
             warn(f"homepage is http://; use https:// if the site serves it: {home}")
         if repo:
+            if repo_of(repo) and not stats_repo({"repo_url": repo}):
+                warn(f"repo_url points inside a repository: {repo}; a part of a bigger project gets no repo_url")
             if same_url(repo) in seen_repo:
                 warn(f"same repo_url as {seen_repo[same_url(repo)]!r}: both show that repository's stars and last commit")
             seen_repo.setdefault(same_url(repo), name)

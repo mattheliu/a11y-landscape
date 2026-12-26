@@ -807,7 +807,6 @@
               source: "https://accesskit.dev/"
         - name: "Flutter Accessibility (Semantics)"
           homepage_url: "https://docs.flutter.dev/ui/accessibility"
-          repo_url: "https://github.com/flutter/flutter"
           project: "open-source"
           description: "Flutter 通过 Semantics 树把自绘控件映射到 TalkBack、VoiceOver 与 Web 无障碍，并提供发布前无障碍检查清单。/ Flutter maps its self-drawn widgets through a Semantics tree to TalkBack, VoiceOver and web accessibility, and provides an accessibility release checklist."
           extra:
@@ -819,7 +818,6 @@
               source: "https://docs.flutter.dev/ui/accessibility"
         - name: "React Native Accessibility"
           homepage_url: "https://reactnative.dev/docs/accessibility"
-          repo_url: "https://github.com/facebook/react-native"
           project: "open-source"
           description: "React Native 的无障碍属性（accessibilityLabel、role、aria-* 等）与无障碍操作 API，对接 iOS VoiceOver 与 Android TalkBack。/ React Native accessibility props (accessibilityLabel, role, aria-*) and accessibility actions, bridging to VoiceOver on iOS and TalkBack on Android."
           extra:
@@ -842,7 +840,6 @@
               source: "https://developer.android.com/develop/ui/compose/accessibility"
         - name: "Compose Multiplatform Accessibility"
           homepage_url: "https://kotlinlang.org/docs/multiplatform/compose-accessibility.html"
-          repo_url: "https://github.com/JetBrains/compose-multiplatform"
           project: "open-source"
           description: "JetBrains Compose Multiplatform 的无障碍支持，基于语义树对接 iOS VoiceOver 及 Windows、macOS 桌面辅助技术。/ Accessibility support in JetBrains Compose Multiplatform, using the semantic tree to reach VoiceOver on iOS and assistive technology on Windows and macOS desktops."
           extra:
@@ -875,7 +872,6 @@
               source: "https://doc.qt.io/qt-6/accessible.html"
         - name: "GTK 4 Accessibility"
           homepage_url: "https://docs.gtk.org/gtk4/section-accessibility.html"
-          repo_url: "https://github.com/GNOME/gtk"
           project: "open-source"
           description: "GTK 4 基于 ARIA 模型的 GtkAccessible 接口，后端对接 Linux AT-SPI、macOS NSAccessibility 与 Windows Active Accessibility。/ GTK 4's ARIA-modelled GtkAccessible interface, with backends for AT-SPI (Linux), NSAccessibility (macOS) and Active Accessibility (Windows)."
           extra:
@@ -887,7 +883,6 @@
               source: "https://docs.gtk.org/gtk4/section-accessibility.html"
         - name: ".NET MAUI Semantic Properties"
           homepage_url: "https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/accessibility"
-          repo_url: "https://github.com/dotnet/maui"
           project: "open-source"
           description: ".NET MAUI 的语义属性（Description、Hint、HeadingLevel）与 SemanticScreenReader，映射到各平台无障碍接口。/ .NET MAUI semantic properties (Description, Hint, HeadingLevel) and SemanticScreenReader, mapped to accessibility APIs on Android, iOS, macOS and Windows."
           extra:
@@ -899,7 +894,6 @@
               source: "https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/accessibility"
         - name: "Electron Accessibility"
           homepage_url: "https://www.electronjs.org/docs/latest/tutorial/accessibility"
-          repo_url: "https://github.com/electron/electron"
           project: "open-source"
           description: "Electron 应用沿用 Chromium 网页无障碍，检测到辅助技术时自动启用，也可用 app.setAccessibilitySupportEnabled 开启。/ Electron apps inherit Chromium web accessibility, enabled when assistive technology is detected or via app.setAccessibilitySupportEnabled."
           extra:
@@ -978,7 +972,6 @@
               source: "https://audiogames.net/"
         - name: "Godot Engine Accessibility (AccessKit)"
           homepage_url: "https://godotengine.org/releases/4.5/"
-          repo_url: "https://github.com/godotengine/godot"
           project: "open-source"
           description: "开源游戏引擎 Godot 自 4.5 起通过 AccessKit 为 Control 节点提供读屏支持，并开放读屏绑定以自定义节点（实验性）。/ Since 4.5 the open-source Godot engine provides screen reader support for Control nodes via AccessKit, with screen reader bindings for custom nodes (experimental)."
           extra:
@@ -1064,7 +1057,6 @@
               source: "https://www.playstation.com/en-us/accessibility/"
         - name: "Ren'Py Self-Voicing"
           homepage_url: "https://www.renpy.org/doc/html/self_voicing.html"
-          repo_url: "https://github.com/renpy/renpy"
           project: "open-source"
           description: "开源视觉小说引擎 Ren'Py 内置的自朗读功能，用语音合成朗读对话、菜单与界面，按 V 键开关。/ Built-in self-voicing in the open-source Ren'Py visual novel engine, reading dialogue, menus and UI aloud via text-to-speech; toggled with the V key."
           extra:
