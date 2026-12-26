@@ -1,5 +1,8 @@
 # Fragment schema (one YAML file per agent)
 
+> 这是 2026 年 12 月收集条目时各分片用的格式，留作记录。`data.yml` 现在的字段（`logo`、基石、缺口等）见 [CONTRIBUTING.md](../CONTRIBUTING.md)。<br>
+> <span lang="en">This is the format the collection fragments used in December 2026, kept as a record. The fields `data.yml` uses now (`logo`, cornerstones, gaps and so on) are in [CONTRIBUTING.en.md](../CONTRIBUTING.en.md).</span>
+
 Top level is a YAML list of categories. Use EXACTLY the category and subcategory names you were given.
 Quote every string with double quotes. No logo field (added later).
 

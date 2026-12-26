@@ -41,6 +41,18 @@ How to write an entry:
 - Discontinued entries are welcome (they show how fragile the ecosystem is): set both `project` and `status` to `archived`, and say in the description when it ended.
 - If the description mentions something that has not happened yet ("due to become official in early 2027", "runs 22–24 Jan 2027"), add `review_by`: the day after it happens, when the description should be updated. A check every Monday lists the entries that are due; after updating the description, move the date on, or remove it once the wording no longer depends on a date.
 - If an entry clearly belongs in another subcategory too, add `second_path: ["Category name / Subcategory name"]`.
+- **`logo` is also the page address**: an entry's address on the page is `#e-<slug>` (for example `#e-nvda`), and shared links rely on it. Do not change the `logo` of an entry that is already live, even when renaming it; with `--against origin/main` the check script lists entries whose address changed or that were removed.
+- **Cornerstones (optional)**: set `annotations.cornerstone` to one of these and the entry is drawn as a big tile. The list is chosen by hand, so say why in an issue first.
+  - `law`: a standard or law that laws and procurement cite directly;
+  - `platform`: an operating system's own accessibility API;
+  - `at`: assistive technology built into a major OS, or among the most used in public surveys;
+  - `tool`: a de facto standard tool for building, testing or publishing;
+  - `org`: an international or national umbrella body, conference or key dataset;
+  - `maker`: a widely recognised leader in its product segment;
+  - `place`: the largest open accessibility map.
+- **Standards and specifications** add `specification: true` under `extra`.
+- **Gaps** go in the "缺口与空位 Gaps" category with `kind: "gap"` and `status: "open"`; `homepage_url` points to the strongest public evidence, and `second_path` is required: the subcategory the gap is drawn in. A gap cannot be a cornerstone.
+- One homepage or repository per entry: two entries that share a repository show the same stars and last commit in their details. A module inside a big project (a browser's accessibility code, say) gets no `repo_url`, or it would show the whole project's stars.
 - Icons (optional): `python3 -I scripts/fetch_icons.py <a separate download folder>` fetches an entry's own site icon or GitHub organisation avatar into `icons/`. Pages on shared domains, hosting platforms, personal GitHub accounts, government and intergovernmental bodies, laws, standards and gaps get no icon. Check the results by eye and record unsuitable ones in `icons/OVERRIDES.tsv` (`slug<TAB>skip<TAB>reason`, or `slug<TAB>icon URL<TAB>reason`). Icons belong to their owners and are not covered by CC BY 4.0.
 
 ## Changing the page
@@ -59,14 +71,15 @@ If you can, go through the change with the keyboard, then listen to it with a sc
 ## Build and check
 
 ```sh
-python3 -I scripts/validate_data.py # checks data.yml: required fields, values, both languages, dates
+python3 -I scripts/validate_data.py # checks data.yml: required fields, values, both languages, dates, repeated links
+python3 -I scripts/validate_data.py --against origin/main  # also lists entries whose page address changed or that were removed
 ./build.sh                          # builds site/
 python3 -m http.server -d site 8000 # local preview
 python3 -I scripts/review_due.py    # lists entries whose review_by date has come
 python3 -I scripts/check_urls.py    # optional: check links
 ```
 
-You need only Python 3 and Ruby; no npm. Every pull request runs `validate_data.py`, a syntax check of the page script and `./build.sh` on GitHub Actions, and the pull request shows why if one fails. After a push to `main`, GitHub Actions republishes the page with the same `./build.sh`.
+You need only Python 3 and Ruby; no npm. Every pull request runs `validate_data.py` (comparing page addresses with the branch it targets), a syntax check of the page script and `./build.sh` on GitHub Actions, and the pull request shows why if one fails. After a push to `main`, GitHub Actions republishes the page with the same `./build.sh`.
 
 ## Languages of the documents
 

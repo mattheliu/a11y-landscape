@@ -43,6 +43,18 @@
 - 已停止的条目也欢迎收录（它们说明生态有多脆弱）：`project` 和 `status` 都写 `archived`，并在描述里写明何时停止。
 - 说明里写了还没发生的事（“预计 2027 年初正式通过”“2027 年 1 月 22–24 日举行”），就加 `review_by`：事情发生之后、该回来改说明的那一天。每周一的自动检查会列出到期的条目；改完说明后，把日期往后挪，或者在说明不再依赖日期时删掉它。
 - 一个条目明显同时属于另一个子类时，加 `second_path: ["大类名 / 子类名"]`。
+- **`logo` 也是页面地址**：条目在页面上的地址是 `#e-<slug>`（例如 `#e-nvda`），别人分享的链接就靠它。已经上线的条目不要改 `logo`，改名也不用改它；检查脚本加 `--against origin/main` 时，会列出地址变了或删掉了的条目。
+- **基石（可选）**：`annotations.cornerstone` 写下面一个值，条目会画成大图标。名单是人工挑的，加之前先在 issue 里说明理由。
+  - `law`：被法律或采购直接引用的标准与法律；
+  - `platform`：操作系统的原生无障碍接口；
+  - `at`：随主流系统内置，或在公开调查中用户最多的辅助技术；
+  - `tool`：业内事实标准的开发、检测或出版工具；
+  - `org`：国际或全国性的伞形组织、会议和关键数据；
+  - `maker`：细分市场公认的头部厂商；
+  - `place`：规模最大的开放无障碍地图。
+- **标准和规范**在 `extra` 下加 `specification: true`。
+- **缺口**放在“缺口与空位 Gaps”大类：`kind: "gap"`、`status: "open"`；`homepage_url` 指向最强的公开证据；`second_path` 必填，写缺口画在哪个子类里。缺口不能是基石。
+- 同一个主页或同一个仓库只给一个条目：两个条目共用一个仓库时，详情里会显示同样的星数和最后提交。大项目里的一个模块（例如浏览器的无障碍代码）不写 `repo_url`，否则会显示整个项目的星数。
 - 图标（可选）：`python3 -I scripts/fetch_icons.py <单独的下载目录>` 抓取条目自己的网站图标或 GitHub 组织头像，存到 `icons/`。共用域名上的子页面、托管平台、个人 GitHub 账号、政府与政府间机构、法律、标准和缺口都不取图标。抓完要人工看一遍，不合适的写进 `icons/OVERRIDES.tsv`（`slug<TAB>skip<TAB>原因`，或 `slug<TAB>图标网址<TAB>原因`）。图标归各自所有者所有，不在 CC BY 4.0 范围内。
 
 ## 改页面
@@ -61,14 +73,15 @@
 ## 构建与检查
 
 ```sh
-python3 -I scripts/validate_data.py # 检查 data.yml：必填项、取值、两种语言、日期
+python3 -I scripts/validate_data.py # 检查 data.yml：必填项、取值、两种语言、日期，以及重复的链接
+python3 -I scripts/validate_data.py --against origin/main  # 另外列出页面地址变了或删掉了的条目
 ./build.sh                          # 生成 site/
 python3 -m http.server -d site 8000 # 本地预览
 python3 -I scripts/review_due.py    # 列出到了 review_by 日期的条目
 python3 -I scripts/check_urls.py    # 可选：检查链接
 ```
 
-只需要 Python 3 和 Ruby，不需要 npm。每个 PR 都会在 GitHub Actions 上自动跑 `validate_data.py`、页面脚本的语法检查和 `./build.sh`，不通过时 PR 上会显示原因。推送到 `main` 后，GitHub Actions 会用同一个 `./build.sh` 重新发布页面。
+只需要 Python 3 和 Ruby，不需要 npm。每个 PR 都会在 GitHub Actions 上自动跑 `validate_data.py`（和 PR 的目标分支比较页面地址）、页面脚本的语法检查和 `./build.sh`，不通过时 PR 上会显示原因。推送到 `main` 后，GitHub Actions 会用同一个 `./build.sh` 重新发布页面。
 
 ## 文档的语言
 
