@@ -828,7 +828,7 @@
               region: "global"
               status: "unknown"
               source: "https://a11ysupport.io/"
-        - name: "PowerMapper 读屏兼容性测试 Screen Reader Compatibility"
+        - name: "PowerMapper 读屏兼容性测试 PowerMapper Screen Reader Compatibility"
           homepage_url: "https://www.powermapper.com/tests/screen-readers/"
           description: "PowerMapper 发布的 HTML、CSS、ARIA 特性在 JAWS、NVDA、VoiceOver 等读屏与浏览器组合下的可靠性测试结果，最新数据为 2025-12 / PowerMapper results on how reliably HTML, CSS and ARIA features work across screen reader and browser pairs; latest results December 2025."
           extra:
@@ -972,7 +972,7 @@
               region: "global"
               status: "active"
               source: "https://github.com/FormidableLabs/react-native-ama"
-        - name: "Flutter 无障碍指南测试 API Flutter Accessibility Guideline API"
+        - name: "Flutter 无障碍指南测试 Flutter Accessibility Guideline API"
           homepage_url: "https://docs.flutter.dev/ui/accessibility/accessibility-testing"
           project: "open-source"
           description: "flutter_test 中的 meetsGuideline API，可在组件测试里检查触控目标尺寸、标签与文字对比度 / The meetsGuideline API in flutter_test, checking tap target size, labels and text contrast in widget tests."
@@ -1240,7 +1240,7 @@
               region: "global"
               status: "active"
               source: "https://typst.app/docs/changelog/0.14.0/"
-        - name: "Microsoft Office 辅助功能检查器 Microsoft Accessibility Checker"
+        - name: "Microsoft Office 辅助功能检查器 Microsoft Office Accessibility Checker"
           homepage_url: "https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f"
           description: "Word、Excel、PowerPoint、Outlook 等 Office 应用内置的辅助功能检查器，列出错误与警告并给出修复建议 / Built-in checker in Word, Excel, PowerPoint, Outlook and other Office apps that lists errors and warnings with suggested fixes."
           extra:
@@ -1362,7 +1362,7 @@
               region: "US"
               status: "active"
               source: "https://learningally.org/"
-        - name: "NLS 美国国家盲人及印刷品阅读障碍者图书馆服务 National Library Service for the Blind and Print Disabled"
+        - name: "NLS 美国国家盲人及印刷品阅读障碍者图书馆服务 National Library Service for the Blind and Print Disabled (NLS)"
           homepage_url: "https://www.loc.gov/nls/"
           description: "美国国会图书馆的免费有声书与盲文借阅服务，经全国合作图书馆网络与 BARD 下载服务提供 / Library of Congress free audiobook and braille lending service, delivered through a network of partner libraries and the BARD download service."
           extra:
@@ -1640,7 +1640,7 @@
               status: "active"
               source: "https://www.rev.com/"
           second_path: ["辅助技术软件 Assistive Software / 字幕与语音 Captions, ASR & TTS"]
-        - name: "NCAM 国家无障碍媒体中心 National Center for Accessible Media (GBH)"
+        - name: "NCAM 国家无障碍媒体中心 National Center for Accessible Media (NCAM, GBH)"
           homepage_url: "https://www.wgbh.org/foundation/what-we-do/ncam"
           description: "GBH 于 1991 年设立的研究与咨询机构，推动字幕、音频描述等数字媒体无障碍 / Research, development and consulting group founded at GBH in 1991 to make digital media, including captions and audio description, accessible."
           extra:

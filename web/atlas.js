@@ -1,11 +1,15 @@
 // 无障碍全景图 — one map with three views (map, coverage grid, list), zoom, and a side panel for details.
 // The page works without this file: the map is drawn at reading size and scrolls, icons link to
 // their sites, the view switch is CSS only, and the list shows every description.
+// The same file serves the Chinese page (index.html) and the English page (en/index.html); it speaks the page's language.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (t) => String(t).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
   const root = document.documentElement;
+  const ZH = root.lang === 'zh-CN';
+  const tr = (zh, en) => (ZH ? zh : en);
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
   const form = $('#filters');
   const status = $('#status');
   const viewport = $('#viewport');
@@ -60,13 +64,13 @@
   say.className = 'vh';
   say.setAttribute('role', 'status');
   document.body.append(say);
-  const announce = (zh, en) => { say.innerHTML = `${zh}<span lang="en">${en}</span>`; };
+  const announce = (text) => { say.textContent = text; };
 
   // ---- views: map, coverage, list -----------------------------------------------------
   const VIEW_KEY = 'a11y-landscape-view';
   const radios = $$('input[name=view]');
   const view = () => (radios.find((r) => r.checked) || radios[0]).value;
-  const FRAME = { map: '全景图画布 Map canvas', cover: '覆盖图 Coverage grid', list: '列表 List' };
+  const FRAME = { map: tr('全景图画布', 'Map canvas'), cover: tr('覆盖图', 'Coverage grid'), list: tr('列表', 'List') };
   const setView = (v) => { radios.forEach((r) => { r.checked = r.value === v; }); onView(); };
   function onView() {
     const v = view();
@@ -411,12 +415,11 @@
     else if (a) scrollBy(0, a.getBoundingClientRect().top - y0);
     if (opts.say !== false) {
       const z = zClass(u);
-      const what = { s: '只画图标', m: '大图标带名称', l: '全部带名称' }[z];
-      const whatEn = { s: 'icons only', m: 'big icons named', l: 'all names shown' }[z];
+      const what = tr({ s: '只画图标', m: '大图标带名称', l: '全部带名称' }[z], { s: 'icons only', m: 'big icons named', l: 'all names shown' }[z]);
       const n = modes.length;
-      if (mode === 'fit') announce(`一屏总览：整张图谱放进一个窗口，${what}。`, `Whole map in one window, ${whatEn}.`);
-      else if (mode === 'base') announce(`默认大小，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Default size, step ${i + 1} of ${n}, ${whatEn}.`);
-      else announce(`图标放大，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Bigger icons, step ${i + 1} of ${n}, ${whatEn}.`);
+      if (mode === 'fit') announce(tr(`一屏总览：整张图谱放进一个窗口，${what}。`, `Whole map in one window, ${what}.`));
+      else if (mode === 'base') announce(tr(`默认大小，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Default size, step ${i + 1} of ${n}, ${what}.`));
+      else announce(tr(`图标放大，第 ${i + 1} 级，共 ${n} 级，${what}。`, `Bigger icons, step ${i + 1} of ${n}, ${what}.`));
     }
     sync();
   }
@@ -464,17 +467,15 @@
     cat.classList.add('is-zoomed');
     cat.closest('.zone').classList.add('is-zoomed');
     const i = cats.indexOf(cat);
-    const h4 = cat.querySelector('h4');
-    const en = h4.querySelector('.n2');
-    $('#drill-where').innerHTML = `放大：${esc(h4.querySelector('.n1').textContent)}`
-      + (en ? ` <span lang="en">Zoomed into ${esc(en.textContent)}</span>` : '');
+    const name = cat.querySelector('h4 .n1').textContent;
+    $('#drill-where').textContent = tr(`放大：${name}`, `Zoomed into ${name}`);
     $('#drill-prev').disabled = i === 0;
     $('#drill-next').disabled = i === cats.length - 1;
     if (view() !== 'map') setView('map'); else onView();
     if (viewport.getBoundingClientRect().top < 0) stage.scrollIntoView({ block: 'start' });
     if (focus) cat.querySelector('h4').focus({ preventScroll: true });
     const n = cat.querySelector('.cat-count').dataset.n;
-    announce(`已放大：${cat.querySelector('h4 .n1').textContent}，${n} 个条目。`, `Zoomed into this category, ${n} entries.`);
+    announce(tr(`已放大：${name}，${n} 个条目。`, `Zoomed into ${name}, ${plural(+n, 'entry', 'entries')}.`));
     sync();
   }
   function undrill(focus = true, quiet = false) {
@@ -489,7 +490,7 @@
     scrollTo(0, mapScroll);
     cat.scrollIntoView({ block: 'nearest' });
     if (focus) cat.querySelector('.zoom').focus({ preventScroll: true });
-    announce('已回到全图。', 'Back to the whole map.');
+    announce(tr('已回到全图。', 'Back to the whole map.'));
     sync();
   }
   cats.forEach((cat) => {
@@ -614,7 +615,7 @@
     if (view() !== 'map' || drilled || via) {
       const find = document.createElement('p');
       find.className = 'dw-more';
-      find.innerHTML = '<button type="button" class="btn btn-quiet">在图谱上找到它 <span lang="en">Find it on the map</span></button>';
+      find.innerHTML = `<button type="button" class="btn btn-quiet">${tr('在图谱上找到它', 'Find it on the map')}</button>`;
       find.querySelector('button').addEventListener('click', () => locate(li));
       body.push(find);
     }
@@ -635,9 +636,9 @@
     else { opener = t; closeDrawer(); }
   }
 
-  const label = (sel, value) => { // an option's name in each language
+  const label = (sel, value) => { // a layer's or a group's name, as its option says it
     const o = [...form.elements[sel].options].find((x) => x.value === value);
-    return o ? { zh: o.dataset.zh || o.textContent, en: o.dataset.en || '' } : { zh: '', en: '' };
+    return o ? o.textContent : '';
   };
   function showCell(cell, focusId) {
     opener = cell;
@@ -645,18 +646,16 @@
     dBack.hidden = true;
     drawer.classList.remove('is-gap');
     dIc.replaceChildren();
-    const layer = label('layer', cell.dataset.layer);
-    const who = label('who', cell.dataset.who);
-    const zhTitle = `${esc(layer.zh)} × ${esc(who.zh)}`;
-    const enTitle = `${esc(layer.en)} × ${esc(who.en)}`;
-    dTitle.innerHTML = `${zhTitle} <span lang="en">${enTitle}</span>`;
+    const title = `${esc(label('layer', cell.dataset.layer))} × ${esc(label('who', cell.dataset.who))}`;
+    dTitle.innerHTML = title;
     const items = tiles.filter((li) => li.dataset.layer === cell.dataset.layer
       && li.dataset.who.split(' ').includes(cell.dataset.who) && li.dataset.base !== '0');
     const nGap = items.filter((li) => li.classList.contains('is-gap')).length;
     const note = document.createElement('p');
     note.className = 'dw-note';
-    note.innerHTML = `${items.length - nGap} 个条目${nGap ? `，另有 ${nGap} 处缺口` : ''}。选一个看详情。`
-      + `<span lang="en">${items.length - nGap} ${items.length - nGap === 1 ? 'entry' : 'entries'}${nGap ? `, plus ${nGap} ${nGap === 1 ? 'gap' : 'gaps'}` : ''}. Choose one for details.</span>`;
+    const ne = items.length - nGap;
+    note.textContent = tr(`${ne} 个条目${nGap ? `，另有 ${nGap} 处缺口` : ''}。选一个看详情。`,
+      `${plural(ne, 'entry', 'entries')}${nGap ? `, plus ${plural(nGap, 'gap', 'gaps')}` : ''}. Choose one for details.`);
     const ul = document.createElement('ul');
     ul.className = 'dw-list';
     items.forEach((li) => {
@@ -671,14 +670,14 @@
       const st = li.querySelector('.state');
       if (st) b.append(st.cloneNode(true));
       b.addEventListener('click', () => showEntry(li, null, {
-        label: `← 返回 ${zhTitle} <span lang="en">Back to ${enTitle}</span>`,
+        label: tr(`← 返回 ${title}`, `← Back to ${title}`),
         go: () => showCell(cell, li.id),
       }));
       item.append(b);
       ul.append(item);
     });
     const mark = document.createElement('p');
-    mark.innerHTML = '<button type="button" class="btn btn-quiet">在图谱上标出这一格 <span lang="en">Show these on the map</span></button>';
+    mark.innerHTML = `<button type="button" class="btn btn-quiet">${tr('在图谱上标出这一格', 'Show these on the map')}</button>`;
     mark.querySelector('button').addEventListener('click', () => {
       form.elements.layer.value = cell.dataset.layer;
       form.elements.who.value = cell.dataset.who;
@@ -779,17 +778,16 @@
       if (base) live.add(li.id);
       (dotsOf.get(li.id) || []).forEach((d) => d.classList.toggle('dim', !base));
     });
-    // the grid ignores its own two axes (layer, who) but follows every other filter; each cell's sentence,
-    // both languages, and the totals are rebuilt from the same set, so nothing is read out twice with two numbers
+    // the grid ignores its own two axes (layer, who) but follows every other filter; each cell's sentence
+    // and the totals are rebuilt from the same set, so nothing is read out with two different numbers
     const colSum = {};
     cells.forEach((b) => {
       const n = [...b.querySelectorAll('.d:not(.g)')].filter((d) => live.has(d.dataset.e)).length;
       const g = [...b.querySelectorAll('.d.g')].filter((d) => live.has(d.dataset.e)).length;
       colSum[b.dataset.who] = (colSum[b.dataset.who] || 0) + n;
       b.querySelector('.cnt').textContent = n;
-      b.querySelector('.rest').innerHTML = ` 个条目${g ? `，另有 ${g} 处缺口` : ''}。`
-        + `<span lang="en">${esc(b.dataset.en)}: ${n} ${n === 1 ? 'entry' : 'entries'}`
-        + `${g ? `, plus ${g} ${g === 1 ? 'gap' : 'gaps'}` : ''}.</span>`;
+      b.querySelector('.rest').textContent = tr(` 个条目${g ? `，另有 ${g} 处缺口` : ''}。`,
+        ` ${n === 1 ? 'entry' : 'entries'}${g ? `, plus ${plural(g, 'gap', 'gaps')}` : ''}.`);
     });
     const perLayer = {};
     let nListed = 0;
@@ -814,19 +812,17 @@
     if (say) {
       // a long layer or group is cut short in its own box, so it is named in full here
       const parts = [c.layer && label('layer', c.layer), c.who && label('who', c.who)].filter(Boolean);
-      const where = parts.map((x) => esc(x.zh)).join('／');
-      const whereEn = parts.map((x) => esc(x.en)).join(', ');
-      const scope = where ? `${where}：` : '';
+      const where = parts.join(tr('／', ', '));
       // entries and gaps are counted apart, as in the introduction and the grid (715 entries plus 22 gaps)
       const sg = tiles.filter((li) => li.classList.contains('is-gap') && !li.classList.contains('is-out')).length;
       const se = shown - sg;
       const zh = [se && `${se} / ${nEntries} 个条目`, sg && `${sg} / ${nGaps} 处缺口`].filter(Boolean).join('，');
       const en = [se && `${se} of ${nEntries} entries`, sg && `${sg} of ${nGaps} gaps`].filter(Boolean).join(' and ');
-      status.innerHTML = shown === 0
-        ? '没有符合条件的条目，可以清除条件再试。<span lang="en">No entries match. Clear the filters to try again.</span>'
+      status.textContent = shown === 0
+        ? tr('没有符合条件的条目，可以清除条件再试。', 'No entries match. Clear the filters to try again.')
         : (shown !== total
-          ? `${scope}亮着 ${zh}。<span lang="en">${whereEn ? `${whereEn}: s` : 'S'}howing ${en}.</span>`
-          : `共 ${nEntries} 个条目，另有 ${nGaps} 处缺口。<span lang="en">${nEntries} entries, plus ${nGaps} gaps.</span>`);
+          ? tr(`${where ? `${where}：` : ''}亮着 ${zh}。`, `${where ? `${where}: s` : 'S'}howing ${en}.`)
+          : tr(`共 ${nEntries} 个条目，另有 ${nGaps} 处缺口。`, `${nEntries} entries, plus ${nGaps} gaps.`));
     }
     sync();
   }
@@ -894,6 +890,14 @@
     stageH.focus({ preventScroll: true }); // as a followed link would: Tab goes on from the map
     $('#map').scrollIntoView({ block: 'start', behavior: motion() });
   }));
+
+  // the link to the other language's page opens it at the same view, filters, zoom and entry
+  const other = $('.top a.lang-switch');
+  if (other) {
+    const page = other.getAttribute('href');
+    const point = () => { other.href = page + location.search + location.hash; };
+    ['pointerenter', 'pointerdown', 'focus', 'click'].forEach((t) => other.addEventListener(t, point));
+  }
 
   const fromHash = () => {
     const id = decodeURIComponent(location.hash.slice(1));

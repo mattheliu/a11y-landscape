@@ -220,7 +220,7 @@
               region: "global"
               status: "active"
               source: "https://accessibleandroid.com/app/prudence-screen-reader/"
-        - name: "HarmonyOS 屏幕朗读 Screen Reader"
+        - name: "HarmonyOS 屏幕朗读 HarmonyOS Screen Reader"
           homepage_url: "https://consumer.huawei.com/cn/support/content/zh-cn16025853/"
           description: "华为自主研发、内置于 HarmonyOS 的读屏功能，提供触摸语音反馈、手势、智能识别播报与隐藏屏幕内容。/ Huawei's own screen reader built into HarmonyOS, with touch speech feedback, gestures, AI image/text recognition and a screen curtain."
           extra:
@@ -1357,7 +1357,7 @@
               region: "US"
               status: "active"
               source: "https://www.popsign.org/"
-        - name: "Rylo Translate（原 sign.mt）"
+        - name: "Rylo Translate（原 sign.mt） Rylo Translate (formerly sign.mt)"
           homepage_url: "https://rylo.com/sign/translate/"
           repo_url: "https://github.com/sign/translate"
           description: "源码公开的实时口语↔手语翻译网页应用（CC BY-NC-SA 4.0，非 OSI 许可），原名 sign.mt，现以 Rylo Translate 名义提供测试版。/ Source-available spoken-to-signed language translation web app (CC BY-NC-SA 4.0, not OSI), formerly sign.mt, now the Rylo Translate beta."
@@ -1419,7 +1419,7 @@
               region: "global"
               status: "active"
               source: "https://signly.co/"
-        - name: "国家通用手语词典 App National Common Sign Language Dictionary"
+        - name: "国家通用手语词典 National Common Sign Language Dictionary app"
           homepage_url: "https://apps.apple.com/us/app/%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E6%89%8B%E8%AF%AD%E8%AF%8D%E5%85%B8-%E6%89%8B%E8%AF%AD%E4%B8%AD%E7%9A%84-%E6%99%AE%E9%80%9A%E8%AF%9D/id1447603697"
           description: "《国家通用手语词典》官方数字版（中国残联组织编写，华夏出版社发布），收录 8214 个常用手语词与汉语手指字母。/ Official digital edition of China's National Common Sign Language Dictionary (compiled under CDPF, published by Huaxia Press), with 8,214 signs and the finger alphabet."
           extra:

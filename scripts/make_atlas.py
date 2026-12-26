@@ -1,4 +1,4 @@
-"""The landscape page: an icon wall, then a coverage grid.
+"""The landscape page: an icon wall, then a coverage grid, as a Chinese page and an English page.
 
 The wall (全景图) shows every entry as a tile with its own icon, zone > category >
 subcategory, the way field landscapes are usually drawn. Tiles are one size, except
@@ -12,6 +12,10 @@ it tiles link to their sites and the list layout (CSS only) shows every descript
 The coverage grid (覆盖图) below is a real <table>: rows are the layers of the
 ecosystem, columns the people served, one dot per entry per group, hatched cells where
 this map has nothing yet. A cell filters the wall.
+
+The data is bilingual. The page is built once with both languages side by side in markers
+(textkit.bi, ⟦中文‖English⟧ in TEMPLATE); textkit.pick keeps one side for each page:
+index.html in Chinese, en/index.html in English. The two pages share assets/, icons/ and data/.
 
 Usage: python3 -I scripts/make_atlas.py [out_dir]   (default: site)
 """
@@ -29,14 +33,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CHECKED = "2026-12-13"  # date every entry was last verified by hand; update after a full review pass
 REPO = "https://github.com/mattheliu/a11y-landscape"  # where feedback goes (its issues page)
-SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published page, for share cards and the Dataset record
+SITE = "https://mattheliu.github.io/a11y-landscape/"  # the published Chinese page, for share cards and the Dataset record
+SITE_EN = SITE + "en/"  # the English page
 VERIFY = ("google84f4074c4d6baba2.html",)  # Google Search Console ownership file for SITE, copied byte for byte
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
 from fetch_github_stats import stats_repo  # noqa: E402
 from merge_fragments import GAPS_CATEGORY, read_taxonomy  # noqa: E402
-from textkit import (REGIONS, WHO, anchor, en_html, esc, lang_of, lang_span, md_block,  # noqa: E402
-                     name_html, split_bilingual, who_keys)
+from textkit import (REGIONS, WHO, anchor, bi, en_html, esc, lang_of, lang_span, md_block,  # noqa: E402
+                     name_split, pick, split_bilingual, who_keys)
 
 ZONES = {  # taxonomy group name -> (alias, short zh, short en)
     "数字无障碍 Digital": ("digital", "数字无障碍", "Digital"),
@@ -49,11 +54,11 @@ KINDS = {
     "program": "计划 Programme", "service": "服务 Service", "law": "法律 Law", "dataset": "数据集 Dataset",
     "gap": "缺口 Gap", "event": "活动 Event", "fund": "资助 Fund",
 }
-TAGS = {  # status key -> (zh, en short, en long)
-    "gap": ("缺口", "Gap", "Gap"),
-    "open-source": ("开源", "OSS", "Open source"),
-    "archived": ("已停止", "Ended", "Discontinued"),
-    "ending": ("即将停止", "Ending", "Ending soon"),
+TAGS = {  # status key -> (zh, en)
+    "gap": ("缺口", "Gap"),
+    "open-source": ("开源", "Open source"),
+    "archived": ("已停止", "Discontinued"),
+    "ending": ("即将停止", "Ending soon"),
 }
 
 
@@ -101,27 +106,66 @@ def monogram(name):
     return (m.group(0).upper() if m else s[:1]) or "·"
 
 
-def name_two(name):
-    """Name as a primary line plus an optional English secondary line."""
-    cjk = list(re.finditer(r"[㐀-鿿豈-﫿　-〿＀-￯]", name))
-    if cjk and not re.search(r"[가-힯぀-ヿ]", name):
-        idx = cjk[-1].end()
-        rest = name[idx:]
-        if rest[:1].isspace() and re.search(r"[A-Za-z]", rest):
-            return (f'<span class="n1">{esc(name[:idx].strip())}</span> '
-                    f'<span class="n2" lang="en">{esc(rest.strip())}</span>')
-    lg = lang_of(name)
-    attr = "" if lg == "zh-CN" else f' lang="{lg}"'
-    return f'<span class="n1"{attr}>{esc(name)}</span>'
-
-
 CJK_RE = re.compile(r"[㐀-鿿가-힯぀-ヿ]")
 
 
-def two_attrs(label):
-    """data-zh / data-en attributes for a "中文 English" label."""
+def split_name(name):
+    """'辅助技术软件 Assistive Software' -> ('辅助技术软件', 'Assistive Software')."""
+    i = name.find(" ")
+    while i != -1 and not name[i + 1:i + 2].isascii():
+        i = name.find(" ", i + 1)
+    return (name[:i], name[i + 1:]) if i != -1 else (name, "")
+
+
+def two(label):
+    """A '中文 English' label (zone, category, region, group, kind) as (zh, en) html."""
     zh, en = split_name(label)
-    return f'data-zh="{esc(zh)}" data-en="{esc(en)}"'
+    assert zh and en, f"label without both languages: {label!r}"
+    return esc(zh), esc(en)
+
+
+def vocab(label):
+    return bi(*two(label))
+
+
+def entry_names(name, gap):
+    """(own, en) for an entry, see textkit.name_split; a gap's '空位：… Gap: …' loses both prefixes."""
+    if gap:
+        m = re.match(r"^空位[:：]\s*(.+?)\s+Gap:\s*(.+)$", name)
+        if m:
+            en = m.group(2)
+            return m.group(1), en[:1].upper() + en[1:]
+    return name_split(name)
+
+
+def name_lines(own, en):
+    """(zh, en) html of the name drawn on a tile and in the side panel. The Chinese page shows the name
+    in its own script (with the English under a Japanese or Korean one); the English page shows the
+    English name, or the own name where there is no English one. Text in another language than the
+    page's is marked with its lang."""
+    def span(cls, text, page):
+        lg = lang_of(text)
+        attr = "" if lg == page else f' lang="{lg}"'
+        return f'<span class="{cls}"{attr}>{esc(text)}</span>'
+    if own:
+        zh = span("n1", own, "zh-CN")
+        if en and lang_of(own) != "zh-CN" and not own.startswith(en):
+            zh += " " + span("n2", en, "zh-CN")
+    else:
+        zh = span("n1", en, "zh-CN")
+    return zh, span("n1", en or own, "en")
+
+
+def name_inline(own, en):
+    """(zh, en) html of the name inside a sentence or a button's hidden text."""
+    def one(text, page):
+        lg = lang_of(text)
+        return esc(text) if lg == page else f'<span lang="{lg}">{esc(text)}</span>'
+    return one(own or en, "zh-CN"), one(en or own, "en")
+
+
+def n1(text):
+    return f'<span class="n1">{text}</span>'
 
 
 def split_guide(content):
@@ -130,13 +174,8 @@ def split_guide(content):
     return parts[0].strip(), (parts[1].strip() if len(parts) > 1 else "")
 
 
-def tag_html(keys):
-    out = []
-    for k in keys:
-        zh, short, long_ = TAGS[k]
-        out.append(f'<span class="tag t-{k}">{zh} <span lang="en" class="tag-en">{short}</span>'
-                   f'<span class="vh" lang="en">{"" if short == long_ else " (" + long_ + ")"}</span></span>')
-    return "".join(out)
+def tag_html(keys, side):
+    return "".join(f'<span class="tag t-{k}">{TAGS[k][side]}</span>' for k in keys)
 
 
 COLS = [  # who key -> (column label zh, column label en)
@@ -152,15 +191,6 @@ COLS = [  # who key -> (column label zh, column label en)
 COL_KEYS = [k for k, _, _ in COLS]
 assert COL_KEYS == [k for k, _, _ in WHO]
 WEB = os.path.join(ROOT, "web")
-
-
-def split_name(name):
-    """'辅助技术软件 Assistive Software' -> ('辅助技术软件', 'Assistive Software')."""
-    i = name.find(" ")
-    while i != -1 and not name[i + 1:i + 2].isascii():
-        i = name.find(" ", i + 1)
-    return (name[:i], name[i + 1:]) if i != -1 else (name, "")
-
 
 CORNER = {  # cornerstone criterion -> (zh, en); written on the page and in each entry's details
     "law": ("被法律或采购直接引用的标准与法律", "a standard or law that laws and procurement cite directly"),
@@ -259,12 +289,15 @@ def mark_lines(mt):
     return [m.group(1), m.group(2)] if m else [mt]
 
 
-def tile_name(name, gap):
-    if gap:
-        m = re.match(r"^空位[:：]\s*(.+?)\s+Gap:\s*(.+)$", name)
-        if m:
-            return f'<span class="n1">{esc(m.group(1))}</span> <span class="n2" lang="en">{esc(m.group(2))}</span>'
-    return name_two(name)
+def mono_icon(name):
+    ml = mark_lines(mark_text(name))
+    cls = f"m{min(max(map(len, ml)), 5)}" + (" two" if len(ml) > 1 else "")
+    inner = "".join(f"<span>{esc(x)}</span>" for x in ml) if len(ml) > 1 else esc(ml[0])
+    return f'<span class="ic ic-mono {cls}" aria-hidden="true">{inner}</span>'
+
+
+def lower1(s):
+    return s[:1].lower() + s[1:]
 
 
 def main():
@@ -300,7 +333,9 @@ def main():
     for zname, cats in zones:
         for c in cats:
             gap_cat = c["name"] == GAPS_CATEGORY
+            czh, cen = two(c["name"])
             for s in c["subcategories"]:
+                szh, sen = two(s["name"])
                 for it in s["items"]:
                     extra = it.get("extra") or {}
                     a = extra.get("annotations") or {}
@@ -325,6 +360,7 @@ def main():
                         cells.setdefault((layer, w), []).append((eid, "g" if gap_cat else ("o" if off else "")))
                         if not gap_cat:
                             col_total[w] += 1
+                    own, en_name = entry_names(it["name"], gap_cat)
 
                     # size: cornerstone list, or the open-source rule
                     stat = stats.get(slug) if stats_repo(it) else None  # a row left over from a removed repo_url is ignored
@@ -336,9 +372,11 @@ def main():
                         n_big["corner" if corner else "oss"] += 1
                     why = ""
                     if big and corner:
-                        why = '<span class="why"><span class="vh">，</span>基石 <span lang="en">Cornerstone</span></span>'
+                        why = bi('<span class="why"><span class="vh">，</span>基石</span>',
+                                 '<span class="why"><span class="vh">, </span>Cornerstone</span>')
                     elif big:
-                        why = f'<span class="why"><span class="vh">，</span><span lang="en">{stars_txt(stat["stars"])} stars</span></span>'
+                        why = bi(f'<span class="why"><span class="vh">，</span>{stars_txt(stat["stars"])} 星</span>',
+                                 f'<span class="why"><span class="vh">, </span>{stars_txt(stat["stars"])} stars</span>')
 
                     icon = f"{slug}.png"
                     has_icon = not gap_cat and os.path.exists(os.path.join(icons_src, icon))
@@ -349,68 +387,70 @@ def main():
                               f'loading="lazy" decoding="async"></span>')
                     elif gap_cat:
                         ic = '<span class="ic ic-gap" aria-hidden="true"></span>'
-                    else:
-                        ml = mark_lines(mark_text(it["name"]))
-                        cls = f"m{min(max(map(len, ml)), 5)}" + (" two" if len(ml) > 1 else "")
-                        inner = "".join(f"<span>{esc(x)}</span>" for x in ml) if len(ml) > 1 else esc(ml[0])
-                        ic = f'<span class="ic ic-mono {cls}" aria-hidden="true">{inner}</span>'
+                    else:  # the English page draws the English name's initial or acronym
+                        ic_zh, ic_en = mono_icon(it["name"]), mono_icon(en_name or it["name"])
+                        ic = ic_zh if ic_zh == ic_en else bi(ic_zh, ic_en)
 
                     zh, en = split_bilingual(it.get("description") or "")
-                    text = " ".join([it["name"], it.get("description") or "", extra.get("summary_tags") or "",
-                                     REGIONS.get(region, region), a.get("kind") or ""]).lower()
+                    # what the keyword filter searches: the whole name in both languages, the tags (bilingual),
+                    # region and kind, and the description in the page's language
+                    common = [it["name"], extra.get("summary_tags") or "", REGIONS.get(region, region), a.get("kind") or ""]
+                    text = bi(esc(" ".join(common + [zh]).lower()), esc(" ".join(common + [en or zh]).lower()))
+                    nm_zh, nm_en = name_inline(own, en_name)
                     facts = []
                     if a.get("kind"):
-                        facts.append(("类型 <span lang=\"en\">Type</span>", name_html(KINDS.get(a["kind"], a["kind"]))))
+                        facts.append((bi("类型", "Type"), vocab(KINDS[a["kind"]]) if a["kind"] in KINDS else esc(a["kind"])))
                     if region:
-                        facts.append(("地区 <span lang=\"en\">Region</span>", name_html(REGIONS.get(region, region))))
-                    facts.append(("服务人群 <span lang=\"en\">For</span>",
-                                  "、".join(name_html(lbl) for k, lbl, _ in WHO if k in who)))
-                    facts.append(("分类 <span lang=\"en\">Filed under</span>",
-                                  f'{name_html(c["name"])} / {name_html(s["name"])}'))
+                        facts.append((bi("地区", "Region"), vocab(REGIONS[region]) if region in REGIONS else esc(region)))
+                    labels = [two(lbl) for k, lbl, _ in WHO if k in who]
+                    facts.append((bi("服务人群", "For"), bi("、".join(x[0] for x in labels), ", ".join(x[1] for x in labels))))
+                    facts.append((bi("分类", "Filed under"), bi(f"{czh} / {szh}", f"{cen} / {sen}")))
                     if it.get("second_path"):
-                        facts.append(("也属于 <span lang=\"en\">Also in</span>",
-                                      "；".join(name_html(p.split(" / ")[-1]) for p in it["second_path"])))
+                        also = [two(p.split(" / ")[-1]) for p in it["second_path"]]
+                        facts.append((bi("也属于", "Also in"), bi("；".join(x[0] for x in also), "; ".join(x[1] for x in also))))
                     if corner:
-                        czh, cen = CORNER[corner]
-                        facts.append(("基石 <span lang=\"en\">Cornerstone</span>", f'{esc(czh)} <span lang="en">{esc(cen)}</span>'))
+                        facts.append((bi("基石", "Cornerstone"), bi(*map(esc, CORNER[corner]))))
                     if stat:
-                        last = stat.get("last_commit") or "?"
-                        facts.append(("GitHub", f'<span lang="en">{int(stat["stars"]):,} stars, last commit {esc(last)}'
-                                                f'{", archived" if stat.get("archived") else ""} (checked {esc(stat["fetched"])})</span>'))
+                        last = esc(stat.get("last_commit") or "?")
+                        n_st = f'{int(stat["stars"]):,}'
+                        facts.append(("GitHub", bi(
+                            f'{n_st} 星，最后一次提交在 {last}{"，已归档" if stat.get("archived") else ""}（读取于 {esc(stat["fetched"])}）',
+                            f'{n_st} stars, last commit {last}{", archived" if stat.get("archived") else ""} (checked {esc(stat["fetched"])})')))
                     # entries whose own site is gone link to Wikipedia or an archived copy; say so on the button
                     home = it["homepage_url"]
                     lzh, len_ = (("查看证据", "Evidence") if gap_cat else
                                  ("维基百科", "Wikipedia") if ".wikipedia.org/" in home else
                                  ("存档", "Archived copy") if home.startswith("https://web.archive.org/") else ("官网", "Website"))
-                    links = [f'<a class="btn" href="{esc(it["homepage_url"])}">'
-                             f'{lzh} <span lang="en">{len_}</span>'
-                             f'<span class="vh">：{esc(it["name"])}</span></a>']
-                    if it.get("repo_url") and it["repo_url"] != it["homepage_url"]:
-                        links.append(f'<a class="btn btn-quiet" href="{esc(it["repo_url"])}">源代码 <span lang="en">Source code</span>'
-                                     f'<span class="vh">：{esc(it["name"])}</span></a>')
+                    links = [f'<a class="btn" href="{esc(home)}">'
+                             + bi(f'{lzh}<span class="vh">：{nm_zh}</span>', f'{len_}<span class="vh">: {nm_en}</span>') + '</a>']
+                    if it.get("repo_url") and it["repo_url"] != home:
+                        links.append(f'<a class="btn btn-quiet" href="{esc(it["repo_url"])}">'
+                                     + bi(f'源代码<span class="vh">：{nm_zh}</span>', f'Source code<span class="vh">: {nm_en}</span>') + '</a>')
                     more = []
                     if st:
-                        more.append(f'<p class="tags">{tag_html(st)}</p>')
+                        more.append(f'<p class="tags">{bi(tag_html(st, 0), tag_html(st, 1))}</p>')
                     if zh:
-                        more.append(f'<p class="desc">{lang_span(zh) if lang_of(zh) != "zh-CN" else esc(zh)}</p>')
-                    if en:
-                        more.append(f'<p class="desc desc-en" lang="en">{en_html(en)}</p>')
+                        zh_p = f'<p class="desc">{lang_span(zh) if lang_of(zh) != "zh-CN" else esc(zh)}</p>'
+                        en_p = f'<p class="desc">{en_html(en)}</p>' if en else f'<p class="desc" lang="{lang_of(zh)}">{esc(zh)}</p>'
+                        more.append(bi(zh_p, en_p))
                     more.append('<dl class="facts">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts) + "</dl>")
                     more.append(f'<p class="links">{"".join(links)}</p>')
                     state = ""
                     if gap_cat:
-                        state = '<span class="vh">，</span><span class="state">空位 <span lang="en">Gap</span></span>'
+                        state = ("空位", "Gap")
                     elif off:
-                        state = '<span class="vh">，</span><span class="state">已停止 <span lang="en">Ended</span></span>' if "archived" in st else \
-                                '<span class="vh">，</span><span class="state">即将停止 <span lang="en">Ending</span></span>'
-                    sr = "".join(f'<span class="vh">，{TAGS[k][0]}</span>' for k in st if k == "open-source")
+                        state = ("已停止", "Ended") if "archived" in st else ("即将停止", "Ending")
+                    if state:
+                        state = bi(f'<span class="vh">，</span><span class="state">{state[0]}</span>',
+                                   f'<span class="vh">, </span><span class="state">{state[1]}</span>')
+                    sr = bi('<span class="vh">，开源</span>', '<span class="vh">, open source</span>') if "open-source" in st else ""
                     cls = "t" + (" t-l" if big else "") + (" is-gap" if gap_cat else "") + (" is-off" if ended else "")
                     by_place.setdefault((lcat, lsub), []).append((
                         gap_cat, big,
                         f'<li class="{cls}" id="{esc(eid)}" data-who="{" ".join(who)}" data-region="{esc(region)}" '
-                        f'data-status="{" ".join(st)}" data-layer="{layer}" data-text="{esc(text)}">'
-                        f'<a class="tile" href="{esc(it["homepage_url"])}">{ic}'
-                        f'<span class="nm">{tile_name(it["name"], gap_cat)}</span>{state}{why}{sr}</a>'
+                        f'data-status="{" ".join(st)}" data-layer="{layer}" data-text="{text}">'
+                        f'<a class="tile" href="{esc(home)}">{ic}'
+                        f'<span class="nm">{bi(*name_lines(own, en_name))}</span>{state}{why}{sr}</a>'
                         f'<div class="more">{"".join(more)}</div></li>'))
                     rows_csv.append({
                         "id": slug, "name": it["name"], "zone": zname, "category": c["name"], "subcategory": s["name"],
@@ -452,7 +492,7 @@ def main():
             continue
         zid = f"z-{alias}"
         sec = [f'<section class="zone zone-{alias}" data-zone="{alias}">',  # no name: 66 named sections flooded the landmark list
-               f'<h3 id="{zid}" class="zone-h">{esc(zzh)} <span lang="en">{esc(zen)}</span></h3><div class="bands">']
+               f'<h3 id="{zid}" class="zone-h">{bi(esc(zzh), esc(zen))}</h3><div class="bands">']
         opts, open_band = [], None
         for c in cats:
             cid = cat_id[c["name"]]
@@ -461,59 +501,59 @@ def main():
                     sec.append("</div>")
                 open_band = band_of[cid]
                 sec.append(f'<div class="mrow" style="--h:{band_h[open_band]}">')
-            czh, cen = split_name(c["name"])
-            opts.append(f'<option value="{cid}" data-zh="{esc(czh)}" data-en="{esc(cen)}">{esc(czh)} {esc(cen)}</option>')
+            czh, cen = two(c["name"])
+            opts.append(f'<option value="{cid}">{bi(czh, cen)}</option>')
             n_cat = sum(len(by_place.get((c["name"], s["name"]), [])) for s in c["subcategories"])
             nxt = flat_ids.index(cid) + 1
             skip_to = flat_ids[nxt] if nxt < len(flat_ids) else "map-end"
             scope, keygaps = split_guide((guide_by_cat.get(c["name"]) or {}).get("content", ""))
             cw = sum(sub_w[(c["name"], s["name"])] for s in c["subcategories"])
             sec.append(f'<section class="cat" data-cat="{cid}" style="--w:{cw}">')
-            sec.append(f'<div class="cat-head"><h4 id="{cid}" tabindex="-1">{name_two(c["name"])}</h4>'
-                       f'<p class="cat-count" data-n="{n_cat}">{n_cat}<span class="vh"> 个条目 <span lang="en">entries</span></span></p>'
-                       f'<button type="button" class="zoom" data-cat="{cid}" hidden><span class="zoom-in">放大</span>'
-                       f'<span class="zoom-out">缩小</span><span class="vh">：{esc(czh)} <span lang="en">'
-                       f'<span class="zoom-in">Zoom into</span><span class="zoom-out">Zoom out of</span> {esc(cen)}</span></span></button>'
-                       f'<a class="skipcat" href="#{skip_to}">跳过本类 <span lang="en">Skip this category</span></a></div>')
+            sec.append(f'<div class="cat-head"><h4 id="{cid}" tabindex="-1">'
+                       f'{bi(n1(czh), n1(cen))}</h4>'
+                       f'<p class="cat-count" data-n="{n_cat}">{n_cat}<span class="vh">{bi(" 个条目", " entries")}</span></p>'
+                       f'<button type="button" class="zoom" data-cat="{cid}" hidden>'
+                       + bi(f'<span class="zoom-in">放大</span><span class="zoom-out">缩小</span><span class="vh">：{czh}</span>',
+                            f'<span class="zoom-in">Zoom in</span><span class="zoom-out">Zoom out</span><span class="vh">: {cen}</span>')
+                       + f'</button><a class="skipcat" href="#{skip_to}">{bi("跳过本类", "Skip this category")}</a></div>')
             if scope or keygaps:
-                sec.append('<details class="guide"><summary>范围与主要缺口 <span lang="en">Scope and key gaps</span></summary>'
+                sec.append(f'<details class="guide"><summary>{bi("范围与主要缺口", "Scope and key gaps")}</summary>'
                            '<div class="cat-guide">')
                 if scope:
                     sec.append(f'<div class="scope">{md_block(scope)}</div>')
                 if keygaps:
-                    sec.append(f'<div class="keygaps"><p class="kg-title">主要缺口 <span lang="en">Key gaps</span></p>'
+                    sec.append(f'<div class="keygaps"><p class="kg-title">{bi("主要缺口", "Key gaps")}</p>'
                                f'{md_block(keygaps)}</div>')
                 sec.append("</div></details>")
             sec.append(f'<div class="subs" style="--n:{n_cat}">')  # --n: the list guesses its height from it
             for s in c["subcategories"]:
                 sid = anchor("s", c["name"] + " " + s["name"])
+                szh, sen = two(s["name"])
                 tiles = sorted(by_place.get((c["name"], s["name"]), []), key=lambda x: (x[0], not x[1]))  # big first, gaps last
                 area = sum(4 if big else 1 for _, big, _ in tiles)
                 cols = max(2, min(12, round((area * 1.4) ** .5)))  # width hint when a category is zoomed in
                 sec.append(f'<section class="sub" '
                            f'style="--w:{sub_w[(c["name"], s["name"])]};--c:{cols}">')
-                sec.append(f'<h5 id="{sid}">{name_two(s["name"])} <span class="sub-count" data-n="{len(tiles)}">{len(tiles)}</span></h5>')
+                sec.append(f'<h5 id="{sid}">{bi(n1(szh), n1(sen))} '
+                           f'<span class="sub-count" data-n="{len(tiles)}">{len(tiles)}</span></h5>')
                 sec.append('<ul class="tiles" role="list">' + "".join(h for _, _, h in tiles) + "</ul></section>")
             sec.append("</div></section>")
         sec.append("</div></div></section>")
         wall.append("\n".join(sec))
-        layer_opts.append(f'<optgroup label="{esc(zzh)} {esc(zen)}">{"".join(opts)}</optgroup>')
+        layer_opts.append(f'<optgroup label="{bi(esc(zzh), esc(zen))}">{"".join(opts)}</optgroup>')
     assert sum(len(v) for v in by_place.values()) == total
 
     # ---- the coverage grid -----------------------------------------------------------------
-    head = "".join(
-        f'<th scope="col" id="w-{k}"><span class="cz">{zh}</span> <span class="ce" lang="en">{en}</span></th>'
-        for k, zh, en in COLS)
+    head = "".join(f'<th scope="col" id="w-{k}"><span class="cz">{bi(zh, en)}</span></th>' for k, zh, en in COLS)
     tbodies, empty_cells = [], 0
     for zname, cats in zones:
         alias, zzh, zen = ZONES[zname]
         if alias == "gaps":
             continue
-        rows = [f'<tr class="band"><th scope="rowgroup" colspan="{len(COLS) + 2}">'
-                f'<span class="bz">{esc(zzh)}</span> <span class="be" lang="en">{esc(zen)}</span></th></tr>']
+        rows = [f'<tr class="band"><th scope="rowgroup" colspan="{len(COLS) + 2}">{bi(esc(zzh), esc(zen))}</th></tr>']
         for c in cats:
             cid = cat_id[c["name"]]
-            czh, cen = split_name(c["name"])
+            czh, cen = two(c["name"])
             n = sum(len(s["items"]) for s in c["subcategories"])
             tds = []
             for k, wzh, wen in COLS:
@@ -523,43 +563,49 @@ def main():
                 if not dots:
                     empty_cells += 1
                     tds.append(f'<td class="c0"><span class="cnt">0</span>'
-                               f'<span class="vh"> 个条目 <span lang="en">entries</span></span></td>')
+                               f'<span class="vh">{bi(" 个条目", " entries")}</span></td>')
                     continue
                 marks = "".join(f'<i class="d{" " + cls if cls else ""}" data-e="{esc(e)}"></i>' for e, cls in dots)
                 gap_zh = f'，另有 {n_g} 处缺口' if n_g else ""
                 gap_en = f', plus {n_g} {"gap" if n_g == 1 else "gaps"}' if n_g else ""
                 tds.append(
-                    f'<td><span class="cell" data-layer="{cid}" data-who="{k}" data-en="{esc(cen)}, {wen}">'
-                    f'<span class="vh">{esc(czh)}，{wzh}：</span>'
-                    f'<span class="cnt">{n_e}</span><span class="vh rest"> 个条目{gap_zh}。'
-                    f'<span lang="en">{esc(cen)}, {wen}: {n_e} {"entry" if n_e == 1 else "entries"}{gap_en}.</span></span>'
-                    f'<span class="dots" aria-hidden="true">{marks}</span></span></td>')
-            rows.append(f'<tr><th scope="row"><span class="rz">{esc(czh)}</span> '
-                        f'<span class="re" lang="en">{esc(cen)}</span></th>{"".join(tds)}'
+                    f'<td><span class="cell" data-layer="{cid}" data-who="{k}">'
+                    + bi(f'<span class="vh">{czh}，{wzh}：</span>', f'<span class="vh">{cen}, {wen}: </span>')
+                    + f'<span class="cnt">{n_e}</span><span class="vh rest">'
+                    + bi(f' 个条目{gap_zh}。', f' {"entry" if n_e == 1 else "entries"}{gap_en}.')
+                    + f'</span><span class="dots" aria-hidden="true">{marks}</span></span></td>')
+            rows.append(f'<tr><th scope="row">{bi(czh, cen)}</th>{"".join(tds)}'
                         f'<td class="tot" data-layer="{cid}">{n}</td></tr>')
         tbodies.append(f'<tbody class="b-{alias}">{"".join(rows)}</tbody>')
     foot = "".join(f'<td data-who="{k}">{col_total[k]}</td>' for k in COL_KEYS)
     n_listed = total - n_gaps
-    desc = (f"无障碍领域全景图：{n_listed} 个条目，外加 {n_gaps} 处有公开证据的生态缺口；一个图标一个条目，数据开放（CC BY 4.0）。"
-            f"An open map of the accessibility field: {n_listed} entries plus {n_gaps} documented gaps, one icon each, with open data (CC BY 4.0).")
-    jsonld = json.dumps({
-        "@context": "https://schema.org", "@type": "Dataset",
-        "name": "无障碍全景图 Accessibility Landscape", "alternateName": ["无障碍全景图", "Accessibility Landscape"],
-        "description": desc, "url": SITE, "sameAs": REPO,
-        "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
-        "inLanguage": ["zh-CN", "en"], "dateModified": modified,
-        "keywords": ["accessibility", "a11y", "assistive technology", "disability", "WCAG", "无障碍", "信息无障碍"],
-        "creator": {"@type": "Organization", "name": "无障碍全景图贡献者 Accessibility Landscape contributors", "url": REPO},
-        "distribution": [
-            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/entries.csv"},
-            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "data/entries.json"},
-        ],
-    }, ensure_ascii=False).replace("</", "<\\/")
-    grid = (f'<table class="matrix"><caption class="vh">按生态层和服务人群排列的 {n_listed} 个条目和 {n_gaps} 处缺口 '
-            f'<span lang="en">{n_listed} entries and {n_gaps} gaps by layer and by who they serve</span></caption>'
-            f'<thead><tr><td class="corner"></td>{head}<th scope="col" class="tot">合计 <span lang="en">Total</span></th></tr></thead>'
+    desc_zh = (f"无障碍领域全景图：{n_listed} 个条目，外加 {n_gaps} 处有公开证据的生态缺口；"
+               f"一个图标一个条目，数据开放（CC BY 4.0）。")
+    desc_en = (f"An open map of the accessibility field: {n_listed} entries plus {n_gaps} documented gaps, "
+               f"one icon each, with open data (CC BY 4.0).")
+
+    def dataset(zh_page):
+        return json.dumps({
+            "@context": "https://schema.org", "@type": "Dataset",
+            "name": "无障碍全景图" if zh_page else "Accessibility Landscape",
+            "alternateName": "Accessibility Landscape" if zh_page else "无障碍全景图",
+            "description": desc_zh if zh_page else desc_en, "url": SITE if zh_page else SITE_EN, "sameAs": REPO,
+            "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+            "inLanguage": ["zh-CN", "en"], "dateModified": modified,
+            "keywords": ["accessibility", "a11y", "assistive technology", "disability", "WCAG", "无障碍", "信息无障碍"],
+            "creator": {"@type": "Organization", "name": "无障碍全景图贡献者" if zh_page else "Accessibility Landscape contributors",
+                        "url": REPO},
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/entries.csv"},
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "data/entries.json"},
+            ],
+        }, ensure_ascii=False).replace("</", "<\\/")
+    grid = (f'<table class="matrix"><caption class="vh">'
+            + bi(f'按生态层和服务人群排列的 {n_listed} 个条目和 {n_gaps} 处缺口',
+                 f'{n_listed} entries and {n_gaps} gaps by layer and by who they serve')
+            + f'</caption><thead><tr><td class="corner"></td>{head}<th scope="col" class="tot">{bi("合计", "Total")}</th></tr></thead>'
             f'{"".join(tbodies)}'
-            f'<tfoot><tr><th scope="row">按人群合计 <span lang="en">By group</span></th>{foot}<td class="tot" data-all="">{n_listed}</td></tr></tfoot>'
+            f'<tfoot><tr><th scope="row">{bi("按人群合计", "By group")}</th>{foot}<td class="tot" data-all="">{n_listed}</td></tr></tfoot>'
             f'</table>')
 
     # one sentence read straight off the grid
@@ -567,26 +613,26 @@ def main():
     top_n, _, top_zh, top_en = specific[0]
     low = sorted(specific[-3:], key=lambda x: x[1])  # three smallest columns, in column order
     low_sum = sum(x[0] for x in low)
-    reading = (f'{top_zh}的条目最多，有 {top_n} 个；{"、".join(x[2] for x in low)}三列加起来只有 {low_sum} 个。'
-               f'<span lang="en">{top_en} has the most entries ({top_n}); '
-               f'{", ".join(x[3].lower() for x in low)} together have {low_sum}.</span>')
+    reading = bi(f'{top_zh}的条目最多，有 {top_n} 个；{"、".join(x[2] for x in low)}三列加起来只有 {low_sum} 个。',
+                 f'{top_en} has the most entries ({top_n}); '
+                 f'{", ".join(lower1(x[3]) for x in low)} together have {low_sum}.')
 
     # say how the collection itself is skewed, the way a survey states its sampling bias
     top_regions = sorted(regions_seen.items(), key=lambda kv: -kv[1])[:3]
     top_share = round(100 * sum(n for _, n in top_regions) / total)
-    rz = [REGIONS.get(r, r).split(" ")[0] for r, _ in top_regions]
-    re_ = [REGIONS.get(r, r).split(" ", 1)[-1] for r, _ in top_regions]
-    bias = (f'收录本身有偏差：资料以中英文为主，{"、".join(rz)}的条目占了 {top_share}%，其他地区的空白多半是没收集到。'
-            f'<span lang="en">The collection itself is skewed: sources are mostly Chinese and English, and '
-            f'{", ".join(re_)} make up {top_share}% of entries, so blanks elsewhere are mostly things not yet collected.</span>')
+    rz = [split_name(REGIONS.get(r, r))[0] for r, _ in top_regions]
+    re_ = [split_name(REGIONS.get(r, r))[1] or r for r, _ in top_regions]
+    bias = bi(f'收录本身有偏差：资料以中英文为主，{"、".join(rz)}的条目占了 {top_share}%，其他地区的空白多半是没收集到。',
+              f'The collection itself is skewed: sources are mostly Chinese and English, and '
+              f'{", ".join(re_)} make up {top_share}% of entries, so blanks elsewhere are mostly things not yet collected.')
 
-    corner_list = "".join(f'<li>{esc(zh)} <span lang="en">{esc(en)}</span></li>' for zh, en in CORNER.values())
+    corner_list = "".join(f'<li>{bi(esc(zh), esc(en))}</li>' for zh, en in CORNER.values())
     intro = (guide_by_cat.get("介绍 Introduction") or {})
     intro_subs = {s["subcategory"]: s["content"] for s in intro.get("subcategories", [])}
     region_opts = "".join(
-        f'<option value="{esc(r)}" {two_attrs(REGIONS.get(r, r))}>{esc(REGIONS.get(r, r))}（{n}）</option>'
+        f'<option value="{esc(r)}">{bi(f"{two(REGIONS[r])[0]}（{n}）", f"{two(REGIONS[r])[1]} ({n})") if r in REGIONS else esc(r)}</option>'
         for r, n in sorted(regions_seen.items(), key=lambda kv: -kv[1]))
-    who_opts = "".join(f'<option value="{k}" {two_attrs(lbl)}>{esc(lbl)}</option>' for k, lbl, _ in WHO)
+    who_opts = "".join(f'<option value="{k}">{vocab(lbl)}</option>' for k, lbl, _ in WHO)
 
     page = TEMPLATE.format(
         total=total, n_listed=n_listed, n_cats=len(data["categories"]), n_subs=n_subs, n_gaps=n_gaps,
@@ -601,27 +647,41 @@ def main():
         fix_form=esc(REPO + "/issues/new?template=2-fix-entry.yml"),
         repo=esc(REPO),
         site=esc(SITE),
-        desc=esc(desc),
-        og_alt=esc("无障碍全景图的标志和标题：标准、平台、辅助技术、组织与研究，以及还缺的东西。"
-                   "Logo and title of the Accessibility Landscape: an open map of the accessibility field and its gaps."),
-        jsonld=jsonld,
+        site_en=esc(SITE_EN),
+        desc=bi(esc(desc_zh), esc(desc_en)),
+        og_alt=bi(esc("无障碍全景图的标志和标题：标准、平台、辅助技术、组织与研究，以及还缺的东西。"),
+                  esc("Logo and title of the Accessibility Landscape: an open map of the accessibility field and its gaps.")),
+        jsonld=bi(dataset(True), dataset(False)),
     )
+    zh_page = pick(page, "zh")
+    # the English page sits one folder down and shares the assets, icons and data
+    en_page, n_paths = re.subn(r'(\s(?:src|href)=")(?=(?:assets|icons|data)/)', r"\1../", pick(page, "en"))
+    assert n_paths > len(icons_used), n_paths
 
     # ---- write output ----------------------------------------------------------------------
     os.makedirs(out_dir, exist_ok=True)
-    for sub in ("assets", "icons", "data"):
+    for sub in ("assets", "icons", "data", "en"):
         os.makedirs(os.path.join(out_dir, sub), exist_ok=True)
     for f in os.listdir(out_dir):
         p = os.path.join(out_dir, f)
-        if f not in {"index.html", "sitemap.xml", "assets", "icons", "data", *VERIFY} and os.path.isfile(p):
+        if f not in {"index.html", "sitemap.xml", "assets", "icons", "data", "en", *VERIFY} and os.path.isfile(p):
             os.remove(p)
+    for f in os.listdir(os.path.join(out_dir, "en")):
+        if f != "index.html":
+            os.remove(os.path.join(out_dir, "en", f))
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page)
-    # one page, so one address: it lets search consoles find the page without waiting for a link to it
+        f.write(zh_page)
+    with open(os.path.join(out_dir, "en", "index.html"), "w", encoding="utf-8") as f:
+        f.write(en_page)
+    # both addresses, each naming the other language's page, so search consoles find them without waiting for a link
+    alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{esc(u)}"/>'
+                   for h, u in (("zh-CN", SITE), ("en", SITE_EN), ("x-default", SITE_EN)))
     with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
-                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                f"<url><loc>{esc(SITE)}</loc><lastmod>{max(modified, stats_date)}</lastmod></url>\n</urlset>\n")
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+                + "".join(f"<url><loc>{esc(u)}</loc><lastmod>{max(modified, stats_date)}</lastmod>{alts}</url>\n"
+                          for u in (SITE, SITE_EN))
+                + "</urlset>\n")
     for f in VERIFY:  # served from the page's own folder, as the search console asked
         shutil.copy(os.path.join(WEB, f), os.path.join(out_dir, f))
     assets = ("atlas.css", "atlas.js", "mark.svg", "og.png")
@@ -651,7 +711,7 @@ def main():
         json.dump({"modified": modified, "checked": CHECKED, "github_stats": stats_date, "license": "CC BY 4.0 (icons excluded)",
                    "entries": rows_csv}, f, ensure_ascii=False, indent=1)
     print(f"site: {total} entries ({n_big['corner']} cornerstone + {n_big['oss']} open-source big tiles), "
-          f"{empty_cells} empty cells, {len(icons_used)} icons -> {out_dir}")
+          f"{empty_cells} empty cells, {len(icons_used)} icons, pages index.html (zh) + en/index.html -> {out_dir}")
     due = sorted((r["review_by"], r["name"]) for r in rows_csv if r["review_by"] and r["review_by"] <= datetime.date.today().isoformat())
     if due:
         print(f"note: {len(due)} entries are due to be checked again (python3 -I scripts/review_due.py):")
@@ -659,21 +719,26 @@ def main():
             print(f"  {when}  {name}")
 
 
+# ⟦中文‖English⟧: each page keeps one side (textkit.pick). Paths to assets/, icons/ and data/ are written
+# for the Chinese page at the top; the English page, in en/, gets "../" in front of them.
 TEMPLATE = """<!doctype html>
-<html lang="zh-CN" class="no-js">
+<html lang="⟦zh-CN‖en⟧" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>无障碍全景图 Accessibility Landscape</title>
+<title>⟦无障碍全景图‖Accessibility Landscape⟧</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="{site}">
+<link rel="canonical" href="⟦{site}‖{site_en}⟧">
+<link rel="alternate" hreflang="zh-CN" href="{site}">
+<link rel="alternate" hreflang="en" href="{site_en}">
+<link rel="alternate" hreflang="x-default" href="{site_en}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="无障碍全景图 Accessibility Landscape">
-<meta property="og:title" content="无障碍全景图 Accessibility Landscape">
+<meta property="og:site_name" content="⟦无障碍全景图‖Accessibility Landscape⟧">
+<meta property="og:title" content="⟦无障碍全景图‖Accessibility Landscape⟧">
 <meta property="og:description" content="{desc}">
-<meta property="og:url" content="{site}">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="⟦{site}‖{site_en}⟧">
+<meta property="og:locale" content="⟦zh_CN‖en_US⟧">
+<meta property="og:locale:alternate" content="⟦en_US‖zh_CN⟧">
 <meta property="og:image" content="{site}assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -688,148 +753,142 @@ TEMPLATE = """<!doctype html>
 </head>
 <body>
 <ul class="skips">
-<li><a href="#map">跳到全景图 <span lang="en">Skip to the map</span></a></li>
-<li><a href="#about">跳到说明 <span lang="en">Skip to the notes</span></a></li>
+<li><a href="#map">⟦跳到全景图‖Skip to the map⟧</a></li>
+<li><a href="#about">⟦跳到说明‖Skip to the notes⟧</a></li>
 </ul>
 <header class="top">
 <a class="brand" href="#main"><svg class="mark" viewBox="0 0 30 30" width="26" height="26" aria-hidden="true" focusable="false"><rect x="1" y="1" width="13" height="13" rx="2"/><rect x="17" y="1" width="5.5" height="5.5" rx="1"/><rect x="24.5" y="1" width="5.5" height="5.5" rx="1"/><rect x="17" y="8.5" width="5.5" height="5.5" rx="1"/><rect x="1" y="17" width="5.5" height="5.5" rx="1"/><rect x="8.5" y="17" width="5.5" height="5.5" rx="1"/><rect x="1" y="24.5" width="5.5" height="5.5" rx="1"/><rect class="mark-gap" x="17.6" y="17.6" width="11.8" height="11.8" rx="2"/></svg>
-<span>无障碍全景图 <span lang="en">Accessibility Landscape</span></span></a>
-<nav aria-label="主要 Main">
+<span>⟦无障碍全景图‖Accessibility Landscape⟧</span></a>
+<nav aria-label="⟦主要‖Main⟧">
 <ul>
-<li><a href="#map">全景图 <span lang="en">Map</span></a></li>
-<li><a href="?view=cover#map">覆盖图 <span lang="en">Coverage</span></a></li>
-<li><a href="?gaps=1#map">缺口 <span lang="en">Gaps</span></a></li>
-<li><a href="#about">关于 <span lang="en">About</span></a></li>
-<li><a class="btn btn-quiet repo" href="{repo}">GitHub <span class="repo-more">仓库 <span lang="en">Repository</span></span></a></li>
+<li><a href="#map">⟦全景图‖Map⟧</a></li>
+<li><a href="?view=cover#map">⟦覆盖图‖Coverage⟧</a></li>
+<li><a href="?gaps=1#map">⟦缺口‖Gaps⟧</a></li>
+<li><a href="#about">⟦关于‖About⟧</a></li>
+<li><a class="lang-switch" href="⟦en/‖../⟧" hreflang="⟦en‖zh-CN⟧" lang="⟦en‖zh-CN⟧">⟦English‖中文⟧</a></li>
+<li><a class="btn btn-quiet repo" href="{repo}">GitHub<span class="repo-more">⟦ 仓库‖ repository⟧</span></a></li>
 </ul>
 </nav>
 </header>
 <main id="main" tabindex="-1">
 <div class="intro">
-<h1>无障碍全景图 <span lang="en">Accessibility Landscape</span></h1>
+<h1>⟦无障碍全景图‖Accessibility Landscape⟧</h1>
 <div class="lede">
-<p>标准、平台、辅助技术、辅具、出行、组织、研究和资助，一个图标一个条目，共 {n_listed} 个，铺在一张图上。大图标是业内的基石，或是 {big_stars} 星以上、仍在活跃的开源无障碍项目；品红虚线框是有公开证据的缺口，共 {n_gaps} 处。</p>
-<p lang="en">Standards, platforms, assistive technology, products, travel, organisations, research and funding: one icon per entry, {n_listed} in all, on one map. Big icons are the field's cornerstones, or active open-source accessibility projects with over {big_stars} stars; the {n_gaps} dashed magenta tiles are documented gaps.</p>
+<p>⟦标准、平台、辅助技术、辅具、出行、组织、研究和资助，一个图标一个条目，共 {n_listed} 个，铺在一张图上。大图标是业内的基石，或是 {big_stars} 星以上、仍在活跃的开源无障碍项目；品红虚线框是有公开证据的缺口，共 {n_gaps} 处。‖Standards, platforms, assistive technology, products, travel, organisations, research and funding: one icon per entry, {n_listed} in all, on one map. Big icons are the field's cornerstones, or active open-source accessibility projects with over {big_stars} stars; the {n_gaps} dashed magenta tiles are documented gaps.⟧</p>
 </div>
 </div>
 
 <section id="map" class="stage" aria-labelledby="map-h">
 <div class="stage-bar">
-<h2 id="map-h" tabindex="-1">全景图 <span lang="en">The map</span></h2>
-<fieldset class="viewsw"><legend class="vh">视图 <span lang="en">View</span></legend>
-<div><input id="v-map" name="view" type="radio" value="map" checked><label for="v-map">图谱 <span lang="en">Map</span></label></div>
-<div><input id="v-cover" name="view" type="radio" value="cover"><label for="v-cover">覆盖图 <span lang="en">Coverage</span></label></div>
-<div><input id="v-list" name="view" type="radio" value="list"><label for="v-list">列表 <span lang="en">List</span></label></div>
+<h2 id="map-h" tabindex="-1">⟦全景图‖The map⟧</h2>
+<fieldset class="viewsw"><legend class="vh">⟦视图‖View⟧</legend>
+<div><input id="v-map" name="view" type="radio" value="map" checked><label for="v-map">⟦图谱‖Map⟧</label></div>
+<div><input id="v-cover" name="view" type="radio" value="cover"><label for="v-cover">⟦覆盖图‖Coverage⟧</label></div>
+<div><input id="v-list" name="view" type="radio" value="list"><label for="v-list">⟦列表‖List⟧</label></div>
 </fieldset>
-<p id="status" class="status" role="status" aria-live="polite">共 {n_listed} 个条目，另有 {n_gaps} 处缺口。<span lang="en">{n_listed} entries, plus {n_gaps} gaps.</span></p>
-<div class="zoomer" role="group" aria-label="图标大小 Icon size" aria-describedby="howto" hidden>
-<button type="button" class="zbtn" id="z-out"><span aria-hidden="true">−</span><span class="vh">图标变小 <span lang="en">Smaller icons</span></span></button>
-<button type="button" class="zbtn zfit" id="z-fit">一屏总览 <span lang="en">Fit to screen</span></button>
-<button type="button" class="zbtn" id="z-in"><span aria-hidden="true">+</span><span class="vh">图标变大 <span lang="en">Bigger icons</span></span></button>
+<p id="status" class="status" role="status" aria-live="polite">⟦共 {n_listed} 个条目，另有 {n_gaps} 处缺口。‖{n_listed} entries, plus {n_gaps} gaps.⟧</p>
+<div class="zoomer" role="group" aria-label="⟦图标大小‖Icon size⟧" aria-describedby="howto" hidden>
+<button type="button" class="zbtn" id="z-out"><span aria-hidden="true">−</span><span class="vh">⟦图标变小‖Smaller icons⟧</span></button>
+<button type="button" class="zbtn zfit" id="z-fit">⟦一屏总览‖Fit to screen⟧</button>
+<button type="button" class="zbtn" id="z-in"><span aria-hidden="true">+</span><span class="vh">⟦图标变大‖Bigger icons⟧</span></button>
 </div>
 </div>
-<p class="nojs-note">筛选、缩放和详情需要 JavaScript。现在每个图标链接到条目的官网；选“列表”可以看到每个条目的说明，也可以下载 <a href="data/entries.csv" download>CSV</a>。<span lang="en">Filtering, zoom and details need JavaScript. Each icon links to the entry's website; choose List to read every description, or download the CSV.</span></p>
+<p class="nojs-note">⟦筛选、缩放和详情需要 JavaScript。现在每个图标链接到条目的官网；选“列表”可以看到每个条目的说明，也可以下载 <a href="data/entries.csv" download>CSV</a>。‖Filtering, zoom and details need JavaScript. Each icon links to the entry's website; choose List to read every description, or download the <a href="data/entries.csv" download>CSV</a>.⟧</p>
 <details class="filters-wrap" open>
-<summary>筛选 <span lang="en">Filters</span></summary>
-<form id="filters" class="filters" role="search" aria-label="筛选条目 Filter entries">
-<div class="f-q"><label for="q">关键词 <span lang="en">Keyword</span></label>
-<input id="q" name="q" type="search" autocomplete="off" placeholder="名称或标签 Name, tag"></div>
-<div><label for="region">地区 <span lang="en">Region</span></label>
-<select id="region" name="region"><option value="">全部 All</option>{region_opts}</select></div>
-<div><label for="who">服务人群 <span lang="en">Serves</span></label>
-<select id="who" name="who"><option value="">全部 All</option>{who_opts}</select></div>
-<div><label for="layer">生态层 <span lang="en">Layer</span></label>
-<select id="layer" name="layer"><option value="">全部 All</option>{layer_opts}</select></div>
-<fieldset class="f-checks"><legend class="vh">只看 <span lang="en">Only show</span></legend>
-<div><input id="oss" name="oss" type="checkbox" value="1"><label for="oss">开源 <span lang="en">Open source</span></label></div>
-<div><input id="live" name="live" type="checkbox" value="1"><label for="live">仍在运营 <span lang="en">Active</span></label></div>
-<div><input id="gaps" name="gaps" type="checkbox" value="1"><label for="gaps">缺口 <span lang="en">Gaps</span></label></div>
+<summary>⟦筛选‖Filters⟧</summary>
+<form id="filters" class="filters" role="search" aria-label="⟦筛选条目‖Filter entries⟧">
+<div class="f-q"><label for="q">⟦关键词‖Keyword⟧</label>
+<input id="q" name="q" type="search" autocomplete="off" placeholder="⟦名称或标签‖Name or tag⟧"></div>
+<div><label for="region">⟦地区‖Region⟧</label>
+<select id="region" name="region"><option value="">⟦全部‖All⟧</option>{region_opts}</select></div>
+<div><label for="who">⟦服务人群‖Serves⟧</label>
+<select id="who" name="who"><option value="">⟦全部‖All⟧</option>{who_opts}</select></div>
+<div><label for="layer">⟦生态层‖Layer⟧</label>
+<select id="layer" name="layer"><option value="">⟦全部‖All⟧</option>{layer_opts}</select></div>
+<fieldset class="f-checks"><legend class="vh">⟦只看‖Only show⟧</legend>
+<div><input id="oss" name="oss" type="checkbox" value="1"><label for="oss">⟦开源‖Open source⟧</label></div>
+<div><input id="live" name="live" type="checkbox" value="1"><label for="live">⟦仍在运营‖Active⟧</label></div>
+<div><input id="gaps" name="gaps" type="checkbox" value="1"><label for="gaps">⟦缺口‖Gaps⟧</label></div>
 </fieldset>
-<div class="f-actions"><button type="reset" class="btn btn-quiet">清除 <span lang="en">Clear</span></button></div>
+<div class="f-actions"><button type="reset" class="btn btn-quiet">⟦清除‖Clear⟧</button></div>
 </form>
 </details>
 <div class="drillbar" hidden>
-<button type="button" class="btn btn-quiet" id="drill-back">返回全图 <span lang="en">Back to the whole map</span></button>
+<button type="button" class="btn btn-quiet" id="drill-back">⟦返回全图‖Back to the whole map⟧</button>
 <p class="drill-where" id="drill-where"></p>
-<div class="drill-step"><button type="button" class="btn btn-quiet" id="drill-prev">上一类 <span lang="en">Previous</span></button>
-<button type="button" class="btn btn-quiet" id="drill-next">下一类 <span lang="en">Next</span></button></div>
+<div class="drill-step"><button type="button" class="btn btn-quiet" id="drill-prev">⟦上一类‖Previous⟧</button>
+<button type="button" class="btn btn-quiet" id="drill-next">⟦下一类‖Next⟧</button></div>
 </div>
-<div class="viewport" id="viewport" role="region" aria-label="全景图画布 Map canvas" tabindex="0">
+<div class="viewport" id="viewport" role="region" aria-label="⟦全景图画布‖Map canvas⟧" tabindex="0">
 <div class="canvas" id="canvas" data-z="l" data-units="{map_units}" style="--u:96px">
 {wall}
 </div>
 <div class="cover" id="cover">
-<h3 class="cover-h">覆盖图 <span lang="en">Coverage</span></h3>
+<h3 class="cover-h">⟦覆盖图‖Coverage⟧</h3>
 <p class="reading">{reading}</p>
-<p class="cov-lede">同样的条目按服务人群再排一遍：一个点是一个条目，斜线格是这张图还没收录的地方。选一个格子，右侧列出这一格的条目。<span lang="en">The same entries by who they serve: one dot per entry, hatched cells where this map has nothing yet. Choose a cell to list its entries in the side panel.</span></p>
+<p class="cov-lede">⟦同样的条目按服务人群再排一遍：一个点是一个条目，斜线格是这张图还没收录的地方。选一个格子，右侧列出这一格的条目。‖The same entries by who they serve: one dot per entry, hatched cells where this map has nothing yet. Choose a cell to list its entries in the side panel.⟧</p>
 <div class="board">
 {grid}
 </div>
 <div class="key">
-<p class="legend" aria-hidden="true"><span><i class="d"></i> 一个条目 <span lang="en">one entry</span></span>
-<span><i class="d o"></i> 已停止或即将停止 <span lang="en">ended or ending</span></span>
-<span><i class="d g"></i> 缺口 <span lang="en">gap</span></span>
-<span><i class="sw"></i> 这张图还没有收录 <span lang="en">nothing listed yet</span></span></p>
-<p>一个条目服务几类人，就在几列里各出现一次；人群按条目标签归类，没有标明特定人群的算作“通用”。{n_cells} 个格子里有 {empty_cells} 个是空的。空格只说明这张图还没收录，不代表世界上没有人在做。<span lang="en">An entry appears once in each column it serves; groups come from each entry's tags, and entries with no specific group count as cross-disability. {empty_cells} of {n_cells} cells are empty. An empty cell means this map lists nothing there yet, not that nobody works on it.</span></p>
+<p class="legend" aria-hidden="true"><span><i class="d"></i> ⟦一个条目‖one entry⟧</span>
+<span><i class="d o"></i> ⟦已停止或即将停止‖ended or ending⟧</span>
+<span><i class="d g"></i> ⟦缺口‖gap⟧</span>
+<span><i class="sw"></i> ⟦这张图还没有收录‖nothing listed yet⟧</span></p>
+<p>⟦一个条目服务几类人，就在几列里各出现一次；人群按条目标签归类，没有标明特定人群的算作“通用”。{n_cells} 个格子里有 {empty_cells} 个是空的。空格只说明这张图还没收录，不代表世界上没有人在做。‖An entry appears once in each column it serves; groups come from each entry's tags, and entries with no specific group count as cross-disability. {empty_cells} of {n_cells} cells are empty. An empty cell means this map lists nothing there yet, not that nobody works on it.⟧</p>
 <p>{bias}</p>
 </div>
 </div>
 </div>
 <div class="stage-foot" id="map-end" tabindex="-1">
-<p class="sizekey"><span><span class="k k-l" aria-hidden="true"></span> <a href="#about-size">基石或活跃的大型开源 <span lang="en">cornerstone or big active open source</span></a></span>
-<span><span class="k k-m" aria-hidden="true"></span> 其他条目 <span lang="en">other entries</span></span>
-<span><span class="k k-g" aria-hidden="true"></span> 缺口 <span lang="en">gap</span></span>
-<span><span class="k k-o" aria-hidden="true"></span> 已停止 <span lang="en">ended</span></span></p>
-<p class="howto" id="howto"><span class="vh">点图标看详情。</span><kbd>+</kbd> <kbd>−</kbd> 调整图标大小，<kbd>0</kbd> 恢复默认 <span lang="en"><span class="vh">Choose an icon for details. </span>+ − change the icon size, 0 resets it</span></p>
+<p class="sizekey"><span><span class="k k-l" aria-hidden="true"></span> <a href="#about-size">⟦基石或活跃的大型开源‖cornerstone or big active open source⟧</a></span>
+<span><span class="k k-m" aria-hidden="true"></span> ⟦其他条目‖other entries⟧</span>
+<span><span class="k k-g" aria-hidden="true"></span> ⟦缺口‖gap⟧</span>
+<span><span class="k k-o" aria-hidden="true"></span> ⟦已停止‖ended⟧</span></p>
+<p class="howto" id="howto">⟦<span class="vh">点图标看详情。</span><kbd>+</kbd> <kbd>−</kbd> 调整图标大小，<kbd>0</kbd> 恢复默认‖<span class="vh">Choose an icon for details. </span><kbd>+</kbd> <kbd>−</kbd> change the icon size, <kbd>0</kbd> resets it⟧</p>
 </div>
 </section>
-<p class="asof">条目于 <time datetime="{checked}">{checked}</time> 全部人工核对过一遍，最近一次修订在 <time datetime="{modified}">{modified}</time>；GitHub 数据读取于 <time datetime="{stats_date}">{stats_date}</time>；共 {n_cats} 个大类、{n_subs} 个子类。<span lang="en">All entries were checked by hand on <time datetime="{checked}">{checked}</time> and last revised on <time datetime="{modified}">{modified}</time>; GitHub figures read on <time datetime="{stats_date}">{stats_date}</time>.</span> <a href="data/entries.csv" download>下载 CSV <span lang="en">Download CSV</span></a> <a href="data/entries.json" download>下载 JSON <span lang="en">Download JSON</span></a></p>
+<p class="asof">⟦条目于 <time datetime="{checked}">{checked}</time> 全部人工核对过一遍，最近一次修订在 <time datetime="{modified}">{modified}</time>；GitHub 数据读取于 <time datetime="{stats_date}">{stats_date}</time>；共 {n_cats} 个大类、{n_subs} 个子类。 <a href="data/entries.csv" download>下载 CSV</a> <a href="data/entries.json" download>下载 JSON</a>‖All entries were checked by hand on <time datetime="{checked}">{checked}</time> and last revised on <time datetime="{modified}">{modified}</time>; GitHub figures read on <time datetime="{stats_date}">{stats_date}</time>; {n_cats} categories, {n_subs} subcategories. <a href="data/entries.csv" download>Download CSV</a> <a href="data/entries.json" download>Download JSON</a>⟧</p>
 
 <section id="about" class="about" aria-labelledby="about-h">
-<h2 id="about-h">关于这张图 <span lang="en">About this map</span></h2>
+<h2 id="about-h">⟦关于这张图‖About this map⟧</h2>
 <div class="about-grid">
 <div>
-<h3>怎么读 <span lang="en">How to read it</span></h3>
-<p>图谱按板块、大类和子类铺开，一个图标是一个条目。图谱随窗口宽度排开，不用左右滑动；可以调大或调小图标，窗口够大时也可以一屏看完整张图，或只放大一个大类看名称；选中图标，右侧会显示它的说明、地区、服务人群和链接。覆盖图是同一批条目的另一种排法：横排是生态的层，竖排是服务人群，每个点是一个条目，空心点表示已停止或即将停止，品红虚线圈是缺口；选一个格子，右侧列出这一格的条目。列表把所有条目连同说明按顺序排开。</p>
-<p lang="en">The map lays entries out by zone, category and subcategory, one icon each. It is laid out to the width of the window, so it never scrolls sideways; make the icons bigger or smaller, fit the whole map in one screen when the window is big enough, or zoom into one category to read the names; choose an icon and the side panel shows its description, region, who it serves and its links. The coverage grid lays out the same entries another way: rows are layers of the ecosystem, columns are who it serves, each dot is an entry, hollow dots have ended or are ending and dashed magenta rings are gaps; choose a cell to list its entries in the side panel. The list shows every entry with its description, in order.</p>
-<h3 id="about-size">图标大小怎么定 <span lang="en">How tile size is decided</span></h3>
-<p>大图标有两个来源，其余条目一律同样大小，已停止的变灰、不放大。大小只说明它在这个领域里的分量，不评价好坏，也不是推荐。</p>
-<p lang="en">Big tiles come from two sources; every other entry is the same size, and ended entries are grey and never enlarged. Size says how much weight an entry carries in the field. It is not a rating or a recommendation.</p>
-<p><strong>基石名单</strong>（{n_corner} 个，人工挑选）：至少符合下面一条。<span lang="en"><strong>Cornerstones</strong> ({n_corner}, chosen by hand) meet at least one of these:</span></p>
+<h3>⟦怎么读‖How to read it⟧</h3>
+<p>⟦图谱按板块、大类和子类铺开，一个图标是一个条目。图谱随窗口宽度排开，不用左右滑动；可以调大或调小图标，窗口够大时也可以一屏看完整张图，或只放大一个大类看名称；选中图标，右侧会显示它的说明、地区、服务人群和链接。覆盖图是同一批条目的另一种排法：横排是生态的层，竖排是服务人群，每个点是一个条目，空心点表示已停止或即将停止，品红虚线圈是缺口；选一个格子，右侧列出这一格的条目。列表把所有条目连同说明按顺序排开。‖The map lays entries out by zone, category and subcategory, one icon each. It is laid out to the width of the window, so it never scrolls sideways; make the icons bigger or smaller, fit the whole map in one screen when the window is big enough, or zoom into one category to read the names; choose an icon and the side panel shows its description, region, who it serves and its links. The coverage grid lays out the same entries another way: rows are layers of the ecosystem, columns are who it serves, each dot is an entry, hollow dots have ended or are ending and dashed magenta rings are gaps; choose a cell to list its entries in the side panel. The list shows every entry with its description, in order.⟧</p>
+<h3 id="about-size">⟦图标大小怎么定‖How tile size is decided⟧</h3>
+<p>⟦大图标有两个来源，其余条目一律同样大小，已停止的变灰、不放大。大小只说明它在这个领域里的分量，不评价好坏，也不是推荐。‖Big tiles come from two sources; every other entry is the same size, and ended entries are grey and never enlarged. Size says how much weight an entry carries in the field. It is not a rating or a recommendation.⟧</p>
+<p>⟦<strong>基石名单</strong>（{n_corner} 个，人工挑选）：至少符合下面一条。‖<strong>Cornerstones</strong> ({n_corner}, chosen by hand) meet at least one of these:⟧</p>
 <ul class="corner-list">{corner_list}</ul>
-<p><strong>开源项目</strong>（另有 {n_oss} 个）：四条全部满足才放大。条目本身就是这个代码仓库，而不是大项目里的一个无障碍功能；仓库的描述或标签明确写着无障碍；近 12 个月有提交；GitHub 星数不少于 {big_stars}。星数读取于 {stats_date}。<span lang="en"><strong>Open-source projects</strong> ({n_oss} more) are enlarged only if all four hold: the entry is the repository itself, not one accessibility feature of a bigger project; the repository's description or topics say it is about accessibility; it had a commit in the last 12 months; and it has at least {big_stars} GitHub stars. Stars were read on {stats_date}.</span></p>
-<h3>图标 <span lang="en">Icons</span></h3>
-<p>图标是条目自己的网站图标或 GitHub 组织头像，归各自所有者所有，仅用于指称，来源见 <a href="icons/SOURCES.tsv">SOURCES.tsv</a>；没有图标的显示首字或缩写。缺口、法律、标准和政府机构不用图标。</p>
-<p lang="en">Icons are each entry's own site icon or GitHub organisation avatar, owned by their owners and used only to identify them; see SOURCES.tsv. Entries without one show their initial or acronym. Gaps, laws, standards and government bodies have no icon.</p>
-<h3>收录规则 <span lang="en">What gets listed</span></h3>
+<p>⟦<strong>开源项目</strong>（另有 {n_oss} 个）：四条全部满足才放大。条目本身就是这个代码仓库，而不是大项目里的一个无障碍功能；仓库的描述或标签明确写着无障碍；近 12 个月有提交；GitHub 星数不少于 {big_stars}。星数读取于 {stats_date}。‖<strong>Open-source projects</strong> ({n_oss} more) are enlarged only if all four hold: the entry is the repository itself, not one accessibility feature of a bigger project; the repository's description or topics say it is about accessibility; it had a commit in the last 12 months; and it has at least {big_stars} GitHub stars. Stars were read on {stats_date}.⟧</p>
+<h3>⟦图标‖Icons⟧</h3>
+<p>⟦图标是条目自己的网站图标或 GitHub 组织头像，归各自所有者所有，仅用于指称，来源见 <a href="icons/SOURCES.tsv">SOURCES.tsv</a>；没有图标的显示首字或缩写。缺口、法律、标准和政府机构不用图标。‖Icons are each entry's own site icon or GitHub organisation avatar, owned by their owners and used only to identify them; see <a href="icons/SOURCES.tsv">SOURCES.tsv</a>. Entries without one show their initial or acronym. Gaps, laws, standards and government bodies have no icon.⟧</p>
+<h3>⟦收录规则‖What gets listed⟧</h3>
 {rules}
-<h3 id="about-method">数据怎么来的 <span lang="en">How the data was made</span></h3>
-<p>条目的检索和整理、中英文说明和缺口调研，是在 AI 助手（Claude）的辅助下完成的：多个 AI 代理分头检索，22 处缺口另由两组代理做了红蓝队交叉验证，依据和裁定都公开在仓库里。每个条目都附了出处，但没有逐条人工复核，难免有错漏，欢迎<a href="{fix_form}">纠错</a>。</p>
-<p lang="en">Finding and organising the entries, writing the Chinese and English descriptions and researching the gaps were done with an AI assistant (Claude): several AI agents searched in parallel, and two more groups of agents cross-checked the 22 gaps as red and blue teams; the evidence and the verdicts are public in the repository. Every entry cites a source, but not every entry has been checked by a person, so there will be mistakes: please <a href="{fix_form}">report them</a>.</p>
+<h3 id="about-method">⟦数据怎么来的‖How the data was made⟧</h3>
+<p>⟦条目的检索和整理、中英文说明和缺口调研，是在 AI 助手（Claude）的辅助下完成的：多个 AI 代理分头检索，22 处缺口另由两组代理做了红蓝队交叉验证，依据和裁定都公开在仓库里。每个条目都附了出处，但没有逐条人工复核，难免有错漏，欢迎<a href="{fix_form}">纠错</a>。‖Finding and organising the entries, writing the Chinese and English descriptions and researching the gaps were done with an AI assistant (Claude): several AI agents searched in parallel, and two more groups of agents cross-checked the 22 gaps as red and blue teams; the evidence and the verdicts are public in the repository. Every entry cites a source, but not every entry has been checked by a person, so there will be mistakes: please <a href="{fix_form}">report them</a>.⟧</p>
 </div>
 <div>
-<h3>参与 <span lang="en">Contribute</span></h3>
+<h3>⟦参与‖Contribute⟧</h3>
 {contrib}
-<h3 id="about-a11y">无障碍说明 <span lang="en">Accessibility</span></h3>
-<p>目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面为深色模式、Windows 高对比度和减少动态效果写了样式，后两项还没在真机上测过。关闭 JavaScript 时，图谱和列表照样可读。</p>
-<p lang="en">The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page has styles for dark mode, Windows high contrast and reduced motion; the last two have not yet been tested on real devices. Without JavaScript the map and the list are still readable.</p>
-<p>测过什么：目前的检查都是 2026 年 12 月在 Chromium 里用脚本做的，包括颜色对比度、页面结构和各种窗口宽度下的布局。还没有用 NVDA、JAWS、VoiceOver、TalkBack 等读屏软件实际测过，所以现在只能说部分符合。已知的限制：“一屏总览”时图标小于 24 像素，同样的条目在列表里有更大的点按区域；覆盖图在窄屏上要在自己的框里左右滚动。</p>
-<p lang="en">What has been tested: so far every check was a script run in Chromium in December 2026, covering colour contrast, page structure and layout at many window widths. Nothing has been tested yet with a screen reader such as NVDA, JAWS, VoiceOver or TalkBack, so for now the page only partly conforms. Known limits: in Fit to screen the icons are smaller than 24 px, and the List view has the same entries with larger targets; on narrow screens the coverage grid scrolls sideways inside its own frame.</p>
-<p>如果哪里用起来有障碍，请用<a href="{a11y_form}">无障碍问题表单</a>告诉我们（需要 GitHub 账号），也可以先看看<a href="{issues}">已有的 issue</a>。issue 是公开的：不必说明自己的残障情况，写清遇到了什么、用的什么设备就够了。<span lang="en">If anything here is hard to use, tell us with the <a href="{a11y_form}">accessibility issue form</a> (needs a GitHub account), or look at the <a href="{issues}">existing issues</a> first. Issues are public: you do not need to say anything about a disability, only what happened and what you were using.</span></p>
-<h3 id="about-privacy">隐私 <span lang="en">Privacy</span></h3>
-<p>这个页面不用 cookie，不做访问统计，也不从别的网站加载任何东西：脚本、样式和图标都放在这里，文字用你设备上的系统字体。只有一项设置存在你的浏览器里：上次用的视图（全景图、覆盖图或列表），不会发给任何人。页面托管在 GitHub Pages 上，GitHub 会为安全起见记录访问者的 IP 地址，见 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub 的说明</a>。点开条目的链接，就到了对方的网站，适用对方的规则。</p>
-<p lang="en">This page uses no cookies and no analytics, and loads nothing from other sites: its script, styles and icons are served from here, and the text uses your device's own fonts. One setting is kept in your browser: the view you last used (map, coverage or list), and it is not sent anywhere. The page is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security; see <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub's note</a>. Links to entries take you to their own sites, under their own rules.</p>
+<h3 id="about-a11y">⟦无障碍说明‖Accessibility⟧</h3>
+<p>⟦目标是符合 WCAG 2.2 AA。图谱里每个图标都是一个有名称的按钮，详情在侧栏里打开，按 <kbd>Esc</kbd> 关闭；每个大类前有“跳过本类”链接，键盘用户不必逐个经过。图谱在每种图标大小下都按窗口宽度重排，不会左右滚动，<kbd>+</kbd> <kbd>−</kbd> 调整图标大小；默认图标不小于 32 像素。图标在页面里的先后和画出来的一致（逐行从左到右），读屏和 <kbd>Tab</kbd> 键的顺序跟眼睛看到的一样。同样的内容在“列表”里按顺序排开。覆盖图是一张有行列标题的表格，每个格子都能用键盘选中。筛选结果会被播报。页面为深色模式、Windows 高对比度和减少动态效果写了样式，后两项还没在真机上测过。关闭 JavaScript 时，图谱和列表照样可读。‖The target is WCAG 2.2 AA. Every icon on the map is a named button; details open in a side panel and close with Esc, and each category starts with a link to skip it. At every icon size the map is laid out to the width of the window, so it never scrolls sideways; + and − change the icon size, and default icons are at least 32 px. Tiles sit in the page in the order they are drawn, row by row, so screen readers and the Tab key follow what is seen. The List view has the same content in reading order. The coverage grid is a table with row and column headers, and every cell can be chosen from the keyboard. Filter results are announced. The page has styles for dark mode, Windows high contrast and reduced motion; the last two have not yet been tested on real devices. Without JavaScript the map and the list are still readable.⟧</p>
+<p>⟦页面有中文版和英文版，内容相同，各自只用一种语言，读屏不会把每句话读两遍；页眉里的“<span lang="en">English</span>”链接切换到英文版，停在同一个视图和条目上。其他语言的名称标了语言，读屏会换用对应的发音。‖The page comes in Chinese and in English with the same content, each in one language, so a screen reader does not read everything twice; the “<span lang="zh-CN">中文</span>” link in the header switches to the Chinese page and keeps the view and the entry you are on. Names in other languages are marked with their language, so screen readers pronounce them in it.⟧</p>
+<p>⟦测过什么：目前的检查都是 2026 年 12 月在 Chromium 里用脚本做的，包括颜色对比度、页面结构和各种窗口宽度下的布局。还没有用 NVDA、JAWS、VoiceOver、TalkBack 等读屏软件实际测过，所以现在只能说部分符合。已知的限制：“一屏总览”时图标小于 24 像素，同样的条目在列表里有更大的点按区域；覆盖图在窄屏上要在自己的框里左右滚动。‖What has been tested: so far every check was a script run in Chromium in December 2026, covering colour contrast, page structure and layout at many window widths. Nothing has been tested yet with a screen reader such as NVDA, JAWS, VoiceOver or TalkBack, so for now the page only partly conforms. Known limits: in Fit to screen the icons are smaller than 24 px, and the List view has the same entries with larger targets; on narrow screens the coverage grid scrolls sideways inside its own frame.⟧</p>
+<p>⟦如果哪里用起来有障碍，请用<a href="{a11y_form}">无障碍问题表单</a>告诉我们（需要 GitHub 账号），也可以先看看<a href="{issues}">已有的 issue</a>。issue 是公开的：不必说明自己的残障情况，写清遇到了什么、用的什么设备就够了。‖If anything here is hard to use, tell us with the <a href="{a11y_form}">accessibility issue form</a> (needs a GitHub account), or look at the <a href="{issues}">existing issues</a> first. Issues are public: you do not need to say anything about a disability, only what happened and what you were using.⟧</p>
+<h3 id="about-privacy">⟦隐私‖Privacy⟧</h3>
+<p>⟦这个页面不用 cookie，不做访问统计，也不从别的网站加载任何东西：脚本、样式和图标都放在这里，文字用你设备上的系统字体。只有一项设置存在你的浏览器里：上次用的视图（全景图、覆盖图或列表），不会发给任何人。页面托管在 GitHub Pages 上，GitHub 会为安全起见记录访问者的 IP 地址，见 <a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub 的说明</a>。点开条目的链接，就到了对方的网站，适用对方的规则。‖This page uses no cookies and no analytics, and loads nothing from other sites: its script, styles and icons are served from here, and the text uses your device's own fonts. One setting is kept in your browser: the view you last used (map, coverage or list), and it is not sent anywhere. The page is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security; see <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub's note</a>. Links to entries take you to their own sites, under their own rules.⟧</p>
 </div>
 </div>
 </section>
 </main>
 <footer class="foot">
-<p>数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<a href="#about-a11y">无障碍说明</a>，<a href="#about-privacy">隐私</a>。<span lang="en">Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement. <a href="#about-a11y">Accessibility statement</a>, <a href="#about-privacy">privacy</a>.</span></p>
+<p>⟦数据以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布；图标归各自所有者所有，不在此授权范围内。收录不代表背书。<a href="#about-a11y">无障碍说明</a>，<a href="#about-privacy">隐私</a>。‖Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; icons belong to their owners and are not covered. Listing is not endorsement. <a href="#about-a11y">Accessibility statement</a>, <a href="#about-privacy">privacy</a>.⟧</p>
 </footer>
 
 <dialog id="drawer" class="drawer" aria-labelledby="dw-title">
 <div class="dw-bar"><button type="button" class="btn btn-quiet dw-back" hidden></button>
-<button type="button" class="btn btn-quiet dw-close">关闭 <span lang="en">Close</span></button></div>
+<button type="button" class="btn btn-quiet dw-close">⟦关闭‖Close⟧</button></div>
 <div class="dw-head"><span class="dw-ic"></span><h2 id="dw-title" tabindex="-1"></h2></div>
 <div class="dw-body"></div>
 </dialog>

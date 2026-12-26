@@ -443,7 +443,7 @@
               region: "CN"
               status: "active"
               source: "https://www.austar-hearing.com/"
-        - name: "AirPods Pro 助听功能 Hearing Aid feature"
+        - name: "AirPods Pro 助听功能 AirPods Pro Hearing Aid feature"
           homepage_url: "https://support.apple.com/en-us/120992"
           description: "Apple 在 AirPods Pro 2/3 上提供的临床级助听功能，面向 18 岁以上轻中度听损者，已获 FDA 授权，可用地区视各国法规而定。/ Clinical-grade hearing aid feature on AirPods Pro 2 and 3 for adults with mild to moderate loss; FDA-authorized; availability varies by country."
           extra:
@@ -542,7 +542,7 @@
               region: "US"
               status: "active"
               source: "https://www.aph.org/blog/making-the-monarch-a-revolutionary-device-for-all/"
-        - name: "APH 美国盲人印刷所 American Printing House for the Blind"
+        - name: "APH 美国盲人印刷所 American Printing House for the Blind (APH)"
           homepage_url: "https://www.aph.org/"
           description: "美国非营利机构，为视障学生开发和分发盲文、触觉与电子辅具（如 Monarch、Orbit Reader 20 发行）。/ US non-profit developing and distributing braille, tactile and electronic products for blind students (e.g., Monarch, Orbit Reader 20)."
           second_path: ["组织与社群 Organizations & Community / 辅具获取与服务 AT Access & Services"]
@@ -1139,7 +1139,7 @@
               region: "global"
               status: "active"
               source: "https://github.com/sozialhelden"
-        - name: "OpenStreetMap wheelchair=* 标签"
+        - name: "OpenStreetMap wheelchair=* 标签 OpenStreetMap wheelchair=* tag"
           homepage_url: "https://wiki.openstreetmap.org/wiki/Key:wheelchair"
           description: "OpenStreetMap 已批准的轮椅可达性标签（yes/limited/no/designated），被 Wheelmap 等应用使用。/ Approved OpenStreetMap tag for wheelchair accessibility (yes/limited/no/designated), consumed by Wheelmap and other apps."
           extra:
@@ -1468,7 +1468,7 @@
               region: "JP"
               status: "active"
               source: "https://www.kyoyohin.org/en/kyoyohin/pdf/About_ADF.pdf"
-        - name: "IAUD 国際ユニヴァーサルデザイン協議会 International Association for Universal Design"
+        - name: "IAUD 国際ユニヴァーサルデザイン協議会 International Association for Universal Design (IAUD)"
           homepage_url: "https://www.iaud.net/global/"
           description: "日本通用设计推广组织，源于 2002 年横滨国际通用设计会议，会员多为日本企业，举办国际 UD 会议与设计奖。/ Japanese universal design association born from the 2002 Yokohama conference; mostly corporate members, runs international UD conferences and awards."
           extra:

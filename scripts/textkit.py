@@ -1,11 +1,52 @@
 """Text helpers shared by the site generator: language tagging, bilingual splitting,
-minimal markdown, and the item vocabularies (regions, who it serves, status)."""
+minimal markdown, and the item vocabularies (regions, who it serves, status).
+
+The data is bilingual; the site has a Chinese page and an English page. Text for the pages is
+written once with both languages in a marker, bi(zh, en), or ⟦中文‖English⟧ in the
+page template, and pick() keeps one side when each page is written."""
 import html
 import re
 
 CJK = re.compile(r"[㐀-鿿豈-﫿　-〿＀-￯]")
 HANGUL = re.compile(r"[가-힯ᄀ-ᇿ]")
 KANA = re.compile(r"[぀-ヿ]")
+OWN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\u3000-\u303f\uff00-\uffef\uac00-\ud7af\u1100-\u11ff\u3040-\u30ff]")  # CJK script, full-width marks
+MARK = re.compile("\u27e6(.*?)\u2016(.*?)\u27e7", re.S)
+MARK_CHARS = re.compile("[\u27e6\u2016\u27e7]")
+
+
+def bi(zh, en):
+    """Text for the Chinese page and for the English page; pick() keeps one of them."""
+    return f"\u27e6{zh}\u2016{en}\u27e7"
+
+
+def pick(text, lang):
+    """Keep the `lang` side ("zh" or "en") of every bi() marker in text."""
+    side = 1 if lang == "zh" else 2
+
+    def one(m):
+        assert "\u27e6" not in m.group(1) + m.group(2), f"nested marker: {m.group(0)[:120]}"
+        return m.group(side)
+    out = MARK.sub(one, text)
+    left = MARK_CHARS.search(out)
+    assert not left, f"marker left over: {out[max(0, left.start() - 80):left.start() + 80]}"
+    return out
+
+
+def name_split(name):
+    """An entry's name as (own, en). `own` is the name in its own script (Chinese, Japanese, Korean),
+    or "" for a name only in English; `en` is the English name, or "" if it has none.
+    '中文名 English name' splits after the last Chinese character. 'English name 中文' (an English
+    product name with a Chinese gloss) keeps the whole name as its own and the English before the gloss."""
+    chars = list(OWN.finditer(name))
+    if not chars:
+        return "", name.strip()
+    end = chars[-1].end()
+    rest = name[end:]
+    if rest[:1].isspace() and re.search(r"[A-Za-z]", rest):
+        return name[:end].strip(), rest.strip()
+    lead = name[:chars[0].start()].strip()
+    return name.strip(), (lead if re.search(r"[A-Za-z]", lead) else "")
 
 REGIONS = {
     "global": "全球 Global", "CN": "中国 China", "US": "美国 US", "EU": "欧盟 EU", "UK": "英国 UK",
@@ -87,17 +128,6 @@ def en_html(text):
     return "".join(out)
 
 
-def name_html(name):
-    # names look like '中文名 English name' or 'English name'
-    cjk = list(CJK.finditer(name))
-    if cjk and not HANGUL.search(name) and not KANA.search(name):
-        idx = cjk[-1].end()
-        rest = name[idx:]
-        if rest[:1].isspace() and re.search(r"[A-Za-z]", rest):
-            return f'{esc(name[:idx].strip())} <span lang="en">{esc(rest.strip())}</span>'
-    return lang_span(name)
-
-
 def inline_md(text):
     """Minimal inline markdown: `code`, **bold**, [text](url); escapes everything else."""
     out, pos = [], 0
@@ -115,26 +145,31 @@ def inline_md(text):
     return "".join(out)
 
 
-def bilingual_block(text, tag="p"):
+def bilingual_block(text, tag="p", counts=None):
+    """One paragraph or list item, '中文 / English', for both pages. A block in one language only
+    (the guide writes a Chinese paragraph, then its English one) goes on that language's page."""
     zh, en = split_bilingual(text)
-    zh_html = inline_md(zh)
     if en:
-        return f'<{tag}>{zh_html} <span class="en" lang="en">{inline_md(en)}</span></{tag}>'
-    lg = lang_of(zh)
-    attr = "" if lg == "zh-CN" else f' lang="{lg}"'
-    return f"<{tag}{attr}>{zh_html}</{tag}>"
+        return bi(f"<{tag}>{inline_md(zh)}</{tag}>", f"<{tag}>{inline_md(en)}</{tag}>")
+    lg = "en" if lang_of(zh) == "en" else "zh"
+    if counts is not None:
+        counts[lg] += 1
+    block = f"<{tag}>{inline_md(zh)}</{tag}>"
+    return bi("", block) if lg == "en" else bi(block, "")
 
 
 def md_block(md):
-    """Paragraphs and '- ' lists; headings (####) become strong paragraphs."""
+    """Paragraphs and '- ' lists; headings (####) become strong paragraphs. A paragraph in one
+    language only needs a partner in the other, so that neither page loses it."""
     html_out, para, items = [], [], []
+    counts = {"zh": 0, "en": 0}
 
     def flush():
         if para:
-            html_out.append(bilingual_block(" ".join(para)))
+            html_out.append(bilingual_block(" ".join(para), counts=counts))
             para.clear()
         if items:
-            html_out.append("<ul>" + "".join(bilingual_block(i, "li") for i in items) + "</ul>")
+            html_out.append("<ul>" + "".join(bilingual_block(i, "li", counts) for i in items) + "</ul>")
             items.clear()
 
     for raw in md.splitlines():
@@ -147,12 +182,14 @@ def md_block(md):
             items.append(line[2:])
         elif line.startswith("#"):
             flush()
-            html_out.append(f'<p class="lead">{inline_md(line.lstrip("#").strip())}</p>')
+            zh, en = split_bilingual(line.lstrip("#").strip())
+            html_out.append(bi(f'<p class="lead">{inline_md(zh)}</p>', f'<p class="lead">{inline_md(en or zh)}</p>'))
         else:
             if items:
                 flush()
             para.append(line)
     flush()
+    assert counts["zh"] == counts["en"], f"a paragraph without its partner in the other language: {md[:120]}"
     return "\n".join(html_out)
 
 

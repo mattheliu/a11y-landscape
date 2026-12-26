@@ -19,9 +19,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import yamlio  # noqa: E402
-from make_atlas import CORNER  # noqa: E402  the cornerstone criteria the page knows
+from make_atlas import CORNER, entry_names  # noqa: E402  the cornerstone criteria the page knows
 from fetch_github_stats import repo_of, stats_repo  # noqa: E402
-from textkit import CJK, split_bilingual  # noqa: E402
+from textkit import CJK, MARK_CHARS, OWN, split_bilingual  # noqa: E402
 
 KINDS = {"project", "product", "org", "standard", "law", "dataset", "event", "fund", "service", "program", "gap"}
 STATUSES = {"active", "archived", "ending", "unknown", "open"}  # "open" is only for gaps
@@ -32,6 +32,7 @@ SLUG_RE = re.compile(r"[a-z0-9][a-z0-9-]*\.svg")  # long slugs are cut at 60 cha
 ITEM_KEYS = {"name", "homepage_url", "logo", "repo_url", "project", "description", "second_path", "extra"}
 EXTRA_KEYS = {"summary_tags", "annotations", "specification"}
 ANNOTATION_KEYS = {"kind", "region", "status", "source", "cornerstone", "review_by"}  # a misspelt review_by would be ignored
+GAP_NAME_RE = re.compile(r"空位[:：]\s*\S.*?\s+Gap:\s*\S")  # as make_atlas.entry_names reads it
 GAPS_CATEGORY = "缺口与空位 Gaps"
 # homepages still on http:// because the site has no working https (checked 2026-12-25); any other
 # http:// homepage gets a warning
@@ -50,6 +51,18 @@ HTTP_ONLY = {
 def same_url(u):
     """Key for spotting two entries with the same link: scheme, www. and a trailing slash do not count."""
     return re.sub(r"^https?://(www\.)?", "", u.strip().lower()).rstrip("/")
+
+
+def strings(x):
+    """Every string in an entry, however deep."""
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from strings(v)
 
 
 def entries(data):
@@ -99,6 +112,18 @@ def main():
                 err(f"unknown field `{k}`")
         if not it.get("name"):
             err("no name")
+        if any(MARK_CHARS.search(t) for t in strings(it)):
+            err("contains one of ⟦ ‖ ⟧, which the build uses to mark the Chinese and English halves of the page")
+        own, en = entry_names(name, gap_cat)
+        if gap_cat and not GAP_NAME_RE.match(name):
+            err("a gap's name must be `空位：<Chinese> Gap: <English>`")
+        elif own and not en:
+            warn("no English name: the English page shows the name as it is; add the English after the last Chinese character")
+        elif own and not gap_cat:
+            m = OWN.search(own)
+            missing = [w for w in re.findall(r"[A-Za-z0-9][\w./+-]*", own[:m.start()] if m else "") if w not in en]
+            if missing:
+                warn(f"English name {en!r} leaves out {' '.join(missing)}, which the Chinese name starts with")
         key = " ".join(name.lower().split())
         if key in seen_names:
             err(f"same name as {seen_names[key]!r}")
