@@ -14,7 +14,7 @@ You do not need to know GitHub well: every field in the forms explains what to w
 
 ## Changing the data
 
-The data is in `data.yml` (CC BY 4.0). Add or edit entries under the right subcategory:
+The data is in `data.yml` (CC BY 4.0); edit only this file. The fragments in `fragments/` are a record of the first collection and are not kept in step with it. Add or edit entries under the right subcategory:
 
 ```yaml
 - name: "NVDA"
