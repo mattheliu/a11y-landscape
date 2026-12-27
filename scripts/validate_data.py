@@ -34,17 +34,17 @@ EXTRA_KEYS = {"summary_tags", "annotations", "specification"}
 ANNOTATION_KEYS = {"kind", "region", "status", "source", "cornerstone", "review_by"}  # a misspelt review_by would be ignored
 GAP_NAME_RE = re.compile(r"空位[:：]\s*\S.*?\s+Gap:\s*\S")  # as make_atlas.entry_names reads it
 GAPS_CATEGORY = "缺口与空位 Gaps"
-# homepages still on http:// because the site has no working https (checked 2026-12-25); any other
+# homepages still on http:// because the site has no working https (checked 2026-12-27); any other
 # http:// homepage gets a warning
 HTTP_ONLY = {
     "http://www.npc.gov.cn/c2/c30834/202306/t20230628_430340.html",
     "http://www.linux-speakup.org/",
-    "http://www.gwmicro.com/",
     "http://www.dmrjkj.com/",
     "http://www.blc.org.cn/",
     "http://www.shlst.com.cn/",
     "http://wza.isc.org.cn/",
     "http://www.yijiayi.org.cn/",
+    "http://www.cappd.org.cn/",
 }
 
 
