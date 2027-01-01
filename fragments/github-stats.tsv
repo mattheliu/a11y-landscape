@@ -1,155 +1,155 @@
 slug	repo	stars	last_commit	archived	topics	description	fetched
-a11y-dialog	KittyGiraudel/a11y-dialog	2489	2026-10-31		dialog modal accessibility a11y	A very lightweight and flexible accessible modal dialog script.	2026-12-27
-a11y-mcp	ronantakizawa/a11ymcp	97	2026-03-10		a11y a11y-testing accessibility-testing mcp	MCP Server for Web Accessibility Testing (10k+ Downloads, #20 on ProductHunt)	2026-12-27
-a11yhood	a11yhood/a11yhood.github.io	9	2026-12-11			The a11yhood.org homepage	2026-12-27
-a11yjson	sozialhelden/a11yjson	117	2026-10-07		accessibility a11y gis bim data-schema facilities facility-management elevator escalator poi osm openstreetmap physical-places wheelchair-users simpleschema	A11yJSON: A standard to describe the accessibility of the physical world.	2026-12-27
-able-player	ableplayer/ableplayer	838	2026-12-13			fully accessible cross-browser HTML5 media player.	2026-12-27
-accessibility-cloud	sozialhelden/accessibility-cloud	55	2024-06-23		accessibility meteor-application wheelchair ngo api-server api poi location-services geo-search gis data-schema elevator escalator osm openstreetmap meteor json-api a11y	👩🏽‍🦯🦮👩🏻‍🦽👩🏿‍🦼 the platform to exchange physical accessibility data in a standardized, future-proof, easy-to-use way.	2026-12-27
-accessibility-insights-for-android	microsoft/accessibility-insights-for-android-service	57	2023-05-08	yes		Accessibility Insights for Android service	2026-12-27
-accessibility-insights-for-web	microsoft/accessibility-insights-web	964	2026-12-10		typescript reactjs accessibility chromeextension accessibility-insights hacktoberfest	Accessibility Insights for Web	2026-12-27
-accessibility-insights-for-windows	microsoft/accessibility-insights-windows	557	2026-09-15		accessibility windows tool microsoft accessibility-insights hacktoberfest	Accessibility Insights for Windows	2026-12-27
-accessibility-object-model-aom	WICG/aom	605	2026-08-19			Accessibility Object Model	2026-12-27
-accessibility-support-a11ysupport-io	accessibilitysupported/a11ysupport.io	331	2026-12-04			Accessibility Support data for various HTML, ARIA, CSS, and SVG features	2026-12-27
-accessibility-test-framework-for-android-atf	google/Accessibility-Test-Framework-for-Android	532	2024-03-29		accessibility android	Accessibility checks for automated Android testing	2026-12-27
-accessibilitysnapshot	cashapp/AccessibilitySnapshot	749	2026-12-17		ios accessibility testing accessibility-testing voiceover uikit snapshot-testing a11y objective-c swift swiftui switch-control voice-control	Easy regression testing for iOS accessibility	2026-12-27
-accesskit	AccessKit/accesskit	1597	2026-12-21			Accessibility infrastructure for UI toolkits	2026-12-27
-accesslint	AccessLint/accesslint	16	2026-12-27			Accessibility testing tools monorepo — core, CLI, MCP, Playwright, Storybook, Vitest	2026-12-27
-accessmap	TaskarCenterAtUW/AccessMap	2	2026-10-14		its4us kcmetro preferences proviso routing sidewalk tdei usdot wsdot accessmap	A sidewalk routing, accessibillity preferences-aware routing "app" for mobile web.	2026-12-27
-ace-by-daisy	daisy/ace	102	2026-12-27			Ace by DAISY, an Accessibility Checker for EPUB	2026-12-27
-act-rules	act-rules/act-rules.github.io	172	2026-12-15		wcag w3c	Accessibility conformance testing rules for HTML	2026-12-27
-aegisub	TypesettingTools/Aegisub	2113	2026-12-24			Cross-platform advanced subtitle editor	2026-12-27
-alfa	Siteimprove/alfa	134	2026-12-04		wcag typescript monorepo aria horizon2020 accessibility act earl json-ld testing sarif a11y data-processing customer-facing	:wheelchair: Suite of open and standards-based tools for performing reliable accessibility conformance testing at scale	2026-12-27
-andi-accessible-name-description-inspector	SSAgov/ANDI	412	2026-10-20		508 accessibility favelet bookmarklet javascript	A tool to test web content for accessibility and 508 compliance.	2026-12-27
-apca-accessible-perceptual-contrast-algorithm	Myndex/SAPC-APCA	601	2026-07-25		contrast srgb apca luminance vision css color readability accessibility wcag cieluv web color-theory color-models color-contrast color-contrast-checker colorimetry wcag-contrast contrast-calculator	APCA (Accessible Perceptual Contrast Algorithm) is a new method for predicting contrast for use in emerging web standards (WCAG 3) for determining readability contrast. APCA is derived form the SAPC (S-LUV Advanced Predictive Color) which is an accessibility-oriented color appearance model designed for self-illuminated displays.	2026-12-27
-aria-at	w3c-cg/aria-at	189	2026-12-02		accessibility a11y aria-at aria apg aria-practices	Assistive Technology ARIA Experience Assessment	2026-12-27
-ariakit	ariakit/ariakit	8691	2026-12-26		react components a11y accessibility wai-aria accessible reactjs ariakit aria css tailwindcss	Toolkit with accessible components, styles, and examples for your next web app	2026-12-27
-asterics-grid-asterics-aac	asterics/Asterics-AAC	129	2026-12-15		asterics-grid aac youtube-player webradio pwa-app accessibility assistive-technology text-to-speech youtube alternative-communication alternative-communication-methods augmentative-communication free-software pwa augmentative-and-alternative-communication matrix podcast	Free, easy-to-use AAC app with offline support, flexible input options, media & smart home access	2026-12-27
-astronify	spacetelescope/astronify	85	2025-12-03		astronomy sonification	Astronomical data sonification.	2026-12-27
-at-driver	w3c/at-driver	50	2026-11-26			AT Driver defines a protocol for introspection and remote control of assistive technology software, using a bidirectional communication channel.	2026-12-27
-at-spi2-at-spi2-core-incl-atk	GNOME/at-spi2-core	32	2026-12-26			Read-only mirror of https://gitlab.gnome.org/GNOME/at-spi2-core	2026-12-27
-axe-core	dequelabs/axe-core	8086	2026-12-17		axe a11y accessibility	Accessibility engine for automated Web UI testing	2026-12-27
-axe-core-npm-axe-core-playwright-etc	dequelabs/axe-core-npm	749	2026-11-24				2026-12-27
-base-ui	mui/base-ui	11748	2026-12-25		accessibility design-system react react-components wai-aria base-ui components ui	Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.	2026-12-27
-biome	biomejs/biome	26568	2026-12-26		css formatter javascript jsx linter static-code-analysis typescript web json	A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.	2026-12-27
-bits-ui	huntabyte/bits-ui	3728	2026-12-26		component-library components headless headlessui svelte svelte-components svelte-ui svelte-ui-components sveltejs sveltekit svelte-5 svelte5	The headless components for Svelte.	2026-12-27
-brailleblaster	aphtech/brailleblaster	18	2026-12-16			BrailleBlaster Braille translation software	2026-12-27
-bristol-braille-canute	Bristol-Braille/canute-ui	37	2026-12-22		braille ebook-reader	User interface for the Canute electronic Braille reader.	2026-12-27
-brltty	brltty/brltty	127	2026-12-21			Screen reader for braille devices (Linux, Android, Windows).	2026-12-27
-carbon-design-system	carbon-design-system/carbon	9722	2026-12-24		scss design-system react javascript hacktoberfest	A design system built by IBM	2026-12-27
-caster	dictation-toolbox/Caster	361	2026-10-03		python programming voice-recognition voice-programming voice-commands grammars accessibility rsi dragonfly open-source voice-control voice accessibility-automation	Dragonfly-Based Voice Programming and Accessibility Toolkit	2026-12-27
-cboard	cboard-org/cboard	776	2026-12-26		aac autism cerebral-palsy progressive-web-app communication-board text-to-speech disabilities accessibility assistive-technology react augmentative-and-alternative-communication digital-public-goods open-board-format switch-access	Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.	2026-12-27
-chakra-ui	chakra-ui/chakra-ui	40842	2026-12-26		chakra-ui react uikit react-components accessible a11y wai-aria reactjs dark-mode ui-components ui-library ark-ui design-system component styled css-in-js	Chakra UI is a component system for building SaaS products with speed ⚡️	2026-12-27
-chart2music	julianna-langston/chart2music	38	2026-12-24			Turns charts into music so the blind can hear data	2026-12-27
-chrome-devtools-mcp	ChromeDevTools/chrome-devtools-mcp	64801	2026-12-25		mcp-server puppeteer chrome-devtools browser chrome debugging devtools mcp	Chrome DevTools for coding agents	2026-12-27
-clew	occamLab/Clew	9	2023-10-11			This is the code for the Clew app. Currently, this contains the code for the iOS version only.	2026-12-27
-color-oracle	nvkelso/color-oracle	133	2018-05-05			color-oracle-mac	2026-12-27
-colour-contrast-analyser-cca	ThePacielloGroup/CCAe	542	2025-09-10		colour-contrast-analyser contrast cca electron	The Colour Contrast Analyser (CCA) helps you determine the legibility of text and the contrast of visual elements, such as graphical controls and visual indicators.	2026-12-27
-cursorless	cursorless-dev/cursorless	1348	2026-12-26		vscode vscode-extension voice talonvoice voice-coding structure-editor	Don't let the cursor slow you down	2026-12-27
-cvs-health-web-accessibility-annotation-kit	cvs-health/annotations	35	2025-09-18		accessibility annotations figma inclusive-design	The CVS Health® Inclusive Design team has created new Figma annotation kits for multiple platforms.	2026-12-27
-daisy-pipeline	daisy/pipeline	26	2026-12-18			Super-project that aggregates all Pipeline related code, provides a common tracker for Pipeline related issues and holds the Pipeline website	2026-12-27
-dark-reader	darkreader/darkreader	22723	2026-12-26		dark-theme chrome-extension firefox-addon dark-mode night-mode darkmode nightmode accessibility eye-care	Dark Reader Chrome and Firefox extension	2026-12-27
-dasher	dasher-project/DasherCore	13	2026-11-18			This fork of the Dasher-MIT version aims at modernizing the Dasher backend and making it buildable again on all major platforms.	2026-12-27
-data-navigator	cmudig/data-navigator	68	2026-12-07		accessibility data-structures data-visualization input-method visualization	A JavaScript library that allows for accessible navigation of data structures.	2026-12-27
-editoria11y	itmaybejj/editoria11y	60	2026-12-24		accessibility quality-assurance	A user-friendly automatic content accessibility checker.	2026-12-27
-egoblind	doc-doc/EgoBlind	33	2026-04-20			EgoBlind: Towards Egocentric Visual Assistance for the Blind (NeurIPS'25, D&B Track)	2026-12-27
-egui	emilk/egui	33072	2026-12-17		gui rust game-development wasm imgui gamedev egui	egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native	2026-12-27
-emacspeak	tvraman/emacspeak	288	2024-08-26			Emacspeak --- The Complete Audio Desktop	2026-12-27
-enable-viacam-eviacam	cmauri/eviacam	176	2022-11-09		accessibility camera mouse-emulation wxwidgets linux windows	webcam based mouse emulator	2026-12-27
-epub-accessibility-1-1	w3c/epub-specs	405	2026-12-18		publishing digital-publishing epub epub-wg	Shared workspace for EPUB 3 specifications.	2026-12-27
-eslint-plugin-jsx-a11y	jsx-eslint/eslint-plugin-jsx-a11y	3633	2026-01-04		eslint aria a11y accessibility jsx react hacktoberfest	Static AST checker for a11y rules on JSX elements.	2026-12-27
-eslint-plugin-react-native-a11y	FormidableLabs/eslint-plugin-react-native-a11y	307	2024-11-04			React Native specific accessibility linting rules.	2026-12-27
-eslint-plugin-vuejs-accessibility	vue-a11y/eslint-plugin-vuejs-accessibility	323	2026-10-21		eslint-plugin-vuejs-accessibility eslint vuejs a11y-lint hacktoberfest	An eslint plugin for checking Vue.js files for accessibility	2026-12-27
-espeak-ng	espeak-ng/espeak-ng	7145	2026-12-26		espeak-ng espeak android text-to-speech speech-synthesis	eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.	2026-12-27
-eva-facial-mouse	cmauri/eva_facial_mouse	133	2020-04-03		android accessibility camera accessibilityservice	Camera based mouse emulator for Android	2026-12-27
-festival-speech-synthesis-system	festvox/festival	462	2026-09-29			Festival Speech Synthesis System	2026-12-27
-flipmouse-fabi-asterics-foundation	asterics/FabiWare	0	2026-07-09			Firmware for the special input devices FABI, FlipMouse and FlipPad	2026-12-27
-fluent-ui	microsoft/fluentui	20491	2026-12-23		react react-components office-ui-fabric microsoft components fluent	Fluent UI web represents a collection of utilities, React components, and web components for building web applications.	2026-12-27
-gap-an-open-chinese-a11y-landscape	a11y-team/awesome-a11y-cn	181	2021-03-30		accessibility a11y resources curated ux design development-tools awesome-list	无障碍知识库，来自公众号「无障碍设计小组」讨论群，知乎专栏「无障碍，是每个人都被世界善待」https://www.zhihu.com/column/a11y-ux	2026-12-27
-github-accessibility-scanner	github/accessibility-scanner	406	2026-12-22			Finds potential accessibility gaps, files GitHub issues to track them, and attempts to fix them with Copilot.	2026-12-27
-github-annotation-toolkit	github/annotation-toolkit	335	2026-12-01		accessibility android-accessibility annotation-toolkit annotations figma figma-library inclusive-design ios-accessibility mobile-annotation	The GitHub Annotation Toolkit is a Figma asset library packed with components to help you organize your design canvas, diagram UI anatomy, and annotate accessibility details for web and mobile experiences.	2026-12-27
-gov-uk-frontend	alphagov/govuk-frontend	1494	2026-12-23		govuk-frontend govuk-design-system govuk-design-system-team	GOV.UK Frontend contains the code you need to start building a user interface for government platforms and services.	2026-12-27
-gtxilib	google/GTXiLib	235	2024-04-11	yes	ios accessibility accessibility-testing automation accessibility-automation	Google Toolbox for Accessibility for iOS	2026-12-27
-guidepup	guidepup/guidepup	616	2026-12-22		voiceover accessibility screen-reader accessibility-testing accessibility-automation screen-reader-api a11y a11y-testing a11y-automation a11y-api nvda orca	Screen reader automation library for testing.	2026-12-27
-headless-ui	tailwindlabs/headlessui	28877	2026-04-13		react headless-ui headlessui vue accessibility a11y tailwindcss components	Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.	2026-12-27
-html-codesniffer	squizlabs/HTML_CodeSniffer	1148	2022-08-14			HTML_CodeSniffer is a client-side JavaScript application that checks a HTML document or source code, and detects violations of a defined coding standard. Comes with standards that cover the three conformance levels of the W3C's Web Content Accessibility Guidelines (WCAG) 2.0 and the U.S. Section 508 legislation.	2026-12-27
-hulop-navcog	hulop/NavCogIOSv3	13	2024-06-13			NavCog version 3 for iOS	2026-12-27
-iaccessible2	LinuxA11y/IAccessible2	39	2025-05-05			Accessibility services framework for Microsoft Windows environments	2026-12-27
-ibm-equal-access-accessibility-checker	IBMa/equal-access	790	2026-12-11		accessibility accessibility-checker accessibility-testing accessibility-automation wcag21 wcag22 us wcag20 us508	IBM Equal Access Accessibility Checker contains tools to automate accessibility checking from a browser or in a continuous development/build environment	2026-12-27
-jest-axe	NickColley/jest-axe	1113	2026-12-08			Custom Jest matcher for aXe for testing accessibility ♿️🃏	2026-12-27
-kobalte	kobaltedev/kobalte	1942	2026-12-26		component-library design-system solidjs ui	A UI toolkit for building accessible web apps and design systems with SolidJS.	2026-12-27
-latex-tagging-project	latex3/tagging-project	102	2026-12-26			Issues related to the tagging project	2026-12-27
-latexml	brucemiller/LaTeXML	1337	2026-09-20			LaTeXML: a TeX and LaTeX to XML/HTML/ePub/MathML translator.	2026-12-27
-leonardo	adobe/leonardo	2229	2026-07-08		contrast-ratio a11y contrast color colors colorscheme colorscheme-generator color-picker color-theme color-themes dark color-generator color-palette color-palette-generator color-theme-switcher	Generate colors based on a desired contrast ratio	2026-12-27
-lexend	googlefonts/lexend	320	2023-03-02	yes		A variable font family designed to aid in reading proficiency.	2026-12-27
-liblouis	liblouis/liblouis	365	2026-12-03		braille blind accessibility command-line cross-platform	Open-source braille translator and back-translator.	2026-12-27
-liblouisutdml	liblouis/liblouisutdml	30	2026-12-04		braille formatting accessibility blind	An open-source library providing complete braille transcription services for xml, html and text documents	2026-12-27
-lighthouse	GoogleChrome/lighthouse	31440	2026-12-24		audit best-practices performance-metrics pwa web performance-analysis developer-tools chrome-devtools	Automated auditing, performance metrics, and best practices for the web.	2026-12-27
-lipsync	makersmakingchange/LipSync	20	2026-07-16		accessibility open-source open-source-hardware 3d-printing pcb openat hardware firmware disability mouse adaptive-gaming mouth-mouse xbox-adaptive-controller	An open-source mouth operated sip and puff joystick that enables people with limited hand function to emulate a mouse on their computer and/or smartphone.	2026-12-27
-live-captions-linux	abb128/LiveCaptions	1820	2025-02-27			Linux Desktop application that provides live captioning	2026-12-27
-louis-rs	liblouis/louis-rs	14	2026-12-23		accessibility blind braille braille-translator liblouis rust screen-reader text-processing	A pure Rust re-implementation of the liblouis braille translator and back-translator	2026-12-27
-maidr	xability/maidr	28	2026-12-22		a11y accessibility assistive-technology braille charts data-science data-visualization dataviz javascript maidr npm-package react screen-reader sonification svg typescript visualization visually-impaired web-accessibility web-audio	Multimodal Access and Interactive Data Representation - a TypeScript library that makes any SVG chart explorable by keyboard, sonification, braille, text, and AI description — and the engine behind py-maidr and r-maidr	2026-12-27
-markuplint	markuplint/markuplint	636	2026-12-26		linter html custom-elements vue svelte pug php mustache-templates jsx-templates react alpinejs htmx liquid nunjucks	An HTML linter for all markup developers.	2026-12-27
-material-web	material-components/material-web	11575	2026-12-17		component- design-system lit lit-element lit-html material material-design material-you web web-components material3	Material Design Web Components	2026-12-27
-mathcat	daisy/MathCAT	142	2026-12-27		mathematics assistive-technology accessibility braille mathml rust screenreader	Making mathematics accessible through multilingual speech, braille, and interactive navigation	2026-12-27
-mathjax	mathjax/MathJax	10959	2026-07-03		javascript mathematics latex asciimath-notation mathml mathjax typography svg html css accessibility	Beautiful and accessible math in all browsers	2026-12-27
-mathml-4	w3c/mathml	83	2026-12-26			MathML4 editors draft	2026-12-27
-microsoft-soundscape	microsoft/soundscape	151	2023-02-16	yes	accessibility audio map blind low-vision preview route seeing sound voiceover wayfinding	An iOS application/service that aids navigation through spatialized audio	2026-12-27
-microsoft-ufo	microsoft/UFO	10261	2026-10-14		agent automation copilot gui llm windows	UFO³: Weaving the Digital Agent Galaxy	2026-12-27
-mobile-mcp	mobile-next/mobile-mcp	11610	2026-12-25		android ios mcp mobile agent emulator simulator appium-alternative claude-code codex cursor skills android-automation ios-automation mcp-server mobile-automation mobile-testing real-device	Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.	2026-12-27
-morphic	raisingthefloor/morphic-windows	3	2026-10-02				2026-12-27
-nerd-dictation	ideasman42/nerd-dictation	1953	2025-10-10			Simple, hackable offline speech to text - using the VOSK-API.	2026-12-27
-nvda	nvaccess/nvda	2719	2026-12-23		accessibility screen-reader blind	NVDA, the free and open source Screen Reader for Microsoft Windows	2026-12-27
-odilia	odilia-app/odilia	175	2026-05-28		a11y accessibility rust linux screen-reader	A fast screenreader for the *nix desktop.	2026-12-27
-olli	umwelt-data/olli	86	2026-10-21			A library for converting web visualizations into accessible text structures for blind and low-vision screen reader users.	2026-12-27
-open-speech-platform-ucsd	nihospr01/OpenSpeechPlatform	16	2022-02-22			A Real-time, Open, Portable, Extensible Speech Lab	2026-12-27
-openacr	GSA/openacr	130	2024-03-12		accessibility vpat a11y reporting-tool compliance	OpenACR is a digital native Accessibility Conformance Report (ACR). The initial development is based on Section 508 requirements. The main goal is to be able to compare the accessibility claims of digital products and services. A structured, self-validated, machine-readable documentation will provide for this.	2026-12-27
-openhandaid	Amasun93/open-hand-aid	4	2026-12-16			OpenHandAid | 开源手展辅助手套	2026-12-27
-openmha	HoerTech-gGmbH/openMHA	358	2026-12-22			The open Master Hearing Aid (openMHA)	2026-12-27
-opensidewalks-schema	OpenSidewalks/OpenSidewalks-Schema	64	2026-12-21			Repository for the draft proposal of the OpenSidewalks schema	2026-12-27
-optikey	OptiKey/OptiKey	4442	2026-09-03		eye-tracking eyetracking eye-tracker eyes disabilities disabilty accessibility accessible c-sharp optikey screen-keyboard mnd als assistive-technology aac communication	OptiKey - Full computer control and speech with your eyes	2026-12-27
-orbit-dataset	microsoft/ORBIT-Dataset	114	2025-04-22		machine-learning computer-vision object-recognition classification video meta-learning few-shot-learning microsoft dataset benchmark	The ORBIT dataset is a collection of videos of objects in clean and cluttered scenes recorded by people who are blind/low-vision on a mobile phone. The dataset is presented with a teachable object recognition benchmark task which aims to drive few-shot learning on challenging real-world data.	2026-12-27
-pa11y	pa11y/pa11y	4618	2026-12-26		a11y accessibility testing automated-testing javascript html-codesniffer accessibility-testing axe pa11y	Pa11y is your automated accessibility testing pal	2026-12-27
-piper	OHF-Voice/piper1-gpl	6763	2026-12-25			Fast and local neural text-to-speech engine	2026-12-27
-playwright-mcp	microsoft/playwright-mcp	41496	2026-12-26		mcp playwright	Playwright MCP server	2026-12-27
-project-euphonia	google/project-euphonia-app	58	2026-02-18				2026-12-27
-project-gameface	google/project-gameface	635	2024-05-15	yes			2026-12-27
-project-sidewalk	ProjectSidewalk/SidewalkWebpage	115	2026-12-22		accessibility sidewalk osm google-streetview mapillary openstreetmap	Project Sidewalk web page	2026-12-27
-qualweb	qualweb/qualweb	26	2026-12-09				2026-12-27
-radix-primitives	radix-ui/primitives	19880	2026-12-27		ui ui-components ui-kit design-systems accessibility react component-library radix-ui colors	Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.	2026-12-27
-reach-ui	reach/reach-ui	5959	2025-02-10			The Accessible Foundation for React Apps and Design Systems	2026-12-27
-react-aria	adobe/react-spectrum	16178	2026-12-22		react accessibility design-systems react-components wai-aria ui-components	A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.	2026-12-27
-react-native-ama	react-native-ama/react-native-ama	296	2026-11-26			Accessibility as a First-Class Citizen with React Native AMA	2026-12-27
-reka-ui	unovue/reka-ui	7023	2026-12-26		accessible design-system headless primitives ui ui-kit vue component-library nuxt radix-ui ui-components vue-radix accessibility vue-components vue-component-library reka-ui	An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue	2026-12-27
-rgaa-referentiel-general-d-amelioration-de-l-accessibilite	DISIC/accessibilite.numerique.gouv.fr	91	2026-08-18			Le site officiel du référentiel général d’amélioration de l’accessibilité (RGAA).	2026-12-27
-rhvoice	RHVoice/RHVoice	1881	2026-12-22		linux text-to-speech windows speech-synthesis hts english brazilian-portuguese esperanto georgian ukrainian russian tatar android kyrgyz tts	a free and open source speech synthesizer for Russian and other languages	2026-12-27
-rylo-translate-sign-mt	sign/translate	806	2026-08-11		sign-language sign-language-recognition sign-language-translation web ios android pwa	Effortless Real-Time Sign Language Translation	2026-12-27
-sa11y	ryersondmp/sa11y	336	2026-12-11		accessibility accessibility-checker accessibility-testing a11y	Sa11y is an accessibility quality assurance tool that visually highlights common accessibility and usability issues. Geared towards content authors, Sa11y straightforwardly identifies errors or warnings at the source with a simple tooltip on how to fix them.	2026-12-27
-semi-design	DouyinFE/semi-design	10873	2026-12-22		react ui-libary design-system dark-mode design2code code2design designops theme designtocode figma-plugin ai-friendly	🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click	2026-12-27
-shadcn-ui	shadcn-ui/ui	131703	2026-12-25		components nextjs radix-ui react tailwindcss ui shadcn base-ui laravel tanstack vite react-aria react-aria-components ai gen-ui generative-ai generative-ui	Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.	2026-12-27
-sherpa-onnx	k2-fsa/sherpa-onnx	16911	2026-12-26		asr onnx windows linux macos cpp android ios raspberry-pi aarch64 arm32 csharp dotnet mfc speech-to-text text-to-speech vits risc-v lazarus object-pascal	Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages	2026-12-27
-sim-daltonism	michelf/sim-daltonism	326	2026-02-07		color-blindness-simulator	A color blindness simulator for Mac and iOS	2026-12-27
-soundscape-community	soundscape-community/soundscape	48	2026-11-25		3d-audio ios location-based osm soundscape swift augmented-reality openstreetmap accessibility	An iOS application/service that aids navigation through spatialized audio	2026-12-27
-speech-rule-engine	Speech-Rule-Engine/speech-rule-engine	106	2026-12-10			Generating speech descriptions for XML structures	2026-12-27
-stagehand	browserbase/stagehand	26421	2026-12-24		agents ai playwright ai-agents browser-agent browser-automation cdp cloud-browser data-extraction headless-chrome python typescript web-automation web-scraping	The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.	2026-12-27
-stylelint-a11y	YozhikM/stylelint-a11y	436	2020-05-12		stylelint stylelint-plugin	Plugin for stylelint with a11y rules	2026-12-27
-subtitle-edit	SubtitleEdit/subtitleedit	15470	2026-12-27			the subtitle editor :)	2026-12-27
-systeme-de-design-de-l-etat-dsfr	GouvernementFR/dsfr	408	2026-11-23		css design-system html js dsfr government	🇫🇷 Official french government's design system (Système de Design de l'État)	2026-12-27
-talkback	google/talkback	535	2026-03-23			The open source incarnation of Android TalkBack	2026-12-27
-the-a11y-project	a11yproject/a11yproject.com	3917	2026-11-09		accessibility a11y user-experience inclusive-design eleventy	The A11Y Project is a community-driven effort to make digital accessibility easier.	2026-12-27
-thorium-reader	edrlab/thorium-reader	3006	2026-12-25		typescript electron reader epub-reader epub epub3 lcp react redux opds opds-feed	A cross platform desktop reading app, based on the Readium Desktop toolkit	2026-12-27
-tota11y	jdan/tota11y	5072	2023-05-18			an accessibility (a11y) visualization toolkit	2026-12-27
-tympan	Tympan/Tympan_Library	158	2026-09-30			Arduino/Teensy Library for Tympan Open Source Hearing Aid	2026-12-27
-typst	typst/typst	58098	2026-12-21		typesetting compiler markup typst	A markup-based typesetting system that is powerful and easy to learn.	2026-12-27
-u-s-web-design-system-uswds	uswds/uswds	7264	2026-12-11		design-systems design government uswds	The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.	2026-12-27
-verapdf	veraPDF/veraPDF-library	358	2026-12-17			Industry supported, open source PDF/A validation library	2026-12-27
-virtual-screen-reader	guidepup/virtual-screen-reader	162	2026-12-26		a11y a11y-api a11y-automation a11y-testing accessibility accessibility-automation accessibility-testing screen-reader screen-reader-api	Virtual Screen Reader is a screen reader simulator for testing.	2026-12-27
-vosk	alphacep/vosk-api	15341	2026-12-15		speech-recognition asr voice-recognition speech-to-text android ios raspberry-pi deep-learning deep-neural-networks speech-to-text-android speaker-identification speaker-verification python offline privacy kaldi deepspeech google-speech-to-text vosk stt	Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node	2026-12-27
-w3c-w3c-accessibility-statement-generator	w3c/wai-statements	36	2026-12-08			Accessibility Statements	2026-12-27
-wai-aria	w3c/aria	763	2026-12-16			Accessible Rich Internet Applications (WAI-ARIA)	2026-12-27
-wcag-2-2-iso-iec-40500-2025	w3c/wcag	1550	2026-12-20			Web Content Accessibility Guidelines	2026-12-27
-wcag-3-0	w3c/wcag3	198	2026-12-09			WCAG 3	2026-12-27
-webarena	web-arena-x/webarena	1658	2025-11-26		agent nlp	Code repo for "WebArena: A Realistic Web Environment for Building Autonomous Agents"	2026-12-27
-wheelmap	sozialhelden/wheelmap-frontend	57	2026-08-18			Source code of the wheelmap.org React.js frontend application	2026-12-27
-whisper	openai/whisper	115792	2026-08-31			Robust Speech Recognition via Large-Scale Weak Supervision	2026-12-27
-whisper-cpp	ggml-org/whisper.cpp	56492	2026-12-11		openai speech-to-text transformer whisper inference speech-recognition	Port of OpenAI's Whisper model in C/C++	2026-12-27
-windows-mcp	CursorTouch/Windows-MCP	13252	2026-12-25		desktop mcp tools windows ai windows-automation	MCP Server for Computer Use in Windows	2026-12-27
+a11y-dialog	KittyGiraudel/a11y-dialog	2489	2026-12-31		dialog modal accessibility a11y	A very lightweight and flexible accessible modal dialog script.	2027-01-01
+a11y-mcp	ronantakizawa/a11ymcp	97	2026-03-10		a11y a11y-testing accessibility-testing mcp	MCP Server for Web Accessibility Testing (10k+ Downloads, #20 on ProductHunt)	2027-01-01
+a11yhood	a11yhood/a11yhood.github.io	9	2026-12-11			The a11yhood.org homepage	2027-01-01
+a11yjson	sozialhelden/a11yjson	117	2026-10-07		accessibility a11y gis bim data-schema facilities facility-management elevator escalator poi osm openstreetmap physical-places wheelchair-users simpleschema	A11yJSON: A standard to describe the accessibility of the physical world.	2027-01-01
+able-player	ableplayer/ableplayer	839	2026-12-31			fully accessible cross-browser HTML5 media player.	2027-01-01
+accessibility-cloud	sozialhelden/accessibility-cloud	55	2024-06-23		accessibility meteor-application wheelchair ngo api-server api poi location-services geo-search gis data-schema elevator escalator osm openstreetmap meteor json-api a11y	👩🏽‍🦯🦮👩🏻‍🦽👩🏿‍🦼 the platform to exchange physical accessibility data in a standardized, future-proof, easy-to-use way.	2027-01-01
+accessibility-insights-for-android	microsoft/accessibility-insights-for-android-service	57	2023-05-08	yes		Accessibility Insights for Android service	2027-01-01
+accessibility-insights-for-web	microsoft/accessibility-insights-web	964	2026-12-10		typescript reactjs accessibility chromeextension accessibility-insights hacktoberfest	Accessibility Insights for Web	2027-01-01
+accessibility-insights-for-windows	microsoft/accessibility-insights-windows	557	2026-12-31		accessibility windows tool microsoft accessibility-insights hacktoberfest	Accessibility Insights for Windows	2027-01-01
+accessibility-object-model-aom	WICG/aom	605	2026-08-19			Accessibility Object Model	2027-01-01
+accessibility-support-a11ysupport-io	accessibilitysupported/a11ysupport.io	331	2026-12-04			Accessibility Support data for various HTML, ARIA, CSS, and SVG features	2027-01-01
+accessibility-test-framework-for-android-atf	google/Accessibility-Test-Framework-for-Android	533	2024-03-29		accessibility android	Accessibility checks for automated Android testing	2027-01-01
+accessibilitysnapshot	cashapp/AccessibilitySnapshot	749	2026-12-17		ios accessibility testing accessibility-testing voiceover uikit snapshot-testing a11y objective-c swift swiftui switch-control voice-control	Easy regression testing for iOS accessibility	2027-01-01
+accesskit	AccessKit/accesskit	1601	2026-12-21			Accessibility infrastructure for UI toolkits	2027-01-01
+accesslint	AccessLint/accesslint	16	2026-12-30			Accessibility testing tools monorepo — core, CLI, MCP, Playwright, Storybook, Vitest	2027-01-01
+accessmap	TaskarCenterAtUW/AccessMap	2	2026-10-14		its4us kcmetro preferences proviso routing sidewalk tdei usdot wsdot accessmap	A sidewalk routing, accessibillity preferences-aware routing "app" for mobile web.	2027-01-01
+ace-by-daisy	daisy/ace	102	2026-12-27			Ace by DAISY, an Accessibility Checker for EPUB	2027-01-01
+act-rules	act-rules/act-rules.github.io	172	2026-12-15		wcag w3c	Accessibility conformance testing rules for HTML	2027-01-01
+aegisub	TypesettingTools/Aegisub	2126	2026-12-29			Cross-platform advanced subtitle editor	2027-01-01
+alfa	Siteimprove/alfa	135	2026-12-04		wcag typescript monorepo aria horizon2020 accessibility act earl json-ld testing sarif a11y data-processing customer-facing	:wheelchair: Suite of open and standards-based tools for performing reliable accessibility conformance testing at scale	2027-01-01
+andi-accessible-name-description-inspector	SSAgov/ANDI	414	2026-10-20		508 accessibility favelet bookmarklet javascript	A tool to test web content for accessibility and 508 compliance.	2027-01-01
+apca-accessible-perceptual-contrast-algorithm	Myndex/SAPC-APCA	601	2026-07-25		contrast srgb apca luminance vision css color readability accessibility wcag cieluv web color-theory color-models color-contrast color-contrast-checker colorimetry wcag-contrast contrast-calculator	APCA (Accessible Perceptual Contrast Algorithm) is a new method for predicting contrast for use in emerging web standards (WCAG 3) for determining readability contrast. APCA is derived form the SAPC (S-LUV Advanced Predictive Color) which is an accessibility-oriented color appearance model designed for self-illuminated displays.	2027-01-01
+aria-at	w3c-cg/aria-at	189	2026-12-02		accessibility a11y aria-at aria apg aria-practices	Assistive Technology ARIA Experience Assessment	2027-01-01
+ariakit	ariakit/ariakit	8693	2027-01-01		react components a11y accessibility wai-aria accessible reactjs ariakit aria css tailwindcss	Toolkit with accessible components, styles, and examples for your next web app	2027-01-01
+asterics-grid-asterics-aac	asterics/Asterics-AAC	129	2026-12-15		asterics-grid aac youtube-player webradio pwa-app accessibility assistive-technology text-to-speech youtube alternative-communication alternative-communication-methods augmentative-communication free-software pwa augmentative-and-alternative-communication matrix podcast	Free, easy-to-use AAC app with offline support, flexible input options, media & smart home access	2027-01-01
+astronify	spacetelescope/astronify	85	2025-12-03		astronomy sonification	Astronomical data sonification.	2027-01-01
+at-driver	w3c/at-driver	50	2026-11-26			AT Driver defines a protocol for introspection and remote control of assistive technology software, using a bidirectional communication channel.	2027-01-01
+at-spi2-at-spi2-core-incl-atk	GNOME/at-spi2-core	32	2026-12-30			Read-only mirror of https://gitlab.gnome.org/GNOME/at-spi2-core	2027-01-01
+axe-core	dequelabs/axe-core	8108	2026-12-17		axe a11y accessibility	Accessibility engine for automated Web UI testing	2027-01-01
+axe-core-npm-axe-core-playwright-etc	dequelabs/axe-core-npm	751	2026-11-24				2027-01-01
+base-ui	mui/base-ui	11799	2027-01-01		accessibility design-system react react-components wai-aria base-ui components ui	Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.	2027-01-01
+biome	biomejs/biome	26642	2026-12-31		css formatter javascript jsx linter static-code-analysis typescript web json	A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.	2027-01-01
+bits-ui	huntabyte/bits-ui	3735	2026-12-31		component-library components headless headlessui svelte svelte-components svelte-ui svelte-ui-components sveltejs sveltekit svelte-5 svelte5	The headless components for Svelte.	2027-01-01
+brailleblaster	aphtech/brailleblaster	18	2026-12-16			BrailleBlaster Braille translation software	2027-01-01
+bristol-braille-canute	Bristol-Braille/canute-ui	37	2026-12-22		braille ebook-reader	User interface for the Canute electronic Braille reader.	2027-01-01
+brltty	brltty/brltty	127	2026-12-31			Screen reader for braille devices (Linux, Android, Windows).	2027-01-01
+carbon-design-system	carbon-design-system/carbon	9735	2026-12-31		scss design-system react javascript hacktoberfest	A design system built by IBM	2027-01-01
+caster	dictation-toolbox/Caster	359	2026-10-03		python programming voice-recognition voice-programming voice-commands grammars accessibility rsi dragonfly open-source voice-control voice accessibility-automation	Dragonfly-Based Voice Programming and Accessibility Toolkit	2027-01-01
+cboard	cboard-org/cboard	779	2027-01-01		aac autism cerebral-palsy progressive-web-app communication-board text-to-speech disabilities accessibility assistive-technology react augmentative-and-alternative-communication digital-public-goods open-board-format switch-access	Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.	2027-01-01
+chakra-ui	chakra-ui/chakra-ui	40840	2026-12-27		chakra-ui react uikit react-components accessible a11y wai-aria reactjs dark-mode ui-components ui-library ark-ui design-system component styled css-in-js	Chakra UI is a component system for building SaaS products with speed ⚡️	2027-01-01
+chart2music	julianna-langston/chart2music	38	2026-12-24			Turns charts into music so the blind can hear data	2027-01-01
+chrome-devtools-mcp	ChromeDevTools/chrome-devtools-mcp	65083	2026-12-30		mcp-server puppeteer chrome-devtools browser chrome debugging devtools mcp	Chrome DevTools for coding agents	2027-01-01
+clew	occamLab/Clew	9	2023-10-11			This is the code for the Clew app. Currently, this contains the code for the iOS version only.	2027-01-01
+color-oracle	nvkelso/color-oracle	133	2018-05-05			color-oracle-mac	2027-01-01
+colour-contrast-analyser-cca	ThePacielloGroup/CCAe	542	2025-09-10		colour-contrast-analyser contrast cca electron	The Colour Contrast Analyser (CCA) helps you determine the legibility of text and the contrast of visual elements, such as graphical controls and visual indicators.	2027-01-01
+cursorless	cursorless-dev/cursorless	1349	2026-12-26		vscode vscode-extension voice talonvoice voice-coding structure-editor	Don't let the cursor slow you down	2027-01-01
+cvs-health-web-accessibility-annotation-kit	cvs-health/annotations	35	2025-09-18		accessibility annotations figma inclusive-design	The CVS Health® Inclusive Design team has created new Figma annotation kits for multiple platforms.	2027-01-01
+daisy-pipeline	daisy/pipeline	26	2026-12-31			Super-project that aggregates all Pipeline related code, provides a common tracker for Pipeline related issues and holds the Pipeline website	2027-01-01
+dark-reader	darkreader/darkreader	22729	2027-01-01		dark-theme chrome-extension firefox-addon dark-mode night-mode darkmode nightmode accessibility eye-care	Dark Reader Chrome and Firefox extension	2027-01-01
+dasher	dasher-project/DasherCore	14	2026-11-18			This fork of the Dasher-MIT version aims at modernizing the Dasher backend and making it buildable again on all major platforms.	2027-01-01
+data-navigator	cmudig/data-navigator	68	2026-12-07		accessibility data-structures data-visualization input-method visualization	A JavaScript library that allows for accessible navigation of data structures.	2027-01-01
+editoria11y	itmaybejj/editoria11y	60	2027-01-01		accessibility quality-assurance	A user-friendly automatic content accessibility checker.	2027-01-01
+egoblind	doc-doc/EgoBlind	33	2026-04-20			EgoBlind: Towards Egocentric Visual Assistance for the Blind (NeurIPS'25, D&B Track)	2027-01-01
+egui	emilk/egui	33183	2026-12-17		gui rust game-development wasm imgui gamedev egui	egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native	2027-01-01
+emacspeak	tvraman/emacspeak	288	2024-08-26			Emacspeak --- The Complete Audio Desktop	2027-01-01
+enable-viacam-eviacam	cmauri/eviacam	177	2022-11-09		accessibility camera mouse-emulation wxwidgets linux windows	webcam based mouse emulator	2027-01-01
+epub-accessibility-1-1	w3c/epub-specs	405	2026-12-31		publishing digital-publishing epub epub-wg	Shared workspace for EPUB 3 specifications.	2027-01-01
+eslint-plugin-jsx-a11y	jsx-eslint/eslint-plugin-jsx-a11y	3632	2026-01-04		eslint aria a11y accessibility jsx react hacktoberfest	Static AST checker for a11y rules on JSX elements.	2027-01-01
+eslint-plugin-react-native-a11y	FormidableLabs/eslint-plugin-react-native-a11y	307	2024-11-04			React Native specific accessibility linting rules.	2027-01-01
+eslint-plugin-vuejs-accessibility	vue-a11y/eslint-plugin-vuejs-accessibility	323	2026-10-21		eslint-plugin-vuejs-accessibility eslint vuejs a11y-lint hacktoberfest	An eslint plugin for checking Vue.js files for accessibility	2027-01-01
+espeak-ng	espeak-ng/espeak-ng	7155	2026-12-27		espeak-ng espeak android text-to-speech speech-synthesis	eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.	2027-01-01
+eva-facial-mouse	cmauri/eva_facial_mouse	133	2020-04-03		android accessibility camera accessibilityservice	Camera based mouse emulator for Android	2027-01-01
+festival-speech-synthesis-system	festvox/festival	463	2026-09-29			Festival Speech Synthesis System	2027-01-01
+flipmouse-fabi-asterics-foundation	asterics/FabiWare	0	2026-07-09			Firmware for the special input devices FABI, FlipMouse and FlipPad	2027-01-01
+fluent-ui	microsoft/fluentui	20497	2026-12-29		react react-components office-ui-fabric microsoft components fluent	Fluent UI web represents a collection of utilities, React components, and web components for building web applications.	2027-01-01
+gap-an-open-chinese-a11y-landscape	a11y-team/awesome-a11y-cn	181	2021-03-30		accessibility a11y resources curated ux design development-tools awesome-list	无障碍知识库，来自公众号「无障碍设计小组」讨论群，知乎专栏「无障碍，是每个人都被世界善待」https://www.zhihu.com/column/a11y-ux	2027-01-01
+github-accessibility-scanner	github/accessibility-scanner	407	2026-12-22			Finds potential accessibility gaps, files GitHub issues to track them, and attempts to fix them with Copilot.	2027-01-01
+github-annotation-toolkit	github/annotation-toolkit	335	2026-12-01		accessibility android-accessibility annotation-toolkit annotations figma figma-library inclusive-design ios-accessibility mobile-annotation	The GitHub Annotation Toolkit is a Figma asset library packed with components to help you organize your design canvas, diagram UI anatomy, and annotate accessibility details for web and mobile experiences.	2027-01-01
+gov-uk-frontend	alphagov/govuk-frontend	1496	2026-12-23		govuk-frontend govuk-design-system govuk-design-system-team	GOV.UK Frontend contains the code you need to start building a user interface for government platforms and services.	2027-01-01
+gtxilib	google/GTXiLib	235	2024-04-11	yes	ios accessibility accessibility-testing automation accessibility-automation	Google Toolbox for Accessibility for iOS	2027-01-01
+guidepup	guidepup/guidepup	619	2026-12-31		voiceover accessibility screen-reader accessibility-testing accessibility-automation screen-reader-api a11y a11y-testing a11y-automation a11y-api nvda orca	Screen reader automation library for testing.	2027-01-01
+headless-ui	tailwindlabs/headlessui	28878	2026-04-13		react headless-ui headlessui vue accessibility a11y tailwindcss components	Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.	2027-01-01
+html-codesniffer	squizlabs/HTML_CodeSniffer	1148	2022-08-14			HTML_CodeSniffer is a client-side JavaScript application that checks a HTML document or source code, and detects violations of a defined coding standard. Comes with standards that cover the three conformance levels of the W3C's Web Content Accessibility Guidelines (WCAG) 2.0 and the U.S. Section 508 legislation.	2027-01-01
+hulop-navcog	hulop/NavCogIOSv3	13	2024-06-13			NavCog version 3 for iOS	2027-01-01
+iaccessible2	LinuxA11y/IAccessible2	39	2025-05-05			Accessibility services framework for Microsoft Windows environments	2027-01-01
+ibm-equal-access-accessibility-checker	IBMa/equal-access	790	2026-12-11		accessibility accessibility-checker accessibility-testing accessibility-automation wcag21 wcag22 us wcag20 us508	IBM Equal Access Accessibility Checker contains tools to automate accessibility checking from a browser or in a continuous development/build environment	2027-01-01
+jest-axe	NickColley/jest-axe	1113	2026-12-30			Custom Jest matcher for aXe for testing accessibility ♿️🃏	2027-01-01
+kobalte	kobaltedev/kobalte	1942	2026-12-31		component-library design-system solidjs ui	A UI toolkit for building accessible web apps and design systems with SolidJS.	2027-01-01
+latex-tagging-project	latex3/tagging-project	102	2026-12-31			Issues related to the tagging project	2027-01-01
+latexml	brucemiller/LaTeXML	1335	2026-09-20			LaTeXML: a TeX and LaTeX to XML/HTML/ePub/MathML translator.	2027-01-01
+leonardo	adobe/leonardo	2233	2026-07-08		contrast-ratio a11y contrast color colors colorscheme colorscheme-generator color-picker color-theme color-themes dark color-generator color-palette color-palette-generator color-theme-switcher	Generate colors based on a desired contrast ratio	2027-01-01
+lexend	googlefonts/lexend	320	2023-03-02	yes		A variable font family designed to aid in reading proficiency.	2027-01-01
+liblouis	liblouis/liblouis	365	2026-12-03		braille blind accessibility command-line cross-platform	Open-source braille translator and back-translator.	2027-01-01
+liblouisutdml	liblouis/liblouisutdml	30	2026-12-04		braille formatting accessibility blind	An open-source library providing complete braille transcription services for xml, html and text documents	2027-01-01
+lighthouse	GoogleChrome/lighthouse	31482	2026-12-30		audit best-practices performance-metrics pwa web performance-analysis developer-tools chrome-devtools	Automated auditing, performance metrics, and best practices for the web.	2027-01-01
+lipsync	makersmakingchange/LipSync	20	2026-07-16		accessibility open-source open-source-hardware 3d-printing pcb openat hardware firmware disability mouse adaptive-gaming mouth-mouse xbox-adaptive-controller	An open-source mouth operated sip and puff joystick that enables people with limited hand function to emulate a mouse on their computer and/or smartphone.	2027-01-01
+live-captions-linux	abb128/LiveCaptions	1824	2025-02-27			Linux Desktop application that provides live captioning	2027-01-01
+louis-rs	liblouis/louis-rs	14	2026-12-30		accessibility blind braille braille-translator liblouis rust screen-reader text-processing	A pure Rust re-implementation of the liblouis braille translator and back-translator	2027-01-01
+maidr	xability/maidr	28	2026-12-28		a11y accessibility assistive-technology braille charts data-science data-visualization dataviz javascript maidr npm-package react screen-reader sonification svg typescript visualization visually-impaired web-accessibility web-audio	Multimodal Access and Interactive Data Representation - a TypeScript library that makes any SVG chart explorable by keyboard, sonification, braille, text, and AI description — and the engine behind py-maidr and r-maidr	2027-01-01
+markuplint	markuplint/markuplint	636	2027-01-01		linter html custom-elements vue svelte pug php mustache-templates jsx-templates react alpinejs htmx liquid nunjucks	An HTML linter for all markup developers.	2027-01-01
+material-web	material-components/material-web	11585	2026-12-17		component- design-system lit lit-element lit-html material material-design material-you web web-components material3	Material Design Web Components	2027-01-01
+mathcat	daisy/MathCAT	142	2027-01-01		mathematics assistive-technology accessibility braille mathml rust screenreader	Making mathematics accessible through multilingual speech, braille, and interactive navigation	2027-01-01
+mathjax	mathjax/MathJax	10963	2026-07-03		javascript mathematics latex asciimath-notation mathml mathjax typography svg html css accessibility	Beautiful and accessible math in all browsers	2027-01-01
+mathml-4	w3c/mathml	83	2027-01-01			MathML4 editors draft	2027-01-01
+microsoft-soundscape	microsoft/soundscape	151	2023-02-16	yes	accessibility audio map blind low-vision preview route seeing sound voiceover wayfinding	An iOS application/service that aids navigation through spatialized audio	2027-01-01
+microsoft-ufo	microsoft/UFO	10278	2026-10-14		agent automation copilot gui llm windows	UFO³: Weaving the Digital Agent Galaxy	2027-01-01
+mobile-mcp	mobile-next/mobile-mcp	11741	2026-12-30		android ios mcp mobile agent emulator simulator appium-alternative claude-code codex cursor skills android-automation ios-automation mcp-server mobile-automation mobile-testing real-device	Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.	2027-01-01
+morphic	raisingthefloor/morphic-windows	3	2026-10-02				2027-01-01
+nerd-dictation	ideasman42/nerd-dictation	1952	2025-10-10			Simple, hackable offline speech to text - using the VOSK-API.	2027-01-01
+nvda	nvaccess/nvda	2719	2026-12-23		accessibility screen-reader blind	NVDA, the free and open source Screen Reader for Microsoft Windows	2027-01-01
+odilia	odilia-app/odilia	175	2026-05-28		a11y accessibility rust linux screen-reader	A fast screenreader for the *nix desktop.	2027-01-01
+olli	umwelt-data/olli	86	2026-10-21			A library for converting web visualizations into accessible text structures for blind and low-vision screen reader users.	2027-01-01
+open-speech-platform-ucsd	nihospr01/OpenSpeechPlatform	16	2022-02-22			A Real-time, Open, Portable, Extensible Speech Lab	2027-01-01
+openacr	GSA/openacr	130	2024-03-12		accessibility vpat a11y reporting-tool compliance	OpenACR is a digital native Accessibility Conformance Report (ACR). The initial development is based on Section 508 requirements. The main goal is to be able to compare the accessibility claims of digital products and services. A structured, self-validated, machine-readable documentation will provide for this.	2027-01-01
+openhandaid	Amasun93/open-hand-aid	4	2026-12-27			OpenHandAid | 开源手展辅助手套	2027-01-01
+openmha	HoerTech-gGmbH/openMHA	359	2026-12-22			The open Master Hearing Aid (openMHA)	2027-01-01
+opensidewalks-schema	OpenSidewalks/OpenSidewalks-Schema	64	2026-12-21			Repository for the draft proposal of the OpenSidewalks schema	2027-01-01
+optikey	OptiKey/OptiKey	4439	2026-09-03		eye-tracking eyetracking eye-tracker eyes disabilities disabilty accessibility accessible c-sharp optikey screen-keyboard mnd als assistive-technology aac communication	OptiKey - Full computer control and speech with your eyes	2027-01-01
+orbit-dataset	microsoft/ORBIT-Dataset	114	2025-04-22		machine-learning computer-vision object-recognition classification video meta-learning few-shot-learning microsoft dataset benchmark	The ORBIT dataset is a collection of videos of objects in clean and cluttered scenes recorded by people who are blind/low-vision on a mobile phone. The dataset is presented with a teachable object recognition benchmark task which aims to drive few-shot learning on challenging real-world data.	2027-01-01
+pa11y	pa11y/pa11y	4622	2026-12-26		a11y accessibility testing automated-testing javascript html-codesniffer accessibility-testing axe pa11y	Pa11y is your automated accessibility testing pal	2027-01-01
+piper	OHF-Voice/piper1-gpl	6863	2026-12-28			Fast and local neural text-to-speech engine	2027-01-01
+playwright-mcp	microsoft/playwright-mcp	41732	2026-12-28		mcp playwright	Playwright MCP server	2027-01-01
+project-euphonia	google/project-euphonia-app	58	2026-02-18				2027-01-01
+project-gameface	google/project-gameface	636	2024-05-15	yes			2027-01-01
+project-sidewalk	ProjectSidewalk/SidewalkWebpage	115	2027-01-01		accessibility sidewalk osm google-streetview mapillary openstreetmap	Project Sidewalk web page	2027-01-01
+qualweb	qualweb/qualweb	26	2026-12-09				2027-01-01
+radix-primitives	radix-ui/primitives	20001	2026-12-28		ui ui-components ui-kit design-systems accessibility react component-library radix-ui colors	Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.	2027-01-01
+reach-ui	reach/reach-ui	5960	2025-02-10			The Accessible Foundation for React Apps and Design Systems	2027-01-01
+react-aria	adobe/react-spectrum	16187	2026-12-22		react accessibility design-systems react-components wai-aria ui-components	A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.	2027-01-01
+react-native-ama	react-native-ama/react-native-ama	296	2026-11-26			Accessibility as a First-Class Citizen with React Native AMA	2027-01-01
+reka-ui	unovue/reka-ui	7028	2026-12-31		accessible design-system headless primitives ui ui-kit vue component-library nuxt radix-ui ui-components vue-radix accessibility vue-components vue-component-library reka-ui	An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue	2027-01-01
+rgaa-referentiel-general-d-amelioration-de-l-accessibilite	DISIC/accessibilite.numerique.gouv.fr	91	2026-08-18			Le site officiel du référentiel général d’amélioration de l’accessibilité (RGAA).	2027-01-01
+rhvoice	RHVoice/RHVoice	1884	2026-12-22		linux text-to-speech windows speech-synthesis hts english brazilian-portuguese esperanto georgian ukrainian russian tatar android kyrgyz tts	a free and open source speech synthesizer for Russian and other languages	2027-01-01
+rylo-translate-sign-mt	sign/translate	806	2026-08-11		sign-language sign-language-recognition sign-language-translation web ios android pwa	Effortless Real-Time Sign Language Translation	2027-01-01
+sa11y	ryersondmp/sa11y	335	2026-12-11		accessibility accessibility-checker accessibility-testing a11y	Sa11y is an accessibility quality assurance tool that visually highlights common accessibility and usability issues. Geared towards content authors, Sa11y straightforwardly identifies errors or warnings at the source with a simple tooltip on how to fix them.	2027-01-01
+semi-design	DouyinFE/semi-design	11096	2026-12-22		react ui-libary design-system dark-mode design2code code2design designops theme designtocode figma-plugin ai-friendly	🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click	2027-01-01
+shadcn-ui	shadcn-ui/ui	132202	2027-01-01		components nextjs radix-ui react tailwindcss ui shadcn base-ui laravel tanstack vite react-aria react-aria-components ai gen-ui generative-ai generative-ui	Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.	2027-01-01
+sherpa-onnx	k2-fsa/sherpa-onnx	17078	2027-01-01		asr onnx windows linux macos cpp android ios raspberry-pi aarch64 arm32 csharp dotnet mfc speech-to-text text-to-speech vits risc-v lazarus object-pascal	Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages	2027-01-01
+sim-daltonism	michelf/sim-daltonism	326	2026-02-07		color-blindness-simulator	A color blindness simulator for Mac and iOS	2027-01-01
+soundscape-community	soundscape-community/soundscape	48	2026-11-25		3d-audio ios location-based osm soundscape swift augmented-reality openstreetmap accessibility	An iOS application/service that aids navigation through spatialized audio	2027-01-01
+speech-rule-engine	Speech-Rule-Engine/speech-rule-engine	107	2026-12-10			Generating speech descriptions for XML structures	2027-01-01
+stagehand	browserbase/stagehand	26461	2026-12-24		agents ai playwright ai-agents browser-agent browser-automation cdp cloud-browser data-extraction headless-chrome python typescript web-automation web-scraping	The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.	2027-01-01
+stylelint-a11y	YozhikM/stylelint-a11y	436	2020-05-12		stylelint stylelint-plugin	Plugin for stylelint with a11y rules	2027-01-01
+subtitle-edit	SubtitleEdit/subtitleedit	15544	2027-01-01			the subtitle editor :)	2027-01-01
+systeme-de-design-de-l-etat-dsfr	GouvernementFR/dsfr	409	2026-11-23		css design-system html js dsfr government	🇫🇷 Official french government's design system (Système de Design de l'État)	2027-01-01
+talkback	google/talkback	534	2026-03-23			The open source incarnation of Android TalkBack	2027-01-01
+the-a11y-project	a11yproject/a11yproject.com	3917	2026-11-09		accessibility a11y user-experience inclusive-design eleventy	The A11Y Project is a community-driven effort to make digital accessibility easier.	2027-01-01
+thorium-reader	edrlab/thorium-reader	3012	2026-12-31		typescript electron reader epub-reader epub epub3 lcp react redux opds opds-feed	A cross platform desktop reading app, based on the Readium Desktop toolkit	2027-01-01
+tota11y	jdan/tota11y	5071	2023-05-18			an accessibility (a11y) visualization toolkit	2027-01-01
+tympan	Tympan/Tympan_Library	159	2026-09-30			Arduino/Teensy Library for Tympan Open Source Hearing Aid	2027-01-01
+typst	typst/typst	58210	2026-12-21		typesetting compiler markup typst	A markup-based typesetting system that is powerful and easy to learn.	2027-01-01
+u-s-web-design-system-uswds	uswds/uswds	7263	2026-12-11		design-systems design government uswds	The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.	2027-01-01
+verapdf	veraPDF/veraPDF-library	359	2026-12-27			Industry supported, open source PDF/A validation library	2027-01-01
+virtual-screen-reader	guidepup/virtual-screen-reader	163	2026-12-30		a11y a11y-api a11y-automation a11y-testing accessibility accessibility-automation accessibility-testing screen-reader screen-reader-api	Virtual Screen Reader is a screen reader simulator for testing.	2027-01-01
+vosk	alphacep/vosk-api	15345	2026-12-15		speech-recognition asr voice-recognition speech-to-text android ios raspberry-pi deep-learning deep-neural-networks speech-to-text-android speaker-identification speaker-verification python offline privacy kaldi deepspeech google-speech-to-text vosk stt	Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node	2027-01-01
+w3c-w3c-accessibility-statement-generator	w3c/wai-statements	36	2026-12-08			Accessibility Statements	2027-01-01
+wai-aria	w3c/aria	764	2026-12-16			Accessible Rich Internet Applications (WAI-ARIA)	2027-01-01
+wcag-2-2-iso-iec-40500-2025	w3c/wcag	1555	2026-12-20			Web Content Accessibility Guidelines	2027-01-01
+wcag-3-0	w3c/wcag3	199	2026-12-09			WCAG 3	2027-01-01
+webarena	web-arena-x/webarena	1658	2025-11-26		agent nlp	Code repo for "WebArena: A Realistic Web Environment for Building Autonomous Agents"	2027-01-01
+wheelmap	sozialhelden/wheelmap-frontend	58	2026-08-18			Source code of the wheelmap.org React.js frontend application	2027-01-01
+whisper	openai/whisper	117201	2026-08-31			Robust Speech Recognition via Large-Scale Weak Supervision	2027-01-01
+whisper-cpp	ggml-org/whisper.cpp	56645	2026-12-11		openai speech-to-text transformer whisper inference speech-recognition	Port of OpenAI's Whisper model in C/C++	2027-01-01
+windows-mcp	CursorTouch/Windows-MCP	13386	2026-12-30		desktop mcp tools windows ai windows-automation	MCP Server for Computer Use in Windows	2027-01-01
